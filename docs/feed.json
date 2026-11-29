@@ -8,6 +8,48 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-11-29-2100-xbox-elite-series-3-utechka.html",
+   "url": "https://geekovski.ru/2026-11-29-2100-xbox-elite-series-3-utechka.html",
+   "title": "Xbox Elite Series 3: горячая замена батарей и экран",
+   "summary": "29 ноября на Reddit выложили фото и видео прототипа Xbox Elite Series 3, купленного на «Чёрную пятницу» на сером рынке. Внутри — две сменные батареи с зарядным кейсом, экран между бамперами и переключение между Xbox и двумя Bluetooth-устройствами. Microsoft устройство по-прежнему не анонсировала.",
+   "date_published": "2026-11-29T21:00:00+03:00",
+   "date_modified": "2026-11-29T21:00:00+03:00",
+   "tags": [
+    "Xbox"
+   ],
+   "image": "https://geekovski.ru/assets/img/elite-series-3-cover.jpg",
+   "_sources": [
+    {
+     "name": "Reddit — Black Friday pickup of Elite Series 3 prototype",
+     "url": "https://www.reddit.com/r/xbox/comments/1y85v2n/black_friday_pickup_of_elite_series_3_prototype/"
+    },
+    {
+     "name": "Windows Central — The Xbox Elite Controller Series 3 has leaked once again",
+     "url": "https://www.windowscentral.com/gaming/xbox/the-xbox-elite-controller-series-3-has-leaked-once-again-its-getting-silly-now"
+    },
+    {
+     "name": "Windows Central — Elite Series 3 specs via Xbox Design Lab",
+     "url": "https://www.windowscentral.com/gaming/xbox/the-xbox-elite-controller-series-3-specs-mightve-leaked-via-the-design-lab-heres-whats-new-tmr-confirmed"
+    },
+    {
+     "name": "The Verge — Leaked images reveal Xbox Elite 3 controller",
+     "url": "https://www.theverge.com/news/930902/microsoft-xbox-elite-3-controller-leak-images"
+    },
+    {
+     "name": "TwistedVoxel — Xbox Elite Series 3 photos leak",
+     "url": "https://twistedvoxel.com/xbox-elite-series-3-controller-leak"
+    },
+    {
+     "name": "Xbox.com — Elite Wireless Controller Series 2",
+     "url": "https://www.xbox.com/en-US/accessories/controllers/elite-wireless-controller-series-2"
+    },
+    {
+     "name": "Ars Technica — Elite Series 2 review",
+     "url": "https://arstechnica.com/gaming/2019/11/xbox-elite-series-2-controller-review-for-180-it-better-be-this-good/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-11-29-1800-subnautica-2-tar-trek.html",
    "url": "https://geekovski.ru/2026-11-29-1800-subnautica-2-tar-trek.html",
    "title": "Subnautica 2: смоляная дельта и ходячий мех",
