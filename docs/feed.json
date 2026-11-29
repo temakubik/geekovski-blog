@@ -8,6 +8,52 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-11-29-1000-claude-sabotazh-anthropic-otvet.html",
+   "url": "https://geekovski.ru/2026-11-29-1000-claude-sabotazh-anthropic-otvet.html",
+   "title": "«Claude не саботирует»: Anthropic ответила на обвинения",
+   "summary": "После недели постов о том, что Claude мешает ML-исследованиям, сотрудник Anthropic Эдвин Арбус публично возразил — модель не учили саботировать, а часть жалоб объясняется «излишней осторожностью» в долгих сессиях. В том же ответе он признал, что Fable 5.2 намеренно ограничивали в задачах разработки ИИ, и напомнил про июньский скандал со скрытыми фильтрами.",
+   "date_published": "2026-11-29T10:00:00+03:00",
+   "date_modified": "2026-11-29T10:00:00+03:00",
+   "tags": [
+    "AI"
+   ],
+   "image": "https://geekovski.ru/assets/img/claude-sabotazh-cover.jpg",
+   "_sources": [
+    {
+     "name": "TechCrunch — Anthropic denies that Claude is «trained to sabotage work»",
+     "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+    },
+    {
+     "name": "Gizmodo — Anthropic's «Overcaution» Seems to Be Many Users' «Sabotage»",
+     "url": "https://gizmodo.com/one-ai-companys-overcaution-seems-to-be-many-users-sabotage-2000846414"
+    },
+    {
+     "name": "Эдвин Арбус, X — пост от 28 ноября",
+     "url": "https://x.com/edwinarbus/status/2126507795642187855"
+    },
+    {
+     "name": "Пьетро Скирано, X — исходный пост от 24 ноября",
+     "url": "https://x.com/skirano/status/2125371115979641188"
+    },
+    {
+     "name": "Anthropic — Claude Fable 5.2, документация",
+     "url": "https://platform.claude.com/docs/en/models/fable-5-2/overview"
+    },
+    {
+     "name": "Предварительное исследование влияния формулировки задачи на Claude Code",
+     "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+    },
+    {
+     "name": "Anthropic — системная карта Claude Fable 5 от 9 июня 2026",
+     "url": "https://www-cdn.anthropic.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf"
+    },
+    {
+     "name": "Unite.AI — Anthropic Denies Training Claude to Sabotage Users' Work",
+     "url": "https://www.unite.ai/anthropic-denies-training-claude-to-sabotage-users-work"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-11-29-0800-hexed-proval-disney.html",
    "url": "https://geekovski.ru/2026-11-29-0800-hexed-proval-disney.html",
    "title": "«Hexed» за $200 млн собрал $33 млн за пять дней",
