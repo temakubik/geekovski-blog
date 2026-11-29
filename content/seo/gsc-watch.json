@@ -769,10 +769,115 @@
    "crawled": "",
    "canonical": "",
    "checked": "2026-11-28"
+  },
+  "https://geekovski.ru/2026-11-18-1800-steam-tonet-v-igrah.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-11-29"
+  },
+  "https://geekovski.ru/2026-11-18-2100-meta-muse-signal.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-11-29"
+  },
+  "https://geekovski.ru/2026-11-18-3bp-season2.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-11-29"
+  },
+  "https://geekovski.ru/2026-11-18-apple-n50-ochki.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-11-29"
+  },
+  "https://geekovski.ru/2026-11-18-feige-secret-wars.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-11-29"
+  },
+  "https://geekovski.ru/2026-11-18-infobar-zero.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-11-29"
+  },
+  "https://geekovski.ru/2026-11-18-yandex-pin-diktofon.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-11-29"
+  },
+  "https://geekovski.ru/2026-11-19-0800-flipper-one-kickstarter.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-11-29"
+  },
+  "https://geekovski.ru/2026-11-19-1000-the-altruists-ftx-serial.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-11-29"
+  },
+  "https://geekovski.ru/2026-11-19-1200-anthropic-ipo-83.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-11-29"
+  },
+  "https://geekovski.ru/2026-11-19-1500-hunger-games-kritiki.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-11-29"
+  },
+  "https://geekovski.ru/2026-11-19-1800-mindseye-dolg-61-mln.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-11-29"
+  },
+  "https://geekovski.ru/2026-11-19-2100-nvidia-kitaj-ishchez-iz-prognoza.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-11-29"
+  },
+  "https://geekovski.ru/2026-11-20-0800-ubisoft-motherbrain.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-11-29"
+  },
+  "https://geekovski.ru/2026-11-20-1000-huawei-osta-o1-pro.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-11-29"
   }
  },
- "pointer": 110,
- "rounds": 8,
+ "pointer": 125,
+ "rounds": 9,
  "history": [
   {
    "date": "2026-11-25",
@@ -812,6 +917,11 @@
   {
    "date": "2026-11-28",
    "total": 110,
+   "indexed": 22
+  },
+  {
+   "date": "2026-11-29",
+   "total": 125,
    "indexed": 22
   }
  ]

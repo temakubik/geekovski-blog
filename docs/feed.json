@@ -8,6 +8,64 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-11-29-1200-ps5-oboshel-switch-2-v-yaponii.html",
+   "url": "https://geekovski.ru/2026-11-29-1200-ps5-oboshel-switch-2-v-yaponii.html",
+   "title": "PS5 впервые обошла Switch 2 в Японии",
+   "summary": "За неделю 16–22 ноября Famitsu насчитала в Японии 41 472 проданные PS5 против 36 817 Switch 2 — впервые с запуска консоли Nintendo в июне 2025 года Sony выиграла неделю. Сделали её два события одного дня: релиз GTA VI и новая японская PS5 Digital Edition за ¥55 000.",
+   "date_published": "2026-11-29T12:00:00+03:00",
+   "date_modified": "2026-11-29T12:00:00+03:00",
+   "tags": [
+    "PlayStation"
+   ],
+   "image": "https://geekovski.ru/assets/img/ps5-switch2-yaponiya-cover.jpg",
+   "_sources": [
+    {
+     "name": "Famitsu — недельные продажи софта и железа, 16–22.11",
+     "url": "https://www.famitsu.com/article/202611/95209"
+    },
+    {
+     "name": "Gematsu — сводка Famitsu за неделю",
+     "url": "https://www.gematsu.com/2026/11/famitsu-sales-11-16-26-11-22-26"
+    },
+    {
+     "name": "Nintendo Everything — таблица железа и софта",
+     "url": "https://nintendoeverything.com/famitsu-sales-11-16-26-11-22-26-zelda-and-nintendo-switch-2-slip-to-second"
+    },
+    {
+     "name": "GameRant — первая неделя PS5 выше Switch 2",
+     "url": "https://gamerant.com/gta-6-sales-ps5-japan-nintendo-switch-2"
+    },
+    {
+     "name": "PlayStation.Blog — итоги запуска GTA VI",
+     "url": "https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history/"
+    },
+    {
+     "name": "Famitsu — данные Sony: 39 млн игроков и 683 млн часов",
+     "url": "https://www.famitsu.com/article/202611/94935"
+    },
+    {
+     "name": "Gematsu — PS5 Digital Edition Midnight Black, только Япония",
+     "url": "https://www.gematsu.com/2026/10/ps5-digital-edition-midnight-black-japan-only-model-launches-november-19"
+    },
+    {
+     "name": "GamesIndustry.biz — подорожание Switch 2 в Японии, США и Европе",
+     "url": "https://www.gamesindustry.biz/nintendo-hikes-switch-2-prices-revises-console-costs-in-japan-us-canada-and-europe"
+    },
+    {
+     "name": "Nintendo Life — итоги полугодия Nintendo",
+     "url": "https://nintendolife.com/news/2026/11/switch-2-surpasses-26-million-units-sold-hardware-sales-down-by-37-4percent"
+    },
+    {
+     "name": "AP — прогноз Nintendo на финансовый год",
+     "url": "https://apnews.com/article/nintendo-japan-earnings-games-mario-tariffs-eec6902d447d7033c08bcf9507352919"
+    },
+    {
+     "name": "Capcom — Monster Hunter Wilds на Switch 2 с 4 декабря",
+     "url": "https://www.capcom.co.jp/ir/english/news/html/e260910.html"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-11-29-1000-claude-sabotazh-anthropic-otvet.html",
    "url": "https://geekovski.ru/2026-11-29-1000-claude-sabotazh-anthropic-otvet.html",
    "title": "«Claude не саботирует»: Anthropic ответила на обвинения",
