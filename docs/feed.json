@@ -8,6 +8,52 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-11-29-0800-hexed-proval-disney.html",
+   "url": "https://geekovski.ru/2026-11-29-0800-hexed-proval-disney.html",
+   "title": "«Hexed» за $200 млн собрал $33 млн за пять дней",
+   "summary": "Мультфильм Disney «Hexed» с бюджетом выше $200 млн идёт к $33–34 млн за пять праздничных дней при прогнозе студии в $45 млн. День благодарения целиком просел на четверть к прошлому году, а единственным хитом уик-энда стал сиквел — вторая неделя «Голодных игр».",
+   "date_published": "2026-11-29T08:00:00+03:00",
+   "date_modified": "2026-11-29T08:00:00+03:00",
+   "tags": [
+    "Кино"
+   ],
+   "image": "https://geekovski.ru/assets/img/hexed-billie-magic.jpg",
+   "_sources": [
+    {
+     "name": "Deadline — оценки сборов на утро 28 ноября",
+     "url": "https://deadline.com/2026/11/box-office-hunger-games-hexed-focker-in-law-thanksgiving-1237233281"
+    },
+    {
+     "name": "The Hollywood Reporter — «Hexed» провалился, бюджет выше $200 млн",
+     "url": "https://www.hollywoodreporter.com/movies/movie-news/hunger-games-sunrise-reaping-thanksgiving-box-office-hexed-1236764376/"
+    },
+    {
+     "name": "Animation Magazine — сводка рецензий, 66 % на Rotten Tomatoes",
+     "url": "https://www.animationmagazine.net/2026/11/hexed-reviews-conjure-a-vision-of-a-familiar-disney-animation-holiday-watch/"
+    },
+    {
+     "name": "RogerEbert.com — рецензия",
+     "url": "https://www.rogerebert.com/reviews/hexed-disney-animated-film-review-2026"
+    },
+    {
+     "name": "The Numbers — дневная касса «Hexed»",
+     "url": "https://www.the-numbers.com/movie/Hexed-(2026)"
+    },
+    {
+     "name": "The Walt Disney Company — официальное описание фильма",
+     "url": "https://thewaltdisneycompany.com/news/disneys-hexed-billie-alice"
+    },
+    {
+     "name": "THR — «Elio» и провалы оригинальной анимации",
+     "url": "https://www.hollywoodreporter.com/movies/movie-news/pixar-pressures-elio-crash-lands-1236297754/"
+    },
+    {
+     "name": "Deadline — предпродажи «Мстителей: Судного дня»",
+     "url": "https://deadline.com/2026/11/avengers-doomsday-box-office-presales-1237233410/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-11-28-2100-gigachat-4-otkrytye-vesa.html",
    "url": "https://geekovski.ru/2026-11-28-2100-gigachat-4-otkrytye-vesa.html",
    "title": "GigaChat 4: открытые веса и ловушка лицензий",
