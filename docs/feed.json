@@ -8,6 +8,48 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-11-29-1800-subnautica-2-tar-trek.html",
+   "url": "https://geekovski.ru/2026-11-29-1800-subnautica-2-tar-trek.html",
+   "title": "Subnautica 2: смоляная дельта и ходячий мех",
+   "summary": "1 декабря Subnautica 2 получает Tar Trek — первый большой апдейт в раннем доступе: новый регион Тар-Дельта размером с Коралловые сады, переделанный Левиафан-Собиратель и мех FROG, который ходит, прыгает и лезет по скалам. Бура и гарпуна у него нет.",
+   "date_published": "2026-11-29T18:00:00+03:00",
+   "date_modified": "2026-11-29T18:00:00+03:00",
+   "tags": [
+    "PC-игры"
+   ],
+   "image": "https://geekovski.ru/assets/img/subnautica2-tar-trek-cover.jpg",
+   "_sources": [
+    {
+     "name": "Unknown Worlds — анонс трейлера Tar Trek и дата выхода",
+     "url": "https://unknownworlds.com/en/news/subnautica-2-tar-trek-trailer"
+    },
+    {
+     "name": "Steam — Tar Trek Twitch Drops, сроки и награды",
+     "url": "https://store.steampowered.com/news/app/1962700/view/1850460852993398"
+    },
+    {
+     "name": "Steam — голосование What Floats Your Vote",
+     "url": "https://store.steampowered.com/news/app/1962700/view/1850460852993418"
+    },
+    {
+     "name": "PCGamesN — разбор шоу и цитаты Энтони Гальегоса",
+     "url": "https://www.pcgamesn.com/subnautica-2/update-2-release-date-tar-trek"
+    },
+    {
+     "name": "Rock Paper Shotgun — обзор апдейта",
+     "url": "https://www.rockpapershotgun.com/subnautica-2-will-be-getting-its-first-big-update-next-week-introducing-a-leviathan-thats-too-big-for-comfort-an-amphibious-mech-suit-and-more"
+    },
+    {
+     "name": "Steam — страница Subnautica 2, цена и статус раннего доступа",
+     "url": "https://store.steampowered.com/app/1962700/Subnautica_2/"
+    },
+    {
+     "name": "YouTube — трейлер Tar Trek",
+     "url": "https://www.youtube.com/watch?v=evx5Tl7PHCc"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-11-29-1500-samsung-gumanoid-ces-2027.html",
    "url": "https://geekovski.ru/2026-11-29-1500-samsung-gumanoid-ces-2027.html",
    "title": "Первый гуманоид Samsung дебютирует на CES 2027",
