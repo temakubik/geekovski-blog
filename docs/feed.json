@@ -8,6 +8,52 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-11-29-1500-samsung-gumanoid-ces-2027.html",
+   "url": "https://geekovski.ru/2026-11-29-1500-samsung-gumanoid-ces-2027.html",
+   "title": "Первый гуманоид Samsung дебютирует на CES 2027",
+   "summary": "Samsung показала совету директоров прототип первого собственного человекоподобного робота и готовит публичный дебют на CES 2027 в Лас-Вегасе. Главная ставка — кисти, собранные по технологиям шарниров Galaxy Fold, а первые цеха, куда пойдут машины, — свои же.",
+   "date_published": "2026-11-29T15:00:00+03:00",
+   "date_modified": "2026-11-29T15:00:00+03:00",
+   "tags": [
+    "Гаджеты"
+   ],
+   "image": "https://geekovski.ru/assets/img/samsung-gumanoid-ces2027-cover.jpg",
+   "_sources": [
+    {
+     "name": "Reuters (через The Japan News) — совет директоров Samsung и дебют гуманоида на CES",
+     "url": "https://japannews.yomiuri.co.jp/news-services/reuters/20261129-361522"
+    },
+    {
+     "name": "The Robot Daily — пересказ отчёта Reuters от 29 ноября",
+     "url": "https://therobotdaily.com/samsung-first-humanoid-robot-ces-2027-debut"
+    },
+    {
+     "name": "Korea Times — CES 2027, 6–9 января, RX-дивизион с июля",
+     "url": "https://www.koreatimes.co.kr/business/20261129/samsung-to-debut-its-1st-humanoid-robot-at-ces-2027"
+    },
+    {
+     "name": "Seoul Economic Daily — детали демонстрации, две версии робота, кисти из технологий Galaxy Fold",
+     "url": "https://en.sedaily.com/business/2026/11/29/samsung-uses-galaxy-fold-hinge-tech-to-build-robot-hands"
+    },
+    {
+     "name": "Samsung Newsroom — 35 % Rainbow Robotics и статус дочерней компании",
+     "url": "https://news.samsung.com/my/samsung-electronics-to-become-largest-shareholder-in-rainbow-robotics-accelerating-future-robot-development"
+    },
+    {
+     "name": "Korea Herald — RX-дивизион под CEO",
+     "url": "https://koreaherald.com/article/10814959"
+    },
+    {
+     "name": "Samsung Newsroom — Bot Handy и Bot Care как концепты CES 2021",
+     "url": "https://news.samsung.com/global/samsung-introduces-latest-innovations-for-a-better-normal-at-ces-2021"
+    },
+    {
+     "name": "RoboZaps — сводка цен на гуманоидов, проверено 25.11.2026",
+     "url": "https://blog.robozaps.com/b/humanoid-robot-price"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-11-29-1200-ps5-oboshel-switch-2-v-yaponii.html",
    "url": "https://geekovski.ru/2026-11-29-1200-ps5-oboshel-switch-2-v-yaponii.html",
    "title": "PS5 впервые обошла Switch 2 в Японии",
