@@ -16,7 +16,7 @@
 - [PlayStation](https://geekovski.ru/playstation/): 25 материалов
 - [PC-игры](https://geekovski.ru/pc/): 44 материала
 - [VR](https://geekovski.ru/vr/): 8 материалов
-- [Гаджеты](https://geekovski.ru/gadgets/): 45 материалов
+- [Гаджеты](https://geekovski.ru/gadgets/): 46 материалов
 - [Кино](https://geekovski.ru/kino/): 29 материалов
 - [Сериалы](https://geekovski.ru/serialy/): 13 материалов
 - [AI](https://geekovski.ru/ai/): 50 материалов
@@ -25,12 +25,13 @@
 
 ## Авторы
 
-- [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 95 материалов; лента автора — https://geekovski.ru/avtory/seva.xml
+- [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 96 материалов; лента автора — https://geekovski.ru/avtory/seva.xml
 - [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 115 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
 - [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 42 материала; лента автора — https://geekovski.ru/avtory/anya.xml
 
 ## Материалы
 
+- [Honor готовит смартфон с батареей на 13 500 мА·ч](https://geekovski.ru/2026-11-30-2100-honor-x90-pro-max-13500-mah.html): Инсайдер Digital Chat Station и база китайского регулятора 3C указывают на смартфон Honor X-серии с аккумулятором на 13 300 мА·ч номиналом и 13 500 типичной ёмкости, экраном около 7 дюймов и зарядкой 90 Вт. Официального анонса пока нет. (30.11.2026)
 - [Amazon выпустила офисный пакет для людей и ИИ-агентов](https://geekovski.ru/2026-11-30-1800-amazon-quick-office-ai-agents.html): На открытии re:Invent AWS показала Quick Docs, Quick Sheets и Quick Slides — редактор документов, таблиц и презентаций внутри AWS Quick. Агент работает в том же файле, что и человек: с собственным курсором, комментариями и правками, которые можно принять или отклонить. (30.11.2026)
 - [Весь «Евангелион» переезжает на Netflix 18 декабря](https://geekovski.ru/2026-11-30-1500-evangelion-netflix.html): Netflix объявил, что все четыре фильма Rebuild приедут на сервис 18 декабря — к уже лежащим там сериалу 1995 года и двум старым фильмам. Впервые вся франшиза окажется в одном каталоге, и это через три с половиной месяца после того, как тетралогию выкинули с Amazon Prime. (30.11.2026)
 - [Anthropic метит в крупнейший ЦОД Азии](https://geekovski.ru/2026-11-30-1200-anthropic-gs-donghae-cod.html): Anthropic и GS Group подписали письмо о намерениях — американская лаборатория станет ключевым арендатором кампуса на 2,4 ГВт в корейском Донхэ и, возможно, совладельцем проекта. Стройка началась 28 ноября, но обязывающего контракта пока нет. (30.11.2026)
