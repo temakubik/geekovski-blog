@@ -19,7 +19,9 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 FONTS = ROOT / "static" / "fonts"
 W, H = 1080, 1920
 BG = (10, 12, 15)
-ACCENT = (201, 242, 77)
+ACCENT = (33, 79, 189)    # #214FBD — акцент блога (брендбук, п.2)
+INK_BG = (18, 27, 44)     # #121B2C — тёмная плашка
+SOFIA = "SofiaSansExtraCondensed-Variable.woff2"
 WHITE = (255, 255, 255)
 MUTED = (150, 158, 172)
 
@@ -66,15 +68,22 @@ def style_a(img):
 
 
 def style_b(img):
-    """Редакционный: RG Spacious курсивом, крупно, с акцентной чертой слева."""
+    """Редакционный (брендбук, п.4): Sofia Sans Extra Condensed курсивом, белым на
+    тёмной плашке, акцентная черта #214FBD слева, компактная межстрочка 0.95."""
     d = ImageDraw.Draw(img)
-    f = font("RG-SpaciousBlackItalic.ttf", 96)
-    lines = wrap(d, "Героя собирают из четырёх предметов", f, W - 240)
-    y = H - 640
-    d.rectangle([72, y - 40, 84, y + len(lines) * 118], fill=ACCENT)
+    size, gap = 96, 91
+    f = font(SOFIA, size)
+    text = "Героя собирают из четырёх предметов"
+    lines = wrap(d, text, f, W - 260)
+    block = gap * len(lines)
+    top = H - 480 - block
+    pad = 34
+    d.rectangle([48, top - pad, W - 48, top + block + pad - 14], fill=INK_BG)
+    d.rectangle([72, top - pad, 84, top + block + pad - 14], fill=ACCENT)
+    y = top
     for line in lines:
         d.text((124, y), line, font=f, fill=WHITE)
-        y += 118
+        y += gap
     return img
 
 
