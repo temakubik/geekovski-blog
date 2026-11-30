@@ -8,6 +8,64 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-11-30-1200-anthropic-gs-donghae-cod.html",
+   "url": "https://geekovski.ru/2026-11-30-1200-anthropic-gs-donghae-cod.html",
+   "title": "Anthropic метит в крупнейший ЦОД Азии",
+   "summary": "Anthropic и GS Group подписали письмо о намерениях — американская лаборатория станет ключевым арендатором кампуса на 2,4 ГВт в корейском Донхэ и, возможно, совладельцем проекта. Стройка началась 28 ноября, но обязывающего контракта пока нет.",
+   "date_published": "2026-11-30T12:00:00+03:00",
+   "date_modified": "2026-11-30T12:00:00+03:00",
+   "tags": [
+    "AI"
+   ],
+   "image": "https://geekovski.ru/assets/img/cod-donghae-campus-cover.jpg",
+   "_sources": [
+    {
+     "name": "Hankyung — Anthropic в переговорах об аренде ЦОД GS Group в Донхэ (первоисточник)",
+     "url": "https://www.hankyung.com/article/202611309282i"
+    },
+    {
+     "name": "KED Global — Anthropic претендует на крупнейший ЦОД Азии в Корее",
+     "url": "https://www.kedglobal.com/artificial-intelligence/newsView/ked202611300005"
+    },
+    {
+     "name": "Seoul Economic Daily — GS начала стройку крупнейшего ЦОД Азии в Донхэ",
+     "url": "https://en.sedaily.com/business/2026/11/29/gs-breaks-ground-on-asias-largest-ai-data-center-in-donghae"
+    },
+    {
+     "name": "Korea JoongAng Daily — 30 трлн вон, очереди и сроки",
+     "url": "https://www.koreajoongangdaily.com/business/gs-breaks-ground-on-30-trillion-won-ai-data-center-in-donghae/12995971"
+    },
+    {
+     "name": "The Korea Times — президент на церемонии, три мегапроекта",
+     "url": "https://www.koreatimes.co.kr/southkorea/20261128/lee-vows-all-out-efforts-to-lead-ai-race-at-data-center-groundbreaking-in-gangwon"
+    },
+    {
+     "name": "KED Global — провал 300-МВт проекта в Куми без анкор-арендатора",
+     "url": "https://www.kedglobal.com/newsView/ked202611090008"
+    },
+    {
+     "name": "KED Global — GS ведёт переговоры о двух ЦОД по 1,2 ГВт",
+     "url": "https://www.kedglobal.com/artificial-intelligence/newsView/ked202606250004"
+    },
+    {
+     "name": "KED Global — SK Telecom и до 15 ГВт к 2035 году",
+     "url": "https://www.kedglobal.com/artificial-intelligence/newsView/ked202607060002"
+    },
+    {
+     "name": "KED Global — KT и 6 трлн вон на ЦОД за пять лет",
+     "url": "https://www.kedglobal.com/artificial-intelligence/newsView/ked202609160002"
+    },
+    {
+     "name": "KED Global — Корея рассматривает земли у трасс под ИИ-ЦОД",
+     "url": "https://www.kedglobal.com/artificial-intelligence/newsView/ked202610060001"
+    },
+    {
+     "name": "TechCrunch — доли Amazon и Google в Anthropic после IPO",
+     "url": "https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-11-30-1000-smartfony-2027-plany-pamyat.html",
    "url": "https://geekovski.ru/2026-11-30-1000-smartfony-2027-plany-pamyat.html",
    "title": "Смартфонов в 2027-м станет меньше: бренды срезали планы",
