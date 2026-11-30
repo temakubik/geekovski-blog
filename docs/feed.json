@@ -8,6 +8,44 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-11-30-1800-amazon-quick-office-ai-agents.html",
+   "url": "https://geekovski.ru/2026-11-30-1800-amazon-quick-office-ai-agents.html",
+   "title": "Amazon выпустила офисный пакет для людей и ИИ-агентов",
+   "summary": "На открытии re:Invent AWS показала Quick Docs, Quick Sheets и Quick Slides — редактор документов, таблиц и презентаций внутри AWS Quick. Агент работает в том же файле, что и человек: с собственным курсором, комментариями и правками, которые можно принять или отклонить.",
+   "date_published": "2026-11-30T18:00:00+03:00",
+   "date_modified": "2026-11-30T18:00:00+03:00",
+   "tags": [
+    "AI"
+   ],
+   "image": "https://geekovski.ru/assets/img/amazon-quick-office-ai-agents.jpg",
+   "_sources": [
+    {
+     "name": "About Amazon — AWS Quick's new AI-native productivity tools",
+     "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+    },
+    {
+     "name": "AWS What's New — AWS Quick now includes Quick Docs (Preview)",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/"
+    },
+    {
+     "name": "CNBC — Amazon unveils AWS Quick word processor, spreadsheet and slide apps",
+     "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"
+    },
+    {
+     "name": "GeekWire — Amazon takes on Microsoft 365 and Google Docs",
+     "url": "https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides"
+    },
+    {
+     "name": "The Verge — Amazon launches AI office apps to challenge Microsoft and Google",
+     "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides"
+    },
+    {
+     "name": "AWS — тарифы AWS Quick",
+     "url": "https://aws.amazon.com/quick/pricing/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-11-30-1500-evangelion-netflix.html",
    "url": "https://geekovski.ru/2026-11-30-1500-evangelion-netflix.html",
    "title": "Весь «Евангелион» переезжает на Netflix 18 декабря",
