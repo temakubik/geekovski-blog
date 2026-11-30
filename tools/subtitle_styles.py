@@ -22,11 +22,16 @@ BG = (10, 12, 15)
 ACCENT = (33, 79, 189)    # #214FBD — акцент блога (брендбук, п.2)
 INK_BG = (18, 27, 44)     # #121B2C — тёмная плашка
 SOFIA = "SofiaSansExtraCondensed-Variable.woff2"
+PIXEL = pathlib.Path("/Users/user/Library/Fonts/baltica-pixel-13_regular.otf")
 WHITE = (255, 255, 255)
 MUTED = (150, 158, 172)
 
 
 def font(name: str, size: int) -> ImageFont.FreeTypeFont:
+    if str(name).endswith(".otf"):
+        if not pathlib.Path(name).exists():          # шрифт не установлен — берём брендовый
+            return ImageFont.truetype(str(FONTS / SOFIA), size)
+        return ImageFont.truetype(str(name), size)
     return ImageFont.truetype(str(FONTS / name), size)
 
 
@@ -103,6 +108,24 @@ def style_c(img):
     return img
 
 
+def style_d(img):
+    """Пиксельный: Baltica Pixel 13 — «ретро-экран», под темы старых консолей."""
+    d = ImageDraw.Draw(img)
+    size, gap = 78, 96
+    f = font(PIXEL, size)
+    lines = wrap(d, "ГЕРОЯ СОБИРАЮТ ИЗ ЧЕТЫРЁХ ПРЕДМЕТОВ", f, W - 260)
+    block = gap * len(lines)
+    top = H - 480 - block
+    pad = 30
+    d.rectangle([48, top - pad, W - 48, top + block + pad - 14], fill=INK_BG)
+    d.rectangle([72, top - pad, 84, top + block + pad - 14], fill=ACCENT)
+    y = top
+    for line in lines:
+        d.text((124, y), line, font=f, fill=WHITE)
+        y += gap
+    return img
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--img", required=True)
@@ -111,7 +134,7 @@ def main() -> int:
     out = pathlib.Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
     src = pathlib.Path(a.img)
-    for name, fn in (("a", style_a), ("b", style_b), ("c", style_c)):
+    for name, fn in (("a", style_a), ("b", style_b), ("c", style_c), ("d", style_d)):
         img = fn(base(src))
         p = out / ("subs-%s.jpg" % name)
         img.save(p, quality=92)
