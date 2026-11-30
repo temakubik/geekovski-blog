@@ -401,16 +401,20 @@
 - [«Гордость и предубеждение»](https://geekovski.ru/titles/gordost-i-predubezhdenie.html): 2026
 - [Grand Theft Auto VI](https://geekovski.ru/titles/grand-theft-auto-vi.html): 2026
 - [GRIME II](https://geekovski.ru/titles/grime-2.html): 2026
+- [«Гарри Поттер», сезон 1](https://geekovski.ru/titles/harry-potter-serial.html): 2026
 - [Hela: of Mice & Magic](https://geekovski.ru/titles/hela-of-mice-magic.html): 2026
 - ["Clive Barker's Hellraiser: Revival"](https://geekovski.ru/titles/hellraiser-revival.html): 2026
 - [Hexed](https://geekovski.ru/titles/hexed.html): 2026
 - [Hogwarts Legacy](https://geekovski.ru/titles/hogwarts-legacy.html): 2023
 - [«Голодные игры: Рассвет жатвы»](https://geekovski.ru/titles/hunger-games-rassvet-zhatvy.html): 2026
 - [Intergalactic: The Heretic Prophet](https://geekovski.ru/titles/intergalactic-the-heretic-prophet.html): 2027
+- [«Джуманджи: Открытый мир»](https://geekovski.ru/titles/jumanji-open-world.html): 2026
 - [Властелин колец: Кольца власти, сезон 3](https://geekovski.ru/titles/kolca-vlasti-3-sezon.html): 2026
 - [League of Legends](https://geekovski.ru/titles/league-of-legends.html): 2009
 - [Marvel's Blade](https://geekovski.ru/titles/marvels-blade.html): 2027
+- [«Мазерати»](https://geekovski.ru/titles/maserati-brothers.html): 2026
 - [Mass Effect](https://geekovski.ru/titles/mass-effect.html): 2007
+- [Maxton Hall — The World Between Us, сезон 3](https://geekovski.ru/titles/maxton-hall-3.html): 2026
 - [MECCHA CHAMELEON](https://geekovski.ru/titles/meccha-chameleon.html): 2026
 - [Metaphor: ReFantazio](https://geekovski.ru/titles/metaphor-refantazio.html): 2024
 - [MindsEye](https://geekovski.ru/titles/mindseye.html): 2025
@@ -418,6 +422,7 @@
 - [MyMems](https://geekovski.ru/titles/mymems.html): 2027
 - [NieR: Automata](https://geekovski.ru/titles/nier-automata.html): 2017
 - [The Odyssey / «Одиссея»](https://geekovski.ru/titles/odysseya-nolan.html): 2026
+- [Only Murders in the Building, сезон 6](https://geekovski.ru/titles/only-murders-6.html): 2026
 - [Huawei OSTA O1 Pro](https://geekovski.ru/titles/osta-o1-pro.html): 2026
 - [Останься](https://geekovski.ru/titles/ostansya.html): 2027
 - [Path of Exile 2](https://geekovski.ru/titles/path-of-exile-2.html): 2026
@@ -426,6 +431,8 @@
 - [Rainbow Six Siege](https://geekovski.ru/titles/rainbow-six-siege.html): 2015
 - [Rayman Legends Retold](https://geekovski.ru/titles/rayman-legends-retold.html): 2026
 - [Resident Evil Requiem](https://geekovski.ru/titles/resident-evil-requiem.html): 2026
+- [Hollow Knight: Silksong — Sea of Sorrow](https://geekovski.ru/titles/silksong-sea-of-sorrow.html): 2026
+- [Silver Palace](https://geekovski.ru/titles/silver-palace.html): 2026
 - [Soulframe](https://geekovski.ru/titles/soulframe.html): 2026
 - [Spider-Man: Brand New Day](https://geekovski.ru/titles/spider-man-brand-new-day.html): 2026
 - [Star Wars: Orca](https://geekovski.ru/titles/star-wars-orca.html): 2019
@@ -446,6 +453,7 @@
 - [«Вершина»](https://geekovski.ru/titles/vershina-film.html): 2026
 - [Virgin River](https://geekovski.ru/titles/virgin-river.html): 2019
 - [«Властелин колец: Охота за Голлумом»](https://geekovski.ru/titles/vlastelin-kolets-ohota-za-gollumom.html): 2027
+- [«Волшебник Изумрудного города. Великий и Ужасный»](https://geekovski.ru/titles/volshebnik-izumrudnogo-goroda-2.html): 2027
 - [Warframe](https://geekovski.ru/titles/warframe.html): 2013
 - [Warhammer 40,000: Dawn of War IV](https://geekovski.ru/titles/warhammer-40000-dawn-of-war-iv.html): 2026
 - [«Оборотень»](https://geekovski.ru/titles/werwulf.html): 2026
