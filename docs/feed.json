@@ -8,6 +8,64 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-11-30-1500-evangelion-netflix.html",
+   "url": "https://geekovski.ru/2026-11-30-1500-evangelion-netflix.html",
+   "title": "Весь «Евангелион» переезжает на Netflix 18 декабря",
+   "summary": "Netflix объявил, что все четыре фильма Rebuild приедут на сервис 18 декабря — к уже лежащим там сериалу 1995 года и двум старым фильмам. Впервые вся франшиза окажется в одном каталоге, и это через три с половиной месяца после того, как тетралогию выкинули с Amazon Prime.",
+   "date_published": "2026-11-30T15:00:00+03:00",
+   "date_modified": "2026-11-30T15:00:00+03:00",
+   "tags": [
+    "Кино"
+   ],
+   "image": "https://geekovski.ru/assets/img/eva-netflix-cover.jpg",
+   "_sources": [
+    {
+     "name": "Netflix — все четыре фильма Rebuild на сервисе с 18 декабря",
+     "url": "https://about.netflix.com/en/news/all-four-films-in-evangelion-new-theatrical-edition-series-to-be-available-on-netflix-from-december-18-2026-complete-evangelion-tv-and-film-series-will-be-on-netflix-as-franchise-just-commemorated-its-31st-anniversary"
+    },
+    {
+     "name": "EVAINFO — официальный анонс, в Японии эксклюзив",
+     "url": "https://www.eva-info.jp/28259"
+    },
+    {
+     "name": "EVANGELION 30th Anniversary Movie Collection — официальная таблица версий 1.0/1.11, 2.0/2.22, 3.0/3.33/3.333, 3.0+1.0/1.01/1.11",
+     "url": "https://www.evangelion.jp/about_version_numbers.html"
+    },
+    {
+     "name": "anifr — даты японских премьер и версии в каталоге Netflix",
+     "url": "https://anifr.net/news/evangelion-rebuild-films-netflix-december-2026"
+    },
+    {
+     "name": "CBR — Rebuild уходит с Prime Video 13 августа 2026, касса фильмов",
+     "url": "https://www.cbr.com/prime-video-evangelion-rebuild-movies-leave/"
+    },
+    {
+     "name": "Movie News Net — тетралогия пришла на Prime Video 13 августа 2021-го",
+     "url": "https://www.movienewsnet.com/2021/08/13/rebuild-of-evangelion-tetralogy-amazon-prime/"
+    },
+    {
+     "name": "TheWrap — почему Netflix вырезал «Fly Me to the Moon» из сериала",
+     "url": "https://www.thewrap.com/why-netflix-cut-fly-me-to-the-moon-neon-genesis-evangelion-credits-outro-licensing-fees"
+    },
+    {
+     "name": "EIREN (Ассоциация кинопродюсеров Японии) — касса японских фильмов 2021 года",
+     "url": "https://www.eiren.org/boxoffice_e/2021.html"
+    },
+    {
+     "name": "Crunchyroll — новая серия Evangelion в производстве у Khara и CloverWorks",
+     "url": "https://www.crunchyroll.com/news/latest/2026/2/23/new-neon-genesis-evangelion-anime-series-in-production"
+    },
+    {
+     "name": "evangelion.jp — первые сведения о новой серии",
+     "url": "https://www.evangelion.jp/news/260223-1/"
+    },
+    {
+     "name": "CNBC — Netflix приостановил сервис в России в марте 2022-го",
+     "url": "https://www.cnbc.com/2022/03/06/netflix-suspends-service-in-russia.html"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-11-30-1200-anthropic-gs-donghae-cod.html",
    "url": "https://geekovski.ru/2026-11-30-1200-anthropic-gs-donghae-cod.html",
    "title": "Anthropic метит в крупнейший ЦОД Азии",
