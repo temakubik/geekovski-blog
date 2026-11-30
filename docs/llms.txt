@@ -16,7 +16,7 @@
 - [PlayStation](https://geekovski.ru/playstation/): 25 материалов
 - [PC-игры](https://geekovski.ru/pc/): 44 материала
 - [VR](https://geekovski.ru/vr/): 8 материалов
-- [Гаджеты](https://geekovski.ru/gadgets/): 44 материала
+- [Гаджеты](https://geekovski.ru/gadgets/): 45 материалов
 - [Кино](https://geekovski.ru/kino/): 28 материалов
 - [Сериалы](https://geekovski.ru/serialy/): 13 материалов
 - [AI](https://geekovski.ru/ai/): 48 материалов
@@ -25,12 +25,13 @@
 
 ## Авторы
 
-- [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 92 материала; лента автора — https://geekovski.ru/avtory/seva.xml
+- [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 93 материала; лента автора — https://geekovski.ru/avtory/seva.xml
 - [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 115 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
 - [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 41 материал; лента автора — https://geekovski.ru/avtory/anya.xml
 
 ## Материалы
 
+- [Смартфонов в 2027-м станет меньше: бренды срезали планы](https://geekovski.ru/2026-11-30-1000-smartfony-2027-plany-pamyat.html): Китайское издание Jiemian со ссылкой на цепочку поставок сообщило, что восемь из девяти крупнейших производителей смартфонов снизили цели поставок на 2027 год — от 5,6 % у Apple до 29 % у vivo. Причина одна: память подорожала из-за ИИ, и её доля в себестоимости бюджетного аппарата выросла с 20 % до 54 %. (30.11.2026)
 - [Star Wars Orca — утечка отменённой игры EA](https://geekovski.ru/2026-11-30-0800-star-wars-orca-utechka.html): 29 ноября на r/GamingLeaksAndRumours выложили трёхминутное концепт-видео Star Wars: Orca — отменённой в 2019-м игры EA Vancouver про негодяя с бластером и открытым миром. В кадре видны разрушаемые укрытия, обломок вместо щита и живая озвучка, которой так и не суждено было дойти до игроков. (30.11.2026)
 - [Xbox Elite Series 3: горячая замена батарей и экран](https://geekovski.ru/2026-11-29-2100-xbox-elite-series-3-utechka.html): 29 ноября на Reddit выложили фото и видео прототипа Xbox Elite Series 3, купленного на «Чёрную пятницу» на сером рынке. Внутри — две сменные батареи с зарядным кейсом, экран между бамперами и переключение между Xbox и двумя Bluetooth-устройствами. Microsoft устройство по-прежнему не анонсировала. (29.11.2026)
 - [Subnautica 2: смоляная дельта и ходячий мех](https://geekovski.ru/2026-11-29-1800-subnautica-2-tar-trek.html): 1 декабря Subnautica 2 получает Tar Trek — первый большой апдейт в раннем доступе: новый регион Тар-Дельта размером с Коралловые сады, переделанный Левиафан-Собиратель и мех FROG, который ходит, прыгает и лезет по скалам. Бура и гарпуна у него нет. (29.11.2026)

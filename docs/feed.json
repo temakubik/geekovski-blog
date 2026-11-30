@@ -8,6 +8,68 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-11-30-1000-smartfony-2027-plany-pamyat.html",
+   "url": "https://geekovski.ru/2026-11-30-1000-smartfony-2027-plany-pamyat.html",
+   "title": "Смартфонов в 2027-м станет меньше: бренды срезали планы",
+   "summary": "Китайское издание Jiemian со ссылкой на цепочку поставок сообщило, что восемь из девяти крупнейших производителей смартфонов снизили цели поставок на 2027 год — от 5,6 % у Apple до 29 % у vivo. Причина одна: память подорожала из-за ИИ, и её доля в себестоимости бюджетного аппарата выросла с 20 % до 54 %.",
+   "date_published": "2026-11-30T10:00:00+03:00",
+   "date_modified": "2026-11-30T10:00:00+03:00",
+   "tags": [
+    "Гаджеты"
+   ],
+   "image": "https://geekovski.ru/assets/img/smartfony-pamyat-cover.jpg",
+   "_sources": [
+    {
+     "name": "Android Authority — Jiemian о снижении целей 2027 года",
+     "url": "https://www.androidauthority.com/smartphone-makers-reduce-shipment-targets-2027-3739223/"
+    },
+    {
+     "name": "Chosunbiz — Counterpoint: память заняла 54 % себестоимости дешёвого смартфона",
+     "url": "https://biz.chosun.com/en/en-it/2026/11/23/PZFQWGHY3JAMNFPBQJVX2PZATY/"
+    },
+    {
+     "name": "heise online — ETNews: Samsung режет выпуск Galaxy A, оценки Omdia",
+     "url": "https://www.heise.de/en/news/Report-Memory-prices-force-Samsung-to-cut-Galaxy-A-production-11503674.html"
+    },
+    {
+     "name": "TheBlockBeats — Goldman Sachs: дефицит DRAM 5,1 % в 2027-м и поворот цен в 2028-м",
+     "url": "https://en.theblockbeats.news/news/64199"
+    },
+    {
+     "name": "VLSI Korea — разбор модели Goldman Sachs по памяти",
+     "url": "https://www.vlsi.kr/en/goldman-memory-model-revision-verdict-en/"
+    },
+    {
+     "name": "TrendForce — контрактные цены DRAM и NAND в IV квартале 2026",
+     "url": "https://www.trendforce.com/presscenter/news/20260930-13258.html"
+    },
+    {
+     "name": "TrendForce — PC DRAM плюс 13–18 %, корректировка закупок OEM на 2027 год",
+     "url": "https://www.trendforce.com/presscenter/news/20261111-13303.html"
+    },
+    {
+     "name": "TrendForce — рынок памяти: рост цен замедляется, снижение с 2028-го",
+     "url": "https://www.trendforce.com/presscenter/news/20261127-13327.html"
+    },
+    {
+     "name": "TrendForce — восстановленная память в 7–9 % смартфонов в 2027 году",
+     "url": "https://www.trendforce.com/presscenter/news/20261106-13297.html"
+    },
+    {
+     "name": "TrendForce — прогноз производства смартфонов 2026: 1,07 млрд",
+     "url": "https://www.trendforce.com/presscenter/news/20260908-13222.html"
+    },
+    {
+     "name": "TrendForce — дешёвые запасы памяти заканчиваются, цены готовых устройств пойдут вверх",
+     "url": "https://www.trendforce.com/presscenter/news/20261125-13321.html"
+    },
+    {
+     "name": "TrendForce — «Smartphone Outlook: Memory Costs Cloud 2027»",
+     "url": "https://www.trendforce.com/research/download/RP261130QQ"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-11-30-0800-star-wars-orca-utechka.html",
    "url": "https://geekovski.ru/2026-11-30-0800-star-wars-orca-utechka.html",
    "title": "Star Wars Orca — утечка отменённой игры EA",
