@@ -1,3 +1,6 @@
 preview/
 .DS_Store
 .onreza/
+__pycache__/
+*.pyc
+cache/

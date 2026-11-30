@@ -16,6 +16,7 @@ import os
 import re
 import shutil
 import struct
+import subprocess
 import urllib.parse
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -329,6 +330,43 @@ def plain(text: str, n: int = 240) -> str:
     t = re.sub(r"[#*`>\-]", " ", text)
     t = re.sub(r"\s+", " ", t).strip()
     return t[:n].rstrip() + ("…" if len(t) > n else "")
+
+
+def seo_description(text: str, limit: int = 160) -> str:
+    """Мета-описание под сниппет: обрезаем по границе фразы, а не по символу.
+
+    p["summary"] у нас часто 200–260 символов, и Google режет его посреди фразы,
+    теряя самый информативный хвост. Режем в таком порядке: целое предложение →
+    по запятой/тире → по слову. Хвост не длиннее limit, без висящих знаков.
+    """
+    t = re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", text or "")
+    t = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", t)
+    t = re.sub(r"[#*`>_~|]+", " ", t)
+    t = re.sub(r"\s+", " ", t).strip()
+    if len(t) <= limit:
+        return t
+    window = t[:limit]
+    ends = [m.end() for m in re.finditer(r"[.!?…](?=\s|$)", window)]
+    if ends and ends[-1] >= 120:
+        return window[:ends[-1]].strip()
+    cut = max(window.rfind(", "), window.rfind(" — "), window.rfind("; "))
+    if cut >= 110:
+        return window[:cut].rstrip(" ,;—–-")
+    return window.rsplit(" ", 1)[0].rstrip(" ,;:—–-")
+
+
+def article_description(p) -> str:
+    """Описание статьи для сниппета: summary, а если он куцый — первый тезис tldr.
+
+    Короткий summary («Xbox и Take-Two продлили сделку» — 81 символ) оставляет
+    в выдаче пустое место, а tldr у статьи уже написан: добираем из него.
+    """
+    text = (p.get("summary") or plain(p["body"], 200)).strip()
+    tldr = [t.strip() for t in (p.get("tldr") or []) if t and t.strip()]
+    if len(text) < 120 and tldr:
+        text = "%s. %s" % (text.rstrip(" .!?…"), " ".join(tldr[:2]))
+    return seo_description(text)
+
 
 
 # ---------- templates ----------
@@ -848,7 +886,7 @@ def ld_article(p, url, image_url=None, headline=None):
         "@type": "Article" if p["kind"] == "digest" else "NewsArticle",
         "@id": url + "#article",
         "headline": headline or p["title"],
-        "description": p["summary"] or plain(body_text, 160),
+        "description": seo_description(p["summary"] or plain(body_text, 160)),
         "datePublished": iso(p["date"]),
         "dateModified": iso(p.get("updated") or p["date"]),
         "inLanguage": "ru-RU",
@@ -891,6 +929,7 @@ def verify_meta():
 def page(title, desc, content, theme, og_image=None, canonical=None, jsonld="",
          og_type="website", robots=ROBOTS_INDEX, article=None, og_alt=None,
          metrika=None, digest_css="", tmr=None, head_extra=""):
+    desc = seo_description(desc)
     canonical_tag = '<link rel="canonical" href="%s">' % html.escape(canonical, quote=True) if canonical else ""
     og_url = '<meta property="og:url" content="%s">' % html.escape(canonical, quote=True) if canonical else ""
     article_meta = ""
@@ -1372,7 +1411,7 @@ def render_post(p, posts, theme):
     og = SITE["url"] + p["cover"] if p["cover"] else None
     url = SITE["url"] + path
     return page(title_tag(p["title"]),
-                p["summary"] or plain(p["body"], 160),
+                article_description(p),
                 content, theme, og_image=og, canonical=url, og_type="article",
                 article=p, og_alt=p["title"],
                 robots=ROBOTS_NOINDEX if is_service(p) else ROBOTS_INDEX,
@@ -1380,7 +1419,7 @@ def render_post(p, posts, theme):
                               ld_breadcrumb(crumbs)))
 
 
-def title_tag(text, brand=SITE["title"], limit=68):
+def title_tag(text, brand=SITE["title"], limit=60):
     """Заголовок для <title>: бренд добавляем только если влезаем в сниппет.
 
     Длинный H1 (а он у нас любит быть длинным) с « — GEEKOVSKI» превращается в 90+
@@ -1874,11 +1913,41 @@ def dzen_feed(posts, now=None):
     return '<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(root, encoding="unicode")
 
 
+def git_last_dates(folder: str) -> dict:
+    """Дата последнего коммита по каждому файлу папки — для lastmod служебных страниц.
+
+    В CI без .git возвращает {}: тогда lastmod просто не пишется. Подставлять дату
+    сборки нельзя — каждый билд объявлял бы все страницы «обновлёнными сегодня»,
+    и поисковик перестал бы верить файлу целиком.
+    """
+    if not (ROOT / ".git").exists() or not shutil.which("git"):
+        return {}
+    try:
+        out = subprocess.run(["git", "log", "--format=%x00%cs", "--name-only", "--", folder],
+                             cwd=ROOT, capture_output=True, text=True, timeout=20).stdout
+    except (OSError, subprocess.SubprocessError):
+        return {}
+    dates, cur = {}, None
+    for line in out.splitlines():
+        if line.startswith("\x00"):
+            cur = line[1:].strip()
+        elif line.strip() and cur:
+            dates.setdefault(line.strip(), cur)
+    return dates
+
+
 def sitemap(posts, digests=None, titles=None, with_calendar=False, authors=None, archive_keys=()):
     """Sitemap с lastmod у каждой записи и картинками материалов.
 
-    lastmod без него поисковики перекачивают всё подряд; image:image пускает обложки
-    в поиск по картинкам (в Яндексе это отдельная выдача).
+    Порядок здесь не косметика: на молодом домене краулер читает файл с начала и
+    при жёстком лимите обхода до конца не доходит. Раньше первые 104 записи были
+    тонкими карточками каталога, а 252 статьи начинались только со 124-й позиции —
+    теперь свежие материалы идут сразу после главной, а служебные хабы (каталог,
+    авторы, архив, «о проекте») в конце.
+
+    lastmod пишем всем, у кого он есть по-настоящему: главная и разделы живут
+    датой свежего материала, карточки каталога — датой правки файла в git.
+    image:image пускает обложки в поиск по картинкам (в Яндексе это отдельная выдача).
     """
     def entry(loc, lastmod=None, image=None, caption=None):
         parts = ["<loc>%s</loc>" % html.escape(loc)]
@@ -1889,38 +1958,50 @@ def sitemap(posts, digests=None, titles=None, with_calendar=False, authors=None,
                          % (html.escape(image), "<image:title>%s</image:title>" % html.escape(caption) if caption else ""))
         return "<url>%s</url>" % "".join(parts)
 
-    urls = [entry(SITE["url"] + "/"), entry(SITE["url"] + CATEGORIES_PATH)]
-    if archive_keys:
-        urls.append(entry(SITE["url"] + "/archive/"))
-        urls.extend(entry(SITE["url"] + archive_month_path(key)) for key in archive_keys)
-    for c, _ in CATS:
-        items = [p for p in posts if p["category"] == c]
-        urls.append(entry(SITE["url"] + "/%s/" % c,
-                          max([p["date"] for p in items]).strftime("%Y-%m-%d") if items else None))
-    # /digests/ — служебная лента: в sitemap не ставим, у неё свой noindex
+    def day(d):
+        return d.strftime("%Y-%m-%d") if d else None
 
-    urls.append(entry(SITE["url"] + "/about.html"))
-    if with_calendar:
-        urls.append(entry(SITE["url"] + "/calendar/"))
-    # страницы редакции: люди, которые подписаны под материалами, — тоже точки входа
+    live = [p for p in posts if not is_service(p)]
+    latest = max((p["date"] for p in live), default=None)
+
+    urls = [entry(SITE["url"] + "/", day(latest))]
+
+    # материалы: свежие сверху
+    for p in sorted(live, key=lambda p: p["date"], reverse=True):
+        urls.append(entry("%s/%s.html" % (SITE["url"], p["slug"]),
+                          day(p.get("updated") or p["date"]),
+                          SITE["url"] + p["cover"] if p["cover"] else None, p["title"]))
+
+    # рубрики — точки входа по темам
+    for c, _ in CATS:
+        urls.append(entry(SITE["url"] + "/%s/" % c, day(latest)))
+    urls.append(entry(SITE["url"] + CATEGORIES_PATH, day(latest)))
+
+    # карточки релизов (игры, фильмы, сериалы) — только с настоящей датой правки
+    if titles:
+        urls.append(entry(SITE["url"] + CATALOG_PATH, day(latest)))
+        title_dates = git_last_dates(str(Path("content") / "titles"))
+        for slug in sorted(titles):
+            upd = titles[slug]["meta"].get("updated") or title_dates.get("content/titles/%s.md" % slug)
+            urls.append(entry(SITE["url"] + "/titles/" + slug + ".html", upd))
+
+    # редакция
     if authors:
-        urls.append(entry(SITE["url"] + "/avtory/"))
+        urls.append(entry(SITE["url"] + "/avtory/", day(latest)))
         for a in authors:
             urls.append(entry("%s/avtory/%s.html" % (SITE["url"], a["slug"]),
                               image=SITE["url"] + a["avatar"] if a["avatar"] else None,
                               caption=a["name"]))
-    # страницы тайтлов (игры, фильмы, сериалы) — такие же точки входа, как материалы:
-    # по ним ищут «<название> дата выхода», и из календаря на них ведут ссылки
-    if titles:
-        urls.append(entry(SITE["url"] + CATALOG_PATH))
-    for slug in sorted(titles or {}):
-        urls.append(entry(SITE["url"] + "/titles/" + slug + ".html"))
-    for p in posts:
-        if is_service(p):
-            continue
-        urls.append(entry("%s/%s.html" % (SITE["url"], p["slug"]),
-                          (p.get("updated") or p["date"]).strftime("%Y-%m-%d"),
-                          SITE["url"] + p["cover"] if p["cover"] else None, p["title"]))
+
+    # архив и служебные страницы
+    if archive_keys:
+        urls.append(entry(SITE["url"] + "/archive/", day(latest)))
+        for key in archive_keys:
+            in_month = [p["date"] for p in live if p["date"].strftime("%Y-%m") == key]
+            urls.append(entry(SITE["url"] + archive_month_path(key), day(max(in_month) if in_month else latest)))
+    urls.append(entry(SITE["url"] + "/about.html"))
+    if with_calendar:
+        urls.append(entry(SITE["url"] + "/calendar/", day(latest)))
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
             'xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">%s</urlset>'

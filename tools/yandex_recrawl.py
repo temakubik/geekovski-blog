@@ -140,11 +140,12 @@ def main() -> int:
         raise SystemExit("в analytics.json нет user_id/host_id — перезапусти tools/yandex_auth.py")
 
     slugs = a.only or [s for _, s in queue(a.limit)]
+    # sitemap пробуем добавить всегда, даже если очередь отправки пуста:
+    # в кабинете его может не быть месяцами, а починка — один POST
+    print(ensure_sitemap(token, str(uid), hid))
     if not slugs:
         print("очередь пуста: всё свежее уже отправлено")
         return 0
-
-    print(ensure_sitemap(token, str(uid), hid))
 
     urls = ["%s/%s.html" % (SITE, s) for s in slugs]
     print("к отправке: %d" % len(urls))

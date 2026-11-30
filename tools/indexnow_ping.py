@@ -7,6 +7,11 @@
 
   python3 tools/indexnow_ping.py                 # все адреса из docs/sitemap.xml
   python3 tools/indexnow_ping.py <url> [<url>…]  # только эти адреса (до 10 000)
+  python3 tools/indexnow_ping.py --latest 8      # N самых свежих статей из sitemap
+
+--latest нужен в публикационном прогоне: после git push пингуем только то, что
+вышло сегодня, а не все 250 адресов — иначе поисковик получает один и тот же
+список каждый день и перестаёт верить сигналу.
 
 Ключ лежит в static/indexnow-key.txt; build.py кладёт его файлом в корень сайта,
 и до деплоя ключа IndexNow отвечает 403 — это нормально, сначала пуш, потом пинг.
@@ -32,6 +37,24 @@ def sitemap_urls():
     return re.findall(r"<loc>(https://geekovski\.ru[^<]+)</loc>", xml)
 
 
+def latest_urls(n: int):
+    """N самых свежих статей: по lastmod из sitemap, служебные хабы не берём."""
+    xml = (ROOT / "docs" / "sitemap.xml").read_text(encoding="utf-8")
+    rows = []
+    for block in re.findall(r"<url>(.*?)</url>", xml, re.S):
+        loc = re.search(r"<loc>(.*?)</loc>", block)
+        mod = re.search(r"<lastmod>(.*?)</lastmod>", block)
+        if not loc or not mod:
+            continue
+        url = loc.group(1)
+        path = url.replace(SITE, "")
+        if not re.match(r"^/[^/]+\.html$", path) or "/about" in path:
+            continue
+        rows.append((mod.group(1), url))
+    rows.sort(reverse=True)
+    return [u for _, u in rows[:n]]
+
+
 def ping(urls, endpoint):
     payload = json.dumps({"host": SITE.split("//")[1], "key": key(),
                           "keyLocation": "%s/%s.txt" % (SITE, key()),
@@ -48,7 +71,14 @@ def ping(urls, endpoint):
 
 
 def main():
-    urls = sys.argv[1:] or sitemap_urls()
+    argv = sys.argv[1:]
+    if argv[:1] == ["--latest"]:
+        n = int(argv[1]) if len(argv) > 1 and argv[1].isdigit() else 8
+        urls = latest_urls(n)
+        if not urls:
+            sys.exit("в sitemap нет статей со lastmod")
+    else:
+        urls = argv or sitemap_urls()
     if not urls:
         sys.exit("не нашёл адресов: ни аргументов, ни docs/sitemap.xml")
     urls = [u if u.startswith("http") else SITE + "/" + u.lstrip("/") for u in urls]
