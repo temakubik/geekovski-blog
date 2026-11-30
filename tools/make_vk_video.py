@@ -97,7 +97,7 @@ def tts(text: str, out: pathlib.Path, voice: str = "", engine: str = "inworld") 
     else:
         mp3 = out.with_suffix(".mp3")
         cmd = [sys.executable, str(ROOT / "tools" / "inworld_tts.py"), "say", "--text", text,
-               "--voice", voice or "Arkady", "--out", str(mp3)]
+               "--voice", voice or "Timofey", "--out", str(mp3)]
         subprocess.run(cmd, check=True)
         subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-y", "-i", str(mp3),
                         "-ar", "44100", "-ac", "1", str(out)], check=True)
@@ -114,7 +114,7 @@ def main() -> int:
     ap.add_argument("--out-dir", default="content/vk/video")
     ap.add_argument("--img", default="", help="кадр-подложка (jpg/png)")
     ap.add_argument("--engine", default="inworld", choices=["inworld", "say", "none"], help="озвучка")
-    ap.add_argument("--voice", default="", help="голос Inworld (Arkady, Dmitry, Alyona…)")
+    ap.add_argument("--voice", default="Timofey", help="голос Inworld (Timofey, Dmitry, Arkady…)")
     a = ap.parse_args()
 
     scenes = [s.strip() for s in a.text.split("||") if s.strip()]

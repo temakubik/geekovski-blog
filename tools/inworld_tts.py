@@ -2,7 +2,7 @@
 """Озвучка через Inworld TTS (русские голоса).
 
     python3 tools/inworld_tts.py voices                 # список русских голосов
-    python3 tools/inworld_tts.py say --text "Привет" --voice Arkady --out /tmp/a.mp3
+    python3 tools/inworld_tts.py say --text "Привет" --voice Timofey --out /tmp/a.mp3
     python3 tools/inworld_tts.py say --file script.txt --voice Dmitry --out voice.mp3
 
 Ключ берётся из INWORLD_API_KEY (окружение или ~/.hermes/profiles/geekovski/.env).
@@ -28,9 +28,9 @@ ENV = pathlib.Path.home() / ".hermes" / "profiles" / "geekovski" / ".env"
 BASE = "https://api.inworld.ai"
 MODEL = "inworld-tts-2"
 LIMIT = 1900
-# Как произносим название канала: латиницу модель читает по-английски, поэтому
-# подменяем на кириллицу с ударением (U+0301) — иначе выходит «джиковски».
-BRAND = "ги́ковски"
+# Как произносим название канала: гико́вски, ударение на «о» (знак U+0301).
+# Латиницу модель читает по-английски («джиковски»), поэтому подменяем на кириллицу.
+BRAND = "гико́вски"
 
 
 def normalize(text: str, brand: str = BRAND) -> str:
@@ -101,7 +101,7 @@ def main() -> int:
     s = sub.add_parser("say", help="озвучить текст")
     s.add_argument("--text", default="")
     s.add_argument("--file", default="")
-    s.add_argument("--voice", default="Arkady")
+    s.add_argument("--voice", default="Timofey")
     s.add_argument("--model", default=MODEL)
     s.add_argument("--out", required=True)
     s.add_argument("--brand", default=BRAND, help="как произносить GEEKOVSKI")
