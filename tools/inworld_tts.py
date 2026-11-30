@@ -80,10 +80,13 @@ def chunk(text: str) -> list:
     return parts
 
 
-def synth(text: str, voice: str, model: str) -> tuple:
+def synth(text: str, voice: str, model: str, rate: float = 1.0) -> tuple:
     out, chars = [], 0
     for piece in chunk(text):
-        data = call("/tts/v1/voice", {"text": piece, "voiceId": voice, "modelId": model})
+        payload = {"text": piece, "voiceId": voice, "modelId": model}
+        if abs(rate - 1.0) > 0.01:
+            payload["audioConfig"] = {"speakingRate": rate}
+        data = call("/tts/v1/voice", payload)
         if "audioContent" not in data:
             sys.exit("✗ в ответе нет audioContent: %s" % json.dumps(data)[:200])
         out.append(base64.b64decode(data["audioContent"]))
@@ -106,6 +109,7 @@ def main() -> int:
     s.add_argument("--out", required=True)
     s.add_argument("--brand", default=BRAND, help="как произносить GEEKOVSKI")
     s.add_argument("--no-brand", action="store_true", help="не подменять название")
+    s.add_argument("--rate", type=float, default=1.0, help="темп речи, 0.5–1.5 (1.0 — обычный)")
 
     a = ap.parse_args()
 
@@ -124,7 +128,7 @@ def main() -> int:
         text = normalize(text, a.brand)
     if not text.strip():
         sys.exit("✗ пустой текст")
-    audio, chars = synth(text, a.voice, a.model)
+    audio, chars = synth(text, a.voice, a.model, a.rate)
     out = pathlib.Path(a.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_bytes(audio)
