@@ -1,15 +1,17 @@
 #!/usr/bin/env python3
-"""Ролик для ВК: фон (видео или фото) + пиксельные субтитры с эффектом набора + озвучка.
+"""Ролик для ВК: живой фон + пиксельные субтитры с эффектом набора + озвучка.
 
-    python3 tools/make_vk_reel.py --slug retro --bg content/vk/reel/retro-bg.jpg \
+    python3 tools/make_vk_reel.py --slug retro --bg content/vk/reel/retro-bg.mp4 \
         --scenes scenes.json --voice Lev
 
-scenes.json: [{"text": "фраза субтитра", "voice": "что произносит голос (если отличается)"}]
+Фон — видео (mp4) или картинка. Видео зацикливается и кропится в вертикаль 1080×1920,
+субтитры кладутся сверху прозрачным оверлеем (кадры с альфой): фон не пересчитывается,
+ролик собирается быстро, движение сохраняется.
 
-Правила (брендбук, п.4):
-  Baltica Pixel 13, белый текст на плашке #121B2C, черта #214FBD слева,
-  плашка прижата к нижнему краю над зоной интерфейса ВК, компактная межстрочка.
-Эффект набора: по 2 символа за кадр, курсор мигает.
+scenes.json: [{"text": "надпись", "voice": "что произносит голос, если отличается"}]
+
+Правила (брендбук, п.4): Baltica Pixel 13, белый текст на плашке #121B2C,
+черта #214FBD слева, плашка прижата к низу над зоной интерфейса ВК.
 """
 from __future__ import annotations
 
@@ -25,9 +27,9 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 W, H = 1080, 1920
 FPS = 30
-INK_BG = (18, 27, 44)
-ACCENT = (33, 79, 189)
-WHITE = (255, 255, 255)
+INK_BG = (18, 27, 44, 235)
+ACCENT = (33, 79, 189, 255)
+WHITE = (255, 255, 255, 255)
 PIXEL = pathlib.Path("/Users/user/Library/Fonts/baltica-pixel-13_regular.otf")
 FALLBACK = ROOT / "static" / "fonts" / "SofiaSansExtraCondensed-Variable.woff2"
 SIZE, GAP = 64, 78
@@ -66,10 +68,9 @@ def tts(text: str, out: pathlib.Path, voice: str) -> float:
                                 capture_output=True, text=True, check=True).stdout.strip())
 
 
-def compose(bg_path: pathlib.Path, text: str, cursor_on: bool, out: pathlib.Path) -> None:
-    img = Image.open(bg_path).convert("RGB").resize((W, H), Image.Resampling.LANCZOS)
-    veil = Image.new("RGB", (W, H), INK_BG)
-    img = Image.blend(img, veil, 0.30)
+def overlay(text: str, cursor_on: bool, out: pathlib.Path) -> None:
+    """Кадр с прозрачным фоном: только плашка и текст."""
+    img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     f = font(SIZE)
     lines = wrap(d, text + ("|" if cursor_on else " "), f, W - 300)
@@ -82,13 +83,13 @@ def compose(bg_path: pathlib.Path, text: str, cursor_on: bool, out: pathlib.Path
     for line in lines:
         d.text((124, y), line, font=f, fill=WHITE)
         y += GAP
-    img.save(out, quality=92)
+    img.save(out)
 
 
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--slug", required=True)
-    ap.add_argument("--bg", required=True, help="фон-изображение 1080×1920")
+    ap.add_argument("--bg", required=True, help="видео или картинка-фон")
     ap.add_argument("--scenes", required=True, help="JSON со сценами")
     ap.add_argument("--voice", default="Lev")
     ap.add_argument("--out-dir", default="content/vk/video")
@@ -96,63 +97,71 @@ def main() -> int:
 
     scenes = json.loads(pathlib.Path(a.scenes).read_text(encoding="utf-8"))
     bg = pathlib.Path(a.bg)
+    if not bg.exists():
+        sys.exit("✗ нет фона: %s" % bg)
     out_dir = ROOT / a.out_dir
     out_dir.mkdir(parents=True, exist_ok=True)
     work = pathlib.Path(tempfile.mkdtemp(prefix="reel-"))
+    frames = work / "ov"
+    frames.mkdir()
 
-    segments, duration = [], 0.0
+    # 1. озвучка и раскладка кадров оверлея
+    audios, total_frames = [], 0
     for i, sc in enumerate(scenes, 1):
-        spoken = sc.get("voice") or sc["text"]
         wav = work / ("a%02d.wav" % i)
-        dur = tts(spoken, wav, a.voice)
+        dur = tts(sc.get("voice") or sc["text"], wav, a.voice)
+        audios.append(wav)
 
-        # кадры набора: 0 символов → весь текст, по CHARS_PER_FRAME за кадр
-        steps = list(range(0, len(sc["text"]) + 1, CHARS_PER_FRAME))
-        if steps[-1] != len(sc["text"]):
-            steps.append(len(sc["text"]))
-        png_dir = work / ("s%02d" % i)
-        png_dir.mkdir()
-        for j, cut in enumerate(steps):
-            compose(bg, sc["text"][:cut], j % 8 < 6, png_dir / ("%03d.png" % j))
-        typing_frames = len(steps)
+        text = sc["text"]
+        steps = list(range(0, len(text) + 1, CHARS_PER_FRAME))
+        if steps[-1] != len(text):
+            steps.append(len(text))
+        total = max(int(round(dur * FPS)), len(steps) + 12)
 
-        # сцена не короче озвучки: держим последний кадр с мигающим курсором
-        total_frames = max(int(round(dur * FPS)), typing_frames + 12)
-        last = png_dir / ("%03d.png" % (len(steps) - 1))
-        seg_dir = work / ("v%02d" % i)
-        seg_dir.mkdir()
-        for j in range(total_frames):
-            dst = seg_dir / ("f%05d.png" % j)
-            src = png_dir / ("%03d.png" % j) if j < typing_frames else last
-            dst.symlink_to(src)
-        seg_video = work / ("v%02d.mp4" % i)
-        subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-y",
-                        "-framerate", str(FPS), "-i", str(seg_dir / "f%05d.png"),
-                        "-c:v", "libx264", "-preset", "medium", "-crf", "20",
-                        "-pix_fmt", "yuv420p", str(seg_video)], check=True)
-        segments.append((seg_video, wav, dur))
-        duration += dur
+        for j in range(total):
+            cut = steps[j] if j < len(steps) else len(text)
+            cursor = True if j < len(steps) else (j % 8 < 6)
+            overlay(text[:cut], cursor, frames / ("%05d.png" % total_frames))
+            total_frames += 1
 
-    # склейка видео и аудио
-    with (work / "vs.txt").open("w") as f:
-        for v, _, _ in segments:
-            f.write("file '%s'\n" % v)
-    # аудио: каждая реплика подряд
+    total_sec = total_frames / FPS
+
+    # 2. аудио: реплики подряд
     with (work / "as.txt").open("w") as f:
-        for _, w_, _ in segments:
+        for w_ in audios:
             f.write("file '%s'\n" % w_)
     subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0",
                     "-i", str(work / "as.txt"), "-ar", "44100", "-ac", "1", str(work / "a.wav")], check=True)
+
+    # 3. фон + оверлей
     out = out_dir / ("%s.mp4" % a.slug)
-    subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-y",
-                    "-f", "concat", "-safe", "0", "-i", str(work / "vs.txt"),
-                    "-i", str(work / "a.wav"),
-                    "-c:v", "libx264", "-preset", "medium", "-crf", "21",
-                    "-c:a", "aac", "-b:a", "128k", "-pix_fmt", "yuv420p", "-shortest", str(out)], check=True)
+    graph = ("[0:v]scale=%d:%d:force_original_aspect_ratio=increase,crop=%d:%d,setsar=1[bg];"
+             "[bg][1:v]overlay=0:0:format=auto[v]" % (W, H, W, H))
+    if bg.suffix.lower() in (".mp4", ".mov", ".webm"):
+        cmd = ["ffmpeg", "-nostdin", "-loglevel", "error", "-y",
+               "-stream_loop", "-1", "-i", str(bg),
+               "-framerate", str(FPS), "-i", str(frames / "%05d.png"),
+               "-i", str(work / "a.wav"),
+               "-filter_complex", graph, "-map", "[v]", "-map", "2:a",
+               "-t", "%.3f" % total_sec, "-r", str(FPS),
+               "-c:v", "libx264", "-preset", "medium", "-crf", "21",
+               "-c:a", "aac", "-b:a", "128k", "-pix_fmt", "yuv420p", str(out)]
+    else:
+        cmd = ["ffmpeg", "-nostdin", "-loglevel", "error", "-y",
+               "-loop", "1", "-i", str(bg),
+               "-framerate", str(FPS), "-i", str(frames / "%05d.png"),
+               "-i", str(work / "a.wav"),
+               "-filter_complex", graph, "-map", "[v]", "-map", "2:a",
+               "-t", "%.3f" % total_sec, "-r", str(FPS),
+               "-c:v", "libx264", "-preset", "medium", "-crf", "21",
+               "-c:a", "aac", "-b:a", "128k", "-pix_fmt", "yuv420p", str(out)]
+    subprocess.run(cmd, check=True)
+
     for p in sorted(work.rglob("*"), reverse=True):
         p.unlink() if p.is_file() else p.rmdir()
     work.rmdir()
-    print("ролик: %s (%.1f с, %.0f КБ)" % (out.relative_to(ROOT), duration, out.stat().st_size / 1024))
+    print("ролик: %s (%.1f с, %d кадров, %.0f КБ)" % (
+        out.relative_to(ROOT), total_sec, total_frames, out.stat().st_size / 1024))
     return 0
 
 
