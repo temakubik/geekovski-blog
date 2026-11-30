@@ -101,7 +101,7 @@ def main() -> int:
     s = sub.add_parser("say", help="озвучить текст")
     s.add_argument("--text", default="")
     s.add_argument("--file", default="")
-    s.add_argument("--voice", default="Timofey")
+    s.add_argument("--voice", default="Lev")
     s.add_argument("--model", default=MODEL)
     s.add_argument("--out", required=True)
     s.add_argument("--brand", default=BRAND, help="как произносить GEEKOVSKI")
