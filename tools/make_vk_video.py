@@ -88,11 +88,19 @@ def slide(text: str, path: pathlib.Path, index: int, total: int, bg: pathlib.Pat
     img.save(path)
 
 
-def tts(text: str, out: pathlib.Path) -> float:
-    aiff = out.with_suffix(".aiff")
-    subprocess.run(["say", "-v", VOICE, "-r", "185", "-o", str(aiff), text], check=True)
-    subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-y", "-i", str(aiff),
-                    "-ar", "44100", "-ac", "1", str(out)], check=True)
+def tts(text: str, out: pathlib.Path, voice: str = "", engine: str = "inworld") -> float:
+    if engine == "say":
+        aiff = out.with_suffix(".aiff")
+        subprocess.run(["say", "-v", VOICE, "-r", "185", "-o", str(aiff), text], check=True)
+        subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-y", "-i", str(aiff),
+                        "-ar", "44100", "-ac", "1", str(out)], check=True)
+    else:
+        mp3 = out.with_suffix(".mp3")
+        cmd = [sys.executable, str(ROOT / "tools" / "inworld_tts.py"), "say", "--text", text,
+               "--voice", voice or "Arkady", "--out", str(mp3)]
+        subprocess.run(cmd, check=True)
+        subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-y", "-i", str(mp3),
+                        "-ar", "44100", "-ac", "1", str(out)], check=True)
     dur = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                           "-of", "default=nw=1:nk=1", str(out)],
                          capture_output=True, text=True, check=True).stdout.strip()
@@ -105,6 +113,8 @@ def main() -> int:
     ap.add_argument("--text", required=True, help="кадры через ||")
     ap.add_argument("--out-dir", default="content/vk/video")
     ap.add_argument("--img", default="", help="кадр-подложка (jpg/png)")
+    ap.add_argument("--engine", default="inworld", choices=["inworld", "say", "none"], help="озвучка")
+    ap.add_argument("--voice", default="", help="голос Inworld (Arkady, Dmitry, Alyona…)")
     a = ap.parse_args()
 
     scenes = [s.strip() for s in a.text.split("||") if s.strip()]
@@ -118,7 +128,12 @@ def main() -> int:
 
     for i, text in enumerate(scenes, 1):
         wav = work / ("a%02d.wav" % i)
-        dur = tts(text, wav)
+        if a.engine == "none":
+            dur = max(2.2, len(text) * 0.055)
+            subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-y", "-f", "lavfi",
+                            "-i", "anullsrc=r=44100:cl=mono", "-t", "%.2f" % dur, str(wav)], check=True)
+        else:
+            dur = tts(text, wav, a.voice, a.engine)
         png = work / ("s%02d.png" % i)
         slide(text, png, i, len(scenes), pathlib.Path(a.img) if a.img else None)
         parts.append((png, dur + 0.35))
