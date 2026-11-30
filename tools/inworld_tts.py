@@ -28,6 +28,14 @@ ENV = pathlib.Path.home() / ".hermes" / "profiles" / "geekovski" / ".env"
 BASE = "https://api.inworld.ai"
 MODEL = "inworld-tts-2"
 LIMIT = 1900
+# Как произносим название канала: латиницу модель читает по-английски, поэтому
+# подменяем на кириллицу с ударением (U+0301) — иначе выходит «джиковски».
+BRAND = "ги́ковски"
+
+
+def normalize(text: str, brand: str = BRAND) -> str:
+    import re as _re
+    return _re.sub(r"(?i)\bgeekovski\b", brand, text)
 
 
 def key() -> str:
@@ -96,6 +104,8 @@ def main() -> int:
     s.add_argument("--voice", default="Arkady")
     s.add_argument("--model", default=MODEL)
     s.add_argument("--out", required=True)
+    s.add_argument("--brand", default=BRAND, help="как произносить GEEKOVSKI")
+    s.add_argument("--no-brand", action="store_true", help="не подменять название")
 
     a = ap.parse_args()
 
@@ -110,6 +120,8 @@ def main() -> int:
     text = a.text
     if a.file:
         text = pathlib.Path(a.file).read_text(encoding="utf-8")
+    if not a.no_brand:
+        text = normalize(text, a.brand)
     if not text.strip():
         sys.exit("✗ пустой текст")
     audio, chars = synth(text, a.voice, a.model)
