@@ -8,6 +8,56 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-11-30-0800-star-wars-orca-utechka.html",
+   "url": "https://geekovski.ru/2026-11-30-0800-star-wars-orca-utechka.html",
+   "title": "Star Wars Orca — утечка отменённой игры EA",
+   "summary": "29 ноября на r/GamingLeaksAndRumours выложили трёхминутное концепт-видео Star Wars: Orca — отменённой в 2019-м игры EA Vancouver про негодяя с бластером и открытым миром. В кадре видны разрушаемые укрытия, обломок вместо щита и живая озвучка, которой так и не суждено было дойти до игроков.",
+   "date_published": "2026-11-30T08:00:00+03:00",
+   "date_modified": "2026-11-30T08:00:00+03:00",
+   "tags": [
+    "PC-игры"
+   ],
+   "image": "https://geekovski.ru/assets/img/star-wars-orca-utechka.jpg",
+   "_sources": [
+    {
+     "name": "Eurogamer — утечка Orca",
+     "url": "https://www.eurogamer.net/star-wars-orca-leaked-footage-ea-cancelled-ragtag"
+    },
+    {
+     "name": "Kotaku — разбор ролика",
+     "url": "https://kotaku.com/footage-of-eas-cancelled-open-world-star-wars-game-project-orca-appears-to-leak-online-2001001688"
+    },
+    {
+     "name": "PC Gamer — почему отменили",
+     "url": "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/"
+    },
+    {
+     "name": "Polygon — утечка подтвердили издания",
+     "url": "https://www.polygon.com/star-wars-orca-game-canceled-leaked-footage/"
+    },
+    {
+     "name": "Game Rant — кто выложил",
+     "url": "https://gamerant.com/star-wars-canceled-game-project-orca-gameplay-leak/"
+    },
+    {
+     "name": "Kotaku, 2019 — отмена Orca",
+     "url": "https://kotaku.com/ea-cancels-open-world-star-wars-game-1831786371"
+    },
+    {
+     "name": "Kotaku, 2020 — отмена Viking",
+     "url": "https://kotaku.com/sources-ea-canceled-a-star-wars-battlefront-spinoff-l-1841840704"
+    },
+    {
+     "name": "Variety — что займёт место отменённого",
+     "url": "https://variety.com/2026/digital/news/ea-layoffs-bioware-shutting-down-respawn-dice-star-wars-battlefront-3-1236918715/"
+    },
+    {
+     "name": "Gagadget — статус Jedi 3 и Battlefront 3",
+     "url": "https://gagadget.com/en/732412-star-wars-jedi-3-is-far-along-battlefront-iii-hasnt-started-amp/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-11-29-2100-xbox-elite-series-3-utechka.html",
    "url": "https://geekovski.ru/2026-11-29-2100-xbox-elite-series-3-utechka.html",
    "title": "Xbox Elite Series 3: горячая замена батарей и экран",
