@@ -474,7 +474,6 @@ PAGE = """<!DOCTYPE html>
 {head_extra}
 {fonts_head}
 <link rel="stylesheet" href="{theme_stylesheet}">
-<link rel="stylesheet" href="/assets/brand.css">
 <script>
 document.documentElement.dataset.js = '';
 try {{
@@ -483,9 +482,6 @@ try {{
   if (localStorage.getItem('gv-sidebar') === 'compact') document.documentElement.dataset.sidebar = 'compact';
 }} catch (e) {{}}
 </script>
-{metrika}
-{ga}
-{tmr}
 {jsonld}
 {digest_css}
 </head>
@@ -582,6 +578,9 @@ if ('serviceWorker' in navigator) {{
   window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {{}}));
 }}
 </script>
+{metrika}
+{ga}
+{tmr}
 </body>
 </html>
 """
@@ -590,6 +589,27 @@ if ('serviceWorker' in navigator) {{
 DEFAULT_OG = SITE["url"] + "/assets/img/og-default.png"
 THEME_COLORS = {"editorial": "#F1F4F9"}
 THEME_STYLESHEET = "/assets/theme.css"
+HOME_FEED_URL = "/assets/home-feed.json"
+HOME_FEED_JS = "/assets/home-feed.js"
+
+
+def _minify_css(css: str) -> str:
+    """Безопасная минификация CSS: убираем комментарии и лишние переносы/пробелы."""
+    css = re.sub(r"/\*.*?\*/", "", css, flags=re.S)
+    css = re.sub(r"[ \t]*\n[ \t]*", "\n", css)
+    css = re.sub(r"\n{2,}", "\n", css)
+    return css.strip() + "\n"
+
+
+def preload_cover_tag(src):
+    """Preload для главной обложки (LCP), чтобы браузер качал её параллельно с CSS."""
+    if not src:
+        return ""
+    path = local_image(urllib.parse.urljoin(SITE["url"], src))
+    webp = webp_variant(path)
+    if webp and path is not None:
+        return '<link rel="preload" as="image" href="/assets/img/%s" type="image/webp" fetchpriority="high">' % webp.name
+    return '<link rel="preload" as="image" href="%s" fetchpriority="high">' % html.escape(src, quote=True)
 
 # Счётчик Яндекс.Метрики. Скрипт остаётся в <head>, а <noscript><div><img></div></noscript>
 # вынесен в <body>: тег <div> внутри <head> невалиден по HTML5 и у парсеров без JS
@@ -1112,6 +1132,40 @@ def rubric_links(current=None):
     return f'<nav class="topic-nav" aria-label="Рубрики блога">{links}</nav>'
 
 
+def home_feed_json(posts):
+    """Компактный JSON для подгрузки остальных статей на главной при скролле."""
+    out = []
+    for p in posts[HOME_POST_LIMIT:]:
+        cover = p["cover"] or ""
+        webp_rel = ""
+        w = h = None
+        if cover:
+            path = local_image(urllib.parse.urljoin(SITE["url"], cover))
+            size = image_size(path) if path else None
+            if size:
+                w, h = size
+            wp = webp_variant(path)
+            if wp and path is not None:
+                webp_rel = "/assets/img/" + wp.name
+        item = {
+            "s": p["slug"],
+            "t": p["title"],
+            "c": p["category"],
+            "cn": CAT_NAME.get(p["category"], p["category"]),
+            "d": p["date"].strftime("%d.%m"),
+            "iso": iso(p["date"]),
+        }
+        if cover:
+            item["img"] = cover
+        if webp_rel:
+            item["webp"] = webp_rel
+        if w and h:
+            item["w"] = w
+            item["h"] = h
+        out.append(item)
+    return json.dumps(out, ensure_ascii=False, separators=(",", ":"))
+
+
 def editorial_front(posts):
     intro = ('''<header class="home-intro">
   <h1>Игры, технологии и кино</h1>
@@ -1127,16 +1181,36 @@ def editorial_front(posts):
     more = ""
     if len(posts) > 3:
         cards = "\n".join(card(p, "editorial", summary=False) for p in posts[3:HOME_POST_LIMIT])
+        has_rest = len(posts) > HOME_POST_LIMIT
+        grid_attrs = (
+            f' data-feed-grid data-feed-src="{html.escape(HOME_FEED_URL, quote=True)}" '
+            f'data-feed-total="{len(posts)}" data-feed-initial="{min(len(posts), HOME_POST_LIMIT)}"'
+            if has_rest else ""
+        )
+        loader = (
+            '<div class="feed-loader" data-feed-loader hidden>'
+            '<p class="feed-loader__status" data-feed-status role="status"></p>'
+            '<button class="feed-more-btn" type="button" data-feed-more>Показать ещё</button>'
+            '<div class="feed-sentinel" data-feed-sentinel aria-hidden="true"></div>'
+            '</div>'
+        ) if has_rest else ""
         more = (f'<section class="home-more" aria-labelledby="more-title"><div class="section-head">'
-                f'<h2 id="more-title">Ещё из блога</h2></div><div class="editorial-grid">{cards}</div>'
-                f'<a class="archive-door" href="/archive/">Весь архив <span aria-hidden="true">↗</span></a></section>')
+                f'<h2 id="more-title">Ещё из блога</h2></div><div class="editorial-grid"{grid_attrs}>{cards}</div>'
+                f'{loader}'
+                f'<a class="archive-door" href="/archive/">Весь архив по месяцам <span aria-hidden="true">↗</span></a></section>')
     return f'<main class="wrap home">{intro}{first}{more}</main>'
 
 
 def render_index(posts, theme):
     if theme == "editorial":
+        extras = []
+        if posts and posts[0].get("cover"):
+            extras.append(preload_cover_tag(posts[0]["cover"]))
+        if len(posts) > HOME_POST_LIMIT:
+            extras.append(f'<script defer src="{html.escape(HOME_FEED_JS, quote=True)}"></script>')
         return page(HOME_TITLE, HOME_DESC, editorial_front(posts), theme,
                     canonical=SITE["url"] + "/", og_alt="GEEKOVSKI — игры, технологии и кино",
+                    head_extra="\n".join(x for x in extras if x),
                     jsonld=ldjson(ld_org(), ld_website(),
                                   ld_itemlist(posts[:HOME_POST_LIMIT], "Свежие материалы GEEKOVSKI") if posts else None))
     if not posts:
@@ -1507,15 +1581,17 @@ def render_post(p, posts, theme):
     byline = ""
     _author = AUTHOR_BY_CAT.get(p["category"])
     if _author:
-        # подпись: аватар, слово «Автор» и полное имя капителью Chava — так же,
-        # как подписаны метки сайта, чтобы подпись не выглядела чужой врезкой.
-        # Пробел между меткой и именем — для читалок и режимов без CSS: там спаны
-        # схлопываются в строку «АвторМарк Стрельцов», если пробела нет; во flex-
-        # колонке этот пробельный текстовый узел не рендерится.
-        byline = ('<p class="byline"><img class="byline__pic" src="%s" alt="" width="40" height="40" loading="lazy">'
+        av_src = _author["avatar"]
+        av_path = local_image(urllib.parse.urljoin(SITE["url"], av_src))
+        av_webp = webp_variant(av_path)
+        av_img = ('<img class="byline__pic" src="%s" alt="" width="40" height="40" loading="lazy" decoding="async">'
+                  % html.escape(av_src))
+        if av_webp and av_path is not None:
+            av_img = '<picture><source srcset="/assets/img/%s" type="image/webp">%s</picture>' % (av_webp.name, av_img)
+        byline = ('<p class="byline">%s'
                   '<span class="byline__text"><span class="byline__label">Автор</span> '
                   '<a class="byline__name" href="/avtory/%s.html">%s</a></span></p>'
-                  % (html.escape(_author["avatar"]), _author["slug"],
+                  % (av_img, _author["slug"],
                      html.escape(_author["full_name"] or _author["name"])))
     path = publication_path(p)
     catname = CAT_NAME[p["category"]]
@@ -1569,6 +1645,7 @@ def render_post(p, posts, theme):
                 article_description(p),
                 content, theme, og_image=og, canonical=url, og_type="article",
                 article=p, og_alt=p["title"],
+                head_extra=preload_cover_tag(p["cover"]),
                 robots=ROBOTS_NOINDEX if is_service(p) else ROBOTS_INDEX,
                 jsonld=ldjson(ld_org(), ld_website(), ld_article(p, url),
                               ld_breadcrumb(crumbs)))
@@ -2431,7 +2508,7 @@ def redirect_page(path, label):
 
 
 def build(theme, out_dir, content_dir=None):
-    global THEME_STYLESHEET
+    global THEME_STYLESHEET, HOME_FEED_URL, HOME_FEED_JS
     content = Path(content_dir) if content_dir else ROOT / "content"
     everything = [parse_post(p) for p in sorted((content / "posts").glob("*.md"))]
     everything = [p for p in everything if not p["draft"]]
@@ -2460,16 +2537,28 @@ def build(theme, out_dir, content_dir=None):
 
     scale = ROOT / "static" / "themes" / "_scale.css"
     theme_css = ROOT / "static" / "themes" / ("%s.css" % theme)
+    brand_css = ROOT / "static" / "assets" / "brand.css"
     parts = []
     if scale.exists():
         parts.append(scale.read_text(encoding="utf-8"))
     parts.append(theme_css.read_text(encoding="utf-8"))
-    styles = "\n".join(parts).encode("utf-8")
+    # Инлайним brand.css (0.6 КБ) в общий theme.css, чтобы убрать лишний блокирующий запрос
+    if brand_css.exists():
+        parts.append(brand_css.read_text(encoding="utf-8"))
+    styles = _minify_css("\n".join(parts)).encode("utf-8")
     (out / "assets" / "theme.css").write_bytes(styles)
     version = hashlib.sha256(styles).hexdigest()[:12]
     THEME_STYLESHEET = f"/assets/theme.css?v={version}"
     for extra in (ROOT / "static" / "assets").glob("*") if (ROOT / "static" / "assets").exists() else []:
         shutil.copy(extra, out / "assets" / extra.name)
+    home_js = ROOT / "static" / "assets" / "home-feed.js"
+    if home_js.exists():
+        js_ver = hashlib.sha256(home_js.read_bytes()).hexdigest()[:10]
+        HOME_FEED_JS = f"/assets/home-feed.js?v={js_ver}"
+    feed_payload = home_feed_json(posts).encode("utf-8")
+    (out / "assets" / "home-feed.json").write_bytes(feed_payload)
+    feed_ver = hashlib.sha256(feed_payload).hexdigest()[:10]
+    HOME_FEED_URL = f"/assets/home-feed.json?v={feed_ver}"
     fonts_src = ROOT / "static" / "fonts"
     if fonts_src.exists():
         (out / "assets" / "fonts").mkdir(parents=True, exist_ok=True)

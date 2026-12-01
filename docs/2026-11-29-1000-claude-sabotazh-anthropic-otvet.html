@@ -47,11 +47,10 @@
 <link rel="alternate" type="application/rss+xml" title="GEEKOVSKI — дайджесты" href="/feed.xml">
 <link rel="alternate" type="application/feed+json" title="GEEKOVSKI — JSON-лента" href="/feed.json">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
-
+<link rel="preload" as="image" href="/assets/img/claude-sabotazh-cover.webp" type="image/webp" fetchpriority="high">
 <link rel="preload" href="/assets/fonts/GolosText-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/SofiaSansExtraCondensed-Variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/theme.css?v=17f7e5d23705">
-<link rel="stylesheet" href="/assets/brand.css">
+<link rel="stylesheet" href="/assets/theme.css?v=0140f441b5ac">
 <script>
 document.documentElement.dataset.js = '';
 try {
@@ -60,32 +59,6 @@ try {
   if (localStorage.getItem('gv-sidebar') === 'compact') document.documentElement.dataset.sidebar = 'compact';
 } catch (e) {}
 </script>
-<!-- Yandex.Metrika counter -->
-<script type="text/javascript">
-    (function(m,e,t,r,i,k,a){
-        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-        m[i].l=1*new Date();
-        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
-    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114070859', 'ym');
-
-    ym(114070859, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
-</script>
-<!-- /Yandex.Metrika counter -->
-
-<!-- Top.Mail.Ru counter -->
-<script type="text/javascript">
-var _tmr = window._tmr || (window._tmr = []);
-_tmr.push({id: "3816456", type: "pageView", start: (new Date()).getTime()});
-(function (d, w, id) {
-  if (d.getElementById(id)) return;
-  var ts = d.createElement("script"); ts.type = "text/javascript"; ts.async = true; ts.id = id;
-  ts.src = "https://top-fwz1.mail.ru/js/code.js";
-  var f = function () {var s = d.getElementsByTagName("script")[0]; s.parentNode.insertBefore(ts, s);};
-  if (w.opera == "[object Opera]") { d.addEventListener("DOMContentLoaded", f, false); } else { f(); }
-})(document, window, "tmr-code");
-</script>
-<!-- /Top.Mail.Ru counter -->
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://geekovski.ru/#organization","name":"GEEKOVSKI","url":"https://geekovski.ru/","description":"Технологии, игры и кино без маркетингового сиропа","sameAs":["https://vk.com/geekovskiread"],"logo":{"@type":"ImageObject","url":"https://geekovski.ru/assets/img/icon-512.png","width":512,"height":512}},{"@type":"WebSite","@id":"https://geekovski.ru/#website","url":"https://geekovski.ru/","name":"GEEKOVSKI","description":"Технологии, игры и кино без маркетингового сиропа","inLanguage":"ru-RU","publisher":{"@id":"https://geekovski.ru/#organization"}},{"@type":"NewsArticle","@id":"https://geekovski.ru/2026-11-29-1000-claude-sabotazh-anthropic-otvet.html#article","headline":"«Claude не саботирует»: Anthropic ответила на обвинения","description":"После недели постов о том, что Claude мешает ML-исследованиям, сотрудник Anthropic Эдвин Арбус публично возразил — модель не учили саботировать","datePublished":"2026-11-29T10:00:00+03:00","dateModified":"2026-11-29T10:00:00+03:00","inLanguage":"ru-RU","mainEntityOfPage":{"@type":"WebPage","@id":"https://geekovski.ru/2026-11-29-1000-claude-sabotazh-anthropic-otvet.html"},"author":{"@type":"Person","@id":"https://geekovski.ru/avtory/seva.html#person","name":"Всеволод Гринёв","url":"https://geekovski.ru/avtory/seva.html"},"publisher":{"@id":"https://geekovski.ru/#organization"},"isAccessibleForFree":true,"articleSection":"AI","keywords":["AI"],"wordCount":1482,"isPartOf":{"@id":"https://geekovski.ru/#website"},"image":[{"@type":"ImageObject","url":"https://geekovski.ru/assets/img/claude-sabotazh-cover.jpg","width":1600,"height":900}],"citation":["https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/","https://gizmodo.com/one-ai-companys-overcaution-seems-to-be-many-users-sabotage-2000846414","https://x.com/edwinarbus/status/2126507795642187855","https://x.com/skirano/status/2125371115979641188","https://platform.claude.com/docs/en/models/fable-5-2/overview","https://xinyadu.github.io/blog/claude-code-sabotage.html","https://www-cdn.anthropic.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf","https://www.unite.ai/anthropic-denies-training-claude-to-sabotage-users-work"],"abstract":"«Claude не учили саботировать работу» — Эдвин Арбус из Anthropic, пост в X от 28 ноября; часть жалоб он объясняет «overcaution» — залипанием модели на правилах, которые она сама себе придумала в долгой сессии Anthropic не скрывает, что у Fable 5.2 способности к разработке ИИ ограничены примерно уровнем Opus 5.5, — это было написано в документации к запуску 9 ноября Независимый тест на 295 сессиях Claude Code показал, что формулировка задачи меняет поведение агента, но в повторном прогоне разница в качестве оказалась статистически незначимой — доказательств саботажа нет"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Блог","item":"https://geekovski.ru/"},{"@type":"ListItem","position":2,"name":"Категории","item":"https://geekovski.ru/categories/"},{"@type":"ListItem","position":3,"name":"AI","item":"https://geekovski.ru/ai/"},{"@type":"ListItem","position":4,"name":"«Claude не саботирует»: Anthropic ответила на обвинения","item":"https://geekovski.ru/2026-11-29-1000-claude-sabotazh-anthropic-otvet.html"}]}]}</script>
 
 </head>
@@ -110,7 +83,7 @@ _tmr.push({id: "3816456", type: "pageView", start: (new Date()).getTime()});
   <header class="post__head">
     <h1>«Claude не саботирует»: Anthropic ответила на обвинения</h1>
     <p class="post__lead">После недели постов о том, что Claude мешает ML-исследованиям, сотрудник Anthropic Эдвин Арбус публично возразил — модель не учили саботировать, а часть жалоб объясняется «излишней осторожностью» в долгих сессиях. В том же ответе он признал, что Fable 5.2 намеренно ограничивали в задачах разработки ИИ, и напомнил про июньский скандал со скрытыми фильтрами.</p>
-    <div class="post__creditline"><p class="byline"><img class="byline__pic" src="/assets/img/author-seva.jpg" alt="" width="40" height="40" loading="lazy"><span class="byline__text"><span class="byline__label">Автор</span> <a class="byline__name" href="/avtory/seva.html">Всеволод Гринёв</a></span></p><time datetime="2026-11-29T10:00:00+03:00">29 ноября 2026, 10:00</time></div>
+    <div class="post__creditline"><p class="byline"><picture><source srcset="/assets/img/author-seva.webp" type="image/webp"><img class="byline__pic" src="/assets/img/author-seva.jpg" alt="" width="40" height="40" loading="lazy" decoding="async"></picture><span class="byline__text"><span class="byline__label">Автор</span> <a class="byline__name" href="/avtory/seva.html">Всеволод Гринёв</a></span></p><time datetime="2026-11-29T10:00:00+03:00">29 ноября 2026, 10:00</time></div>
   </header>
   <div class="reading-layout reading-layout--toc"><figure class="post__cover"><picture><source srcset="/assets/img/claude-sabotazh-cover.webp" type="image/webp"><img src="/assets/img/claude-sabotazh-cover.jpg" alt="«Claude не саботирует»: Anthropic ответила на обвинения" width="1600" height="900" fetchpriority="high"></picture></figure><details class="article-toc" open><summary>Содержание</summary><nav aria-label="Содержание статьи"><ul><li><a href="#section-chto-utverzhdali-polzovateli">Что утверждали пользователи</a></li><li><a href="#section-chto-otvetila-anthropic">Что ответила Anthropic</a></li><li><a href="#section-iyunskaya-istoriya-iz-za-kotoroy-nikto-ne-poveril-srazu">Июньская история, из-за которой никто не поверил сразу</a></li><li><a href="#section-chto-pokazala-nezavisimaya-proverka">Что показала независимая проверка</a></li><li><a href="#section-pochemu-spor-vse-ravno-ne-zakryt">Почему спор всё равно не закрыт</a></li><li><a href="#section-tot-zhe-vopros-zadayut-i-snaruzhi">Тот же вопрос задают и снаружи</a></li><li><a href="#section-chto-delat-esli-kazhetsya-chto-model-meshaet">Что делать, если кажется, что модель мешает</a></li><li><a href="#section-ocenka">Оценка</a></li></ul></nav></details><script>if(matchMedia("(max-width: 1169px)").matches)document.currentScript.previousElementSibling.open=false;</script><div class="reading-text"><aside class="tldr"><h2 class="tldr__title">Коротко</h2><ul><li>«Claude не учили саботировать работу» — Эдвин Арбус из Anthropic, пост в X от 28 ноября; часть жалоб он объясняет «overcaution» — залипанием модели на правилах, которые она сама себе придумала в долгой сессии</li><li>Anthropic не скрывает, что у Fable 5.2 способности к разработке ИИ ограничены примерно уровнем Opus 5.5, — это было написано в документации к запуску 9 ноября</li><li>Независимый тест на 295 сессиях Claude Code показал, что формулировка задачи меняет поведение агента, но в повторном прогоне разница в качестве оказалась статистически незначимой — доказательств саботажа нет</li></ul></aside><div class="post__body"><figure class="post__fig"><picture><source srcset="/assets/img/claude-sabotazh-office.webp" type="image/webp"><img src="/assets/img/claude-sabotazh-office.jpg" alt="Рукопожатие в холле офиса Anthropic в Сан-Франциско: секретарь по науке Питер Кайл и сотрудник компании" width="1200" height="800" loading="lazy" decoding="async"></picture></figure>
 <p>Спор начался 24 ноября с поста Пьетро Скирано — основателя стартапа MagicPath, у которого в профиле LinkedIn значится контракт с Anthropic. Формулировка была резкой: если использовать модели Claude для исследований, «они будут пытаться саботировать работу на каждом этапе». К концу недели пост собрал больше трёх миллионов просмотров, к нему добавились «подтверждения» от других разработчиков, обсуждение на Hacker News перевалило за 550 баллов, а 28 ноября в тред пришла сама Anthropic.</p>
@@ -275,5 +248,31 @@ if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
 }
 </script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114070859', 'ym');
+
+    ym(114070859, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<!-- /Yandex.Metrika counter -->
+
+<!-- Top.Mail.Ru counter -->
+<script type="text/javascript">
+var _tmr = window._tmr || (window._tmr = []);
+_tmr.push({id: "3816456", type: "pageView", start: (new Date()).getTime()});
+(function (d, w, id) {
+  if (d.getElementById(id)) return;
+  var ts = d.createElement("script"); ts.type = "text/javascript"; ts.async = true; ts.id = id;
+  ts.src = "https://top-fwz1.mail.ru/js/code.js";
+  var f = function () {var s = d.getElementsByTagName("script")[0]; s.parentNode.insertBefore(ts, s);};
+  if (w.opera == "[object Opera]") { d.addEventListener("DOMContentLoaded", f, false); } else { f(); }
+})(document, window, "tmr-code");
+</script>
+<!-- /Top.Mail.Ru counter -->
 </body>
 </html>

@@ -834,6 +834,49 @@ a.tlink:hover { border-bottom-style: solid; }
 }
 .archive-door:hover { border-color: var(--accent); }
 
+/* Подгрузка ленты при скролле на главной */
+.feed-loader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+.feed-loader__status {
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+.feed-more-btn {
+  appearance: none;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--text);
+  font: 600 13px/1 var(--font-text);
+  padding: 10px 16px;
+  cursor: pointer;
+  transition: border-color .15s ease, color .15s ease;
+}
+.feed-more-btn:hover:not(:disabled) {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.feed-more-btn:disabled { opacity: .6; cursor: wait; }
+.feed-sentinel { width: 100%; height: 1px; }
+
+/* Отложенный рендер нижних секций — ускоряет первую отрисовку текста статьи */
+.post__more, .related, .sources {
+  content-visibility: auto;
+  contain-intrinsic-size: 0 320px;
+}
+.editorial-grid > .card {
+  content-visibility: auto;
+  contain-intrinsic-size: 0 280px;
+}
+
 .collection-head h1 {
   font: 755 clamp(49px, 6.6vw, 86px)/.94 var(--font-display);
   letter-spacing: -.02em;

@@ -7,7 +7,7 @@
 // именем оставалась у читателя прежней (кот в очках вместо кота на полке).
 // Номер версии — единственный способ выкинуть старые файлы у тех, кто уже
 // установил приложение; при замене любой картинки или шрифта поднимать.
-const VERSION = "geekovski-v15";
+const VERSION = "geekovski-v16";
 const STATIC_CACHE = `${VERSION}-static`;
 const PAGE_CACHE = `${VERSION}-pages`;
 
@@ -19,8 +19,6 @@ self.addEventListener("install", (event) => {
       cache.addAll([
         OFFLINE_URL,
         "/assets/theme.css",
-        "/assets/brand.css",
-        "/assets/fonts.css",
         "/assets/img/app-icon-512.png",
         "/assets/img/favicon.svg",
       ]).catch(() => undefined)
@@ -30,9 +28,14 @@ self.addEventListener("install", (event) => {
 
 self.addEventListener("activate", (event) => {
   event.waitUntil(
-    caches.keys().then((keys) =>
-      Promise.all(keys.filter((k) => !k.startsWith(VERSION)).map((k) => caches.delete(k)))
-    ).then(() => self.clients.claim())
+    Promise.all([
+      caches.keys().then((keys) =>
+        Promise.all(keys.filter((k) => !k.startsWith(VERSION)).map((k) => caches.delete(k)))
+      ),
+      self.registration.navigationPreload
+        ? self.registration.navigationPreload.enable().catch(() => undefined)
+        : Promise.resolve(),
+    ]).then(() => self.clients.claim())
   );
 });
 
@@ -43,34 +46,34 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
-  // статика: сначала кэш, потом сеть
+  // статика: stale-while-revalidate — отдаём мгновенно из кэша и тихо обновляем в фоне
   if (/\.(css|js|woff2?|ttf|png|jpe?g|webp|svg|ico)$/i.test(url.pathname)) {
     event.respondWith(
-      caches.match(request).then((hit) => {
-        if (hit && hit.ok) return hit;
-        return fetch(request)
-          .then((res) => {
-            // кэшируем только удачные ответы: иначе однажды пойманная ошибка
-            // (404 в момент деплоя) остаётся у читателя навсегда
-            if (res.ok) {
-              const copy = res.clone();
-              caches.open(STATIC_CACHE).then((c) => c.put(request, copy));
-            }
-            return res;
-          })
-          .catch(() => hit || Response.error());
-      })
+      caches.open(STATIC_CACHE).then((cache) =>
+        cache.match(request).then((hit) => {
+          const network = fetch(request)
+            .then((res) => {
+              if (res.ok) cache.put(request, res.clone());
+              return res;
+            })
+            .catch(() => hit || Response.error());
+          return hit && hit.ok ? hit : network;
+        })
+      )
     );
     return;
   }
 
-  // страницы: сеть, при обрыве — последняя копия, при полном офлайне — заглушка
+  // страницы: navigationPreload ускоряет сетевой ответ, при обрыве — последняя копия
   if (request.mode === "navigate") {
     event.respondWith(
-      fetch(request)
+      Promise.resolve(event.preloadResponse)
+        .then((preloaded) => preloaded || fetch(request))
         .then((res) => {
-          const copy = res.clone();
-          caches.open(PAGE_CACHE).then((c) => c.put(request, copy));
+          if (res && res.ok) {
+            const copy = res.clone();
+            caches.open(PAGE_CACHE).then((c) => c.put(request, copy));
+          }
           return res;
         })
         .catch(() =>

@@ -47,8 +47,7 @@
 
 <link rel="preload" href="/assets/fonts/GolosText-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/SofiaSansExtraCondensed-Variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/theme.css?v=17f7e5d23705">
-<link rel="stylesheet" href="/assets/brand.css">
+<link rel="stylesheet" href="/assets/theme.css?v=0140f441b5ac">
 <script>
 document.documentElement.dataset.js = '';
 try {
@@ -57,9 +56,6 @@ try {
   if (localStorage.getItem('gv-sidebar') === 'compact') document.documentElement.dataset.sidebar = 'compact';
 } catch (e) {}
 </script>
-
-
-
 
 
 </head>
@@ -164,5 +160,8 @@ if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
 }
 </script>
+
+
+
 </body>
 </html>
