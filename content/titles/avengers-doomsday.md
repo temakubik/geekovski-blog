@@ -6,7 +6,7 @@ studio: Marvel Studios
 genre: супергероика
 platforms: kino
 aliases: Avengers Doomsday, Судный день, Мстители 5
-cover: /assets/img/collection-2026-11-23-utro.webp
+cover: /assets/img/sudnyj-den-trejler-cover.jpg
 ---
 
 Пятый сборный фильм Marvel и первый после «Финала»: братья Руссо снова в режиссёрском кресле, Доктора Дума играет Роберт Дауни-младший, Стив Роджерс возвращается вместе с Крисом Эвансом, в кадре сходятся Люди Икс и Фантастическая четвёрка.

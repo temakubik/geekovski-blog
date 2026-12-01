@@ -7,7 +7,7 @@ publisher: Атмосфера кино
 genre: мультфильм, фэнтези, приключения
 platforms: kino
 aliases: Wildwood, Ведьмин лес LAIKA
-cover: /assets/img/collection-vedmin-les.webp
+cover: /assets/img/anno-vedmin-les.jpg
 card_summary: Кукольный мультфильм LAIKA. Девочка Прю отправляется в лес за похищенным братом.
 cover_source: LAIKA · официальный трейлер | https://wildwoodmovie.com/
 ---

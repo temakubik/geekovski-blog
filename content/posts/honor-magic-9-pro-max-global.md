@@ -1,5 +1,6 @@
 ---
 title: Honor Magic 9 Pro Max: чем версия для Гонконга отличается от китайской
+seo_title: Honor Magic 9 Pro Max: отличия версии Гонконга от Китая
 date: 2026-11-05 11:12
 updated: 2026-11-24 11:07
 category: gadgets

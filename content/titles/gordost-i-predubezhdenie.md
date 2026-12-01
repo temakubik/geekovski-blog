@@ -6,7 +6,7 @@ developer: Netflix
 genre: драма, мелодрама, экранизация
 platforms: netflix
 aliases: Pride and Prejudice, Гордость и предубеждение 2026
-cover: /assets/img/collection-gordost-i-predubezhdenie.webp
+cover: /assets/img/anno-gordost-i-predubezhdenie.jpg
 card_summary: Шесть серий выйдут сразу. В ролях Эмма Коррин и Джек Лауден.
 cover_source: Netflix Tudum | https://www.netflix.com/tudum/articles/pride-and-prejudice-photos-release-date-teaser-art
 ---

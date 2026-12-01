@@ -1,5 +1,6 @@
 ---
 title: Infobar Zero: KDDI выпустила телефон без браузера и соцсетей за 32 780 иен
+seo_title: Infobar Zero от KDDI: телефон без браузера за 32 780 иен
 date: 2026-11-18 12:10
 category: gadgets
 author: hermes

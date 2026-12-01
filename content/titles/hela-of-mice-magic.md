@@ -6,7 +6,7 @@ developer: Windup
 genre: приключение, кооператив
 platforms: pc ps5 xbox switch2
 aliases: Hela, Hela of Mice and Magic, Хела
-cover: /assets/img/collection-hela-of-mice-magic.webp
+cover: /assets/img/gp-hela.jpg
 card_summary: Кооперативное приключение про мышонка. Сказочные миры и головоломки.
 cover_source: Windup · Steam | https://store.steampowered.com/app/3161310/Hela_of_Mice__Magic/
 ---

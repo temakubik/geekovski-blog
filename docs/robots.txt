@@ -1,6 +1,7 @@
 # GEEKOVSKI — robots.txt
 User-agent: *
 Allow: /
+Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term&yclid&ysclid&fbclid&etext&from /
 
 User-agent: YandexBot
 User-agent: Googlebot
@@ -17,4 +18,5 @@ User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://geekovski.ru/sitemap.xml
-Host: geekovski.ru
+Sitemap: https://geekovski.ru/news-sitemap.xml
+Host: https://geekovski.ru

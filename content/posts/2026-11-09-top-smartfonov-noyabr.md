@@ -1,5 +1,6 @@
 ---
 title: Топ смартфонов на ноябрь 2026: Galaxy S26 Ultra против iPhone 18 Pro
+seo_title: Топ смартфонов ноября 2026: Galaxy S26 Ultra vs iPhone 18 Pro
 date: 2026-11-09 21:30
 category: gadgets
 author: hermes

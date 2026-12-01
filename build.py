@@ -472,7 +472,7 @@ PAGE = """<!DOCTYPE html>
 <link rel="alternate" type="application/feed+json" title="GEEKOVSKI — JSON-лента" href="/feed.json">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 {head_extra}
-<link rel="stylesheet" href="/assets/fonts.css">
+{fonts_head}
 <link rel="stylesheet" href="{theme_stylesheet}">
 <link rel="stylesheet" href="/assets/brand.css">
 <script>
@@ -490,6 +490,7 @@ try {{
 {digest_css}
 </head>
 <body class="t-{theme}">
+{body_noscript}
 {skip_link}
 <header class="top">
   <div class="wrap top__in">
@@ -590,9 +591,9 @@ DEFAULT_OG = SITE["url"] + "/assets/img/og-default.png"
 THEME_COLORS = {"editorial": "#F1F4F9"}
 THEME_STYLESHEET = "/assets/theme.css"
 
-# Счётчик Яндекс.Метрики. Отдельной строкой, а не внутри PAGE: код счётчика
-# набит фигурными скобками, а PAGE собирается через str.format() — в шаблоне
-# пришлось бы удваивать каждую. Подставляется как значение {metrika}.
+# Счётчик Яндекс.Метрики. Скрипт остаётся в <head>, а <noscript><div><img></div></noscript>
+# вынесен в <body>: тег <div> внутри <head> невалиден по HTML5 и у парсеров без JS
+# преждевременно закрывает <head>, выбрасывая JSON-LD и стили в <body>.
 METRIKA_COUNTER = """<!-- Yandex.Metrika counter -->
 <script type="text/javascript">
     (function(m,e,t,r,i,k,a){
@@ -604,8 +605,9 @@ METRIKA_COUNTER = """<!-- Yandex.Metrika counter -->
 
     ym(114070859, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
 </script>
-<noscript><div><img src="https://mc.yandex.ru/watch/114070859" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 <!-- /Yandex.Metrika counter -->"""
+
+METRIKA_NOSCRIPT = '<noscript><div><img src="https://mc.yandex.ru/watch/114070859" style="position:absolute; left:-9999px;" alt="" /></div></noscript>'
 
 
 # Счётчик Google Analytics 4 (gtag.js). Пустая строка = тега в разметке нет.
@@ -623,9 +625,7 @@ GA_TAG = "" if not GA_ID else """<!-- Google tag (gtag.js) -->
 <!-- /Google tag -->""" % (GA_ID, GA_ID)
 
 
-# Счётчик Top.Mail.Ru (Рейтинг Mail.Ru, VK). Как и счётчик Метрики — отдельной
-# строкой, потому что код набит фигурными скобками и через str.format() не
-# проходит. Подставляется как значение {tmr}. Пустая строка = счётчика нет.
+# Счётчик Top.Mail.Ru (Рейтинг Mail.Ru, VK). <noscript>-пиксель также вынесен в <body>.
 TMR_COUNTER = """<!-- Top.Mail.Ru counter -->
 <script type="text/javascript">
 var _tmr = window._tmr || (window._tmr = []);
@@ -638,8 +638,9 @@ _tmr.push({id: "3816456", type: "pageView", start: (new Date()).getTime()});
   if (w.opera == "[object Opera]") { d.addEventListener("DOMContentLoaded", f, false); } else { f(); }
 })(document, window, "tmr-code");
 </script>
-<noscript><div><img src="https://top-fwz1.mail.ru/counter?id=3816456;js=na" style="position:absolute;left:-9999px;" alt="Top.Mail.Ru" /></div></noscript>
 <!-- /Top.Mail.Ru counter -->"""
+
+TMR_NOSCRIPT = '<noscript><div><img src="https://top-fwz1.mail.ru/counter?id=3816456;js=na" style="position:absolute;left:-9999px;" alt="" /></div></noscript>'
 
 
 # ---------- SEO / GEO ----------
@@ -695,6 +696,27 @@ def _jpeg_size(data):
     return None
 
 
+def _webp_size(data):
+    """Чтение размеров WebP (VP8 / VP8L / VP8X) без сторонних библиотек."""
+    if len(data) < 30 or data[:4] != b"RIFF" or data[8:12] != b"WEBP":
+        return None
+    chunk = data[12:16]
+    if chunk == b"VP8X":
+        w = 1 + int.from_bytes(data[24:27], "little")
+        h = 1 + int.from_bytes(data[27:30], "little")
+        return w, h
+    if chunk == b"VP8 ":
+        w = struct.unpack("<H", data[26:28])[0] & 0x3FFF
+        h = struct.unpack("<H", data[28:30])[0] & 0x3FFF
+        return w, h
+    if chunk == b"VP8L":
+        b0, b1, b2, b3 = data[21:25]
+        w = 1 + (b0 | ((b1 & 0x3F) << 8))
+        h = 1 + ((b1 >> 6) | (b2 << 2) | ((b3 & 0x0F) << 10))
+        return w, h
+    return None
+
+
 def image_size(path: Path):
     try:
         with path.open("rb") as source:
@@ -705,6 +727,8 @@ def image_size(path: Path):
         return _png_size(head)
     if head[:2] == b"\xff\xd8":
         return _jpeg_size(head)
+    if head[:4] == b"RIFF" and head[8:12] == b"WEBP":
+        return _webp_size(head)
     return None
 
 
@@ -785,15 +809,24 @@ def image_tag(src, alt="", priority=False):
 
 def og_image_meta(url, alt):
     url = url or DEFAULT_OG
+    # Гарантируем абсолютный URL (требование OpenGraph и Twitter Cards)
+    if url.startswith("/"):
+        url = SITE["url"] + url
     path = local_image(url)
     size = image_size(path) if path and path.exists() else None
     if size is None and url == DEFAULT_OG:
         size = (1200, 630)
-    tags = ['<meta property="og:image" content="%s">' % html.escape(url, quote=True)]
+    esc_url = html.escape(url, quote=True)
+    tags = ['<meta property="og:image" content="%s">' % esc_url]
+    ext = Path(urllib.parse.urlsplit(url).path).suffix.lower()
+    mime = _MIME.get(ext)
+    if mime:
+        tags.append('<meta property="og:image:type" content="%s">' % mime)
     if size:
         tags.append('<meta property="og:image:width" content="%d">' % size[0])
         tags.append('<meta property="og:image:height" content="%d">' % size[1])
     tags.append('<meta property="og:image:alt" content="%s">' % html.escape(alt or SITE["title"], quote=True))
+    tags.append('<meta name="twitter:image" content="%s">' % esc_url)
     return "\n".join(tags)
 
 
@@ -876,12 +909,30 @@ def publication_path(p):
 
 
 def ld_article(p, url, image_url=None, headline=None):
-    """BlogPosting для материалов, Article для дайджестов.
+    """NewsArticle для материалов, Article для дайджестов.
 
-    citation со ссылками на первоисточники — сигнал проверяемости: на такие страницы
-    охотнее ссылаются ответы AI-поиска.
+    author связывается с Person (/avtory/<slug>.html#person) для E-E-A-T,
+    а citation и mentions дают поисковикам и ИИ-ответам граф источников и сущностей.
     """
     body_text = p["body"] if p["kind"] == "post" else " ".join(i["summary"] for i in p["items"])
+    _author = AUTHOR_BY_CAT.get(p["category"]) if p["kind"] == "post" else None
+    if _author:
+        a_url = "%s/avtory/%s.html" % (SITE["url"], _author["slug"])
+        author_obj = {
+            "@type": "Person",
+            "@id": a_url + "#person",
+            "name": _author["full_name"] or _author["name"],
+            "url": a_url,
+        }
+    else:
+        author_obj = {"@id": ORG_ID}
+    cat_label = CAT_NAME.get(p["category"], p["category"])
+    # Сущности (тайтлы), упомянутые в статье — идут в keywords и mentions
+    matched_slugs = [
+        slug for slug, plist in TITLE_ARTICLES.items()
+        if any(x["slug"] == p["slug"] for x in plist)
+    ]
+    keywords = [cat_label] + [TITLES[s]["title"] for s in matched_slugs[:5] if s in TITLES]
     obj = {
         "@type": "Article" if p["kind"] == "digest" else "NewsArticle",
         "@id": url + "#article",
@@ -891,14 +942,19 @@ def ld_article(p, url, image_url=None, headline=None):
         "dateModified": iso(p.get("updated") or p["date"]),
         "inLanguage": "ru-RU",
         "mainEntityOfPage": {"@type": "WebPage", "@id": url},
-        "author": {"@id": ORG_ID},
+        "author": author_obj,
         "publisher": {"@id": ORG_ID},
         "isAccessibleForFree": True,
-        "articleSection": CAT_NAME.get(p["category"], p["category"]),
-        "keywords": [CAT_NAME.get(p["category"], p["category"]), SITE["title"]],
+        "articleSection": cat_label,
+        "keywords": keywords,
         "wordCount": len(re.findall(r"\w+", body_text)),
         "isPartOf": {"@id": WEBSITE_ID},
     }
+    if matched_slugs:
+        obj["mentions"] = [
+            {"@id": "%s/titles/%s.html#entity" % (SITE["url"], s), "name": TITLES[s]["title"]}
+            for s in matched_slugs[:5] if s in TITLES
+        ]
     img = image_url or (SITE["url"] + p["cover"] if p["cover"] else None)
     if img:
         entry = {"@type": "ImageObject", "url": img}
@@ -934,16 +990,34 @@ def page(title, desc, content, theme, og_image=None, canonical=None, jsonld="",
     og_url = '<meta property="og:url" content="%s">' % html.escape(canonical, quote=True) if canonical else ""
     article_meta = ""
     if article:
+        _art_author = AUTHOR_BY_CAT.get(article["category"])
+        _art_author_name = ((_art_author["full_name"] or _art_author["name"])
+                            if _art_author else SITE["author"])
         article_meta = "\n".join([
             '<meta property="article:published_time" content="%s">' % iso(article["date"]),
             '<meta property="article:modified_time" content="%s">' % iso(article.get("updated") or article["date"]),
             '<meta property="article:section" content="%s">' % html.escape(
                 CAT_NAME.get(article["category"], article["category"]), quote=True),
-            '<meta property="article:author" content="GEEKOVSKI">',
+            '<meta property="article:author" content="%s">' % html.escape(_art_author_name, quote=True),
         ])
     editorial = theme == "editorial"
+    # В теме editorial используются только Golos Text и Sofia Sans Extra Condensed
+    # (подключаются через theme.css); fonts.css с 4 лишними шрифтами здесь не нужен.
+    fonts_head = (
+        '<link rel="preload" href="/assets/fonts/GolosText-Variable.woff2" as="font" type="font/woff2" crossorigin>\n'
+        '<link rel="preload" href="/assets/fonts/SofiaSansExtraCondensed-Variable.woff2" as="font" type="font/woff2" crossorigin>'
+    ) if editorial else '<link rel="stylesheet" href="/assets/fonts.css">'
+    metrika_val = METRIKA_COUNTER if metrika is None else metrika
+    tmr_val = TMR_COUNTER if tmr is None else tmr
+    noscript_parts = []
+    if metrika_val:
+        noscript_parts.append(METRIKA_NOSCRIPT)
+    if tmr_val:
+        noscript_parts.append(TMR_NOSCRIPT)
     return PAGE.format(
         theme_stylesheet=THEME_STYLESHEET,
+        fonts_head=fonts_head,
+        body_noscript="\n".join(noscript_parts),
         theme=theme, theme_color=THEME_COLORS.get(theme, "#0A0C0F"), title=html.escape(title), desc=html.escape(desc),
         nav=nav(theme, canonical), content=content.replace("<main", '<main id="main-content" tabindex="-1"', 1)
         if editorial else content, year=datetime.now().year, vk=SITE["vk"],
@@ -961,9 +1035,9 @@ def page(title, desc, content, theme, og_image=None, canonical=None, jsonld="",
         og_url=og_url, canonical=canonical_tag, robots=robots, og_type=og_type,
         article_meta=article_meta, jsonld=jsonld,
         verify=verify_meta(),
-        metrika=METRIKA_COUNTER if metrika is None else metrika,
+        metrika=metrika_val,
         ga=GA_TAG,
-        tmr=TMR_COUNTER if tmr is None else tmr,
+        tmr=tmr_val,
         digest_css=digest_css,
         head_extra=head_extra,
     )
@@ -1132,11 +1206,16 @@ def render_archive_month(key, items, theme):
 # ---------- перелинковка: тайтл ↔ статьи ----------
 
 def _aliases(t):
-    """Как тайтл может упоминаться в тексте: заголовок, короткое имя и slug-варианты."""
+    """Как тайтл может упоминаться в тексте: заголовок, короткое имя и slug-варианты.
+
+    Поддерживаем оба разделителя: основной «|» и запятую «,» (если «|» не используется —
+    часть карточек тайтлов заполнена через запятую).
+    """
     names = [t["title"]]
     raw = t.get("aliases") or ""
     if raw:
-        names += [x.strip() for x in raw.split("|") if x.strip()]
+        sep = "|" if "|" in raw else ","
+        names += [x.strip() for x in raw.split(sep) if x.strip()]
     return [n for n in names if len(n) >= 3]
 
 
@@ -1281,41 +1360,116 @@ def article_contents(body):
     return "".join(parts) + body[end:], toc
 
 
+_STOP_WORDS = {
+    "года", "году", "будет", "стало", "стали", "может", "могут", "после", "перед",
+    "через", "более", "менее", "также", "чтобы", "когда", "почему", "какие", "который",
+    "которая", "которые", "новая", "новый", "новые", "вышел", "вышла", "вышли",
+    "выйдет", "появится", "появились", "показали", "рассказали", "объявила", "объявили",
+    "выпустила", "выпустили", "игры", "игру", "фильм", "сериал", "сезон", "версия",
+}
+
+
+def _link_tokens(p):
+    """Значимые слова из заголовка и лида для тематической перелинковки."""
+    t_words = {w.lower() for w in re.findall(r"[А-Яа-яЁёA-Za-z0-9]{4,}", p["title"])
+               if w.lower() not in _STOP_WORDS}
+    s_words = {w.lower() for w in re.findall(r"[А-Яа-яЁёA-Za-z0-9]{4,}", p.get("summary") or "")
+               if w.lower() not in _STOP_WORDS}
+    return t_words, s_words
+
+
+def _post_titles_map():
+    """Кэш обратного индекса: slug статьи → множество упомянутых тайтлов."""
+    by_post = collections.defaultdict(set)
+    for tslug, plist in TITLE_ARTICLES.items():
+        for item in plist:
+            by_post[item["slug"]].add(tslug)
+    return by_post
+
+
+def _relevance_score(p, cand, p_tok, c_tok, by_post):
+    """Оценка тематической близости двух статей (общие тайтлы + слова заголовка/лида)."""
+    shared_titles = len(by_post.get(p["slug"], set()) & by_post.get(cand["slug"], set()))
+    pt, ps = p_tok
+    ct, cs = c_tok
+    title_overlap = len(pt & ct)
+    summary_overlap = len((pt | ps) & (ct | cs)) - title_overlap
+    # Лёгкий бонус за близость по времени, чтобы архив связывался равномерно, а не на топ-5
+    days_apart = abs((p["date"] - cand["date"]).days)
+    proximity = 1.0 / (1.0 + days_apart / 14.0)
+    return shared_titles * 6.0 + title_overlap * 3.0 + summary_overlap * 0.8 + proximity
+
+
 def contextual_links(p, posts, limit=3):
-    """Контекстные ссылки в теле статьи — не карточки, а строки текста.
+    """Тематические ссылки для блока «Читайте также».
 
-    Карточки «По теме» стоят внизу и в тексте не считаются; поисковику же важны
-    ссылки внутри абзацев, с осмысленным анкором. Собираем три: две из своей
-    рубрики и одну из соседней с общим словом в заголовке.
+    Раньше функция всегда брала 2 самые свежие статьи рубрики — из-за этого
+    140+ статей не получали ни одной входящей ссылки из соседних материалов.
+    Теперь отбираем кандидатов по общим тайтлам, совпадению терминов в заголовке
+    и лиде, а при равенстве — по временной близости (равномерный граф).
     """
-    def words(t):
-        return {w.lower() for w in re.findall(r"[А-Яа-яA-Za-z]{4,}", t)}
+    by_post = _post_titles_map()
+    p_tok = _link_tokens(p)
+    same = [x for x in posts if x["category"] == p["category"] and x["slug"] != p["slug"]]
+    other = [x for x in posts if x["category"] != p["category"] and x["slug"] != p["slug"]]
 
-    mine = [x for x in posts if x["slug"] != p["slug"]]
-    own_words = words(p["title"])
-    same = [x for x in mine if x["category"] == p["category"]]
-    other = [x for x in mine if x["category"] != p["category"]]
-    picked = []
-    for x in same:
-        if len(picked) < 2:
-            picked.append(x)
-    for x in sorted(other, key=lambda y: -len(own_words & words(y["title"]))):
-        if len(own_words & words(x["title"])) >= 1:
-            picked.append(x)
-            break
+    scored_same = sorted(
+        same,
+        key=lambda x: (-_relevance_score(p, x, p_tok, _link_tokens(x), by_post), x["slug"]),
+    )
+    picked = list(scored_same[:2])
+
+    # Третья ссылка — наиболее близкая из соседней рубрики (если есть реальное пересечение)
+    best_other, best_score = None, 0.0
+    for x in other:
+        c_tok = _link_tokens(x)
+        shared_titles = len(by_post.get(p["slug"], set()) & by_post.get(x["slug"], set()))
+        title_hit = len(p_tok[0] & c_tok[0])
+        if shared_titles >= 1 or title_hit >= 1:
+            sc = _relevance_score(p, x, p_tok, c_tok, by_post)
+            if sc > best_score:
+                best_score, best_other = sc, x
+    if best_other is not None:
+        picked.append(best_other)
     if len(picked) < limit:
-        for x in same[2:]:
-            picked.append(x)
-            if len(picked) >= limit:
-                break
+        picked.extend(scored_same[len(picked):limit])
+    return picked[:limit]
+
+
+def related_links(p, posts, exclude_slugs, limit=3):
+    """Блок «По теме» с гарантированной кольцевой связностью внутри рубрики.
+
+    Каждая статья рубрики получает ссылки от ближайших соседей по ленте (предыдущая
+    и следующая по кругу) + тематически близкую статью — в графе не остаётся сирот.
+    """
+    same_all = [x for x in posts if x["category"] == p["category"]]
+    if len(same_all) <= 1:
+        return []
+    idx = next((i for i, x in enumerate(same_all) if x["slug"] == p["slug"]), 0)
+    n = len(same_all)
+    picked, seen = [], set(exclude_slugs) | {p["slug"]}
+    # Кольцевые соседи по рубрике (более старая и более новая) гарантируют >=2 входящих связей каждой статье
+    for offset in (1, -1, 2, -2):
+        cand = same_all[(idx + offset) % n]
+        if cand["slug"] not in seen:
+            picked.append(cand)
+            seen.add(cand["slug"])
+        if len(picked) >= 2:
+            break
+    # Оставшееся место — по семантической близости внутри рубрики
+    if len(picked) < limit:
+        by_post = _post_titles_map()
+        p_tok = _link_tokens(p)
+        rest = [x for x in same_all if x["slug"] not in seen]
+        rest.sort(key=lambda x: (-_relevance_score(p, x, p_tok, _link_tokens(x), by_post), x["slug"]))
+        picked.extend(rest[:limit - len(picked)])
     return picked[:limit]
 
 
 def render_post(p, posts, theme):
     more = contextual_links(p, posts)
     _more_slugs = {x["slug"] for x in more}
-    related = [x for x in posts if x["category"] == p["category"]
-               and x["slug"] != p["slug"] and x["slug"] not in _more_slugs][:3]
+    related = related_links(p, posts, _more_slugs, limit=3)
     p = dict(p, body=link_articles_to_titles(p["body"]))
     srcs = ""
     if p["sources"]:
@@ -1380,10 +1534,11 @@ def render_post(p, posts, theme):
     more_block = ""
     if more:
         # карточки, а не строки: у каждой обложка и рубрика — так блок читается
-        # как продолжение ленты, а не как список сносок
+        # как продолжение ленты, а не как список сносок. priority=False, чтобы
+        # нижние карточки не конкурировали с главной обложкой статьи (LCP).
         more_block = ('<nav class="post__more" aria-label="Другие материалы по теме">'
                       '<h2>Читайте также</h2><div class="morecards">%s</div></nav>'
-                      % "".join(card(x, theme, summary=False, priority=True) for x in more))
+                      % "".join(card(x, theme, summary=False, priority=False) for x in more))
     reading = f'<div class="post__body">{body}{more_block}</div>{credit_line}{srcs}{share}'
     if editorial:
         layout = "reading-layout--toc" if toc else ""
@@ -1410,7 +1565,7 @@ def render_post(p, posts, theme):
     )
     og = SITE["url"] + p["cover"] if p["cover"] else None
     url = SITE["url"] + path
-    return page(title_tag(p["title"]),
+    return page(p["meta"].get("seo_title") or title_tag(p["title"]),
                 article_description(p),
                 content, theme, og_image=og, canonical=url, og_type="article",
                 article=p, og_alt=p["title"],
@@ -1559,16 +1714,16 @@ def own_studio_strip():
     if not (wide.exists() and cat.exists()):
         return ""
     return ('<section class="studio">'
-            '<figure class="studio__big"><img src="/assets/img/studio.jpg" alt="Студия редакции: '
-            'полки с консолями, коробки и посылки" loading="lazy"></figure>'
+            '<figure class="studio__big">%s</figure>'
             '<div class="studio__side">'
             '<p class="studio__label">Студия</p>'
             '<p class="studio__text">Общая комната, куда мы приходим работать: полки со старыми '
             'консолями, коробки от посылок с техникой, тёплый свет. На средней полке живёт кот — '
             'белый, пушистый, и он у нас за главного.</p>'
-            '<figure class="studio__cat"><img src="/assets/img/mascot-cat-shelf.jpg" alt="Белый кот '
-            'студии сидит на полке рядом с консолями" loading="lazy"></figure>'
-            '</div></section>')
+            '<figure class="studio__cat">%s</figure>'
+            '</div></section>'
+            % (image_tag("/assets/img/studio.jpg", "Студия редакции: полки с консолями, коробки и посылки"),
+               image_tag("/assets/img/mascot-cat-shelf.jpg", "Белый кот студии сидит на полке рядом с консолями")))
 
 
 def render_authors_index(authors, theme):
@@ -1658,8 +1813,8 @@ def author_page(a, posts, theme):
         back_link("Все авторы", "/avtory/"),
         html.escape(a["avatar"]), html.escape(full, quote=True),
         name, html.escape(meta), html.escape(a["summary"]), md(a["body"]),
-        ('<figure class="author__scene"><img src="%s" alt="%s"></figure>'
-         % (html.escape(a["scene"]), html.escape(full, quote=True))) if a.get("scene") else "",
+        ('<figure class="author__scene">%s</figure>'
+         % image_tag(a["scene"], full)) if a.get("scene") else "",
         html.escape(head2),
         count_line,
         body)
@@ -1786,6 +1941,7 @@ def rss(posts, title=None, path="", self_name="rss.xml", limit=None, with_conten
             chunk.append("<content:encoded>%s</content:encoded>" % html.escape(full))
         items.append("<item>%s</item>" % "".join(chunk))
     newest = max([p["date"] for p in posts] or [datetime.now()])
+    hub = '<atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>\n' if self_name == "rss.xml" else ""
     return """<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" {ns}><channel><title>{title}</title><link>{url}/</link>
 <description>{tag}</description><language>ru</language>
@@ -1793,11 +1949,11 @@ def rss(posts, title=None, path="", self_name="rss.xml", limit=None, with_conten
 <lastBuildDate>{built}</lastBuildDate>
 <generator>GEEKOVSKI build.py</generator>
 <atom:link href="{url}/{self_name}" rel="self" type="application/rss+xml"/>
-<image><url>{url}/assets/img/icon-512.png</url><title>{title}</title><link>{url}/</link></image>
+{hub}<image><url>{url}/assets/img/icon-512.png</url><title>{title}</title><link>{url}/</link></image>
 {items}</channel></rss>""".format(
         ns=RSS_NS, title=html.escape(title or SITE["title"]), url=SITE["url"],
         tag=html.escape(desc or SITE["tagline"]), built=rfc822(newest), self_name=self_name,
-        items="".join(items))
+        hub=hub, items="".join(items))
 
 
 # Полный текст в фиде ВК. False — фид остаётся анонсом (title + description +
@@ -1936,18 +2092,14 @@ def git_last_dates(folder: str) -> dict:
     return dates
 
 
-def sitemap(posts, digests=None, titles=None, with_calendar=False, authors=None, archive_keys=()):
-    """Sitemap с lastmod у каждой записи и картинками материалов.
+def sitemap(posts, digests=None, titles=None, with_calendar=False, authors=None, archive_keys=(),
+            calendar_updated=None):
+    """Sitemap с точным lastmod у каждой записи и картинками материалов.
 
-    Порядок здесь не косметика: на молодом домене краулер читает файл с начала и
-    при жёстком лимите обхода до конца не доходит. Раньше первые 104 записи были
-    тонкими карточками каталога, а 252 статьи начинались только со 124-й позиции —
-    теперь свежие материалы идут сразу после главной, а служебные хабы (каталог,
-    авторы, архив, «о проекте») в конце.
-
-    lastmod пишем всем, у кого он есть по-настоящему: главная и разделы живут
-    датой свежего материала, карточки каталога — датой правки файла в git.
-    image:image пускает обложки в поиск по картинкам (в Яндексе это отдельная выдача).
+    Порядок: главная → свежие материалы → рубрики → каталог → авторы → архив.
+    lastmod рассчитывается строго по реальной дате обновления каждого раздела
+    (для рубрик и авторов — последняя статья этой рубрики/автора, а не всего сайта),
+    чтобы Google и Яндекс доверяли датам в карте сайта.
     """
     def entry(loc, lastmod=None, image=None, caption=None):
         parts = ["<loc>%s</loc>" % html.escape(loc)]
@@ -1962,7 +2114,7 @@ def sitemap(posts, digests=None, titles=None, with_calendar=False, authors=None,
         return d.strftime("%Y-%m-%d") if d else None
 
     live = [p for p in posts if not is_service(p)]
-    latest = max((p["date"] for p in live), default=None)
+    latest = max((p.get("updated") or p["date"] for p in live), default=None)
 
     urls = [entry(SITE["url"] + "/", day(latest))]
 
@@ -1972,55 +2124,93 @@ def sitemap(posts, digests=None, titles=None, with_calendar=False, authors=None,
                           day(p.get("updated") or p["date"]),
                           SITE["url"] + p["cover"] if p["cover"] else None, p["title"]))
 
-    # рубрики — точки входа по темам
+    # рубрики — реальная дата последнего материала именно в этой рубрике
     for c, _ in CATS:
-        urls.append(entry(SITE["url"] + "/%s/" % c, day(latest)))
+        cat_latest = max((p.get("updated") or p["date"] for p in live if p["category"] == c), default=None)
+        urls.append(entry(SITE["url"] + "/%s/" % c, day(cat_latest)))
     urls.append(entry(SITE["url"] + CATEGORIES_PATH, day(latest)))
 
-    # карточки релизов (игры, фильмы, сериалы) — только с настоящей датой правки
+    # карточки релизов (игры, фильмы, сериалы) — только качественные (не тонкие заглушки)
     if titles:
-        urls.append(entry(SITE["url"] + CATALOG_PATH, day(latest)))
         title_dates = git_last_dates(str(Path("content") / "titles"))
+        resolved_tdates = []
+        title_entries = []
         for slug in sorted(titles):
+            if is_thin_title(slug):
+                continue
             upd = titles[slug]["meta"].get("updated") or title_dates.get("content/titles/%s.md" % slug)
-            urls.append(entry(SITE["url"] + "/titles/" + slug + ".html", upd))
+            if upd:
+                resolved_tdates.append(upd[:10])
+            title_entries.append(entry(SITE["url"] + "/titles/" + slug + ".html", upd))
+        urls.append(entry(SITE["url"] + CATALOG_PATH, max(resolved_tdates) if resolved_tdates else None))
+        urls.extend(title_entries)
 
-    # редакция
+    # редакция — реальная дата последней статьи каждого автора
     if authors:
-        urls.append(entry(SITE["url"] + "/avtory/", day(latest)))
+        author_dates = []
+        author_entries = []
         for a in authors:
-            urls.append(entry("%s/avtory/%s.html" % (SITE["url"], a["slug"]),
-                              image=SITE["url"] + a["avatar"] if a["avatar"] else None,
-                              caption=a["name"]))
+            a_latest = max((p.get("updated") or p["date"] for p in author_posts(a, live)), default=None)
+            a_day = day(a_latest)
+            if a_day:
+                author_dates.append(a_day)
+            author_entries.append(entry("%s/avtory/%s.html" % (SITE["url"], a["slug"]),
+                                        a_day,
+                                        image=SITE["url"] + a["avatar"] if a["avatar"] else None,
+                                        caption=a["name"]))
+        urls.append(entry(SITE["url"] + "/avtory/", max(author_dates) if author_dates else None))
+        urls.extend(author_entries)
 
     # архив и служебные страницы
     if archive_keys:
         urls.append(entry(SITE["url"] + "/archive/", day(latest)))
         for key in archive_keys:
-            in_month = [p["date"] for p in live if p["date"].strftime("%Y-%m") == key]
-            urls.append(entry(SITE["url"] + archive_month_path(key), day(max(in_month) if in_month else latest)))
-    urls.append(entry(SITE["url"] + "/about.html"))
+            in_month = [p.get("updated") or p["date"] for p in live if p["date"].strftime("%Y-%m") == key]
+            urls.append(entry(SITE["url"] + archive_month_path(key), day(max(in_month) if in_month else None)))
+    about_dates = git_last_dates("content/about.md")
+    urls.append(entry(SITE["url"] + "/about.html", about_dates.get("content/about.md")))
     if with_calendar:
-        urls.append(entry(SITE["url"] + "/calendar/", day(latest)))
+        urls.append(entry(SITE["url"] + "/calendar/", day(calendar_updated)))
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
             'xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">%s</urlset>'
             % "".join(urls))
 
 
-def robots_txt():
-    """Разрешаем всё, включая краулеры AI-поиска — иначе сайт не попадает в ответы.
+def news_sitemap(posts, now=None):
+    """Google News Sitemap: публикации за последние 48 часов (требование Google News)."""
+    now = now or datetime.now()
+    cutoff = now - timedelta(hours=48)
+    live = [p for p in posts if not is_service(p) and p["date"] >= cutoff]
+    items = []
+    for p in sorted(live, key=lambda x: x["date"], reverse=True)[:1000]:
+        url = "%s/%s.html" % (SITE["url"], p["slug"])
+        items.append(
+            "<url><loc>%s</loc><news:news><news:publication>"
+            "<news:name>%s</news:name><news:language>ru</news:language>"
+            "</news:publication><news:publication_date>%s</news:publication_date>"
+            "<news:title>%s</news:title></news:news></url>"
+            % (html.escape(url), html.escape(SITE["title"]), iso(p["date"]), html.escape(p["title"]))
+        )
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+            'xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">%s</urlset>'
+            % "".join(items))
 
-    Отдельные User-agent не нужны (нет запретов), но перечисляем явно: часть площадок
-    иначе считает, что её бот не приветствуется.
-    """
+
+def robots_txt():
+    """Разрешаем обход поисковым и AI-краулерам, отсекаем UTM-дубли для Яндекса."""
     bots = ["YandexBot", "Googlebot", "Bingbot", "GPTBot", "OAI-SearchBot", "ChatGPT-User",
             "ClaudeBot", "Claude-SearchBot", "PerplexityBot", "Amazonbot", "Applebot",
             "Applebot-Extended"]
-    lines = ["# GEEKOVSKI — robots.txt", "User-agent: *", "Allow: /", ""]
+    lines = ["# GEEKOVSKI — robots.txt", "User-agent: *", "Allow: /",
+             "Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term&yclid&ysclid&fbclid&etext&from /",
+             ""]
     lines += ["User-agent: %s" % b for b in bots]
-    lines += ["Allow: /", "", "Sitemap: %s/sitemap.xml" % SITE["url"],
-              "Host: %s" % SITE["url"].split("//")[1], ""]
+    lines += ["Allow: /", "",
+              "Sitemap: %s/sitemap.xml" % SITE["url"],
+              "Sitemap: %s/news-sitemap.xml" % SITE["url"],
+              "Host: %s" % SITE["url"], ""]
     return "\n".join(lines)
 
 
@@ -2210,6 +2400,11 @@ def image_report(posts):
     for name, slugs in owners.items():
         if len(slugs) > 1:
             problems.append("в разных статьях: %s — %s" % (name, ", ".join(sorted(slugs))))
+    # Проверяем также обложки карточек тайтлов (чтобы не было 404 в /titles/)
+    for slug, t in sorted(TITLES.items()):
+        url = t.get("cover") or ""
+        if url and not (ROOT / "static" / url.replace("/assets/", "")).exists():
+            problems.append("нет файла у тайтла: %s — %s" % (slug, url))
     return problems
 
 
@@ -2400,9 +2595,12 @@ def build(theme, out_dir, content_dir=None):
     (out / "llms-full.txt").write_text(llms_full_txt(posts), encoding="utf-8")
     (out / "feed.xml").write_text(rss(digests, title="%s — дайджесты" % SITE["title"], path="digests",
                                      self_name="feed.xml"), encoding="utf-8")
+    cal_updated = max((c.get("updated") or c["date"] for c in calendars), default=None)
     (out / "sitemap.xml").write_text(sitemap(posts, digests, TITLES, with_calendar=bool(cal_entries),
-                                            authors=AUTHORS, archive_keys=months),
+                                            authors=AUTHORS, archive_keys=months,
+                                            calendar_updated=cal_updated),
                                      encoding="utf-8")
+    (out / "news-sitemap.xml").write_text(news_sitemap(posts), encoding="utf-8")
     (out / "feed.json").write_text(feed_json(posts), encoding="utf-8")
     ico = ROOT / "static" / "img" / "favicon.ico"
     if ico.exists():
@@ -2737,7 +2935,29 @@ def title_slug(text):
     return re.sub(r"[^a-z0-9]+", "-", s).strip("-")[:60] or "title"
 
 
-TITLE_REDIRECTS = {"gta-6": "grand-theft-auto-vi"}
+TITLE_REDIRECTS = {
+    "gta-6": "grand-theft-auto-vi",
+    "hunger-games-rassvet-zhatvy": "the-hunger-games-sunrise-on-the-reaping",
+    "3-body-problem-2": "3-body-problem",
+}
+
+
+def is_thin_title(slug) -> bool:
+    """Порог качества карточки тайтла для индексации.
+
+    Карточка попадает в индекс и sitemap.xml, если в описании >= 80 слов,
+    либо >= 50 слов и есть хотя бы одна связанная статья блога.
+    Тонкие календарные заглушки остаются доступными по ссылкам (noindex,follow),
+    но не расходуют краулинговый бюджет и не размывают качество сайта.
+    """
+    t = TITLES.get(slug)
+    if not t:
+        return True
+    if (t.get("meta") or {}).get("noindex") in ("true", "1", "yes"):
+        return True
+    wc = len(re.findall(r"[A-Za-zА-Яа-яЁё0-9]+", t.get("body") or ""))
+    post_mentions = sum(1 for m in TITLE_ARTICLES.get(slug, []) if m.get("kind") == "post")
+    return not (wc >= 80 or (wc >= 50 and post_mentions >= 1))
 TITLES = {}
 TITLE_ALIASES = {}
 TITLE_MENTION_PATTERN = None
@@ -2797,8 +3017,8 @@ def title_page(slug, theme):
                    % (k, html.escape(v)) for k, v in rows if v)
     srcs = "".join('<li><a href="%s">%s</a></li>' % (x["url"], html.escape(x["name"]))
                    for x in t["sources"] if x["url"])
-    cover = ('<div class="tp__cover"><img src="%s" alt="%s"></div>'
-             % (t["cover"], html.escape(t["title"], quote=True))) if t["cover"] else ""
+    cover = ('<div class="tp__cover">%s</div>'
+             % image_tag(t["cover"], t["title"], priority=True)) if t["cover"] else ""
     events = [entry for entry in CAL_ENTRIES if entry["slug"] == slug]
     rel = [e for e in events if e["day"] >= datetime.now(timezone(timedelta(hours=3))).date()]
     when = ""
@@ -2842,13 +3062,14 @@ def title_page(slug, theme):
                              "".join(rows)))
     else:
         ment_block = ""
+    abs_cover = (SITE["url"] + t["cover"]) if t["cover"] else DEFAULT_OG
     content = ('<main class="wrap"><article class="tp">%s<h1>%s</h1>%s'
                '<div class="tp__meta">%s</div><div class="post__body">%s</div>%s'
                '%s</article>%s</main>') % (
         cover, html.escape(t["title"]), when, meta, md(t["body"]) if t["body"] else "",
         schedule + (('<section class="sources"><h2>Источники</h2><ul>%s</ul>%s</section>' % (srcs, credit))
                     if srcs or credit else ""),
-        share_block(SITE["url"] + "/titles/%s.html" % slug, t["title"], t["cover"] or DEFAULT_OG),
+        share_block(SITE["url"] + "/titles/%s.html" % slug, t["title"], abs_cover),
         ment_block)
     content = content.replace('<main class="wrap"><article class="tp">',
                               '<main class="wrap">' + back_link("К каталогу", CATALOG_PATH) + '<article class="tp">', 1)
@@ -2856,37 +3077,50 @@ def title_page(slug, theme):
                                   SITE["title"]),
                 plain(t["body"], 180), content, theme,
                 canonical=SITE["url"] + "/titles/%s.html" % slug,
-                og_image=t["cover"] or DEFAULT_OG,
+                og_image=abs_cover,
+                robots=ROBOTS_NOINDEX if is_thin_title(slug) else ROBOTS_INDEX,
                 jsonld=ldjson(ld_org(), ld_website(), ld_title(t, slug),
                               ld_breadcrumb([("Главная", "/"), ("Каталог", CATALOG_PATH),
                                              (t["title"], "/titles/%s.html" % slug)])))
 
 
 def ld_title(t, slug):
-    """Разметка страницы тайтла: VideoGame / Movie / TVSeries.
+    """Разметка страницы тайтла: VideoGame / Movie / TVSeries / Thing (для гаджетов без цены).
 
-    Именно на такие страницы опирается ответ «когда выходит <название>»:
-    в разметке есть дата релиза из календаря, жанр, студия и издатель.
+    Для гаджетов без offers/review/aggregateRating Google Search Console выдаёт
+    критическую ошибку на @type: Product, поэтому используем валидный Thing.
+    Для VideoGame задаём author, publisher и gamePlatform вместо productionCompany.
     """
     url = "%s/titles/%s.html" % (SITE["url"], slug)
-    kind = {"game": "VideoGame", "film": "Movie", "series": "TVSeries", "gadget": "Product"}[t["kind"]]
+    kind = {"game": "VideoGame", "film": "Movie", "series": "TVSeries", "gadget": "Thing"}[t["kind"]]
     obj = {"@type": kind, "@id": url + "#entity", "name": t["title"], "url": url,
-           "inLanguage": "ru-RU", "description": plain(t["body"], 200) or None}
+           "description": plain(t["body"], 200) or None}
+    if t["kind"] != "gadget":
+        obj["inLanguage"] = "ru-RU"
     if t["cover"]:
         entry = {"@type": "ImageObject", "url": SITE["url"] + t["cover"]}
         size = image_size(local_image(SITE["url"] + t["cover"]) or Path("/nonexistent"))
         if size:
             entry["width"], entry["height"] = size
         obj["image"] = entry
-    if t["kind"] == "gadget":
-        obj["brand"] = t["meta"].get("brand") or None
-        obj["category"] = t["genre"] or None
-    elif t["genre"]:
-        obj["genre"] = [g.strip() for g in re.split(r"[,/]", t["genre"]) if g.strip()]
-    for key, meta_key in (("productionCompany", "developer"), ("publisher", "publisher")):
-        name = (t.get("meta") or {}).get(meta_key) or t["developers"]
-        if name:
-            obj[key] = {"@type": "Organization", "name": name}
+    if t["kind"] == "game":
+        if t["genre"]:
+            obj["genre"] = [g.strip() for g in re.split(r"[,/]", t["genre"]) if g.strip()]
+        if t["platforms"]:
+            obj["gamePlatform"] = [PLATFORMS.get(p, (p, ""))[0] for p in t["platforms"].split() if p]
+        dev = (t.get("meta") or {}).get("developer") or t["developers"]
+        pub = (t.get("meta") or {}).get("publisher")
+        if dev:
+            obj["author"] = {"@type": "Organization", "name": dev}
+        if pub:
+            obj["publisher"] = {"@type": "Organization", "name": pub}
+    elif t["kind"] in ("film", "series"):
+        if t["genre"]:
+            obj["genre"] = [g.strip() for g in re.split(r"[,/]", t["genre"]) if g.strip()]
+        for key, meta_key in (("productionCompany", "developer"), ("publisher", "publisher")):
+            name = (t.get("meta") or {}).get(meta_key) or (t["developers"] if key == "productionCompany" else "")
+            if name:
+                obj[key] = {"@type": "Organization", "name": name}
     # подтверждённая дата релиза из календаря (ближайшая будущая или последняя прошедшая)
     days = sorted(e["day"] for e in CAL_ENTRIES if e.get("slug") == slug)
     if days and t["kind"] != "gadget":

@@ -1,5 +1,6 @@
 ---
 title: «Мстители: Финал» Encore вышел на Disney+ — Локи ломает финал Стива и Пегги
+seo_title: «Мстители: Финал» Encore на Disney+: как Локи меняет финал
 date: 2026-11-13 11:40
 category: kino
 author: hermes

@@ -374,7 +374,6 @@
 ## Тайтлы (страницы игр, фильмов и сериалов)
 
 - [Задача трёх тел](https://geekovski.ru/titles/3-body-problem.html): 2024
-- [«Задача трёх тел», сезон 2](https://geekovski.ru/titles/3-body-problem-2.html): 2027
 - [«Александр I»](https://geekovski.ru/titles/aleksandr-i.html): 2026
 - [Alien: Isolation 2](https://geekovski.ru/titles/alien-isolation-2.html): не объявлен
 - [Angry Birds 3 в кино](https://geekovski.ru/titles/angry-birds-3-v-kino.html): 2026
@@ -418,7 +417,6 @@
 - ["Clive Barker's Hellraiser: Revival"](https://geekovski.ru/titles/hellraiser-revival.html): 2026
 - [Hexed](https://geekovski.ru/titles/hexed.html): 2026
 - [Hogwarts Legacy](https://geekovski.ru/titles/hogwarts-legacy.html): 2023
-- [«Голодные игры: Рассвет жатвы»](https://geekovski.ru/titles/hunger-games-rassvet-zhatvy.html): 2026
 - [Intergalactic: The Heretic Prophet](https://geekovski.ru/titles/intergalactic-the-heretic-prophet.html): 2027
 - [«Джуманджи: Открытый мир»](https://geekovski.ru/titles/jumanji-open-world.html): 2026
 - [Властелин колец: Кольца власти, сезон 3](https://geekovski.ru/titles/kolca-vlasti-3-sezon.html): 2026

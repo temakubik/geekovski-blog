@@ -6,7 +6,7 @@ publisher: Атмосфера кино
 genre: драма, биография, музыка
 platforms: kino
 aliases: Баста, Basta. Начало игры, Вакуленко
-cover: /assets/img/collection-basta-nachalo-igry.webp
+cover: /assets/img/anno-basta-nachalo-igry.jpg
 card_summary: Байопик Василия Вакуленко. Ростов-на-Дону, первые треки и путь к большой сцене.
 cover_source: Атмосфера Кино · ролик-анонс | https://www.youtube.com/watch?v=DjKF_dt9jzA
 ---

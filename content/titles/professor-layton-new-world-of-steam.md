@@ -6,7 +6,7 @@ developer: Level-5
 genre: головоломка, приключение
 platforms: switch2 switch ps5 pc
 aliases: Профессор Лейтон и новый мир пара, Professor Layton 8
-cover: /assets/img/collection-professor-layton-new-world-of-steam.webp
+cover: /assets/img/anno-professor-layton-and-the-new-world-of-steam.jpg
 card_summary: Новая игра серии головоломок Level-5. Действие в паровом городке Стим-Байсон.
 cover_source: LEVEL5 · Steam | https://store.steampowered.com/app/3384600/Professor_Layton_and_the_New_World_of_Steam/
 ---

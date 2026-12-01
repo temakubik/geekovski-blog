@@ -1,5 +1,6 @@
 ---
 title: Marvel Rivals: 11-й сезон «Doomsday» стартует 13 ноября с Ночным Змеем
+seo_title: Marvel Rivals, сезон 11 «Doomsday»: старт и Ночной Змей
 date: 2026-11-11 15:00
 category: pc
 author: hermes

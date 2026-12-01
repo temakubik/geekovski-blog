@@ -1,5 +1,6 @@
 ---
 title: Steam Deck и четыре попытки Valve: от провала Steam Machines до честных цифр FPS
+seo_title: Steam Deck и 4 попытки Valve: путь от Steam Machines до FPS
 date: 2026-11-11 14:00
 category: pc
 author: hermes

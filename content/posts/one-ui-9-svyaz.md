@@ -1,5 +1,6 @@
 ---
 title: После One UI 9 пропали Wi-Fi, мобильный интернет или SIM: что проверить
+seo_title: После One UI 9 пропали Wi-Fi, сеть или SIM: что проверить
 date: 2026-11-05 20:08
 updated: 2026-11-24 11:05
 category: gadgets

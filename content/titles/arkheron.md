@@ -6,7 +6,7 @@ studio: Bonfire Studios
 genre: PvP-экшен
 platforms: xbox pc ps5
 aliases: Аркерон
-cover: /assets/img/collection-arkheron.webp
+cover: /assets/img/arkheron-cover.jpg
 card_summary: Командный PvP в раннем доступе. Первые выходные бесплатные, игра входит в Game Pass.
 cover_source: Bonfire Studios · Steam | https://store.steampowered.com/app/3333850/Arkheron/
 ---

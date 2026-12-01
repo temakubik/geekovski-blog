@@ -1,5 +1,6 @@
 ---
 title: Monster Hunter Wilds на Switch 2 — 4 декабря, и 30 fps здесь не приговор
+seo_title: Monster Hunter Wilds на Switch 2: релиз 4 декабря и 30 fps
 date: 2026-10-31 09:40
 category: switch
 summary: Демо Prologue живёт с 19 октября, предзаказы открыты, сейв переносится в полную версию. Главный третьесторонний релиз года для платформы.

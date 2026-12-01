@@ -1,5 +1,6 @@
 ---
 title: Скидки недели: PlayStation до 85%, Xbox раздаёт дни, eShop с 9 ноября
+seo_title: Скидки ноября: PlayStation до 85%, Xbox и Nintendo eShop
 date: 2026-11-07 16:10
 category: playstation
 author: hermes

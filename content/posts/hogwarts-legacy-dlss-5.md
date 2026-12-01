@@ -1,5 +1,6 @@
 ---
 title: DLSS 5 в Hogwarts Legacy: как включить и какие видеокарты подходят
+seo_title: DLSS 5 в Hogwarts Legacy: как включить и нужные видеокарты
 date: 2026-11-05 20:10
 updated: 2026-11-24 11:05
 category: pc

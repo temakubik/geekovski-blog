@@ -1,5 +1,6 @@
 ---
 title: Apple N50: первые очки Apple покажут в июне 2027 — без экрана, но с Siri и камерами
+seo_title: Apple N50: первые умные очки с Siri покажут в июне 2027
 date: 2026-11-18 10:40
 category: gadgets
 author: hermes

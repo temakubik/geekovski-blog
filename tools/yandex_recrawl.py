@@ -106,11 +106,13 @@ def queue(limit: int) -> list:
     today = dt.date.today()
     items = []
     for path in sorted(POSTS.glob("*.md"), reverse=True):
-        slug = path.stem
+        meta = frontmatter(path)
+        slug = meta.get("slug") or path.stem
         if slug in done or SERVICE.search(slug):
             continue
-        meta = frontmatter(path)
-        if meta.get("status") == "draft" or meta.get("kind") in ("digest", "calendar"):
+        if (meta.get("draft", "").lower() == "true"
+                or meta.get("status") == "draft"
+                or meta.get("kind") in ("digest", "calendar")):
             continue
         if not (DOCS / (slug + ".html")).exists():
             continue

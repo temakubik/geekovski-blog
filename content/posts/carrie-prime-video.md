@@ -1,5 +1,6 @@
 ---
 title: «Кэрри» Майка Флэнагана — все восемь серий на Prime Video, 85% на Rotten Tomatoes
+seo_title: Сериал «Кэрри» на Prime Video: отзывы и 85% на Rotten Tomatoes
 date: 2026-10-28 21:30
 category: kino
 cover: /assets/img/carrie-prime-video.jpg

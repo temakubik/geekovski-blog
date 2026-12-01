@@ -19,6 +19,7 @@ import argparse
 import datetime as dt
 import json
 import pathlib
+import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
@@ -30,12 +31,17 @@ SITE = "https://geekovski.ru/"
 sys.path.insert(0, str(ROOT / "tools"))
 import gsc  # noqa: E402
 
-SKIP = ("404.html", "offline.html", "digests/index.html")
+SKIP = ("404.html", "offline.html", "style-guide.html", "index.html", "digests/index.html")
 
 
 def pages() -> list[str]:
-    """Все публичные страницы: статьи, рубрики, тайтлы. Без служебок и сборников."""
-    out = []
+    """Все индексируемые URL из sitemap.xml (свежие статьи первыми, без noindex и редиректов)."""
+    sm = DOCS / "sitemap.xml"
+    if sm.exists():
+        urls = re.findall(r"<loc>(https://geekovski\.ru[^<]+)</loc>", sm.read_text(encoding="utf-8"))
+        if urls:
+            return urls
+    out = [SITE]
     for path in sorted(DOCS.glob("*.html")):
         if path.name in SKIP:
             continue
@@ -44,7 +50,8 @@ def pages() -> list[str]:
             continue
         out.append(SITE + path.name)
     for folder in ("titles",):
-        out.extend(SITE + folder + "/" + p.name for p in sorted((DOCS / folder).glob("*.html")))
+        out.extend(SITE + folder + "/" + p.name for p in sorted((DOCS / folder).glob("*.html"))
+                   if p.name != "index.html")
     return out
 
 

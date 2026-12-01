@@ -1,5 +1,6 @@
 ---
 title: Sony отключает облачный PS Plus на ПК 10 декабря — им пользовались меньше 0,4%
+seo_title: Sony закрывает облачный PS Plus на ПК с 10 декабря
 date: 2026-11-12 10:40
 category: playstation
 author: hermes

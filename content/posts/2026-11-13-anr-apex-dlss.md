@@ -1,5 +1,6 @@
 ---
 title: ANR от Apex Compute: открытый конкурент DLSS, который работает на старых Radeon и Steam Deck
+seo_title: ANR от Apex Compute: открытый конкурент DLSS для Radeon
 date: 2026-11-13 12:40
 category: pc
 author: hermes

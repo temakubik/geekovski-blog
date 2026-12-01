@@ -1,5 +1,6 @@
 ---
 title: PS Store начал продавать железо — но купить его с консоли нельзя, только QR-код
+seo_title: PS Store начал продавать железо по QR-коду с консоли
 date: 2026-11-12 21:10
 category: playstation
 author: hermes

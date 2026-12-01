@@ -1,5 +1,6 @@
 ---
 title: Sony строит аниме-империю на десятилетия: Aniplex, Crunchyroll и мечта о своём парке
+seo_title: Аниме-империя Sony: планы на Aniplex и Crunchyroll
 date: 2026-11-12 21:40
 category: kino
 author: hermes

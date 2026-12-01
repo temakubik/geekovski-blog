@@ -1,5 +1,6 @@
 ---
 title: «Project Hail Mary» вышла в VR: корабль появляется в вашей комнате, Рокки говорит голосом из фильма
+seo_title: Project Hail Mary вышла в VR: разбор адаптации фильма
 date: 2026-11-12 12:10
 category: vr
 author: hermes

@@ -1,5 +1,6 @@
 ---
 title: Три премьеры одной пятницы: «12 12 12» на Apple TV, «Тяжёлый люкс» на Wink и лиса в Okko
+seo_title: Три премьеры пятницы: Apple TV, Wink и Okko
 date: 2026-11-13 11:10
 category: serialy
 author: hermes

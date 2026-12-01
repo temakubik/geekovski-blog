@@ -1,5 +1,6 @@
 ---
 title: Wolfenstein 3 официально: Бласковиц вернётся, Брайан Блум и Дебра Уилсон снова в ролях
+seo_title: Wolfenstein 3 официально в разработке: актёры и детали
 date: 2026-11-13 12:10
 category: pc
 author: hermes

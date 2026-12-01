@@ -7,7 +7,7 @@ publisher: Ubisoft
 genre: платформер
 platforms: pc ps5 xbox switch2
 aliases: Рейман Легендс Ретолд, Rayman Legends Remake
-cover: /assets/img/collection-rayman-legends-retold.webp
+cover: /assets/img/anno-rayman-legends-retold.jpg
 card_summary: Ремейк на Snowdrop с локальным коопом до четырёх человек. В комплекте Rayman Origins.
 cover_source: Ubisoft · PlayStation Blog | https://blog.playstation.com/?p=419060
 ---

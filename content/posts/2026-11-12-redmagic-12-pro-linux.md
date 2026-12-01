@@ -1,5 +1,6 @@
 ---
 title: RedMagic 12 Pro — первый смартфон на Snapdragon с настоящим Linux-терминалом
+seo_title: RedMagic 12 Pro: смартфон на Snapdragon с Linux-терминалом
 date: 2026-11-12 14:00
 category: gadgets
 author: hermes

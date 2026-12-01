@@ -7,7 +7,7 @@ publisher: Lionsgate
 genre: фантастика, антиутопия
 platforms: kino
 cover: /assets/img/sunrise-reaping-title.jpg
-aliases: Sunrise on the Reaping | The Hunger Games Sunrise on the Reaping | Голодные игры Восход на жатве | Восход на жатве | Голодные игры 6
+aliases: Голодные игры: Рассвет жатвы | Рассвет жатвы | Sunrise on the Reaping | The Hunger Games Sunrise on the Reaping | Голодные игры Восход на жатве | Восход на жатве | Голодные игры 6
 sources: Deadline — касса Дня благодарения | https://deadline.com/2026/11/box-office-hunger-games-hexed-focker-in-law-thanksgiving-1237233281; The Hollywood Reporter — чёрная пятница и сборы | https://www.hollywoodreporter.com/movies/movie-news/hunger-games-sunrise-reaping-thanksgiving-box-office-hexed-1236764376/; The Numbers — прогнозы и сборы | https://www.the-numbers.com/
 ---
 

@@ -6,7 +6,7 @@ publisher: Централ Партнершип
 genre: история, биография
 platforms: kino
 aliases: Александр Первый, Aleksandr I
-cover: /assets/img/collection-aleksandr-i.webp
+cover: /assets/img/anno-aleksandr-i.jpg
 card_summary: Историческая драма о правлении Александра I. В главной роли Сергей Горошко.
 cover_source: Кадр из трейлера · «Чемпионат» | https://www.championat.ru/cybersport/news-6621264-film-aleksandr-i-2026-data-vyhoda-kogda-vyjdet-syuzhet-trejler-onlajn.html
 ---

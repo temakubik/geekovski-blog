@@ -1,5 +1,6 @@
 ---
 title: Pico Space Pro засветился за $2 899 до анонса: шлем класса Vision Pro выйдет 2 декабря
+seo_title: Pico Space Pro за $2 899: характеристики и дата анонса
 date: 2026-11-13 10:40
 category: vr
 author: hermes

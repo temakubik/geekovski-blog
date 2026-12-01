@@ -41,7 +41,7 @@ def load_conf():
 
 def api(url, token, params=None):
     if params:
-        url += "?" + urllib.parse.urlencode(params)
+        url += "?" + urllib.parse.urlencode(params, doseq=True)
     req = urllib.request.Request(url, headers={"Authorization": "OAuth " + token})
     with urllib.request.urlopen(req, timeout=40) as r:
         return json.loads(r.read().decode())
@@ -74,17 +74,23 @@ def webmaster(token, days):
         return text[:60]
 
     try:
+        summ = api(base + "/summary", token)
+        out["indexed"] = summ.get("searchable_pages_count")
+        out["excluded"] = summ.get("excluded_pages_count")
+    except Exception as e:
+        out["indexed_error"] = explain(e)
+    try:
         diag = api(base + "/diagnostics", token)
         problems = [k for k, v in (diag.get("problems") or {}).items()
                     if v.get("state") == "PRESENT" and v.get("severity") in ("FATAL", "CRITICAL")]
         out["fatal_problems"] = problems
     except Exception as e:
-        out["indexed_error"] = explain(e)
+        out.setdefault("indexed_error", explain(e))
     try:
         to = date.today()
         frm = to - timedelta(days=days)
         hist = api(base + "/search-queries/all/history", token, {
-            "query_indicator": "TOTAL_SHOWS",
+            "query_indicator": ["TOTAL_SHOWS", "TOTAL_CLICKS"],
             "date_from": frm.isoformat(), "date_to": to.isoformat(),
         })
         ind = hist.get("indicators", {})
@@ -152,6 +158,8 @@ def main():
                              % (fmt(w.get("indexed")), fmt(w.get("excluded"))))
                 lines.append("Показы в поиске: %s · клики: %s"
                              % (fmt(w.get("shows")), fmt(w.get("clicks"))))
+                if w.get("fatal_problems"):
+                    lines.append("Критичные проблемы Вебмастера: %s" % ", ".join(w["fatal_problems"]))
                 for k in ("indexed_error", "queries_error"):
                     if w.get(k):
                         lines.append("%s: %s" % (k, w[k]))

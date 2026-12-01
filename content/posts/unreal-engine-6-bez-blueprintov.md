@@ -1,5 +1,6 @@
 ---
 title: Unreal Engine 6 без Blueprints: что Epic подтвердила и как быть с UE5
+seo_title: Unreal Engine 6 без Blueprints: заявления Epic и судьба UE5
 date: 2026-11-05 12:05
 updated: 2026-11-24 11:05
 category: pc
