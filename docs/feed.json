@@ -8,6 +8,60 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-01-2100-switch-2-evro-revizia-batareya.html",
+   "url": "https://geekovski.ru/2026-12-01-2100-switch-2-evro-revizia-batareya.html",
+   "title": "Switch 2 для Европы: батарея меняется крестовой отвёрткой",
+   "summary": "iFixit разобрал европейскую ревизию Switch 2: аккумулятор теперь снимается обычной крестовой отвёрткой, а оценка ремонтопригодности выросла с 3 до 5 из 10. Но поставляют такую консоль только в зону Nintendo of Europe — Япония и Америка остаются с приклеенной батареей.",
+   "date_published": "2026-12-01T21:00:00+03:00",
+   "date_modified": "2026-12-01T21:00:00+03:00",
+   "tags": [
+    "Nintendo Switch"
+   ],
+   "image": "https://geekovski.ru/assets/img/switch2-evro-revizia-cover.jpg",
+   "_sources": [
+    {
+     "name": "The Verge — iFixit разобрал европейскую ревизию Switch 2",
+     "url": "https://www.theverge.com/tech/1046647/ifixit-nintendo-switch-2-joy-con-teardown-battery-swap"
+    },
+    {
+     "name": "Notebookcheck — что именно изменилось в новой ревизии",
+     "url": "https://www.notebookcheck.net/Nintendo-Switch-2-iFixit-teardown-reveals-only-a-handful-of-upgrades-in-new-revision.1463533.0.html"
+    },
+    {
+     "name": "Habr — разбор iFixit: модель BEE-001(-01) и серийник HL",
+     "url": "https://habr.com/ru/articles/1114442/"
+    },
+    {
+     "name": "Frandroid — 5 из 10 и что осталось сложным",
+     "url": "https://www.frandroid.com/marques/3347495_nintendo-switch-2-la-version-europeenne-se-repare-plus-facilement-mais-ifixit-ne-la-note-que-5-10"
+    },
+    {
+     "name": "GoNintendo — детальный взгляд на европейскую версию",
+     "url": "https://gonintendo.com/contents/67673-check-out-a-detailed-look-at-europe-s-switch-2-with-removeable-battery"
+    },
+    {
+     "name": "TechBriefly — регионы поставок и комплекты батарей",
+     "url": "https://techbriefly.com/2026/12/01/nintendo-makes-switch-2-batteries-easier-to-replace-in/"
+    },
+    {
+     "name": "VIRGIL — ёмкость, масса, цена батарей пока не названа",
+     "url": "https://virgil.cz/switch-2-ifixit-evropska-revize-opravitelnost-baterie/"
+    },
+    {
+     "name": "iFixit — список европейских версий Nintendo и вывод товаров из продажи",
+     "url": "https://www.ifixit.com/News/117985/kindle-and-switch-replaceable-batteries-show-eu-laws-are-slowly-working"
+    },
+    {
+     "name": "EUR-Lex — Регламент (ЕС) 2023/1542, статья 11",
+     "url": "https://eur-lex.europa.eu/eli/reg/2023/1542/oj/eng"
+    },
+    {
+     "name": "EUR-Lex — делегированный регламент 2026/1770 об изъятии для носимой электроники",
+     "url": "https://eur-lex.europa.eu/eli/reg/2026/1770/oj/eng"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-01-1800-helldivers-2-essential-warbond.html",
    "url": "https://geekovski.ru/2026-12-01-1800-helldivers-2-essential-warbond.html",
    "title": "Helldivers 2: варбонд за 700 кредитов и FRV-бустеры",
