@@ -8,6 +8,44 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-01-1000-gemini-4-ceny-dabl.html",
+   "url": "https://geekovski.ru/2026-12-01-1000-gemini-4-ceny-dabl.html",
+   "title": "Gemini 4 подорожал вдвое — вводная цена закончилась",
+   "summary": "С 1 декабря Google берёт за Gemini 4 Argon и Carbon $4 за миллион входных токенов и $20 за выходные — вдвое больше, чем вчера. Компания называет это окончанием вводного периода, но счёт у тех, кто строит на этих моделях агентов, вырос ровно в два раза — вместе с кэш-входом и пакетной обработкой.",
+   "date_published": "2026-12-01T10:00:00+03:00",
+   "date_modified": "2026-12-01T10:00:00+03:00",
+   "tags": [
+    "AI"
+   ],
+   "image": "https://geekovski.ru/assets/img/gemini-4-ceny-dabl.jpg",
+   "_sources": [
+    {
+     "name": "Gemini Developer API — прайс Gemini 4 Carbon и Argon с датами смены цены",
+     "url": "https://aistudio.google.com/docs/pricing"
+    },
+    {
+     "name": "Google Cloud — прайс Model Garden и Vertex AI, линейка Gemini 4",
+     "url": "https://cloud.google.com/model-garden/pricing"
+    },
+    {
+     "name": "Google — анонс Gemini 4 Carbon 10 ноября, сноска о вводной цене",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/"
+    },
+    {
+     "name": "Claude Platform — цены Fable 5.2, Opus 5.5, Sonnet 5.5",
+     "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+    },
+    {
+     "name": "OpenAI — прайс API, GPT-6.2 Astra и Sol",
+     "url": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+     "name": "Tech Times — разбор повышения по всем тарифным режимам",
+     "url": "https://www.techtimes.com/articles/331799/20261130/google-gemini-api-price-increase-tuesday-puts-gemini-4-argon-carbons-4-20-neon-costs-25-less.htm"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-01-0800-valve-otmenila-next-fest.html",
    "url": "https://geekovski.ru/2026-12-01-0800-valve-otmenila-next-fest.html",
    "title": "Valve отменила февральский Next Fest, чтобы починить проверку",
