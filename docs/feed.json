@@ -8,6 +8,52 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-01-1200-xbox-series-x-deficit.html",
+   "url": "https://geekovski.ru/2026-12-01-1200-xbox-series-x-deficit.html",
+   "title": "Xbox Series X пропал из магазинов — подержанный дороже нового",
+   "summary": "Чёрная пятница и Киберпонедельник прошли без скидок на Xbox: в Британии Series X нет ни у Microsoft, ни у ретейлеров, а в США GameStop продаёт подержанную консоль за $829,99 — на $30 дороже новой по рекомендованной цене. Причин две: вышедшая 19 ноября GTA VI и память, подорожавшая из-за ИИ больше чем в 2,5 раза.",
+   "date_published": "2026-12-01T12:00:00+03:00",
+   "date_modified": "2026-12-01T12:00:00+03:00",
+   "tags": [
+    "Xbox"
+   ],
+   "image": "https://geekovski.ru/assets/img/xbox-series-x-deficit.jpg",
+   "_sources": [
+    {
+     "name": "Pure Xbox — Xbox Series X Stock Is Getting Particularly Hard To Find Right Now",
+     "url": "https://www.purexbox.com/news/2026/11/xbox-series-x-stock-is-getting-particularly-hard-to-find-right-now"
+    },
+    {
+     "name": "IGN — Which PS5 and Xbox Consoles Are in Stock on Cyber Monday?",
+     "url": "https://www.ign.com/articles/which-ps5-and-xbox-consoles-are-in-stock-on-cyber-monday"
+    },
+    {
+     "name": "Xbox Wire — Updated XBOX Console Prices, 25 июня 2026",
+     "url": "https://news.xbox.com/en-us/2026/06/25/xbox-console-price-update/"
+    },
+    {
+     "name": "Notebookcheck — Xbox Series X price soars to $1,600 as shortages raise doubts",
+     "url": "https://www.notebookcheck.net/Xbox-Series-X-price-soars-to-1-600-as-shortages-raise-doubts-about-console-exclusives.1421662.0.html"
+    },
+    {
+     "name": "GameSpot — The Xbox 25th Anniversary Console Restock Sold Out",
+     "url": "https://www.gamespot.com/articles/the-xbox-25th-anniversary-console-restock-sold-out-before-you-could-finish-reading-this-headline/"
+    },
+    {
+     "name": "Pure Xbox — Xbox console sales get a huge boost in the UK while GTA 6 breaks records",
+     "url": "https://www.purexbox.com/news/2026/11/xbox-console-sales-get-a-huge-boost-in-the-uk-while-gta-6-breaks-records-for-physical-games"
+    },
+    {
+     "name": "РБК Татарстан — Магазины электроники столкнулись с дефицитом консолей из-за GTA VI",
+     "url": "https://rt.rbc.ru/tatarstan/18/11/2026/6afc49c96a1aa66203105247"
+    },
+    {
+     "name": "«Городской репортёр» — Почему игровые приставки Xbox и PlayStation резко подорожали в 2026 году",
+     "url": "https://cityreporter.ru/konets-byudzhetnogo-gejminga-pochemu-igrovye-pristavki-xbox-i-playstation-rezko-podorozhali-v-2026-godu/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-01-1000-gemini-4-ceny-dabl.html",
    "url": "https://geekovski.ru/2026-12-01-1000-gemini-4-ceny-dabl.html",
    "title": "Gemini 4 подорожал вдвое — вводная цена закончилась",
