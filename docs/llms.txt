@@ -292,6 +292,8 @@
 
 ## Дайджесты
 
+- [Что вышло 1 декабря: 5 статей](https://geekovski.ru/digests/2026-12-01-otchet.html): Valve отменила февральский Next Fest, Google поднял цены на Gemini 4, Xbox Series X ушёл в дефицит, «Дюна: Часть третья» получила первые отзывы, а Helldivers 2 обзавелась дешёвым варбондом.
+- [Вечер 1 декабря: Kirby вернётся в марте, AWS ищет баги агентами, Netflix выпустил Trinity](https://geekovski.ru/digests/2026-12-01-vecher.html): Nintendo назвала дату Kirby and the World Beyond и показала розовые Joy-Con, AWS открыла агента Project C2, который нашёл 800 багов в open-source, а на Netflix вышел политический триллер Trinity с Гугу Мбата-Рау и Ричардом Мадденом.
 - [Утро 1 декабря: Шторм сдвинул премьеру «Дюны», Hazzikostas возглавил WoW, Huawei выводит Pura X Max в мир](https://geekovski.ru/digests/2026-12-01-utro.html): Warner Bros. перенесла мировую премьеру «Дюны: Части третьей» на день из-за шторма в Лос-Анджелесе, Ion Hazzikostas стал исполнительным продюсером World of Warcraft, Huawei объявила международную презентацию складного Pura X Max на 10 декабря, а Ratatan вернула отменённую версию для Switch 1.
 - [Что вышло 30 ноября: 5 статей](https://geekovski.ru/digests/2026-11-30-otchet.html): Утечка отменённой Star Wars, урезанные планы смартфонов на 2027 год, ЦОД Anthropic в Корее, «Евангелион» на Netflix и офисный пакет Amazon для людей и ИИ-агентов.
 - [Вечер 30 ноября: Amodei притормозил Anthropic, второй патч GTA VI, телефон Honor на 13 500 мА·ч](https://geekovski.ru/digests/2026-11-30-vecher.html): Anthropic отложила претрейн следующей модели до января, Rockstar выпустила второй пострелизный патч GTA VI, Where Winds Meet получила расширение Jiangnan с 25 декабря, а Honor готовит смартфон с батареей на 13 500 мА·ч.
