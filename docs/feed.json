@@ -8,6 +8,60 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-01-1800-helldivers-2-essential-warbond.html",
+   "url": "https://geekovski.ru/2026-12-01-1800-helldivers-2-essential-warbond.html",
+   "title": "Helldivers 2: варбонд за 700 кредитов и FRV-бустеры",
+   "summary": "Arrowhead объявила Helldrivers — первый варбонд категории Essential за 700 Super Credits вместо 1000, с тремя бустерами для боевых машин FRV, лазерной винтовкой LAS-22 Shear и новым пассивом брони. Выход 8 декабря, но дешёвым он окажется только на бумаге.",
+   "date_published": "2026-12-01T18:00:00+03:00",
+   "date_modified": "2026-12-01T18:00:00+03:00",
+   "tags": [
+    "PlayStation"
+   ],
+   "image": "https://geekovski.ru/assets/img/helldrivers-frv-desert.jpg",
+   "_sources": [
+    {
+     "name": "PlayStation Blog — анонс Essential Warbond Helldrivers",
+     "url": "https://blog.playstation.com/2026/12/01/helldivers-2-announces-new-essential-warbond-helldrivers-out-dec-8/"
+    },
+    {
+     "name": "PlayStation — Helldivers 2: новости и обновления, Legendary и Scope of Authority",
+     "url": "https://www.playstation.com/en-us/games/helldivers-2/latest-news-and-updates/"
+    },
+    {
+     "name": "Arrowhead — что такое Legendary Warbond",
+     "url": "https://arrowhead.zendesk.com/hc/en-us/articles/21864753239964-What-s-a-Legendary-Warbond"
+    },
+    {
+     "name": "Arrowhead — возвращение варбонда Killzone 18 декабря",
+     "url": "https://arrowhead.zendesk.com/hc/en-us/articles/24179640976796-Killzone-Collab-Free-Killzone-warbond-unlock"
+    },
+    {
+     "name": "Steam — блог разработчиков Helldivers 2 за ноябрь, Update 8.0 в начале декабря",
+     "url": "https://steamcommunity.com/app/553850/announcements/"
+    },
+    {
+     "name": "Steam — анонс Supply FRV за реквизицию",
+     "url": "https://store.steampowered.com/news/app/553850/view/680756051157452526"
+    },
+    {
+     "name": "GameRant — Supply FRV стал доступен всем в октябре 2026",
+     "url": "https://gamerant.com/helldivers-2-supply-frv-october-2026-free/"
+    },
+    {
+     "name": "Helldivers Wiki — M-102 Fast Recon Vehicle",
+     "url": "https://helldivers.fandom.com/wiki/M-102_Fast_Recon_Vehicle"
+    },
+    {
+     "name": "LFCarry — список варбондов и возврат 300 кредитов",
+     "url": "https://lfcarry.com/guides/helldivers-2-warbonds"
+    },
+    {
+     "name": "YouTube — трейлер Helldrivers Essential Warbond",
+     "url": "https://youtu.be/F7oyOzIZxC8"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-01-1500-duna-3-pervye-otzyvy.html",
    "url": "https://geekovski.ru/2026-12-01-1500-duna-3-pervye-otzyvy.html",
    "title": "«Дюна: Часть третья» — первые отзывы и 140 минут",

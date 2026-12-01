@@ -979,10 +979,115 @@
    "crawled": "",
    "canonical": "",
    "checked": "2026-11-30"
+  },
+  "https://geekovski.ru/2026-11-23-0800-openai-perplexity-predel.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-01"
+  },
+  "https://geekovski.ru/2026-11-23-1000-kodak-slidetag-breklok.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-01"
+  },
+  "https://geekovski.ru/2026-11-23-1200-prokatnye-udostovereniya-igr.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-01"
+  },
+  "https://geekovski.ru/2026-11-23-1500-bioware-zakrylas-31-god.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-01"
+  },
+  "https://geekovski.ru/2026-11-23-1800-nvidia-huang-vozvrat.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-01"
+  },
+  "https://geekovski.ru/2026-11-23-2100-xbox-platnyj-multiplayer-helix.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-01"
+  },
+  "https://geekovski.ru/2026-11-24-0800-spilberg-vestern-andereson.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-01"
+  },
+  "https://geekovski.ru/2026-11-24-1000-amazon-decart-soft-7-5-mlrd.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-01"
+  },
+  "https://geekovski.ru/2026-11-24-1200-pulse-elevate-otmena.html": {
+   "coverage": "Страница отправлена и проиндексирована",
+   "verdict": "PASS",
+   "crawled": "2026-11-24",
+   "canonical": "https://geekovski.ru/2026-11-24-1200-pulse-elevate-otmena.html",
+   "checked": "2026-12-01"
+  },
+  "https://geekovski.ru/2026-11-24-1500-yandex-pin-zapusk.html": {
+   "coverage": "Страница отправлена и проиндексирована",
+   "verdict": "PASS",
+   "crawled": "2026-11-24",
+   "canonical": "https://geekovski.ru/2026-11-24-1500-yandex-pin-zapusk.html",
+   "checked": "2026-12-01"
+  },
+  "https://geekovski.ru/2026-11-24-1800-ii-slishkom-opasno-vypuskat.html": {
+   "coverage": "Страница отправлена и проиндексирована",
+   "verdict": "PASS",
+   "crawled": "2026-11-24",
+   "canonical": "https://geekovski.ru/2026-11-24-1800-ii-slishkom-opasno-vypuskat.html",
+   "checked": "2026-12-01"
+  },
+  "https://geekovski.ru/2026-11-24-2100-tarkov-unity-6.html": {
+   "coverage": "Страница отправлена и проиндексирована",
+   "verdict": "PASS",
+   "crawled": "2026-11-24",
+   "canonical": "https://geekovski.ru/2026-11-24-2100-tarkov-unity-6.html",
+   "checked": "2026-12-01"
+  },
+  "https://geekovski.ru/2026-11-25-0800-tidal-ai-music.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-01"
+  },
+  "https://geekovski.ru/2026-11-25-1000-insayder-intergalactic-konec-2027.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-01"
+  },
+  "https://geekovski.ru/2026-11-25-1200-terraria-krossplay.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-01"
   }
  },
- "pointer": 140,
- "rounds": 10,
+ "pointer": 155,
+ "rounds": 11,
  "history": [
   {
    "date": "2026-11-25",
@@ -1033,6 +1138,11 @@
    "date": "2026-11-30",
    "total": 140,
    "indexed": 22
+  },
+  {
+   "date": "2026-12-01",
+   "total": 155,
+   "indexed": 26
   }
  ]
 }

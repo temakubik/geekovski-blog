@@ -13,7 +13,7 @@
 
 - [Xbox](https://geekovski.ru/xbox/): 19 материалов
 - [Nintendo Switch](https://geekovski.ru/switch/): 20 материалов
-- [PlayStation](https://geekovski.ru/playstation/): 25 материалов
+- [PlayStation](https://geekovski.ru/playstation/): 26 материалов
 - [PC-игры](https://geekovski.ru/pc/): 45 материалов
 - [VR](https://geekovski.ru/vr/): 8 материалов
 - [Гаджеты](https://geekovski.ru/gadgets/): 46 материалов
@@ -26,11 +26,12 @@
 ## Авторы
 
 - [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 97 материалов; лента автора — https://geekovski.ru/avtory/seva.xml
-- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 117 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
+- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 118 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
 - [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 43 материала; лента автора — https://geekovski.ru/avtory/anya.xml
 
 ## Материалы
 
+- [Helldivers 2: варбонд за 700 кредитов и FRV-бустеры](https://geekovski.ru/2026-12-01-1800-helldivers-2-essential-warbond.html): Arrowhead объявила Helldrivers — первый варбонд категории Essential за 700 Super Credits вместо 1000, с тремя бустерами для боевых машин FRV, лазерной винтовкой LAS-22 Shear и новым пассивом брони. Выход 8 декабря, но дешёвым он окажется только на бумаге. (01.12.2026)
 - [«Дюна: Часть третья» — первые отзывы и 140 минут](https://geekovski.ru/2026-12-01-1500-duna-3-pervye-otzyvy.html): Первый пресс-показ «Дюны: Части третьей» прошёл 1 декабря, за семнадцать дней до мировой премьеры, но часть вердиктов уже просочилась раньше — с закрытого показа для Гильдии режиссёров. Битвы и Роберта Паттинсона в роли Скайтейла хвалят, а историю любви Пола и Чани ругают за то, что она ушла на второй план. Полные рецензии выйдут 9 декабря, в России официальной премьеры нет — киносети ориентируются на 24-е. (01.12.2026)
 - [Xbox Series X пропал из магазинов — подержанный дороже нового](https://geekovski.ru/2026-12-01-1200-xbox-series-x-deficit.html): Чёрная пятница и Киберпонедельник прошли без скидок на Xbox: в Британии Series X нет ни у Microsoft, ни у ретейлеров, а в США GameStop продаёт подержанную консоль за $829,99 — на $30 дороже новой по рекомендованной цене. Причин две: вышедшая 19 ноября GTA VI и память, подорожавшая из-за ИИ больше чем в 2,5 раза. (01.12.2026)
 - [Gemini 4 подорожал вдвое — вводная цена закончилась](https://geekovski.ru/2026-12-01-1000-gemini-4-ceny-dabl.html): С 1 декабря Google берёт за Gemini 4 Argon и Carbon $4 за миллион входных токенов и $20 за выходные — вдвое больше, чем вчера. Компания называет это окончанием вводного периода, но счёт у тех, кто строит на этих моделях агентов, вырос ровно в два раза — вместе с кэш-входом и пакетной обработкой. (01.12.2026)
@@ -414,6 +415,7 @@
 - [GRIME II](https://geekovski.ru/titles/grime-2.html): 2026
 - [«Гарри Поттер», сезон 1](https://geekovski.ru/titles/harry-potter-serial.html): 2026
 - [Hela: of Mice & Magic](https://geekovski.ru/titles/hela-of-mice-magic.html): 2026
+- [Helldivers 2](https://geekovski.ru/titles/helldivers-2.html): 2024
 - ["Clive Barker's Hellraiser: Revival"](https://geekovski.ru/titles/hellraiser-revival.html): 2026
 - [Hexed](https://geekovski.ru/titles/hexed.html): 2026
 - [Hogwarts Legacy](https://geekovski.ru/titles/hogwarts-legacy.html): 2023
