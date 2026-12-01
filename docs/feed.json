@@ -8,6 +8,52 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-01-0800-valve-otmenila-next-fest.html",
+   "url": "https://geekovski.ru/2026-12-01-0800-valve-otmenila-next-fest.html",
+   "title": "Valve отменила февральский Next Fest, чтобы починить проверку",
+   "summary": "Valve отменила февральский Steam Next Fest: замены не будет, следующая попытка — июнь 2027. Формальная причина — Valve не успевает переделать проверку билдов и витрину под резко выросший поток игр. Разработчики, которые готовили демо к февралю, второй шанс получат не все.",
+   "date_published": "2026-12-01T08:00:00+03:00",
+   "date_modified": "2026-12-01T08:00:00+03:00",
+   "tags": [
+    "PC-игры"
+   ],
+   "image": "https://geekovski.ru/assets/img/valve-lobby-2016.jpg",
+   "_sources": [
+    {
+     "name": "Steamworks — An update on February 2027 Next Fest",
+     "url": "https://steamcommunity.com/groups/steamworks/announcements/detail/696530069632320392"
+    },
+    {
+     "name": "PC Gamer — Valve cancels Steam Next Fest planned for February",
+     "url": "https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from/"
+    },
+    {
+     "name": "IGN — Valve Cancels February Next Fest to 'Make Improvements'",
+     "url": "https://www.ign.com/articles/valve-cancels-february-next-fest-to-make-improvements"
+    },
+    {
+     "name": "Steamworks — обновление процесса проверки билдов",
+     "url": "https://store.steampowered.com/news/group/4145017/view/696528162820984745"
+    },
+    {
+     "name": "Kotaku — Devs Are Being Forced To Delay Their Games On Steam",
+     "url": "https://kotaku.com/devs-are-being-forced-to-delay-their-games-on-steam-and-they-think-its-because-of-the-ai-slop-flood-2000752839"
+    },
+    {
+     "name": "The Verge — Indie games are missing launch dates because Steam is backed up",
+     "url": "https://theverge.com/games/1025596/valve-steam-indie-games-missing-launch-dates"
+    },
+    {
+     "name": "PCGame — AI on Steam in 2026",
+     "url": "https://www.pcgame.com/steam-ai-statistics"
+    },
+    {
+     "name": "GamesChart — расклад по месяцам на данных SteamDB",
+     "url": "https://gameschart.com/data/steam-ai-disclosure-count/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-11-30-2100-honor-x90-pro-max-13500-mah.html",
    "url": "https://geekovski.ru/2026-11-30-2100-honor-x90-pro-max-13500-mah.html",
    "title": "Honor готовит смартфон с батареей на 13 500 мА·ч",
