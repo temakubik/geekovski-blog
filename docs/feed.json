@@ -8,6 +8,36 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-02-1200-maykl-keyn-umer-93.html",
+   "url": "https://geekovski.ru/2026-12-02-1200-maykl-keyn-umer-93.html",
+   "title": "Умер Майкл Кейн — Альфред из «Бэтмена»",
+   "summary": "Британский актёр умер 1 декабря дома в Лондоне в 93 года. За карьеру длиной почти восемь десятилетий — больше 100 фильмов, два «Оскара» и рекорд с Джеком Николсоном: номинация на «Оскар» в каждое десятилетие с 1960-х по 2000-е.",
+   "date_published": "2026-12-02T12:00:00+03:00",
+   "date_modified": "2026-12-02T12:00:00+03:00",
+   "tags": [
+    "Кино"
+   ],
+   "image": "https://geekovski.ru/assets/img/maykl-keyn-umer-93.jpg",
+   "_sources": [
+    {
+     "name": "BBC — некролог",
+     "url": "https://www.bbc.com/news/articles/cqqnkze7xzwo"
+    },
+    {
+     "name": "BBC — реакция коллег и королевской семьи",
+     "url": "https://www.bbc.com/news/articles/cr89487pl9xyo"
+    },
+    {
+     "name": "BBC — жизнь в фотографиях",
+     "url": "https://www.bbc.com/news/articles/c6p2elxqp2xo"
+    },
+    {
+     "name": "Deadline — некролог и последний проект",
+     "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-02-1000-siri-ai-limit-20-zaprosov.html",
    "url": "https://geekovski.ru/2026-12-02-1000-siri-ai-limit-20-zaprosov.html",
    "title": "Apple урезала Siri AI до 20 запросов",

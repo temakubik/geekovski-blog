@@ -17,7 +17,7 @@
 - [PC-игры](https://geekovski.ru/pc/): 45 материалов
 - [VR](https://geekovski.ru/vr/): 8 материалов
 - [Гаджеты](https://geekovski.ru/gadgets/): 47 материалов
-- [Кино](https://geekovski.ru/kino/): 30 материалов
+- [Кино](https://geekovski.ru/kino/): 31 материал
 - [Сериалы](https://geekovski.ru/serialy/): 13 материалов
 - [AI](https://geekovski.ru/ai/): 51 материал
 - [Дайджесты](https://geekovski.ru/digests/): короткие выпуски новостей
@@ -27,10 +27,11 @@
 
 - [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 98 материалов; лента автора — https://geekovski.ru/avtory/seva.xml
 - [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 120 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
-- [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 43 материала; лента автора — https://geekovski.ru/avtory/anya.xml
+- [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 44 материала; лента автора — https://geekovski.ru/avtory/anya.xml
 
 ## Материалы
 
+- [Умер Майкл Кейн — Альфред из «Бэтмена»](https://geekovski.ru/2026-12-02-1200-maykl-keyn-umer-93.html): Британский актёр умер 1 декабря дома в Лондоне в 93 года. За карьеру длиной почти восемь десятилетий — больше 100 фильмов, два «Оскара» и рекорд с Джеком Николсоном: номинация на «Оскар» в каждое десятилетие с 1960-х по 2000-е. (02.12.2026)
 - [Apple урезала Siri AI до 20 запросов](https://geekovski.ru/2026-12-02-1000-siri-ai-limit-20-zaprosov.html): В бете iOS 27.3 Apple включила дневные лимиты на серверные функции Siri AI: 20 запросов на устройство вместо 320, больше — только с подпиской iCloud+ от 200 ГБ. Сами числа Apple не публиковала: их вычитали из конфигурации беты. (02.12.2026)
 - [Arkane Lyon близка к продаже, Blade уехала в 2028](https://geekovski.ru/2026-12-02-0800-arkane-lyon-pokupatel-blade-2028.html): The Verge сообщает, что Microsoft почти договорилась о продаже Arkane Lyon неназванному покупателю — Ubisoft из сделки вышла, выкуп менеджментом не сложился. Условие сделки: студия доделывает Marvel's Blade и выпускает её в день релиза в Game Pass, но сам релиз, по данным издания, сдвинулся на 2028 год. (02.12.2026)
 - [Switch 2 для Европы: батарея меняется крестовой отвёрткой](https://geekovski.ru/2026-12-01-2100-switch-2-evro-revizia-batareya.html): iFixit разобрал европейскую ревизию Switch 2: аккумулятор теперь снимается обычной крестовой отвёрткой, а оценка ремонтопригодности выросла с 3 до 5 из 10. Но поставляют такую консоль только в зону Nintendo of Europe — Япония и Америка остаются с приклеенной батареей. (01.12.2026)
