@@ -8,6 +8,48 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-02-1500-kirby-4-marta-karta-klyuch.html",
+   "url": "https://geekovski.ru/2026-12-02-1500-kirby-4-marta-karta-klyuch.html",
+   "title": "Кирби выйдет 4 марта 2027-го — на карте-ключе",
+   "summary": "Nintendo назначила Kirby and the World Beyond на 4 марта 2027 года: только Switch 2, $69.99 в цифре и $79.99 за коробку с картой-ключом, которой для игры нужна загрузка на 9,7 ГБ. В тот же день выходят розовые Joy-Con 2 Kirby Edition за $109.99, а сама игра станет первым полностью собственным релизом Nintendo на карте-ключе.",
+   "date_published": "2026-12-02T15:00:00+03:00",
+   "date_modified": "2026-12-02T15:00:00+03:00",
+   "tags": [
+    "Nintendo Switch"
+   ],
+   "image": "https://geekovski.ru/assets/img/kirby-world-beyond-cover.jpg",
+   "_sources": [
+    {
+     "name": "Nintendo — страница Kirby and the World Beyond для Switch 2",
+     "url": "https://www.nintendo.com/us/store/products/kirby-and-the-world-beyond-switch-2/"
+    },
+    {
+     "name": "Gematsu — Kirby and the World Beyond launches March 4, 2027",
+     "url": "https://www.gematsu.com/2026/12/kirby-and-the-world-beyond-launches-march-4-2027"
+    },
+    {
+     "name": "Nintendo Life — Kirby And The World Beyond Will Be A Game-Key Card On Switch 2",
+     "url": "https://www.nintendolife.com/news/2026/12/kirby-and-the-world-beyond-will-be-a-game-key-card-on-switch-2"
+    },
+    {
+     "name": "Nintendo Everything — Nintendo announces Kirby and the World Beyond release date, new trailer",
+     "url": "https://nintendoeverything.com/nintendo-announces-kirby-and-the-world-beyond-release-date-new-trailer/"
+    },
+    {
+     "name": "Nintendo Everything — Kirby and the World Beyond price revealed, game-key card confirmed, amiibo support included",
+     "url": "https://nintendoeverything.com/kirby-and-the-world-beyond-price-revealed-game-key-card-confirmed-amiibo-support-included/"
+    },
+    {
+     "name": "Kotaku — Nintendo Once Again Lets Down Fans Of Physical Media With Kirby's Game Key Card",
+     "url": "https://kotaku.com/kirby-and-the-world-beyond-game-key-card-nintendo-games-preservation-2001002077"
+    },
+    {
+     "name": "Nintendo — Joy-Con 2 (L)/(R) Kirby Edition",
+     "url": "https://www.nintendo.com/us/store/products/joy-con-2-kirby-edition-127080/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-02-1200-maykl-keyn-umer-93.html",
    "url": "https://geekovski.ru/2026-12-02-1200-maykl-keyn-umer-93.html",
    "title": "Умер Майкл Кейн — Альфред из «Бэтмена»",
