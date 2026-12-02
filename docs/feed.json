@@ -8,6 +8,60 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-02-1800-marathon-symbiosis-perezapusk.html",
+   "url": "https://geekovski.ru/2026-12-02-1800-marathon-symbiosis-perezapusk.html",
+   "title": "Bungie перезапускает Marathon: 8 декабря и март 2027",
+   "summary": "Bungie выложила 40-минутное видео о спасении Marathon: 8 декабря выходит бесплатное обновление Symbiosis с первым постоянным PvE-режимом, а на март 2027-го назначено большое обновление без названия. За девять месяцев после запуска средний онлайн игры в Steam упал с 35 тысяч до 1,9 тысячи.",
+   "date_published": "2026-12-02T18:00:00+03:00",
+   "date_modified": "2026-12-02T18:00:00+03:00",
+   "tags": [
+    "PC-игры"
+   ],
+   "image": "https://geekovski.ru/assets/img/marathon-symbiosis-cover.jpg",
+   "_sources": [
+    {
+     "name": "Bungie — The Future of Marathon",
+     "url": "https://www.bungie.net/7/en/news/article/futureofmarathon"
+    },
+    {
+     "name": "Bungie Press Room — First look: Marathon Symbiosis gameplay trailer reveals what's coming December 8",
+     "url": "https://press.bungie.com/First-look-Marathon-Symbiosis-gameplay-trailer-reveals-whats-coming-De"
+    },
+    {
+     "name": "Bungie Press Room — Marathon Symbiosis press kit",
+     "url": "https://press.bungie.com/Marathon-Symbiosis-press-kit"
+    },
+    {
+     "name": "Bungie — Marathon Symbiosis: Open Play Week and Crew Up Event",
+     "url": "https://www.bungie.net/7/en/news/article/symbiosis_open_play_week_crew_up"
+    },
+    {
+     "name": "Bungie — Marathon Development Update: Nightfall Refresh and Symbiosis",
+     "url": "https://www.bungie.net/7/en/News/Article/nightfallrefreshandsymbiosis"
+    },
+    {
+     "name": "Bungie — Bungie Community Update, октябрь 2026",
+     "url": "https://www.bungie.net/7/en/News/Article/bungiecommunityupdate_10_27"
+    },
+    {
+     "name": "Kotaku — Marathon Keeps Becoming More Like Destiny As It Builds Toward A Big 2.0 Anniversary In March",
+     "url": "https://kotaku.com/marathon-keeps-getting-more-like-destiny-as-it-builds-toward-a-big-2-0-anniversary-in-march-we-keep-discovering-what-the-game-can-be-2001002065"
+    },
+    {
+     "name": "Engadget — Bungie Shares More Detail About Marathon's Symbiosis Update And 2027 Plans",
+     "url": "https://www.engadget.com/2268321/bungie-shares-more-detail-about-marathon-symbiosis-update-and-2027-plans"
+    },
+    {
+     "name": "Steam Charts — Marathon",
+     "url": "https://steamcharts.com/app/3065800"
+    },
+    {
+     "name": "Steam — страница Marathon",
+     "url": "https://store.steampowered.com/app/3065800/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-02-1500-kirby-4-marta-karta-klyuch.html",
    "url": "https://geekovski.ru/2026-12-02-1500-kirby-4-marta-karta-klyuch.html",
    "title": "Кирби выйдет 4 марта 2027-го — на карте-ключе",

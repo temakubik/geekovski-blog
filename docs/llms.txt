@@ -14,7 +14,7 @@
 - [Xbox](https://geekovski.ru/xbox/): 20 материалов
 - [Nintendo Switch](https://geekovski.ru/switch/): 22 материала
 - [PlayStation](https://geekovski.ru/playstation/): 26 материалов
-- [PC-игры](https://geekovski.ru/pc/): 45 материалов
+- [PC-игры](https://geekovski.ru/pc/): 46 материалов
 - [VR](https://geekovski.ru/vr/): 8 материалов
 - [Гаджеты](https://geekovski.ru/gadgets/): 47 материалов
 - [Кино](https://geekovski.ru/kino/): 31 материал
@@ -26,11 +26,12 @@
 ## Авторы
 
 - [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 98 материалов; лента автора — https://geekovski.ru/avtory/seva.xml
-- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 121 материал; лента автора — https://geekovski.ru/avtory/mark.xml
+- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 122 материала; лента автора — https://geekovski.ru/avtory/mark.xml
 - [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 44 материала; лента автора — https://geekovski.ru/avtory/anya.xml
 
 ## Материалы
 
+- [Bungie перезапускает Marathon: 8 декабря и март 2027](https://geekovski.ru/2026-12-02-1800-marathon-symbiosis-perezapusk.html): Bungie выложила 40-минутное видео о спасении Marathon: 8 декабря выходит бесплатное обновление Symbiosis с первым постоянным PvE-режимом, а на март 2027-го назначено большое обновление без названия. За девять месяцев после запуска средний онлайн игры в Steam упал с 35 тысяч до 1,9 тысячи. (02.12.2026)
 - [Кирби выйдет 4 марта 2027-го — на карте-ключе](https://geekovski.ru/2026-12-02-1500-kirby-4-marta-karta-klyuch.html): Nintendo назначила Kirby and the World Beyond на 4 марта 2027 года: только Switch 2, $69.99 в цифре и $79.99 за коробку с картой-ключом, которой для игры нужна загрузка на 9,7 ГБ. В тот же день выходят розовые Joy-Con 2 Kirby Edition за $109.99, а сама игра станет первым полностью собственным релизом Nintendo на карте-ключе. (02.12.2026)
 - [Умер Майкл Кейн — Альфред из «Бэтмена»](https://geekovski.ru/2026-12-02-1200-maykl-keyn-umer-93.html): Британский актёр умер 1 декабря дома в Лондоне в 93 года. За карьеру длиной почти восемь десятилетий — больше 100 фильмов, два «Оскара» и рекорд с Джеком Николсоном: номинация на «Оскар» в каждое десятилетие с 1960-х по 2000-е. (02.12.2026)
 - [Apple урезала Siri AI до 20 запросов](https://geekovski.ru/2026-12-02-1000-siri-ai-limit-20-zaprosov.html): В бете iOS 27.3 Apple включила дневные лимиты на серверные функции Siri AI: 20 запросов на устройство вместо 320, больше — только с подпиской iCloud+ от 200 ГБ. Сами числа Apple не публиковала: их вычитали из конфигурации беты. (02.12.2026)
@@ -432,6 +433,7 @@
 - [Kirby and the World Beyond](https://geekovski.ru/titles/kirby-and-the-world-beyond.html): 2027
 - [Властелин колец: Кольца власти, сезон 3](https://geekovski.ru/titles/kolca-vlasti-3-sezon.html): 2026
 - [League of Legends](https://geekovski.ru/titles/league-of-legends.html): 2009
+- [Marathon](https://geekovski.ru/titles/marathon.html): 2026
 - [Marvel's Blade](https://geekovski.ru/titles/marvels-blade.html): 2028
 - [«Мазерати»](https://geekovski.ru/titles/maserati-brothers.html): 2026
 - [Mass Effect](https://geekovski.ru/titles/mass-effect.html): 2007
