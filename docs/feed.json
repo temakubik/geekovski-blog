@@ -8,6 +8,52 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-02-1000-siri-ai-limit-20-zaprosov.html",
+   "url": "https://geekovski.ru/2026-12-02-1000-siri-ai-limit-20-zaprosov.html",
+   "title": "Apple урезала Siri AI до 20 запросов",
+   "summary": "В бете iOS 27.3 Apple включила дневные лимиты на серверные функции Siri AI: 20 запросов на устройство вместо 320, больше — только с подпиской iCloud+ от 200 ГБ. Сами числа Apple не публиковала: их вычитали из конфигурации беты.",
+   "date_published": "2026-12-02T10:00:00+03:00",
+   "date_modified": "2026-12-02T10:00:00+03:00",
+   "tags": [
+    "Гаджеты"
+   ],
+   "image": "https://geekovski.ru/assets/img/siri-ai-limit-cover.jpg",
+   "_sources": [
+    {
+     "name": "Apple — Learn about iCloud+ with Apple Intelligence and Siri AI",
+     "url": "https://support.apple.com/en-us/127901"
+    },
+    {
+     "name": "pdfu — Here are the new Siri AI and Apple Intelligence usage limits",
+     "url": "https://pdfu.dev/"
+    },
+    {
+     "name": "Macworld — Siri AI's exact usage limits in iOS 27.3 revealed",
+     "url": "https://www.macworld.com/article/3302811/siri-ais-exact-usage-limits-in-ios-27-3-revealed-get-ready-to-start-paying.html"
+    },
+    {
+     "name": "AppleInsider — Siri AI limits are severely cut for iPhone users without iCloud+",
+     "url": "https://appleinsider.com/articles/26/12/01/siri-ai-limits-are-severely-cut-for-iphone-users-without-icloud"
+    },
+    {
+     "name": "MacObserver — iOS 27.3 Cuts Siri AI Daily Usage Limits by Up to 94%",
+     "url": "https://macobserver.com/news/ios-27-3-cuts-siri-ai-daily-usage-limits-by-up-to-94-even-with-icloud"
+    },
+    {
+     "name": "ithinkdiff — Siri AI Daily Limit Drops From 320 to 20 Requests in iOS 27.3",
+     "url": "https://www.ithinkdiff.com/siri-ai-daily-limit-320-to-20-ios-27-3"
+    },
+    {
+     "name": "Apple Developer — Siri AI is now open to all developers",
+     "url": "https://developer.apple.com/news/?id=gdk2umrf"
+    },
+    {
+     "name": "AppleInsider.ru — Apple сделала Siri на iPhone платной в iOS 27.3",
+     "url": "https://appleinsider.ru/ios/apple-urezala-vozmozhnosti-siri-i-apple-intelligence-v-ios-27-3-hotite-bolshe-platite.html"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-02-0800-arkane-lyon-pokupatel-blade-2028.html",
    "url": "https://geekovski.ru/2026-12-02-0800-arkane-lyon-pokupatel-blade-2028.html",
    "title": "Arkane Lyon близка к продаже, Blade уехала в 2028",
