@@ -453,8 +453,8 @@ PAGE = """<!DOCTYPE html>
 {article_meta}
 <!--  — бренд-набор 2026-11-13: браузеры и Google держат favicon в своём кэше
      неделями и max-age не уважают; при следующей замене знака номер поднять. -->
-<link rel="icon" href="/favicon-v2.ico" type="image/x-icon" sizes="16x16 32x32 48x48 64x64 128x128 256x256">
-<link rel="shortcut icon" href="/favicon-v2.ico" type="image/x-icon">
+<link rel="icon" href="/favicon-geekovski.ico" type="image/x-icon" sizes="16x16 32x32 48x48 64x64 128x128 256x256">
+<link rel="shortcut icon" href="/favicon-geekovski.ico" type="image/x-icon">
 <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg" sizes="any">
 <link rel="icon" type="image/png" sizes="48x48" href="/assets/img/favicon-48.png">
 <link rel="icon" type="image/png" sizes="96x96" href="/assets/img/favicon-96.png">
@@ -2696,8 +2696,8 @@ def build(theme, out_dir, content_dir=None):
     if ico.exists():
         shutil.copy(ico, out / "favicon.ico")
         # версионированный адрес: Google и Яндекс держат иконки в кэше месяцами и
-        # /favicon.ico не перечитывают. При смене знака поднять номер (v2 → v3).
-        shutil.copy(ico, out / "favicon-v2.ico")
+        # /favicon.ico не перечитывают. При смене знака менять имя файла.
+        shutil.copy(ico, out / "favicon-geekovski.ico")
     # IndexNow: ключ должен лежать файлом <ключ>.txt в корне сайта, иначе пинг отклонят
     keyfile = ROOT / "static" / "indexnow-key.txt"
     if keyfile.exists():
