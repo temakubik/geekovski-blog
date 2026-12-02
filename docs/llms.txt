@@ -11,7 +11,7 @@
 
 ## Рубрики
 
-- [Xbox](https://geekovski.ru/xbox/): 19 материалов
+- [Xbox](https://geekovski.ru/xbox/): 20 материалов
 - [Nintendo Switch](https://geekovski.ru/switch/): 21 материал
 - [PlayStation](https://geekovski.ru/playstation/): 26 материалов
 - [PC-игры](https://geekovski.ru/pc/): 45 материалов
@@ -26,11 +26,12 @@
 ## Авторы
 
 - [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 97 материалов; лента автора — https://geekovski.ru/avtory/seva.xml
-- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 119 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
+- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 120 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
 - [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 43 материала; лента автора — https://geekovski.ru/avtory/anya.xml
 
 ## Материалы
 
+- [Arkane Lyon близка к продаже, Blade уехала в 2028](https://geekovski.ru/2026-12-02-0800-arkane-lyon-pokupatel-blade-2028.html): The Verge сообщает, что Microsoft почти договорилась о продаже Arkane Lyon неназванному покупателю — Ubisoft из сделки вышла, выкуп менеджментом не сложился. Условие сделки: студия доделывает Marvel's Blade и выпускает её в день релиза в Game Pass, но сам релиз, по данным издания, сдвинулся на 2028 год. (02.12.2026)
 - [Switch 2 для Европы: батарея меняется крестовой отвёрткой](https://geekovski.ru/2026-12-01-2100-switch-2-evro-revizia-batareya.html): iFixit разобрал европейскую ревизию Switch 2: аккумулятор теперь снимается обычной крестовой отвёрткой, а оценка ремонтопригодности выросла с 3 до 5 из 10. Но поставляют такую консоль только в зону Nintendo of Europe — Япония и Америка остаются с приклеенной батареей. (01.12.2026)
 - [Helldivers 2: варбонд за 700 кредитов и FRV-бустеры](https://geekovski.ru/2026-12-01-1800-helldivers-2-essential-warbond.html): Arrowhead объявила Helldrivers — первый варбонд категории Essential за 700 Super Credits вместо 1000, с тремя бустерами для боевых машин FRV, лазерной винтовкой LAS-22 Shear и новым пассивом брони. Выход 8 декабря, но дешёвым он окажется только на бумаге. (01.12.2026)
 - [«Дюна: Часть третья» — первые отзывы и 140 минут](https://geekovski.ru/2026-12-01-1500-duna-3-pervye-otzyvy.html): Первый пресс-показ «Дюны: Части третьей» прошёл 1 декабря, за семнадцать дней до мировой премьеры, но часть вердиктов уже просочилась раньше — с закрытого показа для Гильдии режиссёров. Битвы и Роберта Паттинсона в роли Скайтейла хвалят, а историю любви Пола и Чани ругают за то, что она ушла на второй план. Полные рецензии выйдут 9 декабря, в России официальной премьеры нет — киносети ориентируются на 24-е. (01.12.2026)
@@ -426,7 +427,7 @@
 - [«Джуманджи: Открытый мир»](https://geekovski.ru/titles/jumanji-open-world.html): 2026
 - [Властелин колец: Кольца власти, сезон 3](https://geekovski.ru/titles/kolca-vlasti-3-sezon.html): 2026
 - [League of Legends](https://geekovski.ru/titles/league-of-legends.html): 2009
-- [Marvel's Blade](https://geekovski.ru/titles/marvels-blade.html): 2027
+- [Marvel's Blade](https://geekovski.ru/titles/marvels-blade.html): 2028
 - [«Мазерати»](https://geekovski.ru/titles/maserati-brothers.html): 2026
 - [Mass Effect](https://geekovski.ru/titles/mass-effect.html): 2007
 - [Maxton Hall — The World Between Us, сезон 3](https://geekovski.ru/titles/maxton-hall-3.html): 2026

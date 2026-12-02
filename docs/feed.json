@@ -8,6 +8,40 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-02-0800-arkane-lyon-pokupatel-blade-2028.html",
+   "url": "https://geekovski.ru/2026-12-02-0800-arkane-lyon-pokupatel-blade-2028.html",
+   "title": "Arkane Lyon близка к продаже, Blade уехала в 2028",
+   "summary": "The Verge сообщает, что Microsoft почти договорилась о продаже Arkane Lyon неназванному покупателю — Ubisoft из сделки вышла, выкуп менеджментом не сложился. Условие сделки: студия доделывает Marvel's Blade и выпускает её в день релиза в Game Pass, но сам релиз, по данным издания, сдвинулся на 2028 год.",
+   "date_published": "2026-12-02T08:00:00+03:00",
+   "date_modified": "2026-12-02T08:00:00+03:00",
+   "tags": [
+    "Xbox"
+   ],
+   "image": "https://geekovski.ru/assets/img/arkane-lyon-blade-2028.jpg",
+   "_sources": [
+    {
+     "name": "The Verge — Xbox finds a way forward for its Blade game and Arkane, 1 декабря 2026",
+     "url": "https://www.theverge.com/tech/1047869/xbox-arkane-lyon-blade-buyer-notepad"
+    },
+    {
+     "name": "Inven Global — Microsoft nears Arkane Lyon sale as Marvel's Blade slips to 2028",
+     "url": "https://www.invenglobal.com/articles/29338/microsoft-nears-arkane-lyon-sale-as-marvels-blade-slips-to-2028-the-verge-reports"
+    },
+    {
+     "name": "Game Developer — Report: Xbox is close to finalizing a sale of Arkane Lyon",
+     "url": "https://www.gamedeveloper.com/business/report-a-mysterious-buyer-is-set-to-acquire-arkane-lyon-from-xbox"
+    },
+    {
+     "name": "GamesRadar+ — Marvel's Blade: everything we know so far",
+     "url": "https://www.gamesradar.com/marvels-blade-guide"
+    },
+    {
+     "name": "STJV — Arkane Studios might close without having ever seen failure",
+     "url": "https://www.stjv.fr/en/2026/11/arkane-studios-might-close-without-having-ever-seen-failure/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-01-2100-switch-2-evro-revizia-batareya.html",
    "url": "https://geekovski.ru/2026-12-01-2100-switch-2-evro-revizia-batareya.html",
    "title": "Switch 2 для Европы: батарея меняется крестовой отвёрткой",
