@@ -18,7 +18,7 @@ self.addEventListener("install", (event) => {
     caches.open(STATIC_CACHE).then((cache) =>
       cache.addAll([
         OFFLINE_URL,
-        "/assets/theme.css?v=0140f441b5ac",
+        "/assets/theme.css?v=c5b4551286d1",
         "/assets/img/app-icon-512.png",
         "/assets/img/favicon.svg",
       ]).catch(() => undefined)

@@ -313,6 +313,15 @@ a.chip:hover, a.chip:focus-visible { border-color: currentColor; }
 .tldr ul { margin: 0; padding-left: 18px; }
 .tldr li { margin: 0 0 6px; line-height: 1.5; }
 .tldr li:last-child { margin-bottom: 0; }
+.foot__social { display: flex; align-items: center; gap: 8px; }
+.foot__soc {
+  width: 34px; height: 34px; display: grid; place-items: center;
+  border: 1px solid var(--line); border-radius: 8px;
+  color: var(--muted); background: var(--panel); text-decoration: none;
+  transition: color .15s, border-color .15s;
+}
+.foot__soc:hover, .foot__soc:focus-visible { color: var(--accent); border-color: var(--accent); }
+.foot__soc svg { display: block; }
 .foot__links { display: flex; flex-wrap: wrap; gap: 9px 18px; }
 .foot__links a { color: var(--muted); text-decoration: none; }
 .foot__links a:hover, .foot__links a:focus-visible { color: var(--accent); }

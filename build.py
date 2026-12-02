@@ -31,9 +31,11 @@ SITE = {
     "url": "https://geekovski.ru",
     "lang": "ru",
     "author": "GEEKOVSKI",
-    # сообщество ВК (screen_name из groups.getById): ссылка стоит в контактах
-    # внизу сайта и в sameAs организации — поисковики склеивают канал и группу
-    "vk": "https://vk.com/geekovskiread",
+    # наши каналы (подтверждены автором 02.12.2026): ссылки стоят иконками внизу
+    # сайта и в sameAs организации — поисковики склеивают сайт и сообщества
+    "tg": "https://t.me/geekovski_ru",
+    "vk": "https://vk.ru/geekovskiread",
+    "dzen": "https://dzen.ru/geekovski",
 }
 CATS = [
     ("xbox", "Xbox"),
@@ -504,7 +506,12 @@ try {{
   <div class="wrap foot__in">
     <span class="foot__brand"><img src="/assets/img/favicon.svg" alt="" width="18" height="18">© {year} GEEKOVSKI</span>
     <span class="foot__note">Мнение в текстах отделено от факта. Источники — в конце каждой заметки.</span>
-    <span class="foot__links"><a href="/avtory/">Авторы</a><a href="/about.html">О сайте</a><a href="/rss.xml">RSS</a><a class="foot__ext" href="{vk}" target="_blank" rel="noopener">ВКонтакте</a></span>
+    <span class="foot__social">
+      <a class="foot__soc" href="{tg}" target="_blank" rel="noopener" aria-label="Telegram" title="Telegram"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.8 19c-.2 1-.8 1.2-1.7.8l-4.6-3.4-2.2 2.1c-.2.2-.4.4-.9.4l.3-4.6 8.4-7.6c.4-.3-.1-.5-.6-.2L7.1 12.6 2.6 11.2c-1-.3-1-1 .2-1.4L20.5 2.9c.8-.3 1.5.2 1.4 1.4z"/></svg></a>
+      <a class="foot__soc" href="{vk}" target="_blank" rel="noopener" aria-label="ВКонтакте" title="ВКонтакте"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><text x="12" y="16.2" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="currentColor">VK</text></svg></a>
+      <a class="foot__soc" href="{dzen}" target="_blank" rel="noopener" aria-label="Дзен" title="Дзен"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><text x="12" y="16.4" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="currentColor">Д</text></svg></a>
+    </span>
+    <span class="foot__links"><a href="/avtory/">Авторы</a><a href="/about.html">О сайте</a><a href="/rss.xml">RSS</a></span>
   </div>
 </footer>
 <script>
@@ -864,7 +871,7 @@ def ld_org():
         "@type": "Organization", "@id": ORG_ID, "name": SITE["title"],
         "url": SITE["url"] + "/", "description": SITE["tagline"],
         # каналы бренда: без sameAs поиск не связывает сайт и сообщество ВК
-        "sameAs": [SITE["vk"]],
+        "sameAs": [SITE["tg"], SITE["vk"], SITE["dzen"]],
         "logo": {"@type": "ImageObject", "url": SITE["url"] + "/assets/img/icon-512.png",
                  "width": 512, "height": 512},
     }
@@ -1042,6 +1049,7 @@ def page(title, desc, content, theme, og_image=None, canonical=None, jsonld="",
         theme=theme, theme_color=THEME_COLORS.get(theme, "#0A0C0F"), title=html.escape(title), desc=html.escape(desc),
         nav=nav(theme, canonical), content=content.replace("<main", '<main id="main-content" tabindex="-1"', 1)
         if editorial else content, year=datetime.now().year, vk=SITE["vk"],
+        tg=SITE["tg"], dzen=SITE["dzen"],
         skip_link='<a class="skip-link" href="#main-content">К содержанию</a>' if editorial else "",
         brand_mark=('<img class="brand__mark" src="/assets/img/geekovski-icon.svg" '
                     'alt="" width="32" height="32">') if editorial else "",
