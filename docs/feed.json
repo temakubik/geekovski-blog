@@ -8,6 +8,72 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-03-2100-critical-role-eksandriya-film.html",
+   "url": "https://geekovski.ru/2026-12-03-2100-critical-role-eksandriya-film.html",
+   "title": "«Critical Role» идёт в кино: фильм по Эксандрии",
+   "summary": "Fox Creator Studios и Critical Role объявили о первом полнометражном фильме — игровом, по миру Эксандрии. Для обеих компаний это первая большая картина, но ни даты, ни каста, ни сюжета в объявлении нет, а слово «хоррор» встречается только в адресе страницы Deadline, не в пресс-релизе.",
+   "date_published": "2026-12-03T21:00:00+03:00",
+   "date_modified": "2026-12-03T21:00:00+03:00",
+   "tags": [
+    "Кино"
+   ],
+   "image": "https://geekovski.ru/assets/img/critical-role-eksandriya-film.jpg",
+   "_sources": [
+    {
+     "name": "FOX — пресс-релиз о партнёрстве FCS и Critical Role",
+     "url": "http://thefutoncritic.com/news/2026/12/03/fox-creator-studios-and-critical-role-forge-new-partnership-to-bring-an-original-feature-film-set-in-the-world-of-exandria-to-the-screen-323414/20261203fox01/"
+    },
+    {
+     "name": "Deadline — эксклюзив о фильме по Эксандрии",
+     "url": "https://deadline.com/2026/12/critical-role-fox-creator-studios-horror-feature-exandria-1237238844/"
+    },
+    {
+     "name": "Variety — версия с разделением ролей студий",
+     "url": "https://variety.com/2026/film/news/critical-role-movie-live-action-exandria-fox-1236964504/"
+    },
+    {
+     "name": "iHorror — разбор истории со словом «хоррор»",
+     "url": "https://ihorror.com/critical-roles-first-movie-might-be-horror-and-that-would-make-perfect-sense/"
+    },
+    {
+     "name": "Screen Rant — пересказ с «хоррор-фильмом»",
+     "url": "https://screenrant.com/critical-role-new-era-live-action-dungeons-dragons-exandria-movie/"
+    },
+    {
+     "name": "Prime Video — второй сезон The Mighty Nein выйдет 24 марта 2027",
+     "url": "https://press.amazonmgmstudios.com/us/en/press-release/dark-treacherous-paths-lie-ahead-for-ithe-mighty-n"
+    },
+    {
+     "name": "Prime Video — пятый сезон Vox Machina объявлен финальным",
+     "url": "https://press.amazonmgmstudios.com/us/en/press-release/our-favorite-heroes-journey-ends-here-prime-video-"
+    },
+    {
+     "name": "Kickstarter — кампания The Legend of Vox Machina",
+     "url": "https://www.kickstarter.com/projects/criticalrole/critical-role-the-legend-of-vox-machina-animated-s"
+    },
+    {
+     "name": "CNBC — итоги кампании: $11,3 млн и больше 88 000 бэкеров",
+     "url": "https://www.cnbc.com/2019/04/19/critical-role-vox-machina-kickstarter-ends-with-11-million-in-funding.html"
+    },
+    {
+     "name": "Guinness World Records — рекорд кампании",
+     "url": "https://www.guinnessworldrecords.com/world-records/569730-most-money-pledged-for-a-kickstarter-tv-series-project"
+    },
+    {
+     "name": "FOX — Билли Паркс возглавил Fox Creator Studios",
+     "url": "https://www.foxflash.com/releases/view/fox-entertainment-names-billy-parks-head-of-fox-creator-studios"
+    },
+    {
+     "name": "Critical Role — финал тура Echoes of Exandria в Форт-Уэрте",
+     "url": "https://critrole.com/event/echoes-of-exandria-fort-worth/"
+    },
+    {
+     "name": "Popverse — Ригель о питче фильма и «Каламити»",
+     "url": "https://www.thepopverse.com/tv-critical-role-animated-movie-calamity-sam-riegel-exandria-unlimited"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-03-1800-arc-raiders-game-pass.html",
    "url": "https://geekovski.ru/2026-12-03-1800-arc-raiders-game-pass.html",
    "title": "ARC Raiders внезапно уехала в Game Pass",

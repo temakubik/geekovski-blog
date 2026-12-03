@@ -17,7 +17,7 @@
 - [PC-игры](https://geekovski.ru/pc/): 47 материалов
 - [VR](https://geekovski.ru/vr/): 8 материалов
 - [Гаджеты](https://geekovski.ru/gadgets/): 48 материалов
-- [Кино](https://geekovski.ru/kino/): 32 материала
+- [Кино](https://geekovski.ru/kino/): 33 материала
 - [Сериалы](https://geekovski.ru/serialy/): 13 материалов
 - [AI](https://geekovski.ru/ai/): 52 материала
 - [Дайджесты](https://geekovski.ru/digests/): короткие выпуски новостей
@@ -27,10 +27,11 @@
 
 - [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 100 материалов; лента автора — https://geekovski.ru/avtory/seva.xml
 - [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 126 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
-- [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 45 материалов; лента автора — https://geekovski.ru/avtory/anya.xml
+- [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 46 материалов; лента автора — https://geekovski.ru/avtory/anya.xml
 
 ## Материалы
 
+- [«Critical Role» идёт в кино: фильм по Эксандрии](https://geekovski.ru/2026-12-03-2100-critical-role-eksandriya-film.html): Fox Creator Studios и Critical Role объявили о первом полнометражном фильме — игровом, по миру Эксандрии. Для обеих компаний это первая большая картина, но ни даты, ни каста, ни сюжета в объявлении нет, а слово «хоррор» встречается только в адресе страницы Deadline, не в пресс-релизе. (03.12.2026)
 - [ARC Raiders внезапно уехала в Game Pass](https://geekovski.ru/2026-12-03-1800-arc-raiders-game-pass.html): 3 декабря Embark без анонса добавила свой экстракшен-шутер в Game Pass Ultimate, Premium и PC Game Pass — за пять дней до того, как в игре навсегда появится PvE-режим Ceasefire. В декабрьском списке подписки игры не было. (03.12.2026)
 - [State of Decay 3 выжила без Xbox](https://geekovski.ru/2026-12-03-1500-state-of-decay-3-rannij-dostup.html): Через полгода после того, как Microsoft отдала Undead Labs, игра нашла издателя и дату: 2 марта 2027 года State of Decay 3 стартует в раннем доступе на ПК. Полная версия выйдет на PS5, Xbox Series X|S, Steam и Epic — впервые в истории серии зомби-песочница доберётся до PlayStation. (03.12.2026)
 - [Tecno показала камеру-револьвер: три объектива на одном сенсоре](https://geekovski.ru/2026-12-03-1200-tecno-kamera-revolver.html): На Future Lens 2026 Tecno показала концепт камеры, где три объектива — 15, 23 и 70 мм — по очереди встают над одним 200-мегапиксельным сенсором на поворотном столе. Вместе с ним — складной телеобъектив на 260 мм и панорамная камера на 360 градусов. (03.12.2026)
@@ -414,6 +415,7 @@
 - [«Новые похождения Клиффа Бута»](https://geekovski.ru/titles/cliff-booth.html): 2026
 - [CONTROL Resonant](https://geekovski.ru/titles/control-resonant.html): 2026
 - [Crimson Desert](https://geekovski.ru/titles/crimson-desert.html): 2026
+- [«Эксандрия» — фильм Critical Role](https://geekovski.ru/titles/critical-role-eksandriya.html)
 - [CRYMELIGHT](https://geekovski.ru/titles/crymelight.html): 2026
 - [Danganronpa 2×2](https://geekovski.ru/titles/danganronpa-2x2.html): 2027
 - [Death Stranding 2: On the Beach](https://geekovski.ru/titles/death-stranding-2.html): 2025
