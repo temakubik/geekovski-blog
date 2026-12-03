@@ -453,16 +453,17 @@ PAGE = """<!DOCTYPE html>
 <meta name="twitter:title" content="{title}">
 <meta name="twitter:description" content="{desc}">
 {article_meta}
-<!--  — бренд-набор 2026-11-13: браузеры и Google держат favicon в своём кэше
-     неделями и max-age не уважают; при следующей замене знака номер поднять. -->
-<link rel="icon" href="/favicon-geekovski.ico" type="image/x-icon" sizes="16x16 32x32 48x48 64x64 128x128 256x256">
-<link rel="shortcut icon" href="/favicon-geekovski.ico" type="image/x-icon">
-<link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg" sizes="any">
-<link rel="icon" type="image/png" sizes="48x48" href="/assets/img/favicon-48.png">
-<link rel="icon" type="image/png" sizes="96x96" href="/assets/img/favicon-96.png">
-<link rel="icon" type="image/png" sizes="120x120" href="/assets/img/favicon-120.png">
-<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
-<link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
+<!--  — бренд-набор 2026-11-13: абсолютные URL и чистый SVG в корне по рекомендациям
+     Яндекса; при следующей замене знака поднять версионированное имя .ico. -->
+<link rel="icon" href="{site_url}/favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="icon" href="{site_url}/favicon-geekovski.ico" type="image/x-icon" sizes="16x16 32x32 48x48 64x64 128x128 256x256">
+<link rel="shortcut icon" href="{site_url}/favicon-geekovski.ico" type="image/x-icon">
+<link rel="icon" type="image/png" sizes="32x32" href="{site_url}/assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="{site_url}/assets/img/favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="{site_url}/assets/img/favicon-96.png">
+<link rel="icon" type="image/png" sizes="120x120" href="{site_url}/assets/img/favicon-120.png">
+<link rel="icon" type="image/png" sizes="192x192" href="{site_url}/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="{site_url}/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
 <meta name="theme-color" content="{theme_color}">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -692,6 +693,7 @@ ROBOTS_NOINDEX = "noindex,follow"
 YANDEX_VERIFICATION = "acc866b9b963f469"
 GOOGLE_VERIFICATION = ""
 ZEN_VERIFICATION = "fcazccy74hGDyQJiYWhzVO7N3Kee8a2dhQQxuO7BiCeonKzNJ8udV93xNXeCPUpJ"
+BING_VERIFICATION = "33ABC2041F579485D300D1B060C62DD0"
 
 ORG_ID = SITE["url"] + "/#organization"
 WEBSITE_ID = SITE["url"] + "/#website"
@@ -1007,6 +1009,8 @@ def verify_meta():
         tags.append('<meta name="google-site-verification" content="%s">' % GOOGLE_VERIFICATION)
     if ZEN_VERIFICATION:
         tags.append('<meta name="zen-verification" content="%s" />' % ZEN_VERIFICATION)
+    if BING_VERIFICATION:
+        tags.append('<meta name="msvalidate.01" content="%s" />' % BING_VERIFICATION)
     return "\n".join(tags)
 
 
@@ -1044,6 +1048,7 @@ def page(title, desc, content, theme, og_image=None, canonical=None, jsonld="",
         noscript_parts.append(TMR_NOSCRIPT)
     return PAGE.format(
         theme_stylesheet=THEME_STYLESHEET,
+        site_url=SITE["url"],
         fonts_head=fonts_head,
         body_noscript="\n".join(noscript_parts),
         theme=theme, theme_color=THEME_COLORS.get(theme, "#0A0C0F"), title=html.escape(title), desc=html.escape(desc),
@@ -2710,6 +2715,10 @@ def build(theme, out_dir, content_dir=None):
         # версионированный адрес: Google и Яндекс держат иконки в кэше месяцами и
         # /favicon.ico не перечитывают. При смене знака менять имя файла.
         shutil.copy(ico, out / "favicon-geekovski.ico")
+    fav_svg = ROOT / "static" / "img" / "favicon.svg"
+    if fav_svg.exists():
+        # Яндекс рекомендует размещать SVG-фавикон прямо в корне домена (/favicon.svg).
+        shutil.copy(fav_svg, out / "favicon.svg")
     # IndexNow: ключ должен лежать файлом <ключ>.txt в корне сайта, иначе пинг отклонят
     keyfile = ROOT / "static" / "indexnow-key.txt"
     if keyfile.exists():
