@@ -8,6 +8,52 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-03-1800-arc-raiders-game-pass.html",
+   "url": "https://geekovski.ru/2026-12-03-1800-arc-raiders-game-pass.html",
+   "title": "ARC Raiders внезапно уехала в Game Pass",
+   "summary": "3 декабря Embark без анонса добавила свой экстракшен-шутер в Game Pass Ultimate, Premium и PC Game Pass — за пять дней до того, как в игре навсегда появится PvE-режим Ceasefire. В декабрьском списке подписки игры не было.",
+   "date_published": "2026-12-03T18:00:00+03:00",
+   "date_modified": "2026-12-03T18:00:00+03:00",
+   "tags": [
+    "Xbox"
+   ],
+   "image": "https://geekovski.ru/assets/img/arc-raiders-game-pass-cover.jpg",
+   "_sources": [
+    {
+     "name": "ARC Raiders — PvE возвращается как условие карты",
+     "url": "https://arcraiders.com/news/pve-returns-as-map-condition"
+    },
+    {
+     "name": "Pure Xbox — три игры в Game Pass, включая ARC Raiders",
+     "url": "https://www.purexbox.com/news/2026/12/three-more-games-added-to-xbox-game-pass-highlighted-by-a-massive-arc-raiders-surprise"
+    },
+    {
+     "name": "Eurogamer.de — ARC Raiders внезапно в Game Pass Ultimate",
+     "url": "https://www.eurogamer.de/arc-raiders-xbox-game-pass-ultimate"
+    },
+    {
+     "name": "DTF — ARC Raiders добавили в Game Pass",
+     "url": "https://dtf.ru/sale/5451406-arc-raiders-v-game-pass"
+    },
+    {
+     "name": "Steam — страница игры и цена",
+     "url": "https://store.steampowered.com/app/1808500/"
+    },
+    {
+     "name": "Eurogamer — Nexon: 17 млн копий и выручка",
+     "url": "https://www.eurogamer.net/arc-raiders-17-million-sales-nexon-decline"
+    },
+    {
+     "name": "Eurogamer — PvE вернётся навсегда, 86 % за",
+     "url": "https://eurogamer.net/arc-raiders-pve-returns-permanent-map"
+    },
+    {
+     "name": "GamesBeat — данные Embark за год",
+     "url": "https://gamesbeat.com/embark-shares-arc-raiders-play-data-after-a-year-6-billion-rounds-played/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-03-1500-state-of-decay-3-rannij-dostup.html",
    "url": "https://geekovski.ru/2026-12-03-1500-state-of-decay-3-rannij-dostup.html",
    "title": "State of Decay 3 выжила без Xbox",

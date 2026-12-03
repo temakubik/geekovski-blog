@@ -11,7 +11,7 @@
 
 ## Рубрики
 
-- [Xbox](https://geekovski.ru/xbox/): 21 материал
+- [Xbox](https://geekovski.ru/xbox/): 22 материала
 - [Nintendo Switch](https://geekovski.ru/switch/): 22 материала
 - [PlayStation](https://geekovski.ru/playstation/): 27 материалов
 - [PC-игры](https://geekovski.ru/pc/): 47 материалов
@@ -26,11 +26,12 @@
 ## Авторы
 
 - [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 100 материалов; лента автора — https://geekovski.ru/avtory/seva.xml
-- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 125 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
+- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 126 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
 - [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 45 материалов; лента автора — https://geekovski.ru/avtory/anya.xml
 
 ## Материалы
 
+- [ARC Raiders внезапно уехала в Game Pass](https://geekovski.ru/2026-12-03-1800-arc-raiders-game-pass.html): 3 декабря Embark без анонса добавила свой экстракшен-шутер в Game Pass Ultimate, Premium и PC Game Pass — за пять дней до того, как в игре навсегда появится PvE-режим Ceasefire. В декабрьском списке подписки игры не было. (03.12.2026)
 - [State of Decay 3 выжила без Xbox](https://geekovski.ru/2026-12-03-1500-state-of-decay-3-rannij-dostup.html): Через полгода после того, как Microsoft отдала Undead Labs, игра нашла издателя и дату: 2 марта 2027 года State of Decay 3 стартует в раннем доступе на ПК. Полная версия выйдет на PS5, Xbox Series X|S, Steam и Epic — впервые в истории серии зомби-песочница доберётся до PlayStation. (03.12.2026)
 - [Tecno показала камеру-револьвер: три объектива на одном сенсоре](https://geekovski.ru/2026-12-03-1200-tecno-kamera-revolver.html): На Future Lens 2026 Tecno показала концепт камеры, где три объектива — 15, 23 и 70 мм — по очереди встают над одним 200-мегапиксельным сенсором на поворотном столе. Вместе с ним — складной телеобъектив на 260 мм и панорамная камера на 360 градусов. (03.12.2026)
 - [Xbox убирает входной билет: обычная консоль станет девкитом](https://geekovski.ru/2026-12-03-1100-xbox-razrabotka-proshche.html): Microsoft 2 декабря сняла предварительное одобрение концепции игры (до 14 рабочих дней экономии) и разрешила активировать розничную консоль как девкит. Вместе с этим — FSR 4.1.2 на Xbox, бесплатный PlayFab Foundation Mode для всех тайтлов и Playtest на 10 тысяч игроков. (03.12.2026)
@@ -397,6 +398,7 @@
 - [«Александр I»](https://geekovski.ru/titles/aleksandr-i.html): 2026
 - [Alien: Isolation 2](https://geekovski.ru/titles/alien-isolation-2.html): не объявлен
 - [Angry Birds 3 в кино](https://geekovski.ru/titles/angry-birds-3-v-kino.html): 2026
+- [ARC Raiders](https://geekovski.ru/titles/arc-raiders.html): 2025
 - [Arkheron](https://geekovski.ru/titles/arkheron.html): 2026
 - [Atomfall](https://geekovski.ru/titles/atomfall.html): 2025
 - [Attack on Titan 3](https://geekovski.ru/titles/attack-on-titan-3.html): 2026
