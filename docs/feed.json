@@ -8,6 +8,40 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-03-0800-gemini-4-live-golos.html",
+   "url": "https://geekovski.ru/2026-12-03-0800-gemini-4-live-golos.html",
+   "title": "Google выпустила Gemini 4 Live: голос за 0,39 секунды",
+   "summary": "Google выкатила Gemini 4 Live и Gemini 4 Live Translate — голосовой ответ теперь стартует за 0,39 секунды, а минута активного аудио стоит около $0,023. Цены и скорость Google сравнивает с ElevenLabs, OpenAI и xAI, но все цифры пока её собственные.",
+   "date_published": "2026-12-03T08:00:00+03:00",
+   "date_modified": "2026-12-03T08:00:00+03:00",
+   "tags": [
+    "AI"
+   ],
+   "image": "https://geekovski.ru/assets/img/gemini-4-live.jpg",
+   "_sources": [
+    {
+     "name": "Google — Introducing Gemini 4 Live and Gemini 4 Live Translate",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    },
+    {
+     "name": "Gemini API — release notes, 2 декабря 2026",
+     "url": "https://aistudio.google.com/docs/changelog"
+    },
+    {
+     "name": "VentureBeat — Google unveils Gemini 4 Live and Live Translate",
+     "url": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x"
+    },
+    {
+     "name": "Ars Technica — Google reveals Gemini 4 Live with a major speed boost",
+     "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
+    },
+    {
+     "name": "Google — intelligent eyewear с Gemini",
+     "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-02-2100-voltron-trejler-prime-video.html",
    "url": "https://geekovski.ru/2026-12-02-2100-voltron-trejler-prime-video.html",
    "title": "«Voltron»: первый трейлер, Кавилл и 5 мая 2027",

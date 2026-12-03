@@ -19,18 +19,19 @@
 - [Гаджеты](https://geekovski.ru/gadgets/): 47 материалов
 - [Кино](https://geekovski.ru/kino/): 32 материала
 - [Сериалы](https://geekovski.ru/serialy/): 13 материалов
-- [AI](https://geekovski.ru/ai/): 51 материал
+- [AI](https://geekovski.ru/ai/): 52 материала
 - [Дайджесты](https://geekovski.ru/digests/): короткие выпуски новостей
 - [Календарь анонсов](https://geekovski.ru/calendar/): подтверждённые даты релизов игр, фильмов и сериалов
 
 ## Авторы
 
-- [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 98 материалов; лента автора — https://geekovski.ru/avtory/seva.xml
+- [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 99 материалов; лента автора — https://geekovski.ru/avtory/seva.xml
 - [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 122 материала; лента автора — https://geekovski.ru/avtory/mark.xml
 - [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 45 материалов; лента автора — https://geekovski.ru/avtory/anya.xml
 
 ## Материалы
 
+- [Google выпустила Gemini 4 Live: голос за 0,39 секунды](https://geekovski.ru/2026-12-03-0800-gemini-4-live-golos.html): Google выкатила Gemini 4 Live и Gemini 4 Live Translate — голосовой ответ теперь стартует за 0,39 секунды, а минута активного аудио стоит около $0,023. Цены и скорость Google сравнивает с ElevenLabs, OpenAI и xAI, но все цифры пока её собственные. (03.12.2026)
 - [«Voltron»: первый трейлер, Кавилл и 5 мая 2027](https://geekovski.ru/2026-12-02-2100-voltron-trejler-prime-video.html): Amazon MGM показала первый трейлер игрового «Вольтрона» — адаптации мультсериала 1984 года. Пять пилотов, пять роботов-львов и гигантский меч на месте, Генри Кавилл играет короля Алрина, а премьера 5 мая 2027 года пройдёт сразу на Prime Video, без кинотеатров. (02.12.2026)
 - [Bungie перезапускает Marathon: 8 декабря и март 2027](https://geekovski.ru/2026-12-02-1800-marathon-symbiosis-perezapusk.html): Bungie выложила 40-минутное видео о спасении Marathon: 8 декабря выходит бесплатное обновление Symbiosis с первым постоянным PvE-режимом, а на март 2027-го назначено большое обновление без названия. За девять месяцев после запуска средний онлайн игры в Steam упал с 35 тысяч до 1,9 тысячи. (02.12.2026)
 - [Кирби выйдет 4 марта 2027-го — на карте-ключе](https://geekovski.ru/2026-12-02-1500-kirby-4-marta-karta-klyuch.html): Nintendo назначила Kirby and the World Beyond на 4 марта 2027 года: только Switch 2, $69.99 в цифре и $79.99 за коробку с картой-ключом, которой для игры нужна загрузка на 9,7 ГБ. В тот же день выходят розовые Joy-Con 2 Kirby Edition за $109.99, а сама игра станет первым полностью собственным релизом Nintendo на карте-ключе. (02.12.2026)
