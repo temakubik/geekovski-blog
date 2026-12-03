@@ -2731,7 +2731,7 @@ PLATFORMS = {
     "switch2": ("Switch 2", "switch"), "switch": ("Switch", "switch"),
     "ps5": ("PS5", "playstation"), "ps4": ("PS4", "playstation"),
     "xbox": ("Xbox Series", "xbox"), "pc": ("PC", "pc"), "mac": ("Mac", "pc"),
-    "vr": ("VR", "vr"), "netflix": ("Netflix", "serialy"), "prime": ("Prime Video", "serialy"), "hbo": ("HBO Max", "serialy"), "hulu": ("Hulu", "serialy"), "kino": ("Кино", "kino"),
+    "vr": ("VR", "vr"), "netflix": ("Netflix", "serialy"), "prime": ("Prime Video", "serialy"), "hbo": ("HBO Max", "serialy"), "hulu": ("Hulu", "serialy"), "disney": ("Disney+", "serialy"), "kino": ("Кино", "kino"),
     "tv": ("ТВ", "serialy"),
 }
 
@@ -2833,8 +2833,11 @@ def render_calendar_page(entries, theme, today=None):
         kind = (title.get("kind") or
                 {"kino": "film", "serialy": "series", "gadgets": "gadget"}.get(entry["category"], "game"))
         period = "past" if day < today else "week" if (day - today).days <= 6 else "later"
+        kind_label = TITLE_KINDS[kind][0]
+        note = entry["kind_note"] or "релиз"
+        note_part = "" if note.casefold() == kind_label.casefold() else f' · {html.escape(note)}'
         meta = (f'<time datetime="{day.isoformat()}">{release_date(day)}</time> · '
-                f'{TITLE_KINDS[kind][0]} · {html.escape(entry["kind_note"] or "релиз")}')
+                f'{kind_label}{note_part}')
         summary = title.get("card_summary") or plain(entry["summary"], 155)
         more = f'<p>{html.escape(entry["summary"])}</p>' if entry["summary"] != summary and entry["summary"] else ""
         more += card_credit(title.get("cover_source", ""))
