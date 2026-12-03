@@ -8,6 +8,40 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-03-1100-xbox-razrabotka-proshche.html",
+   "url": "https://geekovski.ru/2026-12-03-1100-xbox-razrabotka-proshche.html",
+   "title": "Xbox убирает входной билет: обычная консоль станет девкитом",
+   "summary": "Microsoft 2 декабря сняла предварительное одобрение концепции игры (до 14 рабочих дней экономии) и разрешила активировать розничную консоль как девкит. Вместе с этим — FSR 4.1.2 на Xbox, бесплатный PlayFab Foundation Mode для всех тайтлов и Playtest на 10 тысяч игроков.",
+   "date_published": "2026-12-03T11:00:00+03:00",
+   "date_modified": "2026-12-03T11:00:00+03:00",
+   "tags": [
+    "Xbox"
+   ],
+   "image": "https://geekovski.ru/assets/img/xbox-razrabotka-cover.jpg",
+   "_sources": [
+    {
+     "name": "Xbox Wire — Making It Easier to Build and Ship Games on XBOX, Скотт Ван Влит, 2.12.2026",
+     "url": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/"
+    },
+    {
+     "name": "Developer Blog — AMD FSR upscaling теперь на Xbox",
+     "url": "https://developer.microsoft.com/en-us/games/articles/2026/11/amd-fsr-upscaling-4-is-now-available-for-xbox/"
+    },
+    {
+     "name": "GDK — что нового в 2610 (xdxc.exe, ACO)",
+     "url": "https://learn.microsoft.com/en-us/gaming/gdk/docs/gdk-dev/whatsnew/whats-new?view=gdk-2610"
+    },
+    {
+     "name": "Developer Blog — Advanced Shader Delivery",
+     "url": "https://developer.microsoft.com/en-us/games/articles/2026/11/great-games-that-load-faster-with-advanced-shader-delivery/"
+    },
+    {
+     "name": "PlayFab Foundation Mode — документация",
+     "url": "https://devdocs.xbox.com/services/playfab/get-started/foundation-onboarding"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-03-1000-playstation-561-mln-ginness.html",
    "url": "https://geekovski.ru/2026-12-03-1000-playstation-561-mln-ginness.html",
    "title": "PlayStation — 561 млн консолей и рекорд Гиннесса",
