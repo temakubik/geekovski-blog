@@ -8,6 +8,36 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-03-1200-tecno-kamera-revolver.html",
+   "url": "https://geekovski.ru/2026-12-03-1200-tecno-kamera-revolver.html",
+   "title": "Tecno показала камеру-револьвер: три объектива на одном сенсоре",
+   "summary": "На Future Lens 2026 Tecno показала концепт камеры, где три объектива — 15, 23 и 70 мм — по очереди встают над одним 200-мегапиксельным сенсором на поворотном столе. Вместе с ним — складной телеобъектив на 260 мм и панорамная камера на 360 градусов.",
+   "date_published": "2026-12-03T12:00:00+03:00",
+   "date_modified": "2026-12-03T12:00:00+03:00",
+   "tags": [
+    "Гаджеты"
+   ],
+   "image": "https://geekovski.ru/assets/img/tecno-kamera-revolver.jpg",
+   "_sources": [
+    {
+     "name": "PR Newswire — TECNO Showcases New Optical Concepts for the Future of Mobile Imaging at Its Future Lens 2026",
+     "url": "https://www.prnewswire.com/news-releases/tecno-showcases-new-optical-concepts-for-the-future-of-mobile-imaging-at-its-future-lens-2026-302955326.html"
+    },
+    {
+     "name": "GSMArena — Tecno introduces switchable lenses and two more extravagant smartphone camera concepts",
+     "url": "https://www.gsmarena.com/tecno_introduces_three_new_mobile_camera_concepts_one_of_which_has_switchable_lenses-news-75740.php"
+    },
+    {
+     "name": "Android Authority — TECNO's new camera concept rotates 3 lenses over a single 200MP sensor",
+     "url": "https://www.androidauthority.com/tecno-camera-concepts-future-lens-3741565/"
+    },
+    {
+     "name": "The Verge — Tecno's new concept phone shares one image sensor across three lenses",
+     "url": "https://www.theverge.com/gadgets/1048734/tecnos-new-concept-phone-shares-one-image-sensor-across-three-lenses"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-03-1100-xbox-razrabotka-proshche.html",
    "url": "https://geekovski.ru/2026-12-03-1100-xbox-razrabotka-proshche.html",
    "title": "Xbox убирает входной билет: обычная консоль станет девкитом",

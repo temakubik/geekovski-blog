@@ -16,7 +16,7 @@
 - [PlayStation](https://geekovski.ru/playstation/): 27 материалов
 - [PC-игры](https://geekovski.ru/pc/): 46 материалов
 - [VR](https://geekovski.ru/vr/): 8 материалов
-- [Гаджеты](https://geekovski.ru/gadgets/): 47 материалов
+- [Гаджеты](https://geekovski.ru/gadgets/): 48 материалов
 - [Кино](https://geekovski.ru/kino/): 32 материала
 - [Сериалы](https://geekovski.ru/serialy/): 13 материалов
 - [AI](https://geekovski.ru/ai/): 52 материала
@@ -25,12 +25,13 @@
 
 ## Авторы
 
-- [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 99 материалов; лента автора — https://geekovski.ru/avtory/seva.xml
+- [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 100 материалов; лента автора — https://geekovski.ru/avtory/seva.xml
 - [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 124 материала; лента автора — https://geekovski.ru/avtory/mark.xml
 - [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 45 материалов; лента автора — https://geekovski.ru/avtory/anya.xml
 
 ## Материалы
 
+- [Tecno показала камеру-револьвер: три объектива на одном сенсоре](https://geekovski.ru/2026-12-03-1200-tecno-kamera-revolver.html): На Future Lens 2026 Tecno показала концепт камеры, где три объектива — 15, 23 и 70 мм — по очереди встают над одним 200-мегапиксельным сенсором на поворотном столе. Вместе с ним — складной телеобъектив на 260 мм и панорамная камера на 360 градусов. (03.12.2026)
 - [Xbox убирает входной билет: обычная консоль станет девкитом](https://geekovski.ru/2026-12-03-1100-xbox-razrabotka-proshche.html): Microsoft 2 декабря сняла предварительное одобрение концепции игры (до 14 рабочих дней экономии) и разрешила активировать розничную консоль как девкит. Вместе с этим — FSR 4.1.2 на Xbox, бесплатный PlayFab Foundation Mode для всех тайтлов и Playtest на 10 тысяч игроков. (03.12.2026)
 - [PlayStation — 561 млн консолей и рекорд Гиннесса](https://geekovski.ru/2026-12-03-1000-playstation-561-mln-ginness.html): Guinness World Records снова признал PlayStation самой продаваемой маркой домашних консолей: оценочно 561,47 млн штук от PS1 до PS5 по данным VGChartz на 25 сентября. Новость пришлась на 32-летие бренда — первая PlayStation вышла в Японии 3 декабря 1994 года. (03.12.2026)
 - [Google выпустила Gemini 4 Live: голос за 0,39 секунды](https://geekovski.ru/2026-12-03-0800-gemini-4-live-golos.html): Google выкатила Gemini 4 Live и Gemini 4 Live Translate — голосовой ответ теперь стартует за 0,39 секунды, а минута активного аудио стоит около $0,023. Цены и скорость Google сравнивает с ElevenLabs, OpenAI и xAI, но все цифры пока её собственные. (03.12.2026)
