@@ -13,7 +13,7 @@
 
 - [Xbox](https://geekovski.ru/xbox/): 20 материалов
 - [Nintendo Switch](https://geekovski.ru/switch/): 22 материала
-- [PlayStation](https://geekovski.ru/playstation/): 26 материалов
+- [PlayStation](https://geekovski.ru/playstation/): 27 материалов
 - [PC-игры](https://geekovski.ru/pc/): 46 материалов
 - [VR](https://geekovski.ru/vr/): 8 материалов
 - [Гаджеты](https://geekovski.ru/gadgets/): 47 материалов
@@ -26,11 +26,12 @@
 ## Авторы
 
 - [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 99 материалов; лента автора — https://geekovski.ru/avtory/seva.xml
-- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 122 материала; лента автора — https://geekovski.ru/avtory/mark.xml
+- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 123 материала; лента автора — https://geekovski.ru/avtory/mark.xml
 - [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 45 материалов; лента автора — https://geekovski.ru/avtory/anya.xml
 
 ## Материалы
 
+- [PlayStation — 561 млн консолей и рекорд Гиннесса](https://geekovski.ru/2026-12-03-1000-playstation-561-mln-ginness.html): Guinness World Records снова признал PlayStation самой продаваемой маркой домашних консолей: оценочно 561,47 млн штук от PS1 до PS5 по данным VGChartz на 25 сентября. Новость пришлась на 32-летие бренда — первая PlayStation вышла в Японии 3 декабря 1994 года. (03.12.2026)
 - [Google выпустила Gemini 4 Live: голос за 0,39 секунды](https://geekovski.ru/2026-12-03-0800-gemini-4-live-golos.html): Google выкатила Gemini 4 Live и Gemini 4 Live Translate — голосовой ответ теперь стартует за 0,39 секунды, а минута активного аудио стоит около $0,023. Цены и скорость Google сравнивает с ElevenLabs, OpenAI и xAI, но все цифры пока её собственные. (03.12.2026)
 - [«Voltron»: первый трейлер, Кавилл и 5 мая 2027](https://geekovski.ru/2026-12-02-2100-voltron-trejler-prime-video.html): Amazon MGM показала первый трейлер игрового «Вольтрона» — адаптации мультсериала 1984 года. Пять пилотов, пять роботов-львов и гигантский меч на месте, Генри Кавилл играет короля Алрина, а премьера 5 мая 2027 года пройдёт сразу на Prime Video, без кинотеатров. (02.12.2026)
 - [Bungie перезапускает Marathon: 8 декабря и март 2027](https://geekovski.ru/2026-12-02-1800-marathon-symbiosis-perezapusk.html): Bungie выложила 40-минутное видео о спасении Marathon: 8 декабря выходит бесплатное обновление Symbiosis с первым постоянным PvE-режимом, а на март 2027-го назначено большое обновление без названия. За девять месяцев после запуска средний онлайн игры в Steam упал с 35 тысяч до 1,9 тысячи. (02.12.2026)

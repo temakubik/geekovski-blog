@@ -8,6 +8,40 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-03-1000-playstation-561-mln-ginness.html",
+   "url": "https://geekovski.ru/2026-12-03-1000-playstation-561-mln-ginness.html",
+   "title": "PlayStation — 561 млн консолей и рекорд Гиннесса",
+   "summary": "Guinness World Records снова признал PlayStation самой продаваемой маркой домашних консолей: оценочно 561,47 млн штук от PS1 до PS5 по данным VGChartz на 25 сентября. Новость пришлась на 32-летие бренда — первая PlayStation вышла в Японии 3 декабря 1994 года.",
+   "date_published": "2026-12-03T10:00:00+03:00",
+   "date_modified": "2026-12-03T10:00:00+03:00",
+   "tags": [
+    "PlayStation"
+   ],
+   "image": "https://geekovski.ru/assets/img/playstation-32-goda-cover.jpg",
+   "_sources": [
+    {
+     "name": "PlayStation Japan — пост о рекорде",
+     "url": "https://x.com/PlayStation_jp/status/2128323342650233220"
+    },
+    {
+     "name": "Famitsu — PlayStation снова в Книге рекордов Гиннесса",
+     "url": "https://www.famitsu.com/article/202612/95970"
+    },
+    {
+     "name": "Guinness World Records — Best-selling videogame home console brand ever, методика",
+     "url": "https://www.guinnessworldrecords.com/world-records/525754-best-selling-videogame-home-console-brand-ever"
+    },
+    {
+     "name": "Sony Interactive Entertainment — Business Data & Sales",
+     "url": "https://sonyinteractive.com/en/our-company/business-data-sales/"
+    },
+    {
+     "name": "CNET — первый сертификат Гиннеса и 450 млн на 25-летие",
+     "url": "https://www.cnet.com/tech/gaming/sony-playstation-gets-guinness-world-record-for-best-selling-console-brand/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-03-0800-gemini-4-live-golos.html",
    "url": "https://geekovski.ru/2026-12-03-0800-gemini-4-live-golos.html",
    "title": "Google выпустила Gemini 4 Live: голос за 0,39 секунды",
