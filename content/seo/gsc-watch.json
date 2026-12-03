@@ -152,105 +152,105 @@
    "verdict": "NEUTRAL",
    "crawled": "2026-11-08",
    "canonical": "https://geekovski.ru/2026-11-07-game-pass-noyabr.html",
-   "checked": "2026-11-25"
+   "checked": "2026-12-03"
   },
   "https://geekovski.ru/2026-11-07-gta6-212gb-predzagruzka.html": {
    "coverage": "Страница отправлена и проиндексирована",
    "verdict": "PASS",
    "crawled": "2026-11-08",
    "canonical": "https://geekovski.ru/2026-11-07-gta6-212gb-predzagruzka.html",
-   "checked": "2026-11-25"
+   "checked": "2026-12-03"
   },
   "https://geekovski.ru/2026-11-07-skidki-noyabrya.html": {
    "coverage": "Страница отправлена и проиндексирована",
    "verdict": "PASS",
    "crawled": "2026-11-08",
    "canonical": "https://geekovski.ru/2026-11-07-skidki-noyabrya.html",
-   "checked": "2026-11-25"
+   "checked": "2026-12-03"
   },
   "https://geekovski.ru/2026-11-08-2355-nvidia-proverka-huang.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-11-25"
+   "checked": "2026-12-03"
   },
   "https://geekovski.ru/2026-11-08-7-serialov-noyabrya.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-11-25"
+   "checked": "2026-12-03"
   },
   "https://geekovski.ru/2026-11-09-1000-ps5-za-300-vmesto-ps6.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-11-25"
+   "checked": "2026-12-03"
   },
   "https://geekovski.ru/2026-11-09-1500-arkane-lyon-zakrytie.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   "https://geekovski.ru/2026-11-09-1800-psvr2-vitrina-uhod.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   "https://geekovski.ru/2026-11-09-2100-switch-2-lite-sluh.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   "https://geekovski.ru/2026-11-09-ipad-mini-2026-nuzhen-li.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   "https://geekovski.ru/2026-11-09-kassovye-hity-2026.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-11-25"
+   "checked": "2026-12-03"
   },
   "https://geekovski.ru/2026-11-09-macbook-pro-oled-obzory.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-11-25"
+   "checked": "2026-12-03"
   },
   "https://geekovski.ru/2026-11-09-modretro-chromatic-codex.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   "https://geekovski.ru/2026-11-09-provaly-2026-kino.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   "https://geekovski.ru/2026-11-09-top-smartfonov-noyabr.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   "https://geekovski.ru/2026-11-10-0800-prism-collection.html": {
    "coverage": "URL неизвестен Google",
@@ -1086,8 +1086,8 @@
    "checked": "2026-12-01"
   }
  },
- "pointer": 170,
- "rounds": 12,
+ "pointer": 185,
+ "rounds": 13,
  "history": [
   {
    "date": "2026-11-25",
@@ -1146,6 +1146,11 @@
   },
   {
    "date": "2026-12-02",
+   "total": 155,
+   "indexed": 26
+  },
+  {
+   "date": "2026-12-03",
    "total": 155,
    "indexed": 26
   }

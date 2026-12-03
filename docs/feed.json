@@ -8,6 +8,52 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-03-1500-state-of-decay-3-rannij-dostup.html",
+   "url": "https://geekovski.ru/2026-12-03-1500-state-of-decay-3-rannij-dostup.html",
+   "title": "State of Decay 3 выжила без Xbox",
+   "summary": "Через полгода после того, как Microsoft отдала Undead Labs, игра нашла издателя и дату: 2 марта 2027 года State of Decay 3 стартует в раннем доступе на ПК. Полная версия выйдет на PS5, Xbox Series X|S, Steam и Epic — впервые в истории серии зомби-песочница доберётся до PlayStation.",
+   "date_published": "2026-12-03T15:00:00+03:00",
+   "date_modified": "2026-12-03T15:00:00+03:00",
+   "tags": [
+    "PC-игры"
+   ],
+   "image": "https://geekovski.ru/assets/img/sod3-cover.jpg",
+   "_sources": [
+    {
+     "name": "State of Decay — ранний доступ 2 марта",
+     "url": "https://www.stateofdecay.com/state-of-decay-3-early-access-begins-march-2-2027/"
+    },
+    {
+     "name": "Xbox Wire — PC Game Preview 2 марта",
+     "url": "https://news.xbox.com/en-us/2026/12/02/state-of-decay-3-xbox-pc-game-preview-march-2-2027/"
+    },
+    {
+     "name": "GameSpot — ранний доступ и PS5",
+     "url": "https://www.gamespot.com/articles/state-of-decay-3-launches-in-early-access-this-march-but-ps5-players-will-have-to-wait/"
+    },
+    {
+     "name": "State of Decay — студия стала независимой",
+     "url": "https://www.stateofdecay.com/undead-labs-becomes-independent-studio/"
+    },
+    {
+     "name": "GamesIndustry.biz — интервью Филипа Холта",
+     "url": "https://www.gamesindustry.biz/it-was-a-pretty-harrowing-three-months-undead-labs-head-philip-holt-on-what-happened-after-xbox-cut-the-studio-loose"
+    },
+    {
+     "name": "GameSpot — игра остаётся в Game Pass",
+     "url": "https://www.gamespot.com/articles/state-of-decay-3-lives-on-and-is-still-coming-to-game-pass/"
+    },
+    {
+     "name": "GameSpot — почему разработка заняла шесть лет",
+     "url": "https://www.gamespot.com/articles/heres-why-state-of-decay-3-has-taken-6-years-to-develop-so-far/"
+    },
+    {
+     "name": "Steam — страница игры",
+     "url": "https://store.steampowered.com/app/1340720/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-03-1200-tecno-kamera-revolver.html",
    "url": "https://geekovski.ru/2026-12-03-1200-tecno-kamera-revolver.html",
    "title": "Tecno показала камеру-револьвер: три объектива на одном сенсоре",
