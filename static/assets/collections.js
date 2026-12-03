@@ -40,6 +40,9 @@
       item.hidden = !(matchesFilters && matchesQuery && matchesDate);
       if (!item.hidden) visible++;
     }
+    for (const group of listing.querySelectorAll('[data-collection-group]')) {
+      group.hidden = ![...group.querySelectorAll('[data-collection-item]')].some(item => !item.hidden);
+    }
     empty.hidden = visible > 0;
     count.textContent = `${visible} ${words[mode][plural.select(visible)] || words[mode].many}`;
     for (const button of controls.querySelectorAll('[data-filter-value]')) {
@@ -66,6 +69,16 @@
     if (!event.target.matches('[data-collection-search]')) return;
     query = normalize(event.target.value);
     render();
+  });
+
+  listing.addEventListener('click', event => {
+    const link = event.target.closest('.calendar-density a[href^="#day-"]');
+    if (!link) return;
+    const target = listing.querySelector(link.getAttribute('href'));
+    if (target && target.hidden) {
+      filters.period = '';
+      render();
+    }
   });
 
   render();

@@ -264,3 +264,225 @@
     font-size: 16px;
   }
 }
+
+/* ---------- Календарь: плотность месяца и группировка по дням ---------- */
+
+[data-kind="game"] { --kind: var(--accent); }
+[data-kind="film"] { --kind: #c2410c; }
+[data-kind="series"] { --kind: #7c3aed; }
+[data-kind="gadget"] { --kind: #0f766e; }
+
+.calendar-density {
+  margin: 0 0 20px;
+  border: 1px solid var(--line);
+  background: var(--panel);
+}
+
+.calendar-density__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 14px;
+  padding: 9px 14px;
+  border-bottom: 1px solid var(--line);
+}
+
+.calendar-density__head p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 650;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.calendar-density__head > span {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.calendar-density__head > span:last-child {
+  margin-inline-start: auto;
+}
+
+.calendar-density__legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+}
+
+.calendar-density__legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.calendar-density__legend i {
+  display: block;
+  width: 7px;
+  height: 7px;
+  background: var(--kind, var(--accent));
+}
+
+.calendar-density__row {
+  display: flex;
+  gap: 3px;
+  margin: 0;
+  padding: 10px 14px 8px;
+  list-style: none;
+}
+
+.calendar-density__day {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.calendar-density__day a,
+.calendar-density__day > span {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 5px;
+  height: 66px;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.calendar-density__stack {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 2px;
+  height: 46px;
+}
+
+.calendar-density__stack i {
+  display: block;
+  height: 4px;
+  background: var(--kind, var(--accent));
+}
+
+.calendar-density__num {
+  font-size: 9px;
+  line-height: 1;
+  text-align: center;
+}
+
+.calendar-density__day.is-empty {
+  opacity: .4;
+}
+
+.calendar-density__day.is-today a {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.calendar-density__day.is-today .calendar-density__num {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.calendar-density__day a:hover .calendar-density__stack i {
+  filter: brightness(1.25);
+}
+
+.calendar-days {
+  border-inline-start: 1px solid var(--line);
+}
+
+.calendar-day {
+  scroll-margin-block-start: 90px;
+}
+
+.calendar-day__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 10px;
+  padding: 9px 14px;
+  border-inline-end: 1px solid var(--line);
+  border-block-end: 1px solid var(--line);
+  background: color-mix(in srgb, var(--panel) 55%, var(--bg));
+}
+
+.calendar-day.is-today .calendar-day__head {
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+
+.calendar-day__head time {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 5px;
+}
+
+.calendar-day__num {
+  color: var(--text);
+  font: 725 26px/1 var(--font-display, sans-serif);
+}
+
+.calendar-day__wd {
+  color: var(--muted);
+  font-size: 11px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.calendar-day__month,
+.calendar-day__year {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.calendar-day__year {
+  font-size: 12px;
+}
+
+.calendar-day__state {
+  padding: 1px 6px;
+  color: var(--muted);
+  background: var(--line);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+.calendar-day__state--today {
+  color: #fff;
+  background: var(--accent);
+}
+
+.calendar-day__count {
+  margin-inline-start: auto;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.calendar-day__grid {
+  border-inline-start: 0;
+}
+
+.calendar-card__stub {
+  display: flex;
+  align-items: flex-end;
+  min-height: 104px;
+  padding: 10px;
+  background: linear-gradient(160deg, var(--kind, var(--accent)),
+    color-mix(in srgb, var(--kind, var(--accent)) 40%, #0d1324));
+}
+
+.calendar-card__stub span {
+  color: #fff;
+  font: 725 22px/1 var(--font-display, sans-serif);
+  letter-spacing: .02em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 520px) {
+  .calendar-density__row {
+    gap: 2px;
+    padding-inline: 8px;
+  }
+  .calendar-density__num {
+    font-size: 8px;
+  }
+}

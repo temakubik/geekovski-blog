@@ -2768,6 +2768,75 @@ def platform_text(platforms):
                       for token in platforms.split())
 
 
+WEEKDAYS_SHORT = ("пн", "вт", "ср", "чт", "пт", "сб", "вс")
+
+
+def ru_plural(count, one, few, many):
+    """Русская форма слова для числа: 1 релиз, 2 релиза, 5 релизов."""
+    if count % 10 == 1 and count % 100 != 11:
+        return one
+    if 2 <= count % 10 <= 4 and not 12 <= count % 100 <= 14:
+        return few
+    return many
+
+
+def calendar_kind(entry):
+    """Тип релиза записи календаря: игра, фильм, сериал или гаджет."""
+    title = TITLES.get(entry["slug"], {})
+    return (title.get("kind") or
+            {"kino": "film", "serialy": "series", "gadgets": "gadget"}.get(entry["category"], "game"))
+
+
+def calendar_month_strip(entries, today):
+    """Полоска плотности анонсов по дням месяца: видно, когда что выходит."""
+    if not entries:
+        return ""
+    focus = next((entry["day"] for entry in entries if entry["day"] >= today), entries[0]["day"])
+    year, month = focus.year, focus.month
+    by_day = collections.defaultdict(list)
+    for entry in entries:
+        if entry["day"].year == year and entry["day"].month == month:
+            by_day[entry["day"]].append(calendar_kind(entry))
+    days_in_month = (focus.replace(day=28) + timedelta(days=4)).replace(day=1) - timedelta(days=1)
+    total = sum(len(kinds) for kinds in by_day.values())
+    peak = max((len(kinds) for kinds in by_day.values()), default=0)
+    items = []
+    for number in range(1, days_in_month.day + 1):
+        day = focus.replace(day=number)
+        kinds = by_day.get(day, [])
+        bars = "".join(f'<i data-kind="{kind}"></i>' for kind in kinds[:8])
+        classes = ["calendar-density__day"]
+        if day == today:
+            classes.append("is-today")
+        if not kinds:
+            classes.append("is-empty")
+        if kinds and len(kinds) == peak:
+            classes.append("is-peak")
+        inner = (f'<span class="calendar-density__stack">{bars}</span>'
+                 f'<span class="calendar-density__num">{number}</span>')
+        if kinds:
+            count = len(kinds)
+            note = f'{number} {MONTHS_GEN[month - 1]}: {count} {ru_plural(count, "релиз", "релиза", "релизов")}'
+            items.append(f'<li class="{" ".join(classes)}"><a href="#day-{day.isoformat()}"'
+                         f' aria-label="{note}">{inner}</a></li>')
+        else:
+            items.append(f'<li class="{" ".join(classes)}" aria-hidden="true">{inner}</li>')
+    legend = "".join(
+        f'<span data-kind="{kind}"><i></i>{TITLE_KINDS[kind][0]}</span>'
+        for kind in ("game", "film", "series", "gadget")
+        if any(kind in kinds for kinds in by_day.values())
+    )
+    return (
+        '<section class="calendar-density" aria-label="Плотность анонсов по дням">'
+        '<div class="calendar-density__head">'
+        '<p>Плотность анонсов по дням</p>'
+        f'<span class="calendar-density__legend">{legend}</span>'
+        f'<span>{archive_month_name("%04d-%02d" % (year, month))} · {total} '
+        f'{ru_plural(total, "анонс", "анонса", "анонсов")}</span>'
+        f'</div><ol class="calendar-density__row">{"".join(items)}</ol></section>'
+    )
+
+
 def collection_cover(src):
     # Старые шаблонные обложки календаря содержат повторяющиеся дату и заголовок.
     path = local_image(urllib.parse.urljoin(SITE["url"], src))
@@ -2784,14 +2853,14 @@ def card_credit(value):
 
 
 def collection_card(title, url, summary, meta, *, cover="", facts="", details="",
-                    links="", attrs="", priority=False):
+                    links="", attrs="", priority=False, stub=""):
     cover = collection_cover(cover)
     image = image_tag(cover, priority=priority).replace("<img ", '<img class="collection-card__cover" ', 1)
     facts = f'<p class="collection-card__facts">{html.escape(facts)}</p>' if facts else ""
     summary = f'<p class="collection-card__summary">{html.escape(summary)}</p>' if summary else ""
     links = f'<div class="collection-card__links">{links}</div>' if links else ""
     return (f'<article class="collection-card" data-collection-item{attrs}>'
-            f'{image}<div class="collection-card__text"><p class="collection-card__meta">{meta}</p>'
+            f'{image}{stub}<div class="collection-card__text"><p class="collection-card__meta">{meta}</p>'
             f'<h3><a href="{html.escape(url)}">{html.escape(title)}</a></h3>'
             f'{facts}{summary}{details}</div>{links}</article>')
 
@@ -2813,15 +2882,16 @@ def month_filter(days):
             f'<option value="">Все месяцы</option>{options}</select></label>')
 
 
-def collection_layout(title, count_name, controls, cards, *, mode="", empty):
+def collection_layout(title, count_name, controls, cards, *, mode="", empty, intro="", list_class=None):
     path = "/titles/" if mode == "catalog" else f"/{mode}/"
     classes = ' collection-grid--digests' if mode == 'digests' else ''
+    list_class = list_class or f'collection-grid{classes}'
     return (
         f'<main class="wrap collection" data-collection="{mode}">'
         + breadcrumbs([("Блог", "/"), (title, path)])
-        + f'<h1>{title}</h1><div class="collection-controls" data-collection-controls hidden>{controls}</div>'
+        + f'<h1>{title}</h1>{intro}<div class="collection-controls" data-collection-controls hidden>{controls}</div>'
         f'<div class="collection-heading"><h2>{count_name}</h2><span data-collection-count role="status"></span></div>'
-        f'<div class="collection-grid{classes}">{cards}</div>'
+        f'<div class="{list_class}">{cards}</div>'
         f'<p class="collection-empty" data-collection-empty{" hidden" if cards else ""}>{empty}</p></main>'
     )
 
@@ -2838,39 +2908,65 @@ def render_calendar_page(entries, theme, today=None):
     today = today or datetime.now(timezone(timedelta(hours=3))).date()
     upcoming = [entry for entry in entries if entry["day"] >= today]
     recent = list(reversed([entry for entry in entries if entry["day"] < today]))
-    cards = []
-    for index, entry in enumerate(upcoming + recent):
-        day = entry["day"]
-        title = TITLES.get(entry["slug"], {})
-        cover = collection_cover(entry["cover"]) or title.get("cover") or ""
-        kind = (title.get("kind") or
-                {"kino": "film", "serialy": "series", "gadgets": "gadget"}.get(entry["category"], "game"))
-        period = "past" if day < today else "week" if (day - today).days <= 6 else "later"
-        kind_label = TITLE_KINDS[kind][0]
-        note = entry["kind_note"] or "релиз"
-        note_part = "" if note.casefold() == kind_label.casefold() else f' · {html.escape(note)}'
-        meta = (f'<time datetime="{day.isoformat()}">{release_date(day)}</time> · '
-                f'{kind_label}{note_part}')
-        summary = title.get("card_summary") or plain(entry["summary"], 155)
-        more = f'<p>{html.escape(entry["summary"])}</p>' if entry["summary"] != summary and entry["summary"] else ""
-        more += card_credit(title.get("cover_source", ""))
-        details = f'<details><summary>Подробнее</summary>{more}</details>' if more else ""
-        links = (f'<a href="{CATALOG_PATH}#title-{html.escape(entry["slug"])}">В каталог ↗</a>'
-                 if title else "")
-        for reference in entry["source"].split(";"):
-            source, separator, url = reference.rpartition("|")
-            if separator and urllib.parse.urlsplit(url.strip()).scheme in ("https", "http"):
-                links += f'<a href="{html.escape(url.strip())}">{html.escape(source.strip())} ↗</a>'
-        facts = " · ".join(value for value in (platform_text(entry["platforms"]), entry["where"]) if value)
-        cards.append(collection_card(entry["title"], entry["href"], summary, meta, cover=cover,
-                                     facts=facts, details=details, links=links, priority=index < 3,
-                                     attrs=f' data-kind="{kind}" data-period="{period}"'))
+    ordered = upcoming + recent
+    grouped = collections.OrderedDict()
+    for entry in ordered:
+        grouped.setdefault(entry["day"], []).append(entry)
+    days = []
+    index = 0
+    for day, day_entries in grouped.items():
+        cards = []
+        for entry in day_entries:
+            title = TITLES.get(entry["slug"], {})
+            cover = collection_cover(entry["cover"]) or title.get("cover") or ""
+            kind = calendar_kind(entry)
+            period = "past" if day < today else "week" if (day - today).days <= 6 else "later"
+            kind_label = TITLE_KINDS[kind][0]
+            note = entry["kind_note"] or "релиз"
+            note_part = "" if note.casefold() == kind_label.casefold() else f' · {html.escape(note)}'
+            meta = (f'<time datetime="{day.isoformat()}">{release_date(day)}</time> · '
+                    f'{kind_label}{note_part}')
+            summary = title.get("card_summary") or plain(entry["summary"], 155)
+            more = f'<p>{html.escape(entry["summary"])}</p>' if entry["summary"] != summary and entry["summary"] else ""
+            more += card_credit(title.get("cover_source", ""))
+            details = f'<details><summary>Подробнее</summary>{more}</details>' if more else ""
+            links = (f'<a href="{CATALOG_PATH}#title-{html.escape(entry["slug"])}">В каталог ↗</a>'
+                     if title else "")
+            for reference in entry["source"].split(";"):
+                source, separator, url = reference.rpartition("|")
+                if separator and urllib.parse.urlsplit(url.strip()).scheme in ("https", "http"):
+                    links += f'<a href="{html.escape(url.strip())}">{html.escape(source.strip())} ↗</a>'
+            facts = " · ".join(value for value in (platform_text(entry["platforms"]), entry["where"]) if value)
+            stub = ("" if cover else f'<div class="calendar-card__stub" data-kind="{kind}">'
+                    f'<span>{html.escape(kind_label)}</span></div>')
+            cards.append(collection_card(entry["title"], entry["href"], summary, meta, cover=cover,
+                                         facts=facts, details=details, links=links, priority=index < 3,
+                                         stub=stub, attrs=f' data-kind="{kind}" data-period="{period}"'))
+            index += 1
+        count = len(day_entries)
+        state = ("<span class=\"calendar-day__state calendar-day__state--today\">сегодня</span>"
+                 if day == today else
+                 "<span class=\"calendar-day__state\">уже вышло</span>" if day < today else "")
+        year_part = "" if day.year == today.year else f'<span class="calendar-day__year">{day.year}</span>'
+        days.append(
+            f'<section class="calendar-day" data-collection-group id="day-{day.isoformat()}">'
+            f'<header class="calendar-day__head">'
+            f'<time datetime="{day.isoformat()}">'
+            f'<span class="calendar-day__num">{day.day:02d}</span>'
+            f'<span class="calendar-day__wd">{WEEKDAYS_SHORT[day.weekday()]}</span>'
+            f'</time>'
+            f'<span class="calendar-day__month">{MONTHS_GEN[day.month - 1]}</span>{year_part}{state}'
+            f'<span class="calendar-day__count">{count} {ru_plural(count, "релиз", "релиза", "релизов")}</span>'
+            f'</header>'
+            f'<div class="collection-grid calendar-day__grid">{"".join(cards)}</div></section>'
+        )
     controls = collection_filters("period", [("week", "Ближайшие 7 дней"), ("later", "Позже"),
                                             ("past", "Уже вышло")], "Период")
     controls += collection_filters("kind", [("", "Все")] + [(k, v[1]) for k, v in TITLE_KINDS.items()],
                                    "Тип релиза")
-    content = collection_layout("Календарь релизов", "Расписание", controls, "".join(cards),
-                                mode="calendar", empty="В этом периоде пока нет релизов выбранной категории.")
+    content = collection_layout("Календарь релизов", "Расписание", controls, "".join(days),
+                                mode="calendar", empty="В этом периоде пока нет релизов выбранной категории.",
+                                intro=calendar_month_strip(ordered, today), list_class="calendar-days")
     desc = "Календарь выхода игр, фильмов, сериалов и гаджетов. Даты, платформы, регионы и ссылки на источники."
     url = SITE["url"] + "/calendar/"
     return page(title_tag("Календарь релизов"), desc, content, theme, canonical=url,
