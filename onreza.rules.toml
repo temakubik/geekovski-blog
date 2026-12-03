@@ -1,0 +1,21 @@
+schema = "EDGE_RULE_SET_V1"
+
+[[rules]]
+id = "redirect-www-to-apex"
+
+[rules.when]
+host = "www.geekovski.ru"
+path = { glob = "/{rest...}" }
+
+[rules.action]
+redirect = { target = "https://geekovski.ru/{rest}", status_code = 301, if_no_file = false }
+
+[[rules]]
+id = "cache-html-pages"
+
+[rules.when]
+methods = ["GET", "HEAD"]
+not = { path = { prefix = "/assets/" } }
+
+[rules.action]
+cache = { ttl_seconds = 300, swr_seconds = 60 }

@@ -4,6 +4,8 @@
     python3 tools/gsc.py sites                 # какие ресурсы доступны
     python3 tools/gsc.py sitemaps              # sitemap в кабинете
     python3 tools/gsc.py submit-sitemap        # добавить sitemap.xml
+    python3 tools/gsc.py submit-sitemap --path news-sitemap.xml  # добавить другой sitemap
+    python3 tools/gsc.py delete-sitemap news-sitemap.xml         # удалить sitemap
     python3 tools/gsc.py pages --days 7        # страницы: показы, клики, CTR, позиция
     python3 tools/gsc.py queries --days 7      # запросы
     python3 tools/gsc.py inspect <url>         # статус индексации конкретной страницы
@@ -119,11 +121,27 @@ def cmd_sitemaps(_a) -> int:
     return 0
 
 
-def cmd_submit(_a) -> int:
+def _sitemap_endpoint(path: str) -> tuple[str, str]:
+    """Собирает полный URL sitemap и путь эндпоинта Search Console API."""
+    target = path if path.startswith(("http://", "https://")) else SITE + path.lstrip("/")
     q = urllib.parse.quote(SITE, safe="")
-    sm = urllib.parse.quote(SITE + "sitemap.xml", safe="")
-    api("PUT", "/webmasters/v3/sites/%s/sitemaps/%s" % (q, sm))
-    print("sitemap отправлен:", SITE + "sitemap.xml")
+    sm = urllib.parse.quote(target, safe="")
+    return target, "/webmasters/v3/sites/%s/sitemaps/%s" % (q, sm)
+
+
+def cmd_submit(a) -> int:
+    """Отправляет указанный sitemap в Search Console."""
+    target, endpoint = _sitemap_endpoint(a.path)
+    api("PUT", endpoint)
+    print("sitemap отправлен:", target)
+    return 0
+
+
+def cmd_delete_sitemap(a) -> int:
+    """Удаляет указанный sitemap из Search Console."""
+    target, endpoint = _sitemap_endpoint(a.path)
+    api("DELETE", endpoint)
+    print("sitemap удалён:", target)
     return 0
 
 
@@ -184,7 +202,13 @@ def main() -> int:
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("sites").set_defaults(func=cmd_sites)
     sub.add_parser("sitemaps").set_defaults(func=cmd_sitemaps)
-    sub.add_parser("submit-sitemap").set_defaults(func=cmd_submit)
+    sub_sm = sub.add_parser("submit-sitemap", help="отправить sitemap (по умолчанию sitemap.xml)")
+    sub_sm.add_argument("--path", default="sitemap.xml",
+                        help="относительный путь или URL sitemap (по умолчанию sitemap.xml)")
+    sub_sm.set_defaults(func=cmd_submit)
+    del_sm = sub.add_parser("delete-sitemap", help="удалить sitemap из Search Console")
+    del_sm.add_argument("path", help="относительный путь или URL sitemap (например, news-sitemap.xml)")
+    del_sm.set_defaults(func=cmd_delete_sitemap)
     for name, fn in (("pages", cmd_pages), ("queries", cmd_queries)):
         p = sub.add_parser(name)
         p.add_argument("--days", type=int, default=7)

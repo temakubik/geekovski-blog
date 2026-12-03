@@ -1132,7 +1132,7 @@ def hero(p):
 HOME_TITLE = "GEEKOVSKI — игры, технологии и кино: разборы и новости"
 HOME_DESC = ("Разборы новостей игровой индустрии, техники, кино и AI: проверяемые факты, "
              "источники и даты. Xbox, PlayStation, Nintendo Switch, PC, VR и гаджеты.")
-HOME_POST_LIMIT = 12
+HOME_POST_LIMIT = 30
 
 
 def rubric_links(current=None):
@@ -2286,17 +2286,21 @@ def news_sitemap(posts, now=None):
 
 def robots_txt():
     """Разрешаем обход поисковым и AI-краулерам, отсекаем UTM-дубли для Яндекса."""
-    bots = ["YandexBot", "Googlebot", "Bingbot", "GPTBot", "OAI-SearchBot", "ChatGPT-User",
+    bots = ["Googlebot", "Bingbot", "GPTBot", "OAI-SearchBot", "ChatGPT-User",
             "ClaudeBot", "Claude-SearchBot", "PerplexityBot", "Amazonbot", "Applebot",
             "Applebot-Extended"]
-    lines = ["# GEEKOVSKI — robots.txt", "User-agent: *", "Allow: /",
+    lines = ["# GEEKOVSKI — robots.txt",
+             "User-agent: *",
+             "Allow: /",
+             "",
+             "User-agent: Yandex",
+             "Allow: /",
              "Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term&yclid&ysclid&fbclid&etext&from /",
              ""]
     lines += ["User-agent: %s" % b for b in bots]
     lines += ["Allow: /", "",
               "Sitemap: %s/sitemap.xml" % SITE["url"],
-              "Sitemap: %s/news-sitemap.xml" % SITE["url"],
-              "Host: %s" % SITE["url"], ""]
+              "Sitemap: %s/news-sitemap.xml" % SITE["url"], ""]
     return "\n".join(lines)
 
 
@@ -3049,8 +3053,8 @@ TITLE_REDIRECTS = {
 def is_thin_title(slug) -> bool:
     """Порог качества карточки тайтла для индексации.
 
-    Карточка попадает в индекс и sitemap.xml, если в описании >= 80 слов,
-    либо >= 50 слов и есть хотя бы одна связанная статья блога.
+    Карточка попадает в индекс и sitemap.xml, если в описании >= 100 слов,
+    либо >= 70 слов и есть минимум две связанные статьи блога.
     Тонкие календарные заглушки остаются доступными по ссылкам (noindex,follow),
     но не расходуют краулинговый бюджет и не размывают качество сайта.
     """
@@ -3061,7 +3065,7 @@ def is_thin_title(slug) -> bool:
         return True
     wc = len(re.findall(r"[A-Za-zА-Яа-яЁё0-9]+", t.get("body") or ""))
     post_mentions = sum(1 for m in TITLE_ARTICLES.get(slug, []) if m.get("kind") == "post")
-    return not (wc >= 80 or (wc >= 50 and post_mentions >= 1))
+    return not (wc >= 100 or (wc >= 70 and post_mentions >= 2))
 TITLES = {}
 TITLE_ALIASES = {}
 TITLE_MENTION_PATTERN = None

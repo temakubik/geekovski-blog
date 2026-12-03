@@ -62,14 +62,17 @@ def webmaster(token, days):
     out = {}
 
     def explain(exc):
-        """404/400 у Вебмастера — это чаще всего инцидент на стороне Яндекса.
-
-        `HOST_NOT_LOADED` («Host is not loaded in Ya.Webmaster yet») приходит, когда
-        данные сайта не выгружаются: в кабинете в такие дни висит баннер «данные
-        временно не обновляются». Это не наша поломка и не повод чинить токен.
-        """
+        """Расшифровывает ошибки API Вебмастера по коду и телу ответа."""
+        body = ""
+        if isinstance(exc, urllib.error.HTTPError):
+            try:
+                body = exc.read().decode("utf-8", "replace")
+            except Exception:
+                body = ""
         text = str(exc)
-        if "404" in text or "400" in text:
+        if "HOST_NOT_LOADED" in body or "HOST_NOT_LOADED" in text:
+            return "сайт ещё не загружен в индекс Яндекса (HOST_NOT_LOADED)"
+        if (isinstance(exc, urllib.error.HTTPError) and exc.code in (400, 404)) or "404" in text or "400" in text:
             return "данные Вебмастера временно недоступны (инцидент на стороне Яндекса)"
         return text[:60]
 
@@ -81,11 +84,24 @@ def webmaster(token, days):
         out["indexed_error"] = explain(e)
     try:
         diag = api(base + "/diagnostics", token)
-        problems = [k for k, v in (diag.get("problems") or {}).items()
-                    if v.get("state") == "PRESENT" and v.get("severity") in ("FATAL", "CRITICAL")]
-        out["fatal_problems"] = problems
+        present = {k: v for k, v in (diag.get("problems") or {}).items()
+                   if v.get("state") == "PRESENT"}
+        out["fatal_problems"] = [
+            k for k, v in present.items() if v.get("severity") in ("FATAL", "CRITICAL")
+        ]
+        out["warning_problems"] = [
+            k for k, v in present.items() if v.get("severity") == "POSSIBLE_PROBLEM"
+        ]
     except Exception as e:
         out.setdefault("indexed_error", explain(e))
+    # Читаем оба списка карт сайта (добавленные вручную и известные индексатору).
+    for key, ep in (("user_sitemaps_count", "/user-added-sitemaps"),
+                    ("sitemaps_count", "/sitemaps")):
+        try:
+            sm = api(base + ep, token)
+            out[key] = len(sm.get("sitemaps") or [])
+        except Exception as e:
+            out.setdefault("sitemaps_error", explain(e))
     try:
         to = date.today()
         frm = to - timedelta(days=days)
@@ -158,9 +174,14 @@ def main():
                              % (fmt(w.get("indexed")), fmt(w.get("excluded"))))
                 lines.append("Показы в поиске: %s · клики: %s"
                              % (fmt(w.get("shows")), fmt(w.get("clicks"))))
+                if "user_sitemaps_count" in w or "sitemaps_count" in w:
+                    lines.append("Карты сайта в Вебмастере: добавлено %s · в базе %s"
+                                 % (fmt(w.get("user_sitemaps_count")), fmt(w.get("sitemaps_count"))))
                 if w.get("fatal_problems"):
                     lines.append("Критичные проблемы Вебмастера: %s" % ", ".join(w["fatal_problems"]))
-                for k in ("indexed_error", "queries_error"):
+                if w.get("warning_problems"):
+                    lines.append("Предупреждения Вебмастера: %s" % ", ".join(w["warning_problems"]))
+                for k in ("indexed_error", "queries_error", "sitemaps_error"):
                     if w.get(k):
                         lines.append("%s: %s" % (k, w[k]))
         except urllib.error.HTTPError as e:
