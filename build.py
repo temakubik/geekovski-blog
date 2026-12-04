@@ -814,6 +814,9 @@ def image_tag(src, alt="", priority=False):
     webp = webp_variant(path)
     if webp and path is not None:
         rel = "/assets/img/" + webp.name
+        # Сердце картинки — тоже webp: иначе JPEG остаётся в сборке вторым файлом
+        # и удваивает вес артефакта (а деплой льёт его целиком).
+        img = f'<img src="{rel}" alt="{html.escape(alt)}"{dimensions} {loading}>'
         return f'<picture><source srcset="{rel}" type="image/webp">{img}</picture>'
     return img
 

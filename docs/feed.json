@@ -8,6 +8,80 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-04-1500-pc-gaming-show-most-wanted.html",
+   "url": "https://geekovski.ru/2026-12-04-1500-pc-gaming-show-most-wanted.html",
+   "title": "Divinity стала главной игрой PC Gaming Show",
+   "summary": "PC Gamer назвала двадцать самых ожидаемых игр для ПК — первое место у Divinity от Larian, следом «Ведьмак 4» и Alien: Isolation 2. Заодно шоу принесло дату The Talos Principle 3, ремастер Alien Trilogy и возвращение Prison Architect 2.",
+   "date_published": "2026-12-04T15:00:00+03:00",
+   "date_modified": "2026-12-04T15:00:00+03:00",
+   "tags": [
+    "PC-игры"
+   ],
+   "image": "https://geekovski.ru/assets/img/pc-gaming-show-divinity.jpg",
+   "_sources": [
+    {
+     "name": "Games Press — пресс-релиз PC Gaming Show: Most Wanted 2026",
+     "url": "https://www.gamespress.com/Everything-Announced-at-PC-Gaming-Show-Most-Wanted-Sponsored-By-Pot-No"
+    },
+    {
+     "name": "PC Gamer — всё, что показали на шоу",
+     "url": "https://www.pcgamer.com/gaming-industry/events-conferences/everything-announced-at-the-pc-gaming-show-most-wanted-2026/"
+    },
+    {
+     "name": "PC Gamer — Divinity возглавила топ-20",
+     "url": "https://www.pcgamer.com/games/rpg/divinity-has-more-lines-of-dialogue-than-baldurs-gate-3-and-will-let-you-customise-your-lizard-characters-genitals-so-its-no-surprise-its-topped-the-pc-gaming-show-most-wanted-list-for-2026/"
+    },
+    {
+     "name": "PC Gamer — Винке о выборе и последствиях в Divinity",
+     "url": "https://www.pcgamer.com/games/rpg/divinitys-choices-make-bg3-look-like-it-was-a-linear-game-says-larian-boss-swen-vincke/"
+    },
+    {
+     "name": "PC Gamer — элементарные взаимодействия в бою Divinity",
+     "url": "https://pcgamer.com/games/rpg/larian-design-lead-on-divinity-combat-the-big-thing-that-is-coming-back-is-the-elemental-interactions"
+    },
+    {
+     "name": "IGN — новые подробности Divinity",
+     "url": "https://ign.com/articles/larian-studios-share-new-divinity-details-with-promises-that-it-will-be-even-more-massive-and-interactive-than-baldurs-gate-3"
+    },
+    {
+     "name": "Steam — The Talos Principle 3",
+     "url": "https://store.steampowered.com/app/3703630/"
+    },
+    {
+     "name": "Steam — Alien Trilogy: Definitive Edition",
+     "url": "https://store.steampowered.com/app/5023310/"
+    },
+    {
+     "name": "Steam — STRANGER THAN HEAVEN",
+     "url": "https://store.steampowered.com/app/4260840/"
+    },
+    {
+     "name": "Steam — Dungeons & Dragons: Long Rest Tavern",
+     "url": "https://store.steampowered.com/app/2837690/"
+    },
+    {
+     "name": "Steam — Frostrail",
+     "url": "https://store.steampowered.com/app/3517740/"
+    },
+    {
+     "name": "Steam — Guns of Eschaton",
+     "url": "https://store.steampowered.com/app/3734220/"
+    },
+    {
+     "name": "Steam — TROLLHEIM: GNOMES",
+     "url": "https://store.steampowered.com/app/4139890/"
+    },
+    {
+     "name": "DTF — все анонсы шоу",
+     "url": "https://dtf.ru/games/5452345-anonsy-igr-na-pc-gaming-show"
+    },
+    {
+     "name": "Игромания — все анонсы и трейлеры",
+     "url": "https://www.igromania.ru/article/34447/pc-gaming-show-most-wanted-2026-chto-pokazhut-na-novom-shou-s-igrami-dlya-pk/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-04-1200-qwen4-otkrytye-vesa.html",
    "url": "https://geekovski.ru/2026-12-04-1200-qwen4-otkrytye-vesa.html",
    "title": "Qwen открыла веса Qwen4: 35B и миллион токенов",
