@@ -65,7 +65,7 @@
     chip.textContent = it.cn;
     const time = document.createElement('time');
     time.dateTime = it.iso;
-    time.textContent = it.d;
+    time.textContent = it.rel || it.d;
     meta.append(chip, time);
 
     const h3 = document.createElement('h3');

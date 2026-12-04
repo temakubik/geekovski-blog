@@ -397,9 +397,9 @@ def nav(theme, canonical):
     if theme == "editorial":
         links = [("/", "Блог", NAV_COUNTS["posts"], "blog"),
                  (CATEGORIES_PATH, "Категории", len(CATS), "categories"),
-                 ("/avtory/", "Авторы", None, "authors"), ("/calendar/", "Календарь", None, "calendar"),
+                 ("/calendar/", "Анонсы", None, "calendar"),
                  ("/digests/", "Дайджесты", NAV_COUNTS["digests"], "digests"),
-                 (CATALOG_PATH, "Каталог", NAV_COUNTS["titles"], "catalog")]
+                 (CATALOG_PATH, "Медиатека", NAV_COUNTS["titles"], "catalog")]
         route = urllib.parse.urlsplit(canonical or "").path
         section = next((path for path, *_ in links[1:] if route.startswith(path)), "/")
         if route.strip("/") in CAT_NAME:
@@ -483,7 +483,6 @@ document.documentElement.dataset.js = '';
 try {{
   const mode = localStorage.getItem('gv-mode');
   if (mode) document.documentElement.dataset.mode = mode;
-  if (localStorage.getItem('gv-sidebar') === 'compact') document.documentElement.dataset.sidebar = 'compact';
 }} catch (e) {{}}
 </script>
 {jsonld}
@@ -501,7 +500,7 @@ try {{
       <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Открыть меню"><span></span><span></span><span></span></button>
     </div>
   </div>
-{sidebar_toggle}</header>
+</header>
 {content}
 <footer class="foot">
   <div class="wrap foot__in">
@@ -522,24 +521,6 @@ document.querySelector('.theme-toggle')?.addEventListener('click', () => {{
   r.dataset.mode = mode === 'light' ? 'dark' : 'light';
   try {{ localStorage.setItem('gv-mode', r.dataset.mode); }} catch (e) {{}}
 }});
-const sidebarButton = document.querySelector('.sidebar-toggle');
-if (sidebarButton) {{
-  const root = document.documentElement;
-  function updateSidebarLabel(compact) {{
-    const label = compact ? 'Развернуть меню' : 'Свернуть меню';
-    sidebarButton.setAttribute('aria-expanded', String(!compact));
-    sidebarButton.setAttribute('aria-label', label);
-    sidebarButton.title = label;
-  }}
-  updateSidebarLabel(root.dataset.sidebar === 'compact');
-  sidebarButton.addEventListener('click', () => {{
-    const compact = root.dataset.sidebar !== 'compact';
-    if (compact) root.dataset.sidebar = 'compact';
-    else delete root.dataset.sidebar;
-    updateSidebarLabel(compact);
-    try {{ localStorage.setItem('gv-sidebar', compact ? 'compact' : 'full'); }} catch (e) {{}}
-  }});
-}}
 const menuButton = document.querySelector('.menu-toggle');
 const siteNav = document.querySelector('#site-nav');
 function closeMenu() {{
@@ -1058,13 +1039,7 @@ def page(title, desc, content, theme, og_image=None, canonical=None, jsonld="",
         skip_link='<a class="skip-link" href="#main-content">К содержанию</a>' if editorial else "",
         brand_mark=('<img class="brand__mark" src="/assets/img/geekovski-icon.svg" '
                     'alt="" width="32" height="32">') if editorial else "",
-        sidebar_toggle=(
-            '    <button class="sidebar-toggle" type="button" aria-controls="site-nav" aria-expanded="true" '
-            'aria-label="Свернуть меню" title="Свернуть меню">'
-            f'{sidebar_icon("collapse")}</button>\n'
-            if editorial else ""),
-        side_links=(f'<div class="top__links"><a href="/rss.xml">RSS</a>'
-                    f'<a href="{SITE["vk"]}">ВКонтакте</a></div>') if editorial else "",
+        side_links="",
         og_image_meta=og_image_meta(og_image, og_alt or title),
         og_url=og_url, canonical=canonical_tag, robots=robots, og_type=og_type,
         article_meta=article_meta, jsonld=jsonld,
@@ -1091,7 +1066,7 @@ def first_sentence(text, limit=170):
     return sent
 
 
-def card(p, theme, big=False, summary=True, heading="h3", priority=False):
+def card(p, theme, big=False, summary=True, heading="h3", priority=False, time_label=None):
     cat = p["category"]
     cover = '<div class="card__cover">%s</div>' % image_tag(p["cover"], priority=priority) if p["cover"] else ""
     # чип рубрики — ссылка: даёт краулеру путь из каждой карточки в раздел
@@ -1102,7 +1077,7 @@ def card(p, theme, big=False, summary=True, heading="h3", priority=False):
 {sum_block}{footer}  </div>
 </article>""".format(
         cls="big" if big else "", cat=cat, catname=CAT_NAME.get(cat, cat), head_tag=heading,
-        date=p["date"].strftime("%d.%m"), isodt=iso(p["date"]),
+        date=time_label or p["date"].strftime("%d.%m"), isodt=iso(p["date"]),
         slug=p["slug"], title=html.escape(p["title"]),
         sum_block=('    <p class="card__sum">%s</p>\n'
                    % html.escape(first_sentence(p["summary"] or plain(p["body"], 130),
@@ -1167,6 +1142,7 @@ def home_feed_json(posts):
             "c": p["category"],
             "cn": CAT_NAME.get(p["category"], p["category"]),
             "d": p["date"].strftime("%d.%m"),
+            "rel": ago_label(p["date"]),
             "iso": iso(p["date"]),
         }
         if cover:
@@ -1180,21 +1156,145 @@ def home_feed_json(posts):
     return json.dumps(out, ensure_ascii=False, separators=(",", ":"))
 
 
-def editorial_front(posts):
-    intro = ('''<header class="home-intro">
-  <h1>Игры, технологии и кино</h1>
-  <p>Новости и разборы с источниками.<br> Без маркетингового сиропа.</p>
-</header>''')
-    top_cards = "\n".join(card(p, "editorial", big=i == 0, summary=i == 0, priority=i == 0)
-                           for i, p in enumerate(posts[:3]))
-    fresh = f'<div class="home-stories">{top_cards}</div>' if top_cards else '<p class="home-empty">Публикаций пока нет.</p>'
-    first = (f'<section class="home-front" aria-labelledby="fresh-title">'
-             f'<div class="home-edition"><h2 id="fresh-title">Свежие материалы</h2>'
-             f'<a href="/archive/">Архив публикаций <span aria-hidden="true">↗</span></a></div>{fresh}</section>')
+WEEKDAYS_FULL = ("Понедельник", "Вторник", "Среда", "Четверг", "Пятница", "Суббота", "Воскресенье")
+MONTHS_SHORT = ("ЯНВ", "ФЕВ", "МАР", "АПР", "МАЙ", "ИЮН", "ИЮЛ", "АВГ", "СЕН", "ОКТ", "НОЯ", "ДЕК")
+
+
+def reading_minutes(p):
+    return max(1, round(len((p["body"] or "").split()) / 180))
+
+
+def ago_label(date, now=None):
+    """«2 ч назад» для свежего, дата для старого."""
+    now = now or datetime.now()
+    seconds = max(0, int((now - date).total_seconds()))
+    if seconds < 3600:
+        minutes = seconds // 60
+        return "только что" if minutes < 5 else f"{minutes} мин назад"
+    hours = seconds // 3600
+    if hours < 24:
+        return f"{hours} ч назад"
+    days = hours // 24
+    if days < 7:
+        return f"{days} {plural(days, 'день', 'дня', 'дней')} назад"
+    return date.strftime("%d.%m")
+
+
+def home_intro(posts, now):
+    today_count = sum(1 for p in posts if p["date"].date() == now.date())
+    line = ("%s, %d %s · %d %s" % (
+        WEEKDAYS_FULL[now.weekday()], now.day, MONTHS_GEN[now.month - 1],
+        today_count, plural(today_count, "материал", "материала", "материалов")))
+    return ('<header class="home-intro"><h1>Игры, технологии и кино</h1>'
+            '<div class="home-intro__aside"><p>Новости и разборы с источниками.<br> Без маркетингового сиропа.</p>'
+            f'<p class="home-intro__today">{line}</p></div></header>')
+
+
+def home_topics(posts):
+    counts = collections.Counter(p["category"] for p in posts)
+    links = [f'<a class="home-topic home-topic--all" href="/">Все <span>{len(posts)}</span></a>']
+    for slug, name in CATS:
+        if counts.get(slug):
+            links.append(f'<a class="home-topic" href="/{slug}/">{name} <span>{counts[slug]}</span></a>')
+    return f'<nav class="home-topics" aria-label="Рубрики">{"".join(links)}</nav>'
+
+
+def home_lead(p):
+    cover = f'<div class="home-lead__cover">{image_tag(p["cover"], priority=True)}</div>' if p["cover"] else ""
+    summary = first_sentence(p["summary"] or plain(p["body"], 150), limit=150)
+    return ('<article class="home-lead__big">'
+            f'{cover}'
+            '<div class="home-lead__body">'
+            f'<div class="home-lead__meta"><a class="chip cat-{p["category"]}" href="/{p["category"]}/">'
+            f'{CAT_NAME.get(p["category"], p["category"])}</a>'
+            f'<time datetime="{iso(p["date"])}">{ago_label(p["date"])}</time></div>'
+            f'<h3 class="home-lead__title"><a href="/{p["slug"]}.html">{html.escape(p["title"])}</a></h3>'
+            f'<p class="home-lead__sum">{html.escape(summary)}</p>'
+            f'<span class="home-lead__read">{reading_minutes(p)} мин чтения</span>'
+            '</div></article>')
+
+
+def home_rail(p):
+    pic = (f'<span class="home-rail__pic">{image_tag(p["cover"], alt="")}</span>' if p["cover"]
+           else '<span class="home-rail__pic home-rail__pic--empty" aria-hidden="true"></span>')
+    return (f'<a class="home-rail" href="/{p["slug"]}.html">{pic}'
+            f'<span class="home-rail__text"><span class="home-rail__title">{html.escape(p["title"])}</span>'
+            f'<span class="home-rail__time">{ago_label(p["date"])}</span></span></a>')
+
+
+def home_calendar(entries, today):
+    upcoming = [e for e in entries if e["day"] >= today][:4]
+    if not upcoming:
+        return ""
+    items = []
+    for e in upcoming:
+        kind = calendar_kind(e)
+        cover = collection_cover(e["cover"])
+        thumb = f'<span class="home-cal__thumb">{image_tag(cover)}</span>' if cover else ""
+        items.append(
+            f'<a class="home-cal__item" href="{e["href"]}">'
+            f'<span class="home-cal__date"><b>{e["day"].day}</b><i>{MONTHS_SHORT[e["day"].month - 1]}</i></span>'
+            f'{thumb}'
+            f'<span class="home-cal__text"><span class="home-cal__title">{html.escape(e["title"])}</span>'
+            f'<span class="home-cal__kind">{TITLE_KINDS[kind][0]}</span></span></a>')
+    month = MONTHS_NOM[upcoming[0]["day"].month - 1].lower()
+    return ('<section class="home-cal" aria-labelledby="home-cal-title">'
+            f'<div class="home-cal__head"><h2 id="home-cal-title">Ближайшие релизы · {month}</h2>'
+            '<a href="/calendar/">Весь календарь ↗</a></div>'
+            f'<div class="home-cal__row">{"".join(items)}</div></section>')
+
+
+def home_digest(d):
+    summary = first_sentence(d["summary"] or plain(d["body"], 140), limit=140)
+    return (f'<a class="home-digest" href="/digests/{d["slug"]}.html">'
+            f'<span class="home-digest__label">Дайджест · {ru_date(d["date"])}</span>'
+            f'<span class="home-digest__title">{html.escape(d["title"])}</span>'
+            f'<span class="home-digest__sum">{html.escape(summary)}</span>'
+            '<span class="home-digest__go">Читать выпуск ↗</span></a>')
+
+
+def home_longread(p):
+    cover = f'<span class="home-longread__cover">{image_tag(p["cover"])}</span>' if p["cover"] else ""
+    summary = first_sentence(p["summary"] or plain(p["body"], 160), limit=160)
+    return (f'<a class="home-longread" href="/{p["slug"]}.html">{cover}'
+            '<span class="home-longread__body">'
+            '<span class="home-longread__label">Лонгрид недели</span>'
+            f'<span class="home-longread__title">{html.escape(p["title"])}</span>'
+            f'<span class="home-longread__sum">{html.escape(summary)}</span>'
+            f'<span class="home-longread__meta">Редакция GEEKOVSKI · {reading_minutes(p)} мин чтения</span>'
+            '</span></a>')
+
+
+def editorial_front(posts, digests=None, cal_entries=None):
+    now = datetime.now()
+    intro = home_intro(posts, now)
+    topics = home_topics(posts)
+    lead = ""
+    if posts:
+        rail = "".join(home_rail(p) for p in posts[1:4])
+        lead = (f'<div class="home-lead">{home_lead(posts[0])}'
+                f'<div class="home-lead__rail">{rail}</div></div>')
+    else:
+        lead = '<p class="home-empty">Публикаций пока нет.</p>'
+    first = ('<section class="home-front" aria-labelledby="fresh-title">'
+             '<div class="home-edition"><h2 id="fresh-title">Свежие материалы</h2>'
+             '<a href="/archive/">Архив публикаций <span aria-hidden="true">↗</span></a></div>'
+             f'{lead}</section>')
+    calendar_block = home_calendar(cal_entries or [], now.date())
 
     more = ""
-    if len(posts) > 3:
-        cards = "\n".join(card(p, "editorial", summary=False) for p in posts[3:HOME_POST_LIMIT])
+    rest = posts[4:HOME_POST_LIMIT]
+    if rest:
+        digest_block = home_digest(digests[0]) if digests else ""
+        longread = max(rest, key=reading_minutes) if rest else None
+        longread_block = home_longread(longread) if longread else ""
+        cards = []
+        for i, p in enumerate(rest):
+            cards.append(card(p, "editorial", summary=False, time_label=ago_label(p["date"])))
+            if i == 5 and digest_block:
+                cards.append(digest_block)
+            if i == 8 and longread_block:
+                cards.append(longread_block)
         has_rest = len(posts) > HOME_POST_LIMIT
         grid_attrs = (
             f' data-feed-grid data-feed-src="{html.escape(HOME_FEED_URL, quote=True)}" '
@@ -1208,21 +1308,23 @@ def editorial_front(posts):
             '<div class="feed-sentinel" data-feed-sentinel aria-hidden="true"></div>'
             '</div>'
         ) if has_rest else ""
-        more = (f'<section class="home-more" aria-labelledby="more-title"><div class="section-head">'
-                f'<h2 id="more-title">Ещё из блога</h2></div><div class="editorial-grid"{grid_attrs}>{cards}</div>'
+        more = ('<section class="home-more" aria-labelledby="more-title"><div class="section-head">'
+                '<h2 id="more-title">Ещё из блога</h2>'
+                f'<span class="section-head__meta">Показано {min(len(posts), HOME_POST_LIMIT)} из {len(posts)}</span>'
+                f'</div><div class="editorial-grid"{grid_attrs}>{"".join(cards)}</div>'
                 f'{loader}'
-                f'<a class="archive-door" href="/archive/">Весь архив по месяцам <span aria-hidden="true">↗</span></a></section>')
-    return f'<main class="wrap home">{intro}{first}{more}</main>'
+                '<a class="archive-door" href="/archive/">Весь архив по месяцам <span aria-hidden="true">↗</span></a></section>')
+    return f'<main class="wrap home">{intro}{topics}{first}{calendar_block}{more}</main>'
 
 
-def render_index(posts, theme):
+def render_index(posts, theme, digests=None, cal_entries=None):
     if theme == "editorial":
         extras = []
         if posts and posts[0].get("cover"):
             extras.append(preload_cover_tag(posts[0]["cover"]))
         if len(posts) > HOME_POST_LIMIT:
             extras.append(f'<script defer src="{html.escape(HOME_FEED_JS, quote=True)}"></script>')
-        return page(HOME_TITLE, HOME_DESC, editorial_front(posts), theme,
+        return page(HOME_TITLE, HOME_DESC, editorial_front(posts, digests, cal_entries), theme,
                     canonical=SITE["url"] + "/", og_alt="GEEKOVSKI — игры, технологии и кино",
                     head_extra="\n".join(x for x in extras if x),
                     jsonld=ldjson(ld_org(), ld_website(),
@@ -2609,7 +2711,7 @@ def build(theme, out_dir, content_dir=None):
     NAV_COUNTS["digests"] = len(digests)
     NAV_COUNTS["titles"] = len(TITLES)
     NAV_COUNTS["calendars"] = sum(1 for e in cal_entries if e["day"] >= datetime.now().date())
-    (out / "index.html").write_text(render_index(posts, theme), encoding="utf-8")
+    (out / "index.html").write_text(render_index(posts, theme, digests, cal_entries), encoding="utf-8")
     archive_dir = out / "archive"
     archive_dir.mkdir(exist_ok=True)
     (archive_dir / "index.html").write_text(render_archive(months, theme), encoding="utf-8")
@@ -2771,15 +2873,6 @@ def platform_text(platforms):
 WEEKDAYS_SHORT = ("пн", "вт", "ср", "чт", "пт", "сб", "вс")
 
 
-def ru_plural(count, one, few, many):
-    """Русская форма слова для числа: 1 релиз, 2 релиза, 5 релизов."""
-    if count % 10 == 1 and count % 100 != 11:
-        return one
-    if 2 <= count % 10 <= 4 and not 12 <= count % 100 <= 14:
-        return few
-    return many
-
-
 def calendar_kind(entry):
     """Тип релиза записи календаря: игра, фильм, сериал или гаджет."""
     title = TITLES.get(entry["slug"], {})
@@ -2816,7 +2909,7 @@ def calendar_month_strip(entries, today):
                  f'<span class="calendar-density__num">{number}</span>')
         if kinds:
             count = len(kinds)
-            note = f'{number} {MONTHS_GEN[month - 1]}: {count} {ru_plural(count, "релиз", "релиза", "релизов")}'
+            note = f'{number} {MONTHS_GEN[month - 1]}: {count} {plural(count, "релиз", "релиза", "релизов")}'
             items.append(f'<li class="{" ".join(classes)}"><a href="#day-{day.isoformat()}"'
                          f' aria-label="{note}">{inner}</a></li>')
         else:
@@ -2832,7 +2925,7 @@ def calendar_month_strip(entries, today):
         '<p>Плотность анонсов по дням</p>'
         f'<span class="calendar-density__legend">{legend}</span>'
         f'<span>{archive_month_name("%04d-%02d" % (year, month))} · {total} '
-        f'{ru_plural(total, "анонс", "анонса", "анонсов")}</span>'
+        f'{plural(total, "анонс", "анонса", "анонсов")}</span>'
         f'</div><ol class="calendar-density__row">{"".join(items)}</ol></section>'
     )
 
@@ -2956,7 +3049,7 @@ def render_calendar_page(entries, theme, today=None):
             f'<span class="calendar-day__wd">{WEEKDAYS_SHORT[day.weekday()]}</span>'
             f'</time>'
             f'<span class="calendar-day__month">{MONTHS_GEN[day.month - 1]}</span>{year_part}{state}'
-            f'<span class="calendar-day__count">{count} {ru_plural(count, "релиз", "релиза", "релизов")}</span>'
+            f'<span class="calendar-day__count">{count} {plural(count, "релиз", "релиза", "релизов")}</span>'
             f'</header>'
             f'<div class="collection-grid calendar-day__grid">{"".join(cards)}</div></section>'
         )
