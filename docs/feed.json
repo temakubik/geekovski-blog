@@ -8,6 +8,44 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-04-1200-qwen4-otkrytye-vesa.html",
+   "url": "https://geekovski.ru/2026-12-04-1200-qwen4-otkrytye-vesa.html",
+   "title": "Qwen открыла веса Qwen4: 35B и миллион токенов",
+   "summary": "Alibaba выложила Qwen4-35B-A3B под Apache 2.0 — первую модель поколения Qwen4 с открытыми весами. 35 млрд параметров, около 3 млрд активных на токен, контекст 1,05 млн токенов, вход текст, картинки и видео. Ровно на следующий день после того, как DeepSeek объявила, при каких условиях будет прятать свои лучшие веса.",
+   "date_published": "2026-12-04T12:00:00+03:00",
+   "date_modified": "2026-12-04T12:00:00+03:00",
+   "tags": [
+    "AI"
+   ],
+   "image": "https://geekovski.ru/assets/img/qwen4-otkrytye-vesa-rack.jpg",
+   "_sources": [
+    {
+     "name": "Qwen Cloud — карточка Qwen4-35B-A3B, лимиты и модальности",
+     "url": "https://www.qwencloud.com/models/qwen4-35b-a3b"
+    },
+    {
+     "name": "Hugging Face — карточка модели Qwen4-35B-A3B",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+     "name": "Хабр — разбор релиза: архитектура, бенчмарки, тарифы Model Studio",
+     "url": "https://habr.com/ru/articles/1115760/"
+    },
+    {
+     "name": "DeepSeek — политика управления системными рисками, PDF",
+     "url": "https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf"
+    },
+    {
+     "name": "CASRAI — разбор уровней L1–L3 и условий открытых весов",
+     "url": "https://casrai.org/news/deepseek-systemic-risk-policy-open-weight-release-limits-2026"
+    },
+    {
+     "name": "Qwen — блог релиза Qwen4-Max (16 ноября, только API)",
+     "url": "https://qwen.ai/blog?id=qwen4-max"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-04-1000-monster-hunter-wilds-switch-2.html",
    "url": "https://geekovski.ru/2026-12-04-1000-monster-hunter-wilds-switch-2.html",
    "title": "Monster Hunter Wilds на Switch 2: 432p и карта-ключ",

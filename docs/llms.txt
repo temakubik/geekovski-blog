@@ -19,18 +19,19 @@
 - [Гаджеты](https://geekovski.ru/gadgets/): 48 материалов
 - [Кино](https://geekovski.ru/kino/): 33 материала
 - [Сериалы](https://geekovski.ru/serialy/): 13 материалов
-- [AI](https://geekovski.ru/ai/): 52 материала
+- [AI](https://geekovski.ru/ai/): 53 материала
 - [Дайджесты](https://geekovski.ru/digests/): короткие выпуски новостей
 - [Календарь анонсов](https://geekovski.ru/calendar/): подтверждённые даты релизов игр, фильмов и сериалов
 
 ## Авторы
 
-- [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 100 материалов; лента автора — https://geekovski.ru/avtory/seva.xml
+- [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 101 материал; лента автора — https://geekovski.ru/avtory/seva.xml
 - [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 128 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
 - [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 46 материалов; лента автора — https://geekovski.ru/avtory/anya.xml
 
 ## Материалы
 
+- [Qwen открыла веса Qwen4: 35B и миллион токенов](https://geekovski.ru/2026-12-04-1200-qwen4-otkrytye-vesa.html): Alibaba выложила Qwen4-35B-A3B под Apache 2.0 — первую модель поколения Qwen4 с открытыми весами. 35 млрд параметров, около 3 млрд активных на токен, контекст 1,05 млн токенов, вход текст, картинки и видео. Ровно на следующий день после того, как DeepSeek объявила, при каких условиях будет прятать свои лучшие веса. (04.12.2026)
 - [Monster Hunter Wilds на Switch 2: 432p и карта-ключ](https://geekovski.ru/2026-12-04-1000-monster-hunter-wilds-switch-2.html): Capcom всё-таки втиснула Monster Hunter Wilds в Switch 2 — почти через два года после PS5 и ПК. Внутри все бесплатные тайтл-апдейты и кросс-плей, снаружи 30 fps, 432p в портативе и коробка с картой-ключом без данных за $39.99. (04.12.2026)
 - [EA показала Iron Man: полёт, кузница и 2027 год](https://geekovski.ru/2026-12-04-0800-iron-man-ea-motive.html): Через четыре года после анонса Motive Studio и EA выкатили трёхминутный трейлер Marvel's Iron Man — с настоящим геймплеем, открытым Чикаго, Обадайей Стейном в роли Айрон Монгера и обещанием «четырёхквадрантного» боя. Игра выходит в 2027-м на PS5, Xbox Series X|S и ПК; точной даты и цены по-прежнему нет. (04.12.2026)
 - [«Critical Role» идёт в кино: фильм по Эксандрии](https://geekovski.ru/2026-12-03-2100-critical-role-eksandriya-film.html): Fox Creator Studios и Critical Role объявили о первом полнометражном фильме — игровом, по миру Эксандрии. Для обеих компаний это первая большая картина, но ни даты, ни каста, ни сюжета в объявлении нет, а слово «хоррор» встречается только в адресе страницы Deadline, не в пресс-релизе. (03.12.2026)
