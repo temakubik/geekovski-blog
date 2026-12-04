@@ -939,10 +939,10 @@ def ld_article(p, url, image_url=None, headline=None):
         author_obj = {"@id": ORG_ID}
     cat_label = CAT_NAME.get(p["category"], p["category"])
     # Сущности (тайтлы), упомянутые в статье — идут в keywords и mentions
-    matched_slugs = [
+    matched_slugs = sorted(
         slug for slug, plist in TITLE_ARTICLES.items()
         if any(x["slug"] == p["slug"] for x in plist)
-    ]
+    )
     keywords = [cat_label] + [TITLES[s]["title"] for s in matched_slugs[:5] if s in TITLES]
     obj = {
         "@type": "Article" if p["kind"] == "digest" else "NewsArticle",
