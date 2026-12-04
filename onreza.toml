@@ -5,15 +5,12 @@ id = "01a22150-acab-7581-8c6e-dfc1d281e901"
 name = "geekovski-blog"
 workspace = "nplx"
 
-# Собираем на платформе тем же скриптом, что и локально: build.py кладёт готовый
-# сайт в docs/. Единственная зависимость — Pillow.
+# Сборка уже лежит в docs/ (её собирает локальный build.py перед пушем).
+# На платформе ничего не запускаем: python+pip в их билдере — единственное место,
+# где деплой стабильно залипал на 30–45 минут. Пусть платформа только раздаёт файлы.
 [build]
-# Pillow ставим внутри команды сборки: отдельный requirements.txt заставляет
-# платформу определять проект как Python-приложение и требовать deploy.entry.
-# pip запускаем только если Pillow нет, и с короткими таймаутами: раньше сборка
-# висела 15 минут и умирала по таймауту платформы, когда залипал PyPI.
 install_command = ""
-command = "python3 -c \"import PIL\" 2>/dev/null || python3 -m pip install --quiet --disable-pip-version-check --no-input --timeout 15 --retries 1 pillow; python3 build.py --theme editorial --out docs --strict-images"
+command = "true"
 output_directory = "docs"
 
 [deploy]
