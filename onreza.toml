@@ -10,8 +10,10 @@ workspace = "nplx"
 [build]
 # Pillow ставим внутри команды сборки: отдельный requirements.txt заставляет
 # платформу определять проект как Python-приложение и требовать deploy.entry.
+# pip запускаем только если Pillow нет, и с короткими таймаутами: раньше сборка
+# висела 15 минут и умирала по таймауту платформы, когда залипал PyPI.
 install_command = ""
-command = "pip install --quiet pillow && python3 build.py --theme editorial --out docs --strict-images"
+command = "python3 -c \"import PIL\" 2>/dev/null || python3 -m pip install --quiet --disable-pip-version-check --no-input --timeout 15 --retries 1 pillow; python3 build.py --theme editorial --out docs --strict-images"
 output_directory = "docs"
 
 [deploy]
