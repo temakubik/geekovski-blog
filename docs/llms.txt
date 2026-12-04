@@ -16,7 +16,7 @@
 - [PlayStation](https://geekovski.ru/playstation/): 28 материалов
 - [PC-игры](https://geekovski.ru/pc/): 48 материалов
 - [VR](https://geekovski.ru/vr/): 8 материалов
-- [Гаджеты](https://geekovski.ru/gadgets/): 48 материалов
+- [Гаджеты](https://geekovski.ru/gadgets/): 49 материалов
 - [Кино](https://geekovski.ru/kino/): 34 материала
 - [Сериалы](https://geekovski.ru/serialy/): 13 материалов
 - [AI](https://geekovski.ru/ai/): 53 материала
@@ -25,12 +25,13 @@
 
 ## Авторы
 
-- [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 101 материал; лента автора — https://geekovski.ru/avtory/seva.xml
+- [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 102 материала; лента автора — https://geekovski.ru/avtory/seva.xml
 - [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 129 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
 - [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 47 материалов; лента автора — https://geekovski.ru/avtory/anya.xml
 
 ## Материалы
 
+- [Snap начала поставки SPECS за $2195](https://geekovski.ru/2026-12-04-2100-snap-specs-postavki.html): Snap открыла отгрузки предзаказов SPECS — автономных AR-очков с дисплеем, двумя Snapdragon и ценой $2195. Первые пары уходят владельцам предзаказов, новые заказы компания обещает отправить только в начале 2027 года. (04.12.2026)
 - [Голливуд купил ютуберов: почти миллиард без звёзд](https://geekovski.ru/2026-12-04-1800-gollivud-kupil-yutuberov.html): A24 подписала с Кейном Парсонсом, автором «Backrooms», трёхлетний контракт first-look — Puck оценивает его в $20 млн, сиквел ещё в $30 млн. Вместе с «Obsession» Карри Баркера и «Iron Lung» Markiplier три фильма выходцев с YouTube собрали около $975 млн при общем бюджете меньше $14 млн. (04.12.2026)
 - [Divinity стала главной игрой PC Gaming Show](https://geekovski.ru/2026-12-04-1500-pc-gaming-show-most-wanted.html): PC Gamer назвала двадцать самых ожидаемых игр для ПК — первое место у Divinity от Larian, следом «Ведьмак 4» и Alien: Isolation 2. Заодно шоу принесло дату The Talos Principle 3, ремастер Alien Trilogy и возвращение Prison Architect 2. (04.12.2026)
 - [Qwen открыла веса Qwen4: 35B и миллион токенов](https://geekovski.ru/2026-12-04-1200-qwen4-otkrytye-vesa.html): Alibaba выложила Qwen4-35B-A3B под Apache 2.0 — первую модель поколения Qwen4 с открытыми весами. 35 млрд параметров, около 3 млрд активных на токен, контекст 1,05 млн токенов, вход текст, картинки и видео. Ровно на следующий день после того, как DeepSeek объявила, при каких условиях будет прятать свои лучшие веса. (04.12.2026)

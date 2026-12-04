@@ -8,6 +8,48 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-04-2100-snap-specs-postavki.html",
+   "url": "https://geekovski.ru/2026-12-04-2100-snap-specs-postavki.html",
+   "title": "Snap начала поставки SPECS за $2195",
+   "summary": "Snap открыла отгрузки предзаказов SPECS — автономных AR-очков с дисплеем, двумя Snapdragon и ценой $2195. Первые пары уходят владельцам предзаказов, новые заказы компания обещает отправить только в начале 2027 года.",
+   "date_published": "2026-12-04T21:00:00+03:00",
+   "date_modified": "2026-12-04T21:00:00+03:00",
+   "tags": [
+    "Гаджеты"
+   ],
+   "image": "https://geekovski.ru/assets/img/specs-snap-ochki.jpg",
+   "_sources": [
+    {
+     "name": "SPECS Newsroom — SPECS AR Glasses Begin Shipping",
+     "url": "https://newsroom.snap.com/specs-start-shipping-today"
+    },
+    {
+     "name": "SPECS — продуктовая страница и FAQ",
+     "url": "https://www.specs.com/"
+    },
+    {
+     "name": "The Verge — Snap's $2,195 AR glasses are here",
+     "url": "https://www.theverge.com/gadgets/1049387/snap-specs-ar-smart-glasses-shipping"
+    },
+    {
+     "name": "The Verge — hands-on SPECS AR glasses",
+     "url": "https://www.theverge.com/tech/996422/snap-specs-hands-on-ar-glasses"
+    },
+    {
+     "name": "The Verge — Google Android XR и очки Warby Parker и Gentle Monster",
+     "url": "https://www.theverge.com/tech/1031647/google-android-xr-warby-parker-gentle-monster-hands-on"
+    },
+    {
+     "name": "The Verge — Ray-Ban Meta Gen 3 и аудио-очки",
+     "url": "https://www.theverge.com/tech/999281/ray-ban-meta-audio-glasses-meta-connect-2026"
+    },
+    {
+     "name": "Deadline — Snap Swings To Profit As SPECS Set To Roll Out",
+     "url": "https://deadline.com/2026/11/snap-swings-to-profit-as-specs-set-to-roll-out-1237213487/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-04-1800-gollivud-kupil-yutuberov.html",
    "url": "https://geekovski.ru/2026-12-04-1800-gollivud-kupil-yutuberov.html",
    "title": "Голливуд купил ютуберов: почти миллиард без звёзд",
