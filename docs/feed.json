@@ -8,6 +8,64 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-04-0800-iron-man-ea-motive.html",
+   "url": "https://geekovski.ru/2026-12-04-0800-iron-man-ea-motive.html",
+   "title": "EA показала Iron Man: полёт, кузница и 2027 год",
+   "summary": "Через четыре года после анонса Motive Studio и EA выкатили трёхминутный трейлер Marvel's Iron Man — с настоящим геймплеем, открытым Чикаго, Обадайей Стейном в роли Айрон Монгера и обещанием «четырёхквадрантного» боя. Игра выходит в 2027-м на PS5, Xbox Series X|S и ПК; точной даты и цены по-прежнему нет.",
+   "date_published": "2026-12-04T08:00:00+03:00",
+   "date_modified": "2026-12-04T08:00:00+03:00",
+   "tags": [
+    "PlayStation"
+   ],
+   "image": "https://geekovski.ru/assets/img/iron-man-ea-motive.jpg",
+   "_sources": [
+    {
+     "name": "EA — страница Marvel's Iron Man",
+     "url": "https://www.ea.com/games/marvel/iron-man"
+    },
+    {
+     "name": "Marvel — анонс трейлера и платформ",
+     "url": "https://www.marvel.com/articles/games/marvels-iron-man-reveal-trailer-announcement-2027"
+    },
+    {
+     "name": "Variety — трейлер и окно релиза",
+     "url": "https://variety.com/2026/film/news/iron-man-game-trailer-release-date-1236963431"
+    },
+    {
+     "name": "Eurogamer — разбор «flight, fight, forge»",
+     "url": "https://eurogamer.net/definitive-iron-man-experience-marvel-motive-reveal"
+    },
+    {
+     "name": "Polygon — Чикаго, платформы, Iron Man Direct",
+     "url": "https://www.polygon.com/marvel-iron-man-game-first-official-trailer-ea-motive"
+    },
+    {
+     "name": "PC Gamer — скепсис по бою и кастомизации",
+     "url": "https://pcgamer.com/games/action/ea-gives-its-first-look-at-iron-man-gameplay-but-im-not-exactly-feeling-superheroic-hype"
+    },
+    {
+     "name": "IGN — камео и детали трейлера",
+     "url": "https://nordic.ign.com/ea-motive-project/116346/marvels-iron-man-game-gets-2027-release-date-and-first-trailer-with-cameos-from-black-panther-madame"
+    },
+    {
+     "name": "GamesRadar — броня и разбор антагонистов",
+     "url": "https://www.gamesradar.com/games/action/marvels-iron-man-coming-2027-tony-starks-suit-customization-looks-great-and-the-trailer-is-teasing-ultron-iron-monger-and-madame-masque/"
+    },
+    {
+     "name": "IGN — EA отменила Black Panther и закрыла Cliffhanger",
+     "url": "https://ign.com/articles/ea-cancels-black-panther-game-closes-cliffhanger-games"
+    },
+    {
+     "name": "The Verge — сделка EA и Marvel на три игры",
+     "url": "https://theverge.com/news/675923/black-panther-cancelled-cliffhanger-studios-shut-down-ea"
+    },
+    {
+     "name": "GamesRadar — тизер 2 декабря и подпись «For real this time»",
+     "url": "https://www.gamesradar.com/games/action/marvels-iron-man-set-for-a-re-reveal-4-years-after-ea-originally-announced-the-game-for-real-this-time"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-03-2100-critical-role-eksandriya-film.html",
    "url": "https://geekovski.ru/2026-12-03-2100-critical-role-eksandriya-film.html",
    "title": "«Critical Role» идёт в кино: фильм по Эксандрии",
