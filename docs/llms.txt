@@ -12,7 +12,7 @@
 ## Рубрики
 
 - [Xbox](https://geekovski.ru/xbox/): 22 материала
-- [Nintendo Switch](https://geekovski.ru/switch/): 22 материала
+- [Nintendo Switch](https://geekovski.ru/switch/): 23 материала
 - [PlayStation](https://geekovski.ru/playstation/): 28 материалов
 - [PC-игры](https://geekovski.ru/pc/): 47 материалов
 - [VR](https://geekovski.ru/vr/): 8 материалов
@@ -26,11 +26,12 @@
 ## Авторы
 
 - [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 100 материалов; лента автора — https://geekovski.ru/avtory/seva.xml
-- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 127 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
+- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 128 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
 - [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 46 материалов; лента автора — https://geekovski.ru/avtory/anya.xml
 
 ## Материалы
 
+- [Monster Hunter Wilds на Switch 2: 432p и карта-ключ](https://geekovski.ru/2026-12-04-1000-monster-hunter-wilds-switch-2.html): Capcom всё-таки втиснула Monster Hunter Wilds в Switch 2 — почти через два года после PS5 и ПК. Внутри все бесплатные тайтл-апдейты и кросс-плей, снаружи 30 fps, 432p в портативе и коробка с картой-ключом без данных за $39.99. (04.12.2026)
 - [EA показала Iron Man: полёт, кузница и 2027 год](https://geekovski.ru/2026-12-04-0800-iron-man-ea-motive.html): Через четыре года после анонса Motive Studio и EA выкатили трёхминутный трейлер Marvel's Iron Man — с настоящим геймплеем, открытым Чикаго, Обадайей Стейном в роли Айрон Монгера и обещанием «четырёхквадрантного» боя. Игра выходит в 2027-м на PS5, Xbox Series X|S и ПК; точной даты и цены по-прежнему нет. (04.12.2026)
 - [«Critical Role» идёт в кино: фильм по Эксандрии](https://geekovski.ru/2026-12-03-2100-critical-role-eksandriya-film.html): Fox Creator Studios и Critical Role объявили о первом полнометражном фильме — игровом, по миру Эксандрии. Для обеих компаний это первая большая картина, но ни даты, ни каста, ни сюжета в объявлении нет, а слово «хоррор» встречается только в адресе страницы Deadline, не в пресс-релизе. (03.12.2026)
 - [ARC Raiders внезапно уехала в Game Pass](https://geekovski.ru/2026-12-03-1800-arc-raiders-game-pass.html): 3 декабря Embark без анонса добавила свой экстракшен-шутер в Game Pass Ultimate, Premium и PC Game Pass — за пять дней до того, как в игре навсегда появится PvE-режим Ceasefire. В декабрьском списке подписки игры не было. (03.12.2026)

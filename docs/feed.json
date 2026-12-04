@@ -8,6 +8,56 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-04-1000-monster-hunter-wilds-switch-2.html",
+   "url": "https://geekovski.ru/2026-12-04-1000-monster-hunter-wilds-switch-2.html",
+   "title": "Monster Hunter Wilds на Switch 2: 432p и карта-ключ",
+   "summary": "Capcom всё-таки втиснула Monster Hunter Wilds в Switch 2 — почти через два года после PS5 и ПК. Внутри все бесплатные тайтл-апдейты и кросс-плей, снаружи 30 fps, 432p в портативе и коробка с картой-ключом без данных за $39.99.",
+   "date_published": "2026-12-04T10:00:00+03:00",
+   "date_modified": "2026-12-04T10:00:00+03:00",
+   "tags": [
+    "Nintendo Switch"
+   ],
+   "image": "https://geekovski.ru/assets/img/mhw-switch2-cover.jpg",
+   "_sources": [
+    {
+     "name": "Capcom — страница версии для Switch 2",
+     "url": "https://www.monsterhunter.com/wilds/en-us/switch2"
+    },
+    {
+     "name": "Nintendo — страница Monster Hunter Wilds для Switch 2",
+     "url": "https://www.nintendo.com/us/store/products/monster-hunter-wilds-switch-2/"
+    },
+    {
+     "name": "Nintendo Wire — таблица режимов от Capcom",
+     "url": "https://nintendowire.com/news/2026/09/18/capcom-details-monster-hunter-wilds-performance-and-resolution-targets-for-switch-2"
+    },
+    {
+     "name": "Digital Foundry — разбор демо для Switch 2",
+     "url": "https://www.digitalfoundry.net/previews/monster-hunter-wilds-switch-2-demo-is-surprisingly-refined-with-clever-cutbacks-and-superior-upscaling"
+    },
+    {
+     "name": "Nintendo Life — обзор версии для Switch 2",
+     "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/monster-hunter-wilds"
+    },
+    {
+     "name": "Nintendo Everything — обзор версии для Switch 2",
+     "url": "https://nintendoeverything.com/monster-hunter-wilds-review-for-nintendo-switch-2"
+    },
+    {
+     "name": "Nintendo Wire — обзор версии для Switch 2",
+     "url": "https://nintendowire.com/reviews/monster-hunter-wilds-on-switch-2"
+    },
+    {
+     "name": "GoNintendo — что входит в версию для Switch 2",
+     "url": "https://gonintendo.com/contents/64728-monster-hunter-wilds-comes-to-switch-2-dec-4th-2026"
+    },
+    {
+     "name": "GameStop — физическое издание Deluxe",
+     "url": "https://www.gamestop.com/video-games/nintendo-switch-2/products/monster-hunter-wilds-deluxe-edition"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-04-0800-iron-man-ea-motive.html",
    "url": "https://geekovski.ru/2026-12-04-0800-iron-man-ea-motive.html",
    "title": "EA показала Iron Man: полёт, кузница и 2027 год",
