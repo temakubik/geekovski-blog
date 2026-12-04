@@ -8,6 +8,68 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-04-1800-gollivud-kupil-yutuberov.html",
+   "url": "https://geekovski.ru/2026-12-04-1800-gollivud-kupil-yutuberov.html",
+   "title": "Голливуд купил ютуберов: почти миллиард без звёзд",
+   "summary": "A24 подписала с Кейном Парсонсом, автором «Backrooms», трёхлетний контракт first-look — Puck оценивает его в $20 млн, сиквел ещё в $30 млн. Вместе с «Obsession» Карри Баркера и «Iron Lung» Markiplier три фильма выходцев с YouTube собрали около $975 млн при общем бюджете меньше $14 млн.",
+   "date_published": "2026-12-04T18:00:00+03:00",
+   "date_modified": "2026-12-04T18:00:00+03:00",
+   "tags": [
+    "Кино"
+   ],
+   "image": "https://geekovski.ru/assets/img/youtube-gollivud-backrooms.jpg",
+   "_sources": [
+    {
+     "name": "Variety — эксклюзив Puck о сделке Парсонса с A24",
+     "url": "https://variety.com/2026/film/news/backrooms-director-kane-parsons-signs-a24-deal-1236965563/"
+    },
+    {
+     "name": "Puck — Heroes of the Year: три ютубера и почти миллиард",
+     "url": "https://puck.news/hollywood/2026/12/hollywoods-2026-heroes-of-the-year-are"
+    },
+    {
+     "name": "Dread Central — Парсонс вернётся режиссёром «Backrooms 2»",
+     "url": "https://www.dreadcentral.com/news/599622/kane-parsons-a24-deal-backrooms-2/"
+    },
+    {
+     "name": "Deadline — «Obsession» стал самым кассовым фильмом Focus Features",
+     "url": "https://deadline.com/2026/06/box-office-obsession-record-1236949178"
+    },
+    {
+     "name": "TheWrap — первый оригинальный фильм десятилетия с $500 млн",
+     "url": "https://thewrap.com/creative-content/movies/obsession-500-million-original-film-box-office"
+    },
+    {
+     "name": "Box Office Mojo — сборы «Iron Lung»",
+     "url": "https://www.boxofficemojo.com/release/rl3918299137"
+    },
+    {
+     "name": "Forbes — «Iron Lung» и $51 млн при бюджете $3 млн",
+     "url": "https://www.forbes.com/sites/timlammers/2026/05/29/markipliers-iron-lung-arrives-on-streaming-early-following-51-million-run-at-box-office/"
+    },
+    {
+     "name": "Deadline — Markiplier о «Iron Lung» и $4 млн бюджета",
+     "url": "https://deadline.com/2026/05/markiplier-iron-lung-youtube-cannes-1236907884"
+    },
+    {
+     "name": "SPIN — как Markiplier собрал зал через предпродажи",
+     "url": "https://www.spinmagazine.com/2026/08/markiplier-iron-lung-hollywood-rules"
+    },
+    {
+     "name": "The New York Times — рост походов в кино у поколения Z",
+     "url": "https://www.nytimes.com/2026/11/10/movies/movie-theaters-gen-z.html"
+    },
+    {
+     "name": "Box Office Mojo — сборы «Obsession»",
+     "url": "https://www.boxofficemojo.com/release/rl1660846081/"
+    },
+    {
+     "name": "iHorror — доля двух фильмов в кассе хоррора 2026",
+     "url": "https://ihorror.com/obsession-and-backrooms-account-for-more-than-a-third-of-horrors-reported-2-49-billion-year/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-04-1500-pc-gaming-show-most-wanted.html",
    "url": "https://geekovski.ru/2026-12-04-1500-pc-gaming-show-most-wanted.html",
    "title": "Divinity стала главной игрой PC Gaming Show",

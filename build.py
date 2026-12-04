@@ -774,7 +774,12 @@ def webp_variant(path):
 
 
 def prune_images(out_dir: Path) -> tuple:
-    """Удаляет из собранного сайта файлы assets/img, на которые никто не ссылается."""
+    """Удаляет из собранного сайта картинки, на которые никто не ссылается.
+
+    Ссылка считается, если на файл указывает хоть один текстовый файл сборки —
+    причём в любом виде: обычный путь, percent-encoded (кнопка Pinterest),
+    или просто по имени файла (og:image в JSON-LD и фидах пишется полным URL).
+    """
     img_dir = out_dir / "assets" / "img"
     if not img_dir.exists():
         return 0, 0
@@ -791,10 +796,14 @@ def prune_images(out_dir: Path) -> tuple:
         # Кнопка Pinterest ссылается на пин в percent-encoded виде (media=https%3A%2F%2F…),
         # поэтому без раскодирования все вертикальные пины вычищались как «неиспользуемые»
         # и share-ссылка вела на 404.
-        if "%2f" in text.lower():
+        if "%2f" in text.lower() or "%2F" in text:
             used |= set(pattern.findall(urllib.parse.unquote(text)))
+        # og:image и image в фидах/JSON-LD пишутся полным https-URL без префикса пути —
+        # путь проверять не на что, поэтому запоминаем голые имена файлов.
+        for name in re.findall(r"https?://[^\s\"'<>]*(/[A-Za-z0-9._@-]+\.(?:jpe?g|png|webp|gif|svg))", text):
+            used.add(name.lstrip("/"))
     removed = size = 0
-    for f in img_dir.iterdir():
+    for f in list(img_dir.iterdir()):
         if not f.is_file() or f.name in used:
             continue
         size += f.stat().st_size
