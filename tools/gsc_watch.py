@@ -120,6 +120,11 @@ def main() -> int:
     if a.all:
         batch = queue
     else:
+        # Свежее — первым: непроверенные адреса, затем самые новые по дате в пути.
+        def freshness(u: str) -> tuple:
+            m = re.search(r"/(\d{4}-\d{2}-\d{2})-", u)
+            return (u in st["urls"], -(int(m.group(1).replace("-", "")) if m else 0))
+        queue = sorted(queue, key=freshness)
         start = st.get("pointer", 0) % max(len(queue), 1)
         batch = (queue + queue)[start:start + a.limit]
         st["pointer"] = (start + len(batch)) % max(len(queue), 1)
