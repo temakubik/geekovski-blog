@@ -108,30 +108,30 @@
   "https://geekovski.ru/2026-11-06-1707-odysseya-vozvrat-v-kino.html": {
    "coverage": "Страница отправлена и проиндексирована",
    "verdict": "PASS",
-   "crawled": "2026-11-06",
+   "crawled": "2026-11-26",
    "canonical": "https://geekovski.ru/2026-11-06-1707-odysseya-vozvrat-v-kino.html",
-   "checked": "2026-11-25"
+   "checked": "2026-12-04"
   },
   "https://geekovski.ru/2026-11-06-1805-openssh-sshole.html": {
    "coverage": "Страница отправлена и проиндексирована",
    "verdict": "PASS",
    "crawled": "2026-11-06",
    "canonical": "https://geekovski.ru/2026-11-06-1805-openssh-sshole.html",
-   "checked": "2026-11-25"
+   "checked": "2026-12-04"
   },
   "https://geekovski.ru/2026-11-06-1806-ai-golos-129-mln.html": {
    "coverage": "Страница отправлена и проиндексирована",
    "verdict": "PASS",
    "crawled": "2026-11-07",
    "canonical": "https://geekovski.ru/2026-11-06-1806-ai-golos-129-mln.html",
-   "checked": "2026-11-25"
+   "checked": "2026-12-04"
   },
   "https://geekovski.ru/2026-11-06-2105-meta-skraping-otmena.html": {
    "coverage": "Страница отправлена и проиндексирована",
    "verdict": "PASS",
    "crawled": "2026-11-07",
    "canonical": "https://geekovski.ru/2026-11-06-2105-meta-skraping-otmena.html",
-   "checked": "2026-11-25"
+   "checked": "2026-12-04"
   },
   "https://geekovski.ru/2026-11-06-pwa-install.html": {
    "coverage": "Страница отправлена и проиндексирована",
@@ -152,42 +152,42 @@
    "verdict": "NEUTRAL",
    "crawled": "2026-11-08",
    "canonical": "https://geekovski.ru/2026-11-07-game-pass-noyabr.html",
-   "checked": "2026-12-03"
+   "checked": "2026-12-04"
   },
   "https://geekovski.ru/2026-11-07-gta6-212gb-predzagruzka.html": {
    "coverage": "Страница отправлена и проиндексирована",
    "verdict": "PASS",
    "crawled": "2026-11-08",
    "canonical": "https://geekovski.ru/2026-11-07-gta6-212gb-predzagruzka.html",
-   "checked": "2026-12-03"
+   "checked": "2026-12-04"
   },
   "https://geekovski.ru/2026-11-07-skidki-noyabrya.html": {
    "coverage": "Страница отправлена и проиндексирована",
    "verdict": "PASS",
    "crawled": "2026-11-08",
    "canonical": "https://geekovski.ru/2026-11-07-skidki-noyabrya.html",
-   "checked": "2026-12-03"
+   "checked": "2026-12-04"
   },
   "https://geekovski.ru/2026-11-08-2355-nvidia-proverka-huang.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-03"
+   "checked": "2026-12-04"
   },
   "https://geekovski.ru/2026-11-08-7-serialov-noyabrya.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-03"
+   "checked": "2026-12-04"
   },
   "https://geekovski.ru/2026-11-09-1000-ps5-za-300-vmesto-ps6.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-03"
+   "checked": "2026-12-04"
   },
   "https://geekovski.ru/2026-11-09-1500-arkane-lyon-zakrytie.html": {
    "coverage": "URL неизвестен Google",
@@ -1086,8 +1086,8 @@
    "checked": "2026-12-01"
   }
  },
- "pointer": 185,
- "rounds": 13,
+ "pointer": 195,
+ "rounds": 14,
  "history": [
   {
    "date": "2026-11-25",
@@ -1151,6 +1151,11 @@
   },
   {
    "date": "2026-12-03",
+   "total": 155,
+   "indexed": 26
+  },
+  {
+   "date": "2026-12-04",
    "total": 155,
    "indexed": 26
   }
