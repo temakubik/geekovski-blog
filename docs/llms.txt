@@ -14,7 +14,7 @@
 - [Xbox](https://geekovski.ru/xbox/): 22 материала
 - [Nintendo Switch](https://geekovski.ru/switch/): 23 материала
 - [PlayStation](https://geekovski.ru/playstation/): 28 материалов
-- [PC-игры](https://geekovski.ru/pc/): 48 материалов
+- [PC-игры](https://geekovski.ru/pc/): 49 материалов
 - [VR](https://geekovski.ru/vr/): 8 материалов
 - [Гаджеты](https://geekovski.ru/gadgets/): 49 материалов
 - [Кино](https://geekovski.ru/kino/): 34 материала
@@ -26,11 +26,12 @@
 ## Авторы
 
 - [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 102 материала; лента автора — https://geekovski.ru/avtory/seva.xml
-- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 129 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
+- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 130 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
 - [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 47 материалов; лента автора — https://geekovski.ru/avtory/anya.xml
 
 ## Материалы
 
+- [Пиратский порт GTA 6 выжил после 7 850 удалений](https://geekovski.ru/2026-12-05-0800-gta6-pk-piratstvo-torrent.html): GitHub по требованию Take-Two снёс около 7 850 репозиториев с самодельными сборками GTA VI под ПК — а через день в сети появился репак на 147 ГБ, который скачали больше 100 тысяч раз за сутки. Игра запускается, но на RTX 3070 выдаёт 10–15 кадров в секунду. (05.12.2026)
 - [Snap начала поставки SPECS за $2195](https://geekovski.ru/2026-12-04-2100-snap-specs-postavki.html): Snap открыла отгрузки предзаказов SPECS — автономных AR-очков с дисплеем, двумя Snapdragon и ценой $2195. Первые пары уходят владельцам предзаказов, новые заказы компания обещает отправить только в начале 2027 года. (04.12.2026)
 - [Голливуд купил ютуберов: почти миллиард без звёзд](https://geekovski.ru/2026-12-04-1800-gollivud-kupil-yutuberov.html): A24 подписала с Кейном Парсонсом, автором «Backrooms», трёхлетний контракт first-look — Puck оценивает его в $20 млн, сиквел ещё в $30 млн. Вместе с «Obsession» Карри Баркера и «Iron Lung» Markiplier три фильма выходцев с YouTube собрали около $975 млн при общем бюджете меньше $14 млн. (04.12.2026)
 - [Divinity стала главной игрой PC Gaming Show](https://geekovski.ru/2026-12-04-1500-pc-gaming-show-most-wanted.html): PC Gamer назвала двадцать самых ожидаемых игр для ПК — первое место у Divinity от Larian, следом «Ведьмак 4» и Alien: Isolation 2. Заодно шоу принесло дату The Talos Principle 3, ремастер Alien Trilogy и возвращение Prison Architect 2. (04.12.2026)

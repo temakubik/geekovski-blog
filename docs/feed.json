@@ -8,6 +8,56 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-05-0800-gta6-pk-piratstvo-torrent.html",
+   "url": "https://geekovski.ru/2026-12-05-0800-gta6-pk-piratstvo-torrent.html",
+   "title": "Пиратский порт GTA 6 выжил после 7 850 удалений",
+   "summary": "GitHub по требованию Take-Two снёс около 7 850 репозиториев с самодельными сборками GTA VI под ПК — а через день в сети появился репак на 147 ГБ, который скачали больше 100 тысяч раз за сутки. Игра запускается, но на RTX 3070 выдаёт 10–15 кадров в секунду.",
+   "date_published": "2026-12-05T08:00:00+03:00",
+   "date_modified": "2026-12-05T08:00:00+03:00",
+   "tags": [
+    "PC-игры"
+   ],
+   "image": "https://geekovski.ru/assets/img/gta6-pk-port-vice.jpg",
+   "_sources": [
+    {
+     "name": "PCMag — торрент с портом и 104 000 скачиваний",
+     "url": "https://www.pcmag.com/news/gta-6-faces-threat-of-widespread-piracy-after-torrent-of-pc-port-gains"
+    },
+    {
+     "name": "PCMag — слив исполняемого файла Xbox-сборки",
+     "url": "https://www.pcmag.com/news/gta-6-leaker-releases-all-files-for-alleged-xbox-build-of-game"
+    },
+    {
+     "name": "IGN — 7 900 репозиториев, цитаты Зельника и GitHub",
+     "url": "https://www.ign.com/articles/gta-6-pc-port-purge-intensifies-as-take-two-forces-7900-github-repositories-offline"
+    },
+    {
+     "name": "GitHub — уведомление Take-Two от 24 ноября",
+     "url": "https://github.com/github/dmca/blob/master/2026/11/2026-11-24-take-two.md"
+    },
+    {
+     "name": "Make Tech Easier — разбор одиннадцати уведомлений от 1 декабря",
+     "url": "https://www.maketecheasier.com/take-two-github-notices-gta-6-pc/"
+    },
+    {
+     "name": "Rockstar Report — какие сети форков попали под удаление",
+     "url": "https://rockstarreport.com/news/take-two-gta-6-pc-port-github-dmca-7800-repositories"
+    },
+    {
+     "name": "Game Developer — Anthropic и правило Claude про воссоздание игр",
+     "url": "https://www.gamedeveloper.com/programming/anthropic-appears-to-have-ordered-ai-tool-claude-to-stop-remaking-video-games"
+    },
+    {
+     "name": "Rock Paper Shotgun — прогноз Оббе Вермейя про PC-версию",
+     "url": "https://www.rockpapershotgun.com/its-a-brave-new-world-gta-6s-pc-port-will-release-sooner-than-you-think-to-avoid-losing-money-to-ai-rip-offs-says-former-rockstar-tech-director"
+    },
+    {
+     "name": "Rockstar Newswire — лонч-галерея, откуда скриншоты",
+     "url": "https://www.rockstargames.com/newswire/article/39ak81277255o9/explore-the-grand-theft-auto-vi-launch-gallery"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-04-2100-snap-specs-postavki.html",
    "url": "https://geekovski.ru/2026-12-04-2100-snap-specs-postavki.html",
    "title": "Snap начала поставки SPECS за $2195",
