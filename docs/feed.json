@@ -8,6 +8,60 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-05-1000-shifrovanie-uyazvimost-ii.html",
+   "url": "https://geekovski.ru/2026-12-05-1000-shifrovanie-uyazvimost-ii.html",
+   "title": "ИИ нашёл уязвимость в шифровании: АНБ просит срочной миграции",
+   "summary": "АНБ призвало владельцев защищённых госсистем «немедленно ускорить» переход на постквантовое шифрование — поводом стали находки OpenAI и Anthropic в алгоритмах, которые работают прямо сейчас. Деталей не раскрывают, RSA-2048 пока не тронут, а биткоин за сутки потерял больше 10% на страхе, что взломали именно его.",
+   "date_published": "2026-12-05T10:00:00+03:00",
+   "date_modified": "2026-12-05T10:00:00+03:00",
+   "tags": [
+    "AI"
+   ],
+   "image": "https://geekovski.ru/assets/img/ii-shifrovanie-nsa.jpg",
+   "_sources": [
+    {
+     "name": "NSA — пресс-релиз о немедленном переходе на постквантовое шифрование",
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+    },
+    {
+     "name": "Breaking Defense — цитаты из адвизори АНБ",
+     "url": "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/"
+    },
+    {
+     "name": "Reuters — АНБ и IT-гиганты бьют тревогу, реакция рынка",
+     "url": "https://www.reuters.com/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/"
+    },
+    {
+     "name": "The Guardian — заявление восьми компаний и обвал биткоина",
+     "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
+    },
+    {
+     "name": "The Decoder — неопубликованные исследования OpenAI и Anthropic, RSA-2048 не затронут",
+     "url": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/"
+    },
+    {
+     "name": "Hindustan Times — данные NCSC о характере находки",
+     "url": "https://www.hindustantimes.com/world-news/us-news/openai-anthropic-disclosures-trigger-us-warning-on-urgent-encryption-upgrade-101796355294075.html"
+    },
+    {
+     "name": "The Guardian — теоретическая атака Anthropic на ML-KEM и пауза в обучении",
+     "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers"
+    },
+    {
+     "name": "CoinDesk — обвал биткоина и отсутствие доказательств взлома",
+     "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk"
+    },
+    {
+     "name": "Quartz — Bloomberg о готовящихся делах Еврокомиссии",
+     "url": "https://qz.com/eu-formal-probes-anthropic-openai-ai-agent-hacks-120426"
+    },
+    {
+     "name": "Financial Times — утечка данных о находках лабораторий",
+     "url": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-05-0800-gta6-pk-piratstvo-torrent.html",
    "url": "https://geekovski.ru/2026-12-05-0800-gta6-pk-piratstvo-torrent.html",
    "title": "Пиратский порт GTA 6 выжил после 7 850 удалений",
