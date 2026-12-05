@@ -8,6 +8,60 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-05-2100-playstation-link-storonnie-aksessuary.html",
+   "url": "https://geekovski.ru/2026-12-05-2100-playstation-link-storonnie-aksessuary.html",
+   "title": "Sony открыла PlayStation Link чужим аксессуарам",
+   "summary": "Sony впервые лицензировала свой беспроводной протокол PlayStation Link сторонним производителям — Audeze, Backbone, JBL, Nacon, Razer и Turtle Beach. Первый девайс уже в продаже: геймпад Backbone Neo – PlayStation Edition за $99,99, у которого Link встроен в корпус, но работает только в док-режиме.",
+   "date_published": "2026-12-05T21:00:00+03:00",
+   "date_modified": "2026-12-05T21:00:00+03:00",
+   "tags": [
+    "PlayStation"
+   ],
+   "image": "https://geekovski.ru/assets/img/ps-link-backbone-neo.jpg",
+   "_sources": [
+    {
+     "name": "PlayStation.Blog — PlayStation Link расширяется на новые аксессуары",
+     "url": "https://blog.playstation.com/2026/12/03/playstation-link-wireless-technology-expands-to-more-gaming-accessories"
+    },
+    {
+     "name": "Backbone — страница Backbone Neo PlayStation Edition",
+     "url": "https://backbone.com/pages/backbone-neo"
+    },
+    {
+     "name": "The Verge — новый геймпад Backbone для PlayStation",
+     "url": "https://www.theverge.com/tech/1048953/backbone-neo-playstation-mobile-controller-ios-android-pc-streaming"
+    },
+    {
+     "name": "Tom's Guide — тест Backbone Neo",
+     "url": "https://www.tomsguide.com/gaming/gaming-peripherals/i-tested-the-new-backbone-neo-and-it-beats-the-playstation-portal-where-it-counts-even-if-youre-playing-on-a-smaller-screen"
+    },
+    {
+     "name": "Respec — впечатления от Backbone Neo",
+     "url": "https://www.respec.net/feature/364-backbone-neo-playstation-edition-review-impressions-iphone-controller-mobile"
+    },
+    {
+     "name": "PlayStation Direct — USB-адаптер PlayStation Link",
+     "url": "https://direct.playstation.com/en-us/buy-accessories/playstation-link-usb-adapter"
+    },
+    {
+     "name": "Sony Interactive Entertainment — покупка Audeze",
+     "url": "https://sonyinteractive.com/en/press-releases/2023/sony-interactive-entertainment-to-acquire-audeze/"
+    },
+    {
+     "name": "PlayStation.Blog — новые цены на PS5 и Portal с 2 апреля 2026",
+     "url": "https://blog.playstation.com/2026/03/27/new-price-changes-for-ps5-ps5-pro-and-playstation-portal-remote-player"
+    },
+    {
+     "name": "PPC Land — разбор анонса PlayStation Link",
+     "url": "https://ppc.land/backbones-99-99-controller-is-the-first-non-sony-device-on-playstation-link"
+    },
+    {
+     "name": "Pro-Gamer — Backbone Neo: цена и характеристики",
+     "url": "https://pro-gamer.gg/backbone-neo-playstation-edition-symmetric-tmr-sticks-playstation-link/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-05-1800-halo-novaya-studiya-activision.html",
    "url": "https://geekovski.ru/2026-12-05-1800-halo-novaya-studiya-activision.html",
    "title": "Следующую Halo делает студия ветеранов Fortnite",
