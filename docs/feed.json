@@ -8,6 +8,44 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-05-1200-netflix-kassa-cliff-booth.html",
+   "url": "https://geekovski.ru/2026-12-05-1200-netflix-kassa-cliff-booth.html",
+   "title": "Первая публичная касса Netflix: скромно даже у Финчера",
+   "summary": "Netflix впервые в истории публикует сборы своих фильмов в кино. Первые цифры неловкие: у фильма Финчера с Брэдом Питтом — 4,1 млн долларов за пять дней в 252 залах IMAX при бюджете, который сам режиссёр оценивает в 120–123 млн.",
+   "date_published": "2026-12-05T12:00:00+03:00",
+   "date_modified": "2026-12-05T12:00:00+03:00",
+   "tags": [
+    "Кино"
+   ],
+   "image": "https://geekovski.ru/assets/img/netflix-cliff-booth-fincher.jpg",
+   "_sources": [
+    {
+     "name": "Deadline — разбор кассы «Клиффа Бута»",
+     "url": "https://deadline.com/2026/12/cliff-booth-bomb-box-office-1237235787/"
+    },
+    {
+     "name": "IndieWire — 4,16 млн в IMAX и что Netflix потеряла",
+     "url": "https://www.indiewire.com/news/box-office/cliff-booth-box-office-imax-release-did-netflix-mess-up-1235231368/"
+    },
+    {
+     "name": "Variety — первая публичная касса Netflix",
+     "url": "https://variety.com/2026/film/news/la-bola-negra-box-office-netflix-reports-grosses-1236915765/"
+    },
+    {
+     "name": "Deadline — Netflix начнёт отчитываться о шести фильмах",
+     "url": "https://deadline.com/2026/09/netflix-box-office-reporting-cliff-booth-narnia-1237071226/"
+    },
+    {
+     "name": "TheWrap — Сэрандос о театральной стратегии",
+     "url": "https://www.thewrap.com/creative-content/movies/netflix-theatrical-strategy-changes-ted-sarandos-explains/"
+    },
+    {
+     "name": "Deadline — Сэрандос: «стратегия не изменилась»",
+     "url": "https://deadline.com/2026/10/ted-sarandos-netflix-strategy-unchanged-earnings-1237169202/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-05-1000-shifrovanie-uyazvimost-ii.html",
    "url": "https://geekovski.ru/2026-12-05-1000-shifrovanie-uyazvimost-ii.html",
    "title": "ИИ нашёл уязвимость в шифровании: АНБ просит срочной миграции",
