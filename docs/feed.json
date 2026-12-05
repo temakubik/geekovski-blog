@@ -8,6 +8,44 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-05-1500-fortnite-final-glav.html",
+   "url": "https://geekovski.ru/2026-12-05-1500-fortnite-final-glav.html",
+   "title": "Fortnite закрывает все главы: сегодня финал с Дрейком",
+   "summary": "Сегодня в 22:00 по Москве Fortnite закрывает седьмую главу — и, по формулировке Epic, всю историю нумерованных глав с 2017 года. В финале «Время на исходе» обещают снять маску с Капитана X, хедлайнером шоу выступит Дрейк, а сразу после начнётся Fortnite Infinite — без «главы 8».",
+   "date_published": "2026-12-05T15:00:00+03:00",
+   "date_modified": "2026-12-05T15:00:00+03:00",
+   "tags": [
+    "PC-игры"
+   ],
+   "image": "https://geekovski.ru/assets/img/fortnite-infinite-final-cover.jpg",
+   "_sources": [
+    {
+     "name": "Epic Games — анонс «Время на исходе»",
+     "url": "https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5"
+    },
+    {
+     "name": "Yahoo Tech — Fortnite Infinite вместо нумерованных глав",
+     "url": "https://tech.yahoo.com/gaming/articles/fortnite-infinite-replaces-numbered-chapters-003059974.html"
+    },
+    {
+     "name": "IBTimes UK — «завершение всех глав» и рекорд Zero Hour",
+     "url": "https://www.ibtimes.co.uk/fortnite-out-time-finale-captain-x-infinite-season-1-1835842"
+    },
+    {
+     "name": "Sortiraparis — концерт Дрейка в финале",
+     "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/gaming/articles/360366-drake-to-perform-at-fortnite-chapter-7-grand-finale"
+    },
+    {
+     "name": "Echoes of Geeks (пресс-релиз Epic Games France) — концерт Дрейка",
+     "url": "https://echoesofgeeks.fr/2026/fortnite-drake-concert-live-5-decembre-2026-requiem"
+    },
+    {
+     "name": "Лента.ру — финал закроет сюжет с 2017 года",
+     "url": "https://lenta.ru/news/2026/11/30/fortnite/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-05-1200-netflix-kassa-cliff-booth.html",
    "url": "https://geekovski.ru/2026-12-05-1200-netflix-kassa-cliff-booth.html",
    "title": "Первая публичная касса Netflix: скромно даже у Финчера",
