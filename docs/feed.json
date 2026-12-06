@@ -8,6 +8,40 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-06-0800-pebble-index-01-kolco.html",
+   "url": "https://geekovski.ru/2026-12-06-0800-pebble-index-01-kolco.html",
+   "title": "Кольцо Pebble за $99: одна кнопка вместо ИИ-хайпа",
+   "summary": "Pebble Index 01 — кольцо без экрана, зарядки и датчиков: кнопка на указательном пальце, микрофон и батарея на два-три года. Обзоры сходятся в одном — гаджет работает именно потому, что не пытается быть ассистентом.",
+   "date_published": "2026-12-06T08:00:00+03:00",
+   "date_modified": "2026-12-06T08:00:00+03:00",
+   "tags": [
+    "Гаджеты"
+   ],
+   "image": "https://geekovski.ru/assets/img/pebble-index-01-kolco.jpg",
+   "_sources": [
+    {
+     "name": "TechCrunch — обзор Index 01 после нескольких месяцев использования (05.12.2026)",
+     "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/"
+    },
+    {
+     "name": "Engadget — обзор Index 01 с оценкой 8/10 (19.11.2026)",
+     "url": "https://www.engadget.com/2321607/pebble-index-01-ai-ring-review/"
+    },
+    {
+     "name": "Pebble — страница Index 01 с ценой и характеристиками",
+     "url": "https://repebble.com/index"
+    },
+    {
+     "name": "TechCrunch — анонс кольца и цена предзаказа (09.12.2025)",
+     "url": "https://techcrunch.com/2025/12/09/pebbles-founder-introduces-a-75-ai-smart-ring-for-recording-brief-notes-with-a-press-of-a-button/"
+    },
+    {
+     "name": "Pebble — заметка о повседневном использовании Index 01",
+     "url": "https://repebble.com/blog/how-i-use-my-index-01-production-update"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-05-2100-playstation-link-storonnie-aksessuary.html",
    "url": "https://geekovski.ru/2026-12-05-2100-playstation-link-storonnie-aksessuary.html",
    "title": "Sony открыла PlayStation Link чужим аксессуарам",
