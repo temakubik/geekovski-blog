@@ -8,6 +8,52 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-06-1000-switch-2-batareya-remont.html",
+   "url": "https://geekovski.ru/2026-12-06-1000-switch-2-batareya-remont.html",
+   "title": "Switch 2 для Европы: батарею меняют крестовой отвёрткой",
+   "summary": "iFixit разобрал европейскую ревизию Switch 2: батарея вынимается обычной крестовой отвёрткой, без клея и спирта, и оценка ремонтопригодности выросла с 3 до 5 из 10. Япония и Америки — больше 60% продаж — по-прежнему получают консоль с приклеенной батареей.",
+   "date_published": "2026-12-06T10:00:00+03:00",
+   "date_modified": "2026-12-06T10:00:00+03:00",
+   "tags": [
+    "Nintendo Switch"
+   ],
+   "image": "https://geekovski.ru/assets/img/switch2-batareya-cover.jpg",
+   "_sources": [
+    {
+     "name": "iFixit — разбор европейской ревизии Switch 2",
+     "url": "https://www.youtube.com/watch?v=s8zYIlBc3nw"
+    },
+    {
+     "name": "The Verge — iFixit о ревизии Switch 2 для Европы",
+     "url": "https://www.theverge.com/tech/1046647/ifixit-nintendo-switch-2-joy-con-teardown-battery-swap"
+    },
+    {
+     "name": "Nintendo UK — ревизии с заменяемой батареей, характеристики",
+     "url": "https://www.nintendo.com/en-gb/Support/Nintendo-Switch-2/Information-about-upcoming-battery-related-revisions-to-some-Nintendo-products-3132901.html"
+    },
+    {
+     "name": "Nintendo UK — официальная инструкция по замене батареи",
+     "url": "https://www.nintendo.com/en-gb/Support/Troubleshooting/Battery-replacement/Nintendo-Switch-2-console-battery-user-replaceable-Battery-Replacement-Procedure-3212759.html"
+    },
+    {
+     "name": "The Verge — разбор правил ЕС о заменяемых батареях",
+     "url": "https://www.theverge.com/column/939026/user-replaceable-batteries-eu-european-union-legislation"
+    },
+    {
+     "name": "Nintendo UK — прейскурант ремонта с 1 декабря 2026",
+     "url": "https://nintendo.com/eu/media/downloads/support_1/other_19/ConsoleRepairs_Prices_enGB.pdf"
+    },
+    {
+     "name": "EUR-Lex — Регламент (ЕС) 2023/1542, статья 11",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32023R1542"
+    },
+    {
+     "name": "BGR — 34 страны и сроки сервиса",
+     "url": "https://www.bgr.com/2334612/european-switch-2-removeable-battery-ifixit-report/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-06-0800-pebble-index-01-kolco.html",
    "url": "https://geekovski.ru/2026-12-06-0800-pebble-index-01-kolco.html",
    "title": "Кольцо Pebble за $99: одна кнопка вместо ИИ-хайпа",

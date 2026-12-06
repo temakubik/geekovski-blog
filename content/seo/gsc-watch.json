@@ -208,7 +208,7 @@
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-03"
+   "checked": "2026-12-06"
   },
   "https://geekovski.ru/2026-11-09-ipad-mini-2026-nuzhen-li.html": {
    "coverage": "URL неизвестен Google",
@@ -236,7 +236,7 @@
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-03"
+   "checked": "2026-12-06"
   },
   "https://geekovski.ru/2026-11-09-provaly-2026-kino.html": {
    "coverage": "URL неизвестен Google",
@@ -250,49 +250,49 @@
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-03"
+   "checked": "2026-12-06"
   },
   "https://geekovski.ru/2026-11-10-0800-prism-collection.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-02"
+   "checked": "2026-12-06"
   },
   "https://geekovski.ru/2026-11-10-1000-dc-studios-latcham.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   "https://geekovski.ru/2026-11-10-1200-switch-2-jailbreak.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   "https://geekovski.ru/2026-11-10-1500-big-walk-ai-igf.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   "https://geekovski.ru/2026-11-10-1800-gta6-xbox-30fps.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   "https://geekovski.ru/2026-11-10-2100-ring-drone-cam.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   "https://geekovski.ru/2026-11-10-cliff-booth-trailer.html": {
    "coverage": "URL неизвестен Google",
@@ -320,7 +320,7 @@
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   "https://geekovski.ru/2026-11-11-0800-quest-kino-3d-imax.html": {
    "coverage": "URL неизвестен Google",
@@ -1086,8 +1086,8 @@
    "checked": "2026-12-01"
   }
  },
- "pointer": 285,
- "rounds": 17,
+ "pointer": 295,
+ "rounds": 18,
  "history": [
   {
    "date": "2026-11-25",
@@ -1171,6 +1171,11 @@
   },
   {
    "date": "2026-12-05",
+   "total": 155,
+   "indexed": 26
+  },
+  {
+   "date": "2026-12-06",
    "total": 155,
    "indexed": 26
   }
