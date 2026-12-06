@@ -8,6 +8,48 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-06-1500-poincare-4d-openai.html",
+   "url": "https://geekovski.ru/2026-12-06-1500-poincare-4d-openai.html",
+   "title": "OpenAI объявила гладкую гипотезу Пуанкаре в 4D ложной",
+   "summary": "OpenAI выложила в открытый репозиторий шесть рукописей, главная из которых на 177 страницах начинается словами «мы опровергаем гладкую четырёхмерную гипотезу Пуанкаре». Если это подтвердится, закроется последняя нерешённая версия вопроса, который топология держит с 1904 года; пока рукописи не рецензированы, а топологи только начали читать.",
+   "date_published": "2026-12-06T15:00:00+03:00",
+   "date_modified": "2026-12-06T15:00:00+03:00",
+   "tags": [
+    "AI"
+   ],
+   "image": "https://geekovski.ru/assets/img/poincare-4d-exotic-cover.jpg",
+   "_sources": [
+    {
+     "name": "Nature — OpenAI заявляет о решении вопроса Пуанкаре",
+     "url": "https://www.nature.com/articles/d41586-026-03994-0"
+    },
+    {
+     "name": "alphaXiv — «Exotic four-spheres detected by Khovanov homology»",
+     "url": "https://www.alphaxiv.org/abs/2612.exotic-four-spheres-khovanov-homology"
+    },
+    {
+     "name": "GitHub — репозиторий openai/math (README)",
+     "url": "https://github.com/openai/math"
+    },
+    {
+     "name": "GitHub — коммит с шестью рукописями",
+     "url": "https://github.com/openai/math/commit/14ea6cac63e09eabec378c78c21b8c106640cc33"
+    },
+    {
+     "name": "GitHub — Lean-описание семейства 381",
+     "url": "https://github.com/openai/math/blob/main/lean/docs/381.md"
+    },
+    {
+     "name": "MLQ — топологи начали проверку",
+     "url": "https://mlq.ai/news/openai-posts-a-claimed-disproof-of-the-smooth-4d-poincare-conjecture/"
+    },
+    {
+     "name": "Unite.AI — разбор двух подходов и границ Lean",
+     "url": "https://www.unite.ai/openai-reports-six-manuscripts-disprove-4d-smooth-poincare-conjecture/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-06-1200-vought-rising-data-premera.html",
    "url": "https://geekovski.ru/2026-12-06-1200-vought-rising-data-premera.html",
    "title": "«Vought Rising»: приквел «Пацанов» выйдет 3 марта 2027",
