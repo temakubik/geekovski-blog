@@ -8,6 +8,68 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-06-1200-vought-rising-data-premera.html",
+   "url": "https://geekovski.ru/2026-12-06-1200-vought-rising-data-premera.html",
+   "title": "«Vought Rising»: приквел «Пацанов» выйдет 3 марта 2027",
+   "summary": "Prime Video показал полный трейлер приквела «Пацанов» на CCXP в Сан-Паулу и назвал дату премьеры — 3 марта 2027 года, более 240 стран. Дженсен Эклс и Ая Кэш вернулись к ролям Солдат-Боя и Клары Войт, а действие перенеслось в Нью-Йорк 1950-х: убийство, первые опыты с Compound V и компания, которая пока просто продаёт героев.",
+   "date_published": "2026-12-06T12:00:00+03:00",
+   "date_modified": "2026-12-06T12:00:00+03:00",
+   "tags": [
+    "Сериалы"
+   ],
+   "image": "https://geekovski.ru/assets/img/vought-rising-cover.jpg",
+   "_sources": [
+    {
+     "name": "Amazon MGM Studios Press — трейлер и дата премьеры на CCXP Brazil",
+     "url": "https://press.amazonmgmstudios.com/us/en/press-release/lights-camera-carnage-the-diabolical-origins-of-vo"
+    },
+    {
+     "name": "Deadline — первый трейлер и дата",
+     "url": "https://deadline.com/2026/12/vought-rising-trailer-the-boys-prequel-series-ccxp-brazil-1237241738/"
+    },
+    {
+     "name": "The Hollywood Reporter — дата премьеры и цитата из трейлера",
+     "url": "https://www.hollywoodreporter.com/tv/tv-news/vought-rising-premiere-date-trailer-the-boys-spinoff-1236770109/"
+    },
+    {
+     "name": "IGN — трейлер и дата",
+     "url": "https://www.ign.com/articles/vought-rising-reveals-early-2027-release-date-with-trailer-teasing-americas-early-supe-struggles"
+    },
+    {
+     "name": "Polygon — что показывает трейлер и ожидаемый график",
+     "url": "https://www.polygon.com/the-boys-spinoff-vought-rising-officially-sets-early-2027-release-date-on-prime-video"
+    },
+    {
+     "name": "ComicBook — разбор трейлера и рейтинг TV-MA",
+     "url": "https://comicbook.com/tv-shows/news/vought-rising-trailer-brings-jensen-ackles-the-boys-supe-front-and-center-for-prequel-watch/"
+    },
+    {
+     "name": "IBTimes — детали анонса и что осталось необъявленным",
+     "url": "https://ibtimes.com.au/vought-rising-premiere-date-first-trailer-1879881"
+    },
+    {
+     "name": "Amazon MGM Studios Press — заказ сериала на SDCC 2024",
+     "url": "https://press.amazonmgmstudios.com/us/en/press-release/prime-video-orders-ivought-risingi-a-prequel-to-hi"
+    },
+    {
+     "name": "Deadline — заказ сериала и предыстория персонажей",
+     "url": "https://deadline.com/2024/07/the-boys-prequel-series-jensen-ackles-aya-cash-prime-video-1236022514/"
+    },
+    {
+     "name": "Variety — анонс на Comic-Con 2024: Нью-Йорк 1950-х",
+     "url": "https://variety.com/2024/tv/news/the-boys-vought-rising-prequel-series-jensen-ackles-aya-cash-1236080300/"
+    },
+    {
+     "name": "Deadline — Gen V отменён после двух сезонов",
+     "url": "https://deadline.com/2026/04/gen-v-canceled-the-boys-vought-rising-release-window-1236870931"
+    },
+    {
+     "name": "Prime Video — официальный трейлер",
+     "url": "https://www.youtube.com/watch?v=TAGL8r0Ywic"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-06-1000-switch-2-batareya-remont.html",
    "url": "https://geekovski.ru/2026-12-06-1000-switch-2-batareya-remont.html",
    "title": "Switch 2 для Европы: батарею меняют крестовой отвёрткой",
