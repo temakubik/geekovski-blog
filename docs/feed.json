@@ -8,6 +8,56 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-06-2100-gt7-autumn-ring-spec-iv.html",
+   "url": "https://geekovski.ru/2026-12-06-2100-gt7-autumn-ring-spec-iv.html",
+   "title": "Autumn Ring возвращается в Gran Turismo 7 10 декабря",
+   "summary": "Вторая часть бесплатного обновления Spec IV выходит 10 декабря — вместе с трассой Autumn Ring из самой первой Gran Turismo в пяти конфигурациях, семью машинами и Family Mode. Но главное в патче 1.73 не трасса и не машины, а GT Sophy 3.0, которая переезжает в базовую игру без платного Power Pack.",
+   "date_published": "2026-12-06T21:00:00+03:00",
+   "date_modified": "2026-12-06T21:00:00+03:00",
+   "tags": [
+    "PlayStation"
+   ],
+   "image": "https://geekovski.ru/assets/img/gt7-autumn-ring-cover.jpg",
+   "_sources": [
+    {
+     "name": "Gran Turismo — официальный анонс трейлера Spec IV Part 2",
+     "url": "https://www.gran-turismo.com/us/news/00_4671388.html"
+    },
+    {
+     "name": "PlayStation Blog — анонс Spec IV в двух частях",
+     "url": "https://blog.playstation.com/2026/09/03/gran-turismo-7-spec-iv-update-launching-in-two-parts-later-this-year"
+    },
+    {
+     "name": "GTPlanet — превью Spec IV Part 2 на финале в Токио",
+     "url": "https://www.gtplanet.net/gran-turismo-7-spec-iv-part-2-sneak-preview-of-almost-all-the-new-content-20261204/"
+    },
+    {
+     "name": "GTPlanet — Autumn Ring в прямой записи со всех пяти конфигураций",
+     "url": "https://www.gtplanet.net/gran-turismo-7-autumn-ring-gameplay-all-five-layouts-in-direct-capture-20261204/"
+    },
+    {
+     "name": "GTPlanet — HRC станет партнёром World Series с 2027 года",
+     "url": "https://www.gtplanet.net/honda-racing-to-become-official-partner-of-the-gran-turismo-world-series-in-2027-20261204/"
+    },
+    {
+     "name": "GTPlanet — GT7 стала самой продаваемой игрой серии по словам Ямаути",
+     "url": "https://www.gtplanet.net/gran-turismo-7-is-now-the-series-best-seller-yamauchi-believes-20261204/"
+    },
+    {
+     "name": "Traxion — пять конфигураций Autumn Ring",
+     "url": "https://traxion.gg/gt7s-revamped-autumn-ring-has-five-layouts-including-an-8-7km-version/"
+    },
+    {
+     "name": "TwistedVoxel — что входит в обновление 1.73",
+     "url": "https://twistedvoxel.com/gran-turismo-7-spec-iv-part-2-update"
+    },
+    {
+     "name": "Out of Games — детали Family Mode из трейлера",
+     "url": "https://outof.games/news/10420-gran-turismo-7-spec-iv-part-2-releases-december-10-autumn-ring-seven-new-cars-and-many-more-features-to-come"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-06-1800-youtube-ai-muzyka-vyplaty.html",
    "url": "https://geekovski.ru/2026-12-06-1800-youtube-ai-muzyka-vyplaty.html",
    "title": "YouTube перестаёт платить за музыку, сделанную целиком ИИ",

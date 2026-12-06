@@ -13,7 +13,7 @@
 
 - [Xbox](https://geekovski.ru/xbox/): 23 материала
 - [Nintendo Switch](https://geekovski.ru/switch/): 24 материала
-- [PlayStation](https://geekovski.ru/playstation/): 29 материалов
+- [PlayStation](https://geekovski.ru/playstation/): 30 материалов
 - [PC-игры](https://geekovski.ru/pc/): 50 материалов
 - [VR](https://geekovski.ru/vr/): 8 материалов
 - [Гаджеты](https://geekovski.ru/gadgets/): 50 материалов
@@ -26,11 +26,12 @@
 ## Авторы
 
 - [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 106 материалов; лента автора — https://geekovski.ru/avtory/seva.xml
-- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 134 материала; лента автора — https://geekovski.ru/avtory/mark.xml
+- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 135 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
 - [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 49 материалов; лента автора — https://geekovski.ru/avtory/anya.xml
 
 ## Материалы
 
+- [Autumn Ring возвращается в Gran Turismo 7 10 декабря](https://geekovski.ru/2026-12-06-2100-gt7-autumn-ring-spec-iv.html): Вторая часть бесплатного обновления Spec IV выходит 10 декабря — вместе с трассой Autumn Ring из самой первой Gran Turismo в пяти конфигурациях, семью машинами и Family Mode. Но главное в патче 1.73 не трасса и не машины, а GT Sophy 3.0, которая переезжает в базовую игру без платного Power Pack. (06.12.2026)
 - [YouTube перестаёт платить за музыку, сделанную целиком ИИ](https://geekovski.ru/2026-12-06-1800-youtube-ai-muzyka-vyplaty.html): 4 декабря YouTube объявил, что полностью сгенерированные ИИ треки выпадают из пула подписочных выплат, а артисты получают детектор ИИ-клонов собственного голоса. Треки при этом никто не удаляет, рекламную выручку не трогают, а главное слово в этой политике — «полностью» — компания не определила. (06.12.2026)
 - [OpenAI объявила гладкую гипотезу Пуанкаре в 4D ложной](https://geekovski.ru/2026-12-06-1500-poincare-4d-openai.html): OpenAI выложила в открытый репозиторий шесть рукописей, главная из которых на 177 страницах начинается словами «мы опровергаем гладкую четырёхмерную гипотезу Пуанкаре». Если это подтвердится, закроется последняя нерешённая версия вопроса, который топология держит с 1904 года; пока рукописи не рецензированы, а топологи только начали читать. (06.12.2026)
 - [«Vought Rising»: приквел «Пацанов» выйдет 3 марта 2027](https://geekovski.ru/2026-12-06-1200-vought-rising-data-premera.html): Prime Video показал полный трейлер приквела «Пацанов» на CCXP в Сан-Паулу и назвал дату премьеры — 3 марта 2027 года, более 240 стран. Дженсен Эклс и Ая Кэш вернулись к ролям Солдат-Боя и Клары Войт, а действие перенеслось в Нью-Йорк 1950-х: убийство, первые опыты с Compound V и компания, которая пока просто продаёт героев. (06.12.2026)
@@ -466,6 +467,7 @@
 - [Godzilla: Destroy All Monsters Melee Remastered](https://geekovski.ru/titles/godzilla-destroy-all-monsters-melee-remastered.html): 2026
 - [Godzilla Minus Zero](https://geekovski.ru/titles/godzilla-minus-zero.html): 2026
 - [«Гордость и предубеждение»](https://geekovski.ru/titles/gordost-i-predubezhdenie.html): 2026
+- [Gran Turismo 7](https://geekovski.ru/titles/gran-turismo-7.html): 2022
 - [Grand Theft Auto VI](https://geekovski.ru/titles/grand-theft-auto-vi.html): 2026
 - [GRIME II](https://geekovski.ru/titles/grime-2.html): 2026
 - [Halo](https://geekovski.ru/titles/halo.html): 2001
