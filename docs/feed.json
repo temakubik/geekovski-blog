@@ -8,6 +8,48 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-06-1800-youtube-ai-muzyka-vyplaty.html",
+   "url": "https://geekovski.ru/2026-12-06-1800-youtube-ai-muzyka-vyplaty.html",
+   "title": "YouTube перестаёт платить за музыку, сделанную целиком ИИ",
+   "summary": "4 декабря YouTube объявил, что полностью сгенерированные ИИ треки выпадают из пула подписочных выплат, а артисты получают детектор ИИ-клонов собственного голоса. Треки при этом никто не удаляет, рекламную выручку не трогают, а главное слово в этой политике — «полностью» — компания не определила.",
+   "date_published": "2026-12-06T18:00:00+03:00",
+   "date_modified": "2026-12-06T18:00:00+03:00",
+   "tags": [
+    "AI"
+   ],
+   "image": "https://geekovski.ru/assets/img/youtube-ai-muzyka-cover.jpg",
+   "_sources": [
+    {
+     "name": "YouTube Blog — How we're protecting and rewarding artists as AI changes music",
+     "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+    },
+    {
+     "name": "Variety — YouTube to Demonetize AI-Generated Music Across Platform",
+     "url": "https://variety.com/2026/music/news/youtube-demonetize-ai-music-1236966009/"
+    },
+    {
+     "name": "Variety — YouTube Q3 2026: рост рекламной выручки и 150 млн подписчиков",
+     "url": "https://variety.com/2026/digital/news/youtube-q3-2026-ad-revenue-alphabet-google-earnings-1236933560/"
+    },
+    {
+     "name": "Deezer Newsroom — AI music has surpassed 50% of new music uploads",
+     "url": "https://newsroom-deezer.com/2026/07/ai-music-exceeds-50-percent-daily-uploads-deezer/"
+    },
+    {
+     "name": "Variety — Tidal Bans AI-Generated Music",
+     "url": "https://variety.com/2026/music/news/tidal-to-ban-ai-generated-music-next-month-1236956924/"
+    },
+    {
+     "name": "Variety — Spotify Removes 50 Million AI Slop Tracks From Recommendations",
+     "url": "https://variety.com/2026/music/news/spotify-removes-50-million-ai-slop-tracks-recommendations-1236917108/"
+    },
+    {
+     "name": "YouTube Help — правила монетизации канала",
+     "url": "https://support.google.com/youtube/answer/1311392?hl=en"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-06-1500-poincare-4d-openai.html",
    "url": "https://geekovski.ru/2026-12-06-1500-poincare-4d-openai.html",
    "title": "OpenAI объявила гладкую гипотезу Пуанкаре в 4D ложной",
