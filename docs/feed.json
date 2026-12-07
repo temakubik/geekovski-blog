@@ -8,6 +8,44 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-07-0800-poe2-1-0-vyhod-iz-rannego-dostupa.html",
+   "url": "https://geekovski.ru/2026-12-07-0800-poe2-1-0-vyhod-iz-rannego-dostupa.html",
+   "title": "Path of Exile 2 выходит из раннего доступа 11 декабря",
+   "summary": "Через четыре дня Grinding Gear Games закрывает ранний доступ: 11 декабря Path of Exile 2 становится бесплатной, получает акты 5 и 6, классы Duelist и Shadow и лигу Conquerors of Wraeclast, где нужно набирать армию и отбивать замки на общем Атласе. Патчноутов ещё нет, поэтому часть цифр — из репортажей с ExileCon, а не из финальной сборки.",
+   "date_published": "2026-12-07T08:00:00+03:00",
+   "date_modified": "2026-12-07T08:00:00+03:00",
+   "tags": [
+    "PC-игры"
+   ],
+   "image": "https://geekovski.ru/assets/img/poe2-1-0-oriath.jpg",
+   "_sources": [
+    {
+     "name": "Path of Exile 2 — официальная страница полного релиза",
+     "url": "https://pathofexile2.com/fullrelease"
+    },
+    {
+     "name": "PCGamesN — разбор всего, что показали на ExileCon 2026",
+     "url": "https://www.pcgamesn.com/path-of-exile-2/exilecon-2026"
+    },
+    {
+     "name": "But Why Tho — превью 1.0 с шестью часами в акте 5",
+     "url": "https://butwhytho.net/2026/12/path-of-exile-2-1-0-launch-preview/"
+    },
+    {
+     "name": "Maxroll — итоги второго дня ExileCon",
+     "url": "https://maxroll.gg/poe2/news/exilecon-2026-recap"
+    },
+    {
+     "name": "Xbox Wire — игры недели 7–11 декабря",
+     "url": "https://news.xbox.com/en-us/2026/12/04/next-week-on-xbox-new-games-for-december-7-to-11/"
+    },
+    {
+     "name": "Steam — страница Path of Exile 2",
+     "url": "https://store.steampowered.com/app/2694490/Path_of_Exile_2/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-06-2100-gt7-autumn-ring-spec-iv.html",
    "url": "https://geekovski.ru/2026-12-06-2100-gt7-autumn-ring-spec-iv.html",
    "title": "Autumn Ring возвращается в Gran Turismo 7 10 декабря",
