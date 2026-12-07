@@ -8,6 +8,48 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-07-1200-spider-verse-3-treyler.html",
+   "url": "https://geekovski.ru/2026-12-07-1200-spider-verse-3-treyler.html",
+   "title": "Первый трейлер «Человека-паука: За пределами Вселенной»",
+   "summary": "Sony выложила в сеть первый полноценный трейлер финала трилогии о Майлзе Моралесе — 2 минуты 44 секунды, Праулер, Мигель О’Хара и обещание «выбор сделает тебя». Премьера — 18 июня 2027 года.",
+   "date_published": "2026-12-07T12:00:00+03:00",
+   "date_modified": "2026-12-07T12:00:00+03:00",
+   "tags": [
+    "Кино"
+   ],
+   "image": "https://geekovski.ru/assets/img/spider-verse-3-treyler-maylz.jpg",
+   "_sources": [
+    {
+     "name": "Marvel — тизер и трейлер фильма",
+     "url": "https://www.marvel.com/articles/movies/spider-man-beyond-the-spider-verse-teaser-trailer-poster"
+    },
+    {
+     "name": "Deadline — превью трейлера и вопросы Лорду и Миллеру",
+     "url": "https://deadline.com/2026/12/spider-man-beyond-the-spider-verse-trailer-preview-phil-lord-chris-miller-1237241279/"
+    },
+    {
+     "name": "Gizmodo — первый трейлер",
+     "url": "https://gizmodo.com/spider-man-beyond-spider-verse-trailer-2000849374"
+    },
+    {
+     "name": "Twisted Voxel — разбор сцен трейлера",
+     "url": "https://twistedvoxel.com/spider-man-beyond-the-spider-verse-trailer/"
+    },
+    {
+     "name": "VG Times — хронометраж и цитата",
+     "url": "https://vgtimes.com/movies-and-tv-series/176994-you-gotta-make-a-choice-the-first-spider-man-beyond-the-spider-verse-trailer-is-here.html"
+    },
+    {
+     "name": "The Direct — персонажи в трейлере",
+     "url": "https://thedirect.com/article/spider-man-beyond-the-spider-verse-marvel-characters-trailer-screen-time"
+    },
+    {
+     "name": "«Чемпионат» — тизер, постеры и перенос с 2024 года",
+     "url": "https://www.championat.com/cybersport/news-6727108-tizer-multfilma-chelovek-pauk-za-predelami-vselennoj-trejler-pokazhut-7-dekabrya.html"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-07-1000-softbank-cds-openai.html",
    "url": "https://geekovski.ru/2026-12-07-1000-softbank-cds-openai.html",
    "title": "Кредитный риск SoftBank — максимум с 2009 года",
