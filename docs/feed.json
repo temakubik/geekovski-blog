@@ -8,6 +8,64 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-07-2100-pico-space-pro-8k.html",
+   "url": "https://geekovski.ru/2026-12-07-2100-pico-space-pro-8k.html",
+   "title": "Pico Space Pro — 8K-шлем за половину Vision Pro",
+   "summary": "ByteDance выпустила в Китае Pico Space Pro — 264 грамма на лице, два micro-OLED-экрана по 3840×3552 пикселя на глаз и 15 999 юаней, ровно половина цены Vision Pro в том же магазине. 6 декабря кончилась стартовая скидка, шлем вернулся к розничной цене, а за пределами Китая его до сих пор можно взять только на компанию.",
+   "date_published": "2026-12-07T21:00:00+03:00",
+   "date_modified": "2026-12-07T21:00:00+03:00",
+   "tags": [
+    "VR"
+   ],
+   "image": "https://geekovski.ru/assets/img/pico-space-pro-cover.jpg",
+   "_sources": [
+    {
+     "name": "IT之家 — конец стартовой цены и предзаказ по рознице",
+     "url": "https://www.ithome.com/1/037/611.htm"
+    },
+    {
+     "name": "Metaverse Watcher — цены, условия запуска и сравнение с Vision Pro",
+     "url": "https://www.metaversewatcher.io/pico-space-pro-china-launch-price-15999-yuan/"
+    },
+    {
+     "name": "VR.org — запуск, вес и спецификации",
+     "url": "https://vr.org/articles/pico-space-pro-china-launch-15999-yuan-264-grams-no-us-date-2026"
+    },
+    {
+     "name": "Pico — страница продукта в Китае",
+     "url": "https://www.picoxr.com/cn/products/pico-space-pro"
+    },
+    {
+     "name": "Pico — спецификации",
+     "url": "https://www.picoxr.com/cn/products/pico-space-pro/specs"
+    },
+    {
+     "name": "Sina Tech — полный прайс-лист запуска",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-02/doc-inkatrph9393714.shtml"
+    },
+    {
+     "name": "36Kr — разбор запуска и цена прошлого поколения",
+     "url": "http://36kr.com/p/4095251622757128"
+    },
+    {
+     "name": "VR Expert — европейский предзаказ Enterprise",
+     "url": "https://vr-expert.com/vr-headsets/pico-space-pro-enterprise/"
+    },
+    {
+     "name": "Apple China — цены Vision Pro",
+     "url": "https://www.apple.com.cn/shop/buy-vision/apple-vision-pro"
+    },
+    {
+     "name": "IT之家 — Pico 4 Ultra за 4299 юаней",
+     "url": "https://www.ithome.com/0/789/800.htm"
+    },
+    {
+     "name": "Forbes — Space Pro как возможная замена Quest 4",
+     "url": "https://tech.yahoo.com/ar-vr/articles/pico-space-pro-may-next-170438683.html"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-07-1800-xbox-golos-chata-v-klipah.html",
    "url": "https://geekovski.ru/2026-12-07-1800-xbox-golos-chata-v-klipah.html",
    "title": "Xbox добавит голос чата в клипы в феврале",
