@@ -8,6 +8,44 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-07-1800-xbox-golos-chata-v-klipah.html",
+   "url": "https://geekovski.ru/2026-12-07-1800-xbox-golos-chata-v-klipah.html",
+   "title": "Xbox добавит голос чата в клипы в феврале",
+   "summary": "Запись голосового чата в клипах Xbox добралась до всех участников программы Insiders, а публичный релиз намечен на февраль 2027 года. Главное в этой функции не звук, а галочка согласия — голос каждого участника партии попадает в запись только с его разрешения.",
+   "date_published": "2026-12-07T18:00:00+03:00",
+   "date_modified": "2026-12-07T18:00:00+03:00",
+   "tags": [
+    "Xbox"
+   ],
+   "image": "https://geekovski.ru/assets/img/xbox-golos-chata-v-klipah.jpg",
+   "_sources": [
+    {
+     "name": "Xbox Wire — Available for XBOX Insiders: More Control Over Captures, Saves, and Wishlists, 5 августа 2026",
+     "url": "https://news.xbox.com/en-us/2026/08/05/xbox-insiders-october-2026-console-features"
+    },
+    {
+     "name": "Windows Central — Xbox is finally fixing one of its most frustrating game capture limitations, and it's coming to everyone in February, 3 декабря 2026",
+     "url": "https://www.windowscentral.com/gaming/xbox/xbox-is-finally-fixing-one-of-its-most-frustrating-game-capture-limitations-and-its-coming-to-everyone-in-february"
+    },
+    {
+     "name": "Windows Report — Xbox Voice Chat Recording Is Finally Coming in February 2027, 4 декабря 2026",
+     "url": "https://windowsreport.com/xbox-voice-chat-recording-is-finally-coming-in-february-2027/"
+    },
+    {
+     "name": "Windows Forum — Xbox Voice Chat in Game Captures: February Rollout Reported, Party Members Must Opt In, 4 декабря 2026",
+     "url": "https://windowsforum.com/news/xbox-voice-chat-in-game-captures-february-rollout-reported-party-members-must-opt-in.455129/"
+    },
+    {
+     "name": "PlayStation Support — How to capture PS5 console gameplay and screenshots",
+     "url": "https://www.playstation.com/en-us/support/games/capture-ps5-gameplay-screenshots"
+    },
+    {
+     "name": "Xbox Wire — Xbox Launches New Voice Reporting Feature, 12 июля 2023",
+     "url": "https://news.xbox.com/en-us/2023/07/12/xbox-voice-reporting-feature/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-07-1500-ps5-chetvertaya-proshivka.html",
    "url": "https://geekovski.ru/2026-12-07-1500-ps5-chetvertaya-proshivka.html",
    "title": "Sony выпустила четвёртую прошивку PS5 за полтора месяца",
