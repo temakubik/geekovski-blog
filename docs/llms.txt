@@ -13,7 +13,7 @@
 
 - [Xbox](https://geekovski.ru/xbox/): 23 материала
 - [Nintendo Switch](https://geekovski.ru/switch/): 24 материала
-- [PlayStation](https://geekovski.ru/playstation/): 30 материалов
+- [PlayStation](https://geekovski.ru/playstation/): 31 материал
 - [PC-игры](https://geekovski.ru/pc/): 51 материал
 - [VR](https://geekovski.ru/vr/): 8 материалов
 - [Гаджеты](https://geekovski.ru/gadgets/): 50 материалов
@@ -26,11 +26,12 @@
 ## Авторы
 
 - [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 107 материалов; лента автора — https://geekovski.ru/avtory/seva.xml
-- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 136 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
+- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 137 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
 - [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 50 материалов; лента автора — https://geekovski.ru/avtory/anya.xml
 
 ## Материалы
 
+- [Sony выпустила четвёртую прошивку PS5 за полтора месяца](https://geekovski.ru/2026-12-07-1500-ps5-chetvertaya-proshivka.html): 3 декабря PS5 получила обновление 26.08-14.40.00 на 1,267 ГБ, в описании которого две строки — про исправления безопасности и стабильность. Это четвёртая прошивка за шесть недель: Sony отбивается от взломщиков, которые подошли к релизу GTA 6 ближе, чем когда-либо. (07.12.2026)
 - [Первый трейлер «Человека-паука: За пределами Вселенной»](https://geekovski.ru/2026-12-07-1200-spider-verse-3-treyler.html): Sony выложила в сеть первый полноценный трейлер финала трилогии о Майлзе Моралесе — 2 минуты 44 секунды, Праулер, Мигель О’Хара и обещание «выбор сделает тебя». Премьера — 18 июня 2027 года. (07.12.2026)
 - [Кредитный риск SoftBank — максимум с 2009 года](https://geekovski.ru/2026-12-07-1000-softbank-cds-openai.html): Страховка от дефолта SoftBank подорожала до максимума с августа 2009 года: рынок пересчитал риски после того, как выяснилось, что годовая выручка OpenAI не выросла за два месяца и почти на 20 % отстала от внутреннего плана. (07.12.2026)
 - [Path of Exile 2 выходит из раннего доступа 11 декабря](https://geekovski.ru/2026-12-07-0800-poe2-1-0-vyhod-iz-rannego-dostupa.html): Через четыре дня Grinding Gear Games закрывает ранний доступ: 11 декабря Path of Exile 2 становится бесплатной, получает акты 5 и 6, классы Duelist и Shadow и лигу Conquerors of Wraeclast, где нужно набирать армию и отбивать замки на общем Атласе. Патчноутов ещё нет, поэтому часть цифр — из репортажей с ExileCon, а не из финальной сборки. (07.12.2026)

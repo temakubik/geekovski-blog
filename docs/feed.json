@@ -8,6 +8,44 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-07-1500-ps5-chetvertaya-proshivka.html",
+   "url": "https://geekovski.ru/2026-12-07-1500-ps5-chetvertaya-proshivka.html",
+   "title": "Sony выпустила четвёртую прошивку PS5 за полтора месяца",
+   "summary": "3 декабря PS5 получила обновление 26.08-14.40.00 на 1,267 ГБ, в описании которого две строки — про исправления безопасности и стабильность. Это четвёртая прошивка за шесть недель: Sony отбивается от взломщиков, которые подошли к релизу GTA 6 ближе, чем когда-либо.",
+   "date_published": "2026-12-07T15:00:00+03:00",
+   "date_modified": "2026-12-07T15:00:00+03:00",
+   "tags": [
+    "PlayStation"
+   ],
+   "image": "https://geekovski.ru/assets/img/ps5-proshivka-14-40-cover.jpg",
+   "_sources": [
+    {
+     "name": "PlayStation — страница обновлений системы PS5",
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5/system-software-info/"
+    },
+    {
+     "name": "IGN — прошивка 14.40 и 1,267 ГБ",
+     "url": "https://www.ign.com/articles/yet-another-ps5-system-software-update-goes-live-as-sonys-war-on-jailbreaks-continues"
+    },
+    {
+     "name": "VGC — четвёртая прошивка за шесть недель и предупреждение хакера",
+     "url": "https://www.videogameschronicle.com/news/sony-updates-ps5-firmware-for-the-fourth-time-in-six-weeks-as-it-continues-to-fight-jailbreaks/"
+    },
+    {
+     "name": "Push Square — патчноут и размер загрузки",
+     "url": "https://www.pushsquare.com/news/2026/12/new-ps5-firmware-update-live-now-with-even-more-security-fixes"
+    },
+    {
+     "name": "IGN — $50 000 за эксплойт, найденный с помощью ИИ",
+     "url": "https://www.ign.com/articles/50000-dollar-ps5-exploit-found-with-ai"
+    },
+    {
+     "name": "ComicBook — обновление от 3 декабря и серия патчей",
+     "url": "https://comicbook.com/gaming/news/ps5-playstation-5-update-console-firmware-december-2026/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-07-1200-spider-verse-3-treyler.html",
    "url": "https://geekovski.ru/2026-12-07-1200-spider-verse-3-treyler.html",
    "title": "Первый трейлер «Человека-паука: За пределами Вселенной»",
