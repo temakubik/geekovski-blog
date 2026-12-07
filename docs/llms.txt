@@ -430,6 +430,7 @@
 - [«Асока», сезон 2](https://geekovski.ru/titles/ahsoka-2.html): 2027
 - [«Александр I»](https://geekovski.ru/titles/aleksandr-i.html): 2026
 - [Alien: Isolation 2](https://geekovski.ru/titles/alien-isolation-2.html): не объявлен
+- [Ancestors: The Humankind Odyssey](https://geekovski.ru/titles/ancestors-the-humankind-odyssey.html): 2026
 - [Angry Birds 3 в кино](https://geekovski.ru/titles/angry-birds-3-v-kino.html): 2026
 - [ARC Raiders](https://geekovski.ru/titles/arc-raiders.html): 2025
 - [Arkheron](https://geekovski.ru/titles/arkheron.html): 2026
@@ -437,6 +438,7 @@
 - [Attack on Titan 3](https://geekovski.ru/titles/attack-on-titan-3.html): 2026
 - [«Мстители: Судный день»](https://geekovski.ru/titles/avengers-doomsday.html): 2026
 - [«Backrooms»](https://geekovski.ru/titles/backrooms.html): 2026
+- [Bad Day](https://geekovski.ru/titles/bad-day-2026.html): 2026
 - [«Баста. Начало игры»](https://geekovski.ru/titles/basta-nachalo-igry.html): 2026
 - [Big Walk](https://geekovski.ru/titles/big-walk.html): 2026
 - [Black Doves, сезон 2](https://geekovski.ru/titles/black-doves-sezon-2.html): 2026
@@ -445,6 +447,7 @@
 - [«Чебурашка 3»](https://geekovski.ru/titles/cheburashka-3.html): 2026
 - [«Новые похождения Клиффа Бута»](https://geekovski.ru/titles/cliff-booth.html): 2026
 - [CONTROL Resonant](https://geekovski.ru/titles/control-resonant.html): 2026
+- [Coral Island](https://geekovski.ru/titles/coral-island.html): 2026
 - [Crimson Desert](https://geekovski.ru/titles/crimson-desert.html): 2026
 - [«Эксандрия» — фильм Critical Role](https://geekovski.ru/titles/critical-role-eksandriya.html)
 - [CRYMELIGHT](https://geekovski.ru/titles/crymelight.html): 2026
@@ -473,6 +476,7 @@
 - [Gran Turismo 7](https://geekovski.ru/titles/gran-turismo-7.html): 2022
 - [Grand Theft Auto VI](https://geekovski.ru/titles/grand-theft-auto-vi.html): 2026
 - [GRIME II](https://geekovski.ru/titles/grime-2.html): 2026
+- [Guns of Eschaton](https://geekovski.ru/titles/guns-of-eschaton.html): 2026
 - [Halo](https://geekovski.ru/titles/halo.html): 2001
 - [«Гарри Поттер», сезон 1](https://geekovski.ru/titles/harry-potter-serial.html): 2026
 - [Hela: of Mice & Magic](https://geekovski.ru/titles/hela-of-mice-magic.html): 2026
@@ -480,6 +484,7 @@
 - ["Clive Barker's Hellraiser: Revival"](https://geekovski.ru/titles/hellraiser-revival.html): 2026
 - [Hexed](https://geekovski.ru/titles/hexed.html): 2026
 - [Hogwarts Legacy](https://geekovski.ru/titles/hogwarts-legacy.html): 2023
+- [«Чернила»](https://geekovski.ru/titles/ink-2026.html): 2026
 - [Intergalactic: The Heretic Prophet](https://geekovski.ru/titles/intergalactic-the-heretic-prophet.html): 2027
 - [Marvel's Iron Man](https://geekovski.ru/titles/iron-man.html): 2027
 - [«Джуманджи: Открытый мир»](https://geekovski.ru/titles/jumanji-open-world.html): 2026
@@ -496,8 +501,10 @@
 - [Metroid Ravenous](https://geekovski.ru/titles/metroid-ravenous.html): 2027
 - [MindsEye](https://geekovski.ru/titles/mindseye.html): 2025
 - [Monster Hunter Wilds](https://geekovski.ru/titles/monster-hunter-wilds.html): 2025
+- [The Murder of JonBenét Ramsey](https://geekovski.ru/titles/murder-of-jonbenet-ramsey.html): 2026
 - [MyMems](https://geekovski.ru/titles/mymems.html): 2027
 - [NieR: Automata](https://geekovski.ru/titles/nier-automata.html): 2017
+- [Nioh 3: Bloody Insurrection](https://geekovski.ru/titles/nioh-3-bloody-insurrection.html): 2026
 - [The Odyssey / «Одиссея»](https://geekovski.ru/titles/odysseya-nolan.html): 2026
 - [Only Murders in the Building, сезон 6](https://geekovski.ru/titles/only-murders-6.html): 2026
 - [Huawei OSTA O1 Pro](https://geekovski.ru/titles/osta-o1-pro.html): 2026
@@ -506,6 +513,7 @@
 - [Phantom Blade Zero](https://geekovski.ru/titles/phantom-blade-zero.html): 2026
 - [Professor Layton and the New World of Steam](https://geekovski.ru/titles/professor-layton-new-world-of-steam.html): 2026
 - [Rainbow Six Siege](https://geekovski.ru/titles/rainbow-six-siege.html): 2015
+- [Ray Gunn](https://geekovski.ru/titles/ray-gunn.html): 2026
 - [Rayman Legends Retold](https://geekovski.ru/titles/rayman-legends-retold.html): 2026
 - [Resident Evil Requiem](https://geekovski.ru/titles/resident-evil-requiem.html): 2026
 - [Hollow Knight: Silksong — Sea of Sorrow](https://geekovski.ru/titles/silksong-sea-of-sorrow.html): 2026
@@ -513,6 +521,7 @@
 - [Soulframe](https://geekovski.ru/titles/soulframe.html): 2026
 - [Spider-Man: Brand New Day](https://geekovski.ru/titles/spider-man-brand-new-day.html): 2026
 - [Your Friendly Neighborhood Spider-Man, сезон 2](https://geekovski.ru/titles/spider-man-friendly-neighborhood-2.html): 2027
+- [Stage Tour](https://geekovski.ru/titles/stage-tour.html): 2026
 - [Star Wars: Orca](https://geekovski.ru/titles/star-wars-orca.html): 2019
 - [State of Decay 3](https://geekovski.ru/titles/state-of-decay-3.html): 2027
 - [Stellar Blade](https://geekovski.ru/titles/stellar-blade.html): 2026
@@ -527,6 +536,7 @@
 - [Thief: The Dark Project Remastered](https://geekovski.ru/titles/thief-dark-project-remastered.html): 2026
 - [Titan Quest II](https://geekovski.ru/titles/titan-quest-2.html): 2027
 - [«Три богатыря и гуси-лебеди»](https://geekovski.ru/titles/tri-bogatyrya-gusi-lebedi.html): 2026
+- [Unaccustomed Earth](https://geekovski.ru/titles/unaccustomed-earth.html): 2026
 - [Under Siege (Palacio)](https://geekovski.ru/titles/under-siege.html): 2026
 - [Until Dawn 2](https://geekovski.ru/titles/until-dawn-2.html): 2027
 - [Ведьмак 4](https://geekovski.ru/titles/vedmak-4.html): 2028
