@@ -8,6 +8,60 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-07-1000-softbank-cds-openai.html",
+   "url": "https://geekovski.ru/2026-12-07-1000-softbank-cds-openai.html",
+   "title": "Кредитный риск SoftBank — максимум с 2009 года",
+   "summary": "Страховка от дефолта SoftBank подорожала до максимума с августа 2009 года: рынок пересчитал риски после того, как выяснилось, что годовая выручка OpenAI не выросла за два месяца и почти на 20 % отстала от внутреннего плана.",
+   "date_published": "2026-12-07T10:00:00+03:00",
+   "date_modified": "2026-12-07T10:00:00+03:00",
+   "tags": [
+    "AI"
+   ],
+   "image": "https://geekovski.ru/assets/img/softbank-openai-son-altman.jpg",
+   "_sources": [
+    {
+     "name": "Bloomberg — кредитный риск SoftBank на максимуме с 2009 года",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/softbank-credit-risk-hits-highest-since-2009-on-openai-woes"
+    },
+    {
+     "name": "WSJ — OpenAI отстаёт от внутренних целей по выручке",
+     "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56"
+    },
+    {
+     "name": "TechCrunch — годовая выручка OpenAI около $50 млрд",
+     "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+    },
+    {
+     "name": "MLQ — пересказ материала Bloomberg с цифрами по CDS",
+     "url": "https://mlq.ai/news/softbank-credit-risk-surges-to-highest-level-since-2009-on-openai-concerns-bloomberg-reports/"
+    },
+    {
+     "name": "biggo — 500 пунктов 25 ноября и оценка доли в OpenAI",
+     "url": "https://finance.biggo.com/news/8191762c-0ae4-4878-b75e-70839595cdd5"
+    },
+    {
+     "name": "PYMNTS — раунд OpenAI на $20 млрд при оценке $1,25 трлн и прогар по расходам",
+     "url": "https://pymnts.com/news/artificial-intelligence/2026/openai-annualized-revenue-stalls-50-billion-dollars-before-potential-ipo"
+    },
+    {
+     "name": "The Decoder — OpenAI не дотягивает до собственного прогноза",
+     "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says"
+    },
+    {
+     "name": "Traictory — как из одного дня сделали «$3 млрд в год»",
+     "url": "https://traictory.com/news/2026-12-07-openai-ads-run-rate-one-day"
+    },
+    {
+     "name": "exchange4media — реклама ChatGPT: $3 млрд темпа и 100 тысяч рекламодателей",
+     "url": "https://www.exchange4media.com/digital-news/chatgpt-ads-hits-3-billion-run-rate-as-openais-overall-revenue-growth-stalls-161049.html"
+    },
+    {
+     "name": "Reuters (через CNBC) — SK hynix отказалась от завода NAND в Нью-Йорке",
+     "url": "https://www.cnbc.com/2026/12/04/sk-hynix-drops-45-billion-factory-plan-in-upstate-new-york.html"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-07-0800-poe2-1-0-vyhod-iz-rannego-dostupa.html",
    "url": "https://geekovski.ru/2026-12-07-0800-poe2-1-0-vyhod-iz-rannego-dostupa.html",
    "title": "Path of Exile 2 выходит из раннего доступа 11 декабря",

@@ -1126,10 +1126,80 @@
    "crawled": "",
    "canonical": "",
    "checked": "2026-12-06"
+  },
+  "https://geekovski.ru/2026-12-05-0800-gta6-pk-piratstvo-torrent.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-07"
+  },
+  "https://geekovski.ru/2026-12-04-2100-snap-specs-postavki.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-07"
+  },
+  "https://geekovski.ru/2026-12-04-1800-gollivud-kupil-yutuberov.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-07"
+  },
+  "https://geekovski.ru/2026-12-04-1500-pc-gaming-show-most-wanted.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-07"
+  },
+  "https://geekovski.ru/2026-12-04-1200-qwen4-otkrytye-vesa.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-07"
+  },
+  "https://geekovski.ru/2026-12-04-1000-monster-hunter-wilds-switch-2.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-07"
+  },
+  "https://geekovski.ru/2026-12-04-0800-iron-man-ea-motive.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-07"
+  },
+  "https://geekovski.ru/2026-12-03-2100-critical-role-eksandriya-film.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-07"
+  },
+  "https://geekovski.ru/2026-12-03-1800-arc-raiders-game-pass.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-07"
+  },
+  "https://geekovski.ru/2026-12-03-1500-state-of-decay-3-rannij-dostup.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-07"
   }
  },
- "pointer": 6,
- "rounds": 19,
+ "pointer": 16,
+ "rounds": 20,
  "history": [
   {
    "date": "2026-11-25",
@@ -1224,6 +1294,11 @@
   {
    "date": "2026-12-06",
    "total": 161,
+   "indexed": 26
+  },
+  {
+   "date": "2026-12-07",
+   "total": 171,
    "indexed": 26
   }
  ]
