@@ -8,6 +8,48 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-08-2100-ai-spidometr.html",
+   "url": "https://geekovski.ru/2026-12-08-2100-ai-spidometr.html",
+   "title": "OpenAI и Anthropic раскрыли метрики, но не тормоза",
+   "summary": "Две ведущие ИИ-лаборатории впервые опубликовали внутренние кривые перплексии и заспорили, по какой мерке вообще решать, когда притормозить. Тормозов пока нет ни у кого.",
+   "date_published": "2026-12-08T21:00:00+03:00",
+   "date_modified": "2026-12-08T21:00:00+03:00",
+   "tags": [
+    "AI"
+   ],
+   "image": "https://geekovski.ru/assets/img/ai-spidometr.jpg",
+   "_sources": [
+    {
+     "name": "Anthropic — Measuring model capabilities for pacing the frontier",
+     "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+    },
+    {
+     "name": "OpenAI — Perplexity and Intelligence",
+     "url": "https://openai.com/index/perplexity-and-intelligence/"
+    },
+    {
+     "name": "OpenAI — People must remain in control of the future",
+     "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+    },
+    {
+     "name": "OpenAI — Managing frontier AI risk",
+     "url": "https://openai.com/index/managing-frontier-ai-risk/"
+    },
+    {
+     "name": "METR — Interpreting a recent acceleration in pretraining loss",
+     "url": "https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/"
+    },
+    {
+     "name": "Dario Amodei — We must pace the frontier",
+     "url": "https://darioamodei.com/post/we-must-pace-the-frontier"
+    },
+    {
+     "name": "Euronews (AFP) — OpenAI и Anthropic спорят, как измерять прогресс ИИ",
+     "url": "https://ru.euronews.com/2026/12/08/who-decides-when-ai-should-slow-down-openai-and-anthropic-agree-on-measuring-but-not-on-th"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-08-1800-teamviewer-cve-10-0.html",
    "url": "https://geekovski.ru/2026-12-08-1800-teamviewer-cve-10-0.html",
    "title": "TeamViewer закрыл дыру на 10 из 10 — обновляйтесь",
