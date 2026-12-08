@@ -8,6 +8,48 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-08-1000-blizzcon-2027-propusk.html",
+   "url": "https://geekovski.ru/2026-12-08-1000-blizzcon-2027-propusk.html",
+   "title": "BlizzCon пропустит 2027 год: следующий — в ноябре 2028",
+   "summary": "Blizzard объявила, что следующая выставка пройдёт 18–19 ноября 2028 года в Anaheim, а в 2027-м фестиваля не будет вовсе. Вместо него в первой половине года вернут Blizzard Showcase — серию роликов от разработчиков, без сцены, билетов и косплея.",
+   "date_published": "2026-12-08T10:00:00+03:00",
+   "date_modified": "2026-12-08T10:00:00+03:00",
+   "tags": [
+    "PC-игры"
+   ],
+   "image": "https://geekovski.ru/assets/img/blizzcon-2027-cover.jpg",
+   "_sources": [
+    {
+     "name": "Blizzard — итоговый пост «Celebrating 2026»",
+     "url": "https://news.blizzard.com/en-us/article/24315747/celebrating-2026-thank-you-for-an-incredible-year"
+    },
+    {
+     "name": "Variety — BlizzCon 2028 и пропуск 2027 года",
+     "url": "https://variety.com/2026/gaming/news/blizzcon-2028-dates-skip-2027-convention-1236967764/"
+    },
+    {
+     "name": "PC Gamer — как BlizzCon перестал быть ежегодным",
+     "url": "https://www.pcgamer.com/games/blizzcon-wont-be-back-until-november-2028/"
+    },
+    {
+     "name": "VGC — Blizzard подтвердила даты",
+     "url": "https://www.videogameschronicle.com/news/blizzard-confirms-blizzcon-will-return-to-california-in-2028/"
+    },
+    {
+     "name": "Inven Global — детали анонса и цифры BlizzCon 2026",
+     "url": "https://www.invenglobal.com/articles/29673/blizzcon-will-skip-2027-and-return-in-november-2028"
+    },
+    {
+     "name": "Gematsu — возвращение Blizzard Showcase",
+     "url": "https://www.gematsu.com/2026/12/blizzcon-returns-in-november-2028"
+    },
+    {
+     "name": "Eurogamer — номинанты The Game Awards 2026",
+     "url": "https://eurogamer.net/game-awards-2026-nominees-full-list-gta-6"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-08-0800-only-murders-london-sezon-6.html",
    "url": "https://geekovski.ru/2026-12-08-0800-only-murders-london-sezon-6.html",
    "title": "«Only Murders in London»: шестой сезон переехал в Лондон",
