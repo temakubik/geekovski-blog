@@ -16,7 +16,7 @@
 - [PlayStation](https://geekovski.ru/playstation/): 32 материала
 - [PC-игры](https://geekovski.ru/pc/): 52 материала
 - [VR](https://geekovski.ru/vr/): 9 материалов
-- [Гаджеты](https://geekovski.ru/gadgets/): 50 материалов
+- [Гаджеты](https://geekovski.ru/gadgets/): 51 материал
 - [Кино](https://geekovski.ru/kino/): 36 материалов
 - [Сериалы](https://geekovski.ru/serialy/): 15 материалов
 - [AI](https://geekovski.ru/ai/): 57 материалов
@@ -25,12 +25,13 @@
 
 ## Авторы
 
-- [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 107 материалов; лента автора — https://geekovski.ru/avtory/seva.xml
+- [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 108 материалов; лента автора — https://geekovski.ru/avtory/seva.xml
 - [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 141 материал; лента автора — https://geekovski.ru/avtory/mark.xml
 - [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 51 материал; лента автора — https://geekovski.ru/avtory/anya.xml
 
 ## Материалы
 
+- [iQOO 16 вышел в мир: 8300 мА·ч, 2 нм и Россия](https://geekovski.ru/2026-12-08-1500-iqoo-16-vyshel-v-mir.html): iQOO вывела флагманы 16 и 16s за пределы Китая — первым рынком стала Малайзия, предзаказы открылись 8 декабря. В списке стран на декабрь есть и Россия, но без цены и даты. Старшая модель получила 2-нанометровый Snapdragon 8 Elite Extreme Gen 6, экран 6,85 дюйма на 165 Гц и батарею 8300 мА·ч. (08.12.2026)
 - [Инсайдеры: ремейк KOTOR покажут на The Game Awards](https://geekovski.ru/2026-12-08-1200-kotor-remake-tga-insayd.html): Два известных инсайдера за два дня до шоу заявили, что The Game Awards 10 декабря «будет особенным для фанатов KOTOR». Ремейк анонсировали в 2021-м и с тех пор не показывали ни кадра, а студию, сделавшую оригинал, в октябре закрыли. (08.12.2026)
 - [BlizzCon пропустит 2027 год: следующий — в ноябре 2028](https://geekovski.ru/2026-12-08-1000-blizzcon-2027-propusk.html): Blizzard объявила, что следующая выставка пройдёт 18–19 ноября 2028 года в Anaheim, а в 2027-м фестиваля не будет вовсе. Вместо него в первой половине года вернут Blizzard Showcase — серию роликов от разработчиков, без сцены, билетов и косплея. (08.12.2026)
 - [«Only Murders in London»: шестой сезон переехал в Лондон](https://geekovski.ru/2026-12-08-0800-only-murders-london-sezon-6.html): Hulu выпустил шестой сезон «Only Murders in the Building» — трио Чарльза, Оливера и Мейбл впервые за пять лет уехало из Нью-Йорка и распутывает убийство Синды Кэннинг в Лондоне. Премьера сегодня, сразу две серии, всего их десять, финал — 26 января. (08.12.2026)

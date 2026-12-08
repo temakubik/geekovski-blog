@@ -8,6 +8,52 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-08-1500-iqoo-16-vyshel-v-mir.html",
+   "url": "https://geekovski.ru/2026-12-08-1500-iqoo-16-vyshel-v-mir.html",
+   "title": "iQOO 16 вышел в мир: 8300 мА·ч, 2 нм и Россия",
+   "summary": "iQOO вывела флагманы 16 и 16s за пределы Китая — первым рынком стала Малайзия, предзаказы открылись 8 декабря. В списке стран на декабрь есть и Россия, но без цены и даты. Старшая модель получила 2-нанометровый Snapdragon 8 Elite Extreme Gen 6, экран 6,85 дюйма на 165 Гц и батарею 8300 мА·ч.",
+   "date_published": "2026-12-08T15:00:00+03:00",
+   "date_modified": "2026-12-08T15:00:00+03:00",
+   "tags": [
+    "Гаджеты"
+   ],
+   "image": "https://geekovski.ru/assets/img/iqoo-16-cover.jpg",
+   "_sources": [
+    {
+     "name": "iQOO — пресс-релиз о запуске серии 16",
+     "url": "https://www.globenewswire.com/news-release/2026/12/08/3416993/0/en/iqoo-unveils-the-iqoo-16-and-16s-bringing-desktop-level-multitasking-and-next-gen-performance-to-the-mobile-era.html"
+    },
+    {
+     "name": "FoneArena — характеристики и цены iQOO 16 в Малайзии",
+     "url": "https://www.fonearena.com/blog/498262/iqoo-16-price-specifications-malaysia.html"
+    },
+    {
+     "name": "Lowyat.NET — запуск серии в Малайзии",
+     "url": "https://www.lowyat.net/2026/411198/iqoo-16-series-launches-in-malaysia-retails-from-rm3099/"
+    },
+    {
+     "name": "Beebom — iQOO 16s в Малайзии и дата для Индии",
+     "url": "https://gadgets.beebom.com/news/iqoo-16s-launched-in-malaysia-key-specs-pricing-availability"
+    },
+    {
+     "name": "Beebom — дата индийской премьеры 7 января",
+     "url": "https://gadgets.beebom.com/news/iqoo-16-and-iqoo-16s-india-launch-date-revealed"
+    },
+    {
+     "name": "4PDA — 5 ГГц и прирост Snapdragon 8 Elite Extreme Gen 6",
+     "url": "https://4pda.to/2026/12/01/463897/anonsirovana_globalka_iqoo_16_s_rekordnoj_chastotoj_protsessora/"
+    },
+    {
+     "name": "4PDA — китайская премьера iQOO 16",
+     "url": "https://4pda.to/2026/09/29/461673/vypuschen_iqoo_16_akb_na_8400_mach_novyj_drakon_i_igry_v_2k_pri_165_fps/"
+    },
+    {
+     "name": "Gadgets360 — цвета и дата презентации",
+     "url": "https://gadgets360.com/mobiles/news/iqoo-16-16s-launch-date-colour-options-pre-booking-specifications-expected-news-12373603"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-08-1200-kotor-remake-tga-insayd.html",
    "url": "https://geekovski.ru/2026-12-08-1200-kotor-remake-tga-insayd.html",
    "title": "Инсайдеры: ремейк KOTOR покажут на The Game Awards",
