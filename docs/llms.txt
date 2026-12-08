@@ -13,7 +13,7 @@
 
 - [Xbox](https://geekovski.ru/xbox/): 24 материала
 - [Nintendo Switch](https://geekovski.ru/switch/): 24 материала
-- [PlayStation](https://geekovski.ru/playstation/): 31 материал
+- [PlayStation](https://geekovski.ru/playstation/): 32 материала
 - [PC-игры](https://geekovski.ru/pc/): 52 материала
 - [VR](https://geekovski.ru/vr/): 9 материалов
 - [Гаджеты](https://geekovski.ru/gadgets/): 50 материалов
@@ -26,11 +26,12 @@
 ## Авторы
 
 - [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 107 материалов; лента автора — https://geekovski.ru/avtory/seva.xml
-- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 140 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
+- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 141 материал; лента автора — https://geekovski.ru/avtory/mark.xml
 - [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 51 материал; лента автора — https://geekovski.ru/avtory/anya.xml
 
 ## Материалы
 
+- [Инсайдеры: ремейк KOTOR покажут на The Game Awards](https://geekovski.ru/2026-12-08-1200-kotor-remake-tga-insayd.html): Два известных инсайдера за два дня до шоу заявили, что The Game Awards 10 декабря «будет особенным для фанатов KOTOR». Ремейк анонсировали в 2021-м и с тех пор не показывали ни кадра, а студию, сделавшую оригинал, в октябре закрыли. (08.12.2026)
 - [BlizzCon пропустит 2027 год: следующий — в ноябре 2028](https://geekovski.ru/2026-12-08-1000-blizzcon-2027-propusk.html): Blizzard объявила, что следующая выставка пройдёт 18–19 ноября 2028 года в Anaheim, а в 2027-м фестиваля не будет вовсе. Вместо него в первой половине года вернут Blizzard Showcase — серию роликов от разработчиков, без сцены, билетов и косплея. (08.12.2026)
 - [«Only Murders in London»: шестой сезон переехал в Лондон](https://geekovski.ru/2026-12-08-0800-only-murders-london-sezon-6.html): Hulu выпустил шестой сезон «Only Murders in the Building» — трио Чарльза, Оливера и Мейбл впервые за пять лет уехало из Нью-Йорка и распутывает убийство Синды Кэннинг в Лондоне. Премьера сегодня, сразу две серии, всего их десять, финал — 26 января. (08.12.2026)
 - [Pico Space Pro — 8K-шлем за половину Vision Pro](https://geekovski.ru/2026-12-07-2100-pico-space-pro-8k.html): ByteDance выпустила в Китае Pico Space Pro — 264 грамма на лице, два micro-OLED-экрана по 3840×3552 пикселя на глаз и 15 999 юаней, ровно половина цены Vision Pro в том же магазине. 6 декабря кончилась стартовая скидка, шлем вернулся к розничной цене, а за пределами Китая его до сих пор можно взять только на компанию. (07.12.2026)
@@ -499,6 +500,7 @@
 - [«Джуманджи: Открытый мир»](https://geekovski.ru/titles/jumanji-open-world.html): 2026
 - [Kirby and the World Beyond](https://geekovski.ru/titles/kirby-and-the-world-beyond.html): 2027
 - [Властелин колец: Кольца власти, сезон 3](https://geekovski.ru/titles/kolca-vlasti-3-sezon.html): 2026
+- [Star Wars: Knights of the Old Republic Remake](https://geekovski.ru/titles/kotor-remake.html): 2028
 - [League of Legends](https://geekovski.ru/titles/league-of-legends.html): 2009
 - [Marathon](https://geekovski.ru/titles/marathon.html): 2026
 - [Marvel's Blade](https://geekovski.ru/titles/marvels-blade.html): 2028

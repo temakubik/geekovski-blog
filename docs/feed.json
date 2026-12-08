@@ -8,6 +8,56 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-08-1200-kotor-remake-tga-insayd.html",
+   "url": "https://geekovski.ru/2026-12-08-1200-kotor-remake-tga-insayd.html",
+   "title": "Инсайдеры: ремейк KOTOR покажут на The Game Awards",
+   "summary": "Два известных инсайдера за два дня до шоу заявили, что The Game Awards 10 декабря «будет особенным для фанатов KOTOR». Ремейк анонсировали в 2021-м и с тех пор не показывали ни кадра, а студию, сделавшую оригинал, в октябре закрыли.",
+   "date_published": "2026-12-08T12:00:00+03:00",
+   "date_modified": "2026-12-08T12:00:00+03:00",
+   "tags": [
+    "PlayStation"
+   ],
+   "image": "https://geekovski.ru/assets/img/kotor-remake-cover.jpg",
+   "_sources": [
+    {
+     "name": "80.lv — The Game Awards 2026: Rumored Announcements",
+     "url": "https://80.lv/articles/the-game-awards-2026-rumored-announcements-what-to-expect"
+    },
+    {
+     "name": "Bespin Bulletin — KOTOR Remake reveal coming this week, it’s claimed",
+     "url": "https://bespinbulletin.com/star-wars-knights-of-the-old-republic-remake-reveal-coming-this-week-its-claimed"
+    },
+    {
+     "name": "TweakTown — KOTOR Remake updates expected at The Game Awards 2026",
+     "url": "https://www.tweaktown.com/news/115157/kotor-remake-updates-expected-at-the-game-awards-2026/index.html"
+    },
+    {
+     "name": "Notebookcheck — Leaker expects multiple Star Wars games at The Game Awards",
+     "url": "https://www.notebookcheck.net/Leaker-expects-multiple-Star-Wars-games-at-The-Game-Awards-as-Jedi-3-and-KOTOR-Remake-lurk.1468763.0.html"
+    },
+    {
+     "name": "ComicBook — KOTOR Remake report reveals new trailer likely dropping soon",
+     "url": "https://comicbook.com/gaming/news/star-wars-knights-of-the-old-republic-remake-report-reveals-new-trailer-likely-dropping-soon"
+    },
+    {
+     "name": "Eurogamer — The Game Awards 2026 nominees announced",
+     "url": "https://www.eurogamer.net/game-awards-2026-nominees-full-list-gta-6"
+    },
+    {
+     "name": "The Game Awards — официальный сайт",
+     "url": "https://thegameawards.com/"
+    },
+    {
+     "name": "Ars Technica — RIP BioWare: EA shuts down storied RPG studio",
+     "url": "https://arstechnica.com/gaming/2026/10/rip-bioware-ea-shuts-down-storied-rpg-studio-after-over-three-decades"
+    },
+    {
+     "name": "Steam — STAR WARS Knights of the Old Republic",
+     "url": "https://store.steampowered.com/app/32370/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-08-1000-blizzcon-2027-propusk.html",
    "url": "https://geekovski.ru/2026-12-08-1000-blizzcon-2027-propusk.html",
    "title": "BlizzCon пропустит 2027 год: следующий — в ноябре 2028",
