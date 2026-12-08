@@ -8,6 +8,56 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-08-1800-teamviewer-cve-10-0.html",
+   "url": "https://geekovski.ru/2026-12-08-1800-teamviewer-cve-10-0.html",
+   "title": "TeamViewer закрыл дыру на 10 из 10 — обновляйтесь",
+   "summary": "TeamViewer выпустила 15.84.7 с исправлением цепочки уязвимостей CVE-2026-125690 — максимальные 10 баллов по CVSS, удалённое выполнение кода без авторизации и без действий пользователя. Признаков эксплуатации нет, технические детали держат в секрете, а на серверах включили временную защиту.",
+   "date_published": "2026-12-08T18:00:00+03:00",
+   "date_modified": "2026-12-08T18:00:00+03:00",
+   "tags": [
+    "PC-игры"
+   ],
+   "image": "https://geekovski.ru/assets/img/teamviewer-cve-cover.jpg",
+   "_sources": [
+    {
+     "name": "TeamViewer Trust Center — бюллетень TV-2026-1017",
+     "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/"
+    },
+    {
+     "name": "The Hacker News — TeamViewer предупреждает о CVSS 10.0",
+     "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
+    },
+    {
+     "name": "BleepingComputer — призыв патчить цепочку RCE максимальной опасности",
+     "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
+    },
+    {
+     "name": "Comss — таблица исправленных версий и разбор 15.84.6",
+     "url": "https://www.comss.ru/page.php?id=23300"
+    },
+    {
+     "name": "TeamViewer Community — hotfix 15.84.7 для Windows",
+     "url": "https://community.teamviewer.com/English/discussion/152389/windows-hotfix-v15-84-7"
+    },
+    {
+     "name": "CVE.org — запись CVE-2026-125690",
+     "url": "https://www.cve.org/CVERecord?id=CVE-2026-125690"
+    },
+    {
+     "name": "TeamViewer Trust Center — бюллетень TV-2026-1015 о сборке 15.84.6",
+     "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1015/"
+    },
+    {
+     "name": "Comss — TeamViewer ушёл из России и Беларуси",
+     "url": "https://www.comss.ru/page.php?id=10467"
+    },
+    {
+     "name": "BleepingComputer — TeamViewer как вход в сеть для вымогателей",
+     "url": "https://www.bleepingcomputer.com/news/security/teamviewer-abused-to-breach-networks-in-new-ransomware-attacks/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-08-1500-iqoo-16-vyshel-v-mir.html",
    "url": "https://geekovski.ru/2026-12-08-1500-iqoo-16-vyshel-v-mir.html",
    "title": "iQOO 16 вышел в мир: 8300 мА·ч, 2 нм и Россия",
