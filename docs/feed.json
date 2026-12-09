@@ -8,6 +8,48 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-09-1800-sonic-4-trejler.html",
+   "url": "https://geekovski.ru/2026-12-09-1800-sonic-4-trejler.html",
+   "title": "«Соник 4»: в трейлере Эми Роуз и путешествия во времени",
+   "summary": "Paramount и Sega показали первый полный трейлер «Соника 4»: Роботник выжил и собирается переписать историю, а команда прыгает по эпохам — от средневековья до пиратского моря. Премьера 19 марта 2027 года, впервые в серии — сеансы IMAX.",
+   "date_published": "2026-12-09T18:00:00+03:00",
+   "date_modified": "2026-12-09T18:00:00+03:00",
+   "tags": [
+    "Кино"
+   ],
+   "image": "https://geekovski.ru/assets/img/sonic-4-trejler-cover.jpg",
+   "_sources": [
+    {
+     "name": "VGC — первый официальный трейлер",
+     "url": "https://videogameschronicle.com/news/the-official-sonic-the-hedgehog-4-movie-trailer-shows-sonic-tails-amy-knuckles-and-shadow-travelling-through-time"
+    },
+    {
+     "name": "Polygon — путешествия во времени и касса серии",
+     "url": "https://polygon.com/sonic-the-hedgehog-4-trailer-metal-sonic-sonic-cd"
+    },
+    {
+     "name": "Kotaku — отсылки в трейлере",
+     "url": "https://kotaku.com/sonic-the-hedgehog-4-movie-trailer-amy-shadow-eggman-2001006625"
+    },
+    {
+     "name": "Variety — полный актёрский состав",
+     "url": "https://variety.com/2026/film/news/sonic-the-hedgehog-4-cast-keanu-reeves-idris-elba-1236692974"
+    },
+    {
+     "name": "IGN — спин-офф 2028 года",
+     "url": "https://ign.com/articles/sonic-the-hedgehog-spin-off-movie-confirmed-and-fans-have-a-clear-idea-which-character-it-will-star"
+    },
+    {
+     "name": "Paramount — страница фильма",
+     "url": "https://paramount.com/movies/sonic-the-hedgehog-4"
+    },
+    {
+     "name": "Т—Ж — что известно о «Сонике 4 в кино»",
+     "url": "https://t-j.ru/sonic-4-movie"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-09-1500-nothing-ear-note.html",
    "url": "https://geekovski.ru/2026-12-09-1500-nothing-ear-note.html",
    "title": "Nothing Ear (note): наушники, которые конспектируют встречи",
