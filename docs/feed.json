@@ -8,6 +8,40 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-09-0800-bonfire-11-dnej.html",
+   "url": "https://geekovski.ru/2026-12-09-0800-bonfire-11-dnej.html",
+   "title": "Bonfire закрылась через 11 дней после релиза",
+   "summary": "Студия Роба Пардо выпустила Arkheron в ранний доступ 27 ноября, а 7 декабря объявила о закрытии — не хватило игроков и выручки. Серверы отключат 31 декабря, за игру обещают полный возврат денег, а 9 декабря выйдет последний патч с двумя новыми героями и всей косметикой бесплатно.",
+   "date_published": "2026-12-09T08:00:00+03:00",
+   "date_modified": "2026-12-09T08:00:00+03:00",
+   "tags": [
+    "PC-игры"
+   ],
+   "image": "https://geekovski.ru/assets/img/arkheron-proshchanie-cover.jpg",
+   "_sources": [
+    {
+     "name": "Bonfire Studios — прощание с сообществом",
+     "url": "https://arkheron.com/en_US/news/a-farewell-to-the-arkheron-community/"
+    },
+    {
+     "name": "GamesBeat — Bonfire Studios закрывается",
+     "url": "https://gamesbeat.com/arkheron-dev-bonfire-studios-is-shutting-down/"
+    },
+    {
+     "name": "Game Developer — студия закрылась через 11 дней после запуска",
+     "url": "https://www.gamedeveloper.com/pc/blizzard-vet-rob-pardo-s-studio-announces-shutdown-eleven-days-after-game-launch"
+    },
+    {
+     "name": "Wccftech — Пардо обещает возвраты",
+     "url": "https://wccftech.com/bonfire-studios-closing-rob-pardo-arkheron-full-refunds/"
+    },
+    {
+     "name": "Steam — страница Arkheron",
+     "url": "https://store.steampowered.com/app/3333850/Arkheron/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-08-2100-ai-spidometr.html",
    "url": "https://geekovski.ru/2026-12-08-2100-ai-spidometr.html",
    "title": "OpenAI и Anthropic раскрыли метрики, но не тормоза",
