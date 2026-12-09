@@ -97,7 +97,7 @@ try {
 <p>QSSR — младшая версия PSSR, апскейлера PS5 Pro. Общая идея у них одна: игра рисует кадр в низком разрешении, а нейросеть достраивает из него картинку в высоком, чище и стабильнее, чем это делают классические алгоритмы вроде FSR или TAA. Разница в железе. У PS5 Pro есть выделенные блоки под машинное обучение — Sony через Digital Foundry называет цифру 300 TOPS и говорит, что PSSR использует инструкции INT8, которых на обычной PS5 просто нет.</p>
 <p>Поэтому QSSR — не урезанная копия, а переписанная под то, что у базовой консоли действительно есть. В блоге Sony это описано двумя пунктами: «упрощённая архитектура нейросети» и «вручную настроенная реализация», которая выжимает максимум из имеющегося железа. Технология выросла из Project Amethyst — партнёрства Sony с AMD по графике.</p>
 <p>Главный инженер графического R&amp;D Sony Дэниел Крейг объяснил Digital Foundry, что упрощённая сеть — только половина дела: дальше пришлось выжимать эффективность из менее очевидных аппаратных возможностей консоли, в том числе через packed math. Он же сформулировал главный компромисс: у PS5 Pro было 300 TOPS и свобода выбрать «щедрую» точку на кривой «стоимость против качества», а у обычной PS5 такой свободы нет.</p>
-<figure class="post__fig"><picture><source srcset="/assets/img/qssr-ps5-zen2-ccx.webp" type="image/webp"><img src="/assets/img/qssr-ps5-zen2-ccx.webp" alt="Кластер ядер Zen 2 внутри APU PlayStation 5 — та самая площадь, на которой приходится умещать и вычисления, и нейросеть" width="1400" height="742" loading="lazy" decoding="async"></picture></figure>
+<figure class="post__fig"><picture><source srcset="/assets/img/qssr-ps5-zen2-ccx.webp" type="image/webp"><img src="/assets/img/qssr-ps5-zen2-ccx.webp" alt="Кластер ядер Zen 2 внутри APU PlayStation 5 — та самая площадь, на которой приходится умещать и вычисления, и нейросеть" width="1200" height="636" loading="lazy" decoding="async"></picture></figure>
 <h2 id="section-skolko-stoit-kadr">Сколько стоит кадр</h2>
 <p>Самое ценное в этой истории — не пресс-релиз, а замеры. Digital Foundry получил доступ к девкитам в штаб-квартире Sony и проверил QSSR в двух играх на старте. Цифры такие:</p>
 <div class="table-wrap"><table><thead><tr><th style="text-align:left">Тест</th><th style="text-align:left">Результат</th></tr></thead><tbody><tr><td style="text-align:left">Wolverine, performance, без лок-фрейма, 864p → 1440p</td><td style="text-align:left">+1,5–1,8 мс на кадр против апскейлера Insomniac, это 8–10 fps в разлоченном режиме</td></tr><tr><td style="text-align:left">Wolverine, performance 60 Гц с динамическим разрешением</td><td style="text-align:left">частота держится, внутреннее разрешение снижается — картинка чище при той же плавности</td></tr><tr><td style="text-align:left">Wolverine, fidelity, цель 2160p</td><td style="text-align:left">около 4,4 мс на кадр против примерно 2 мс у PSSR на PS5 Pro</td></tr><tr><td style="text-align:left">Ghost of Yōtei, performance без лока</td><td style="text-align:left">практически как штатный FSR 3</td></tr></tbody></table></div>
@@ -112,19 +112,19 @@ try {
 <p>QSSR — редкий случай, когда апгрейд приходит не новой коробкой, а обновлением уже купленной. Для владельца обычной PS5 это бесплатно и почти без риска: переключатель в меню графики, который можно включить и выключить и посмотреть разницу самому. Плата — не деньги, а кадровое время, и её разработчик забирает у разрешения, а не у частоты кадров.</p>
 <p>Для Sony это ещё и ответ на неудобный вопрос, который висел над PS5 Pro: зачем платить больше, если апскейл начнут вытягивать и обычные консоли. Ответ, по замеру Digital Foundry, звучит честно — разрыв между QSSR и PSSR остаётся большим, особенно на 4K. Pro не обесценилась, но перестала быть единственным способом получить нормальную картинку на этой платформе.</p>
 <p>Оценка: главный риск здесь не технический, а редакционный. Восемь игр в списке легко прочитать как «технология везде», хотя половина списка — будущее время. Следить стоит за Control Resonant в декабре: Remedy — студия, которая любит тяжёлую графику с эффектами, и именно на таком материале станет видно, вытягивает ли QSSR то, ради чего его делали.</p><nav class="post__more" aria-label="Другие материалы по теме"><h2>Читайте также</h2><div class="morecards"><article class="card card-- cat-playstation">
-  <div class="card__cover"><picture><source srcset="/assets/img/deal-xbox-fpd.webp" type="image/webp"><img src="/assets/img/deal-xbox-fpd.webp" alt="" width="1600" height="900" loading="lazy" decoding="async"></picture></div>
+  <div class="card__cover"><picture><source srcset="/assets/img/deal-xbox-fpd.webp" type="image/webp"><img src="/assets/img/deal-xbox-fpd.webp" alt="" width="1200" height="675" loading="lazy" decoding="async"></picture></div>
   <div class="card__body">
     <div class="card__meta"><a class="chip cat-playstation" href="/playstation/">PlayStation</a><time datetime="2026-11-07T16:10:00+03:00">07.11</time></div>
     <h3 class="card__title"><a href="/2026-11-07-skidki-noyabrya.html">Скидки недели: PlayStation до 85%, Xbox раздаёт дни, eShop с 9 ноября</a></h3>
   </div>
 </article><article class="card card-- cat-playstation">
-  <div class="card__cover"><picture><source srcset="/assets/img/kotor-remake-cover.webp" type="image/webp"><img src="/assets/img/kotor-remake-cover.webp" alt="" width="1600" height="900" loading="lazy" decoding="async"></picture></div>
+  <div class="card__cover"><picture><source srcset="/assets/img/kotor-remake-cover.webp" type="image/webp"><img src="/assets/img/kotor-remake-cover.webp" alt="" width="1200" height="675" loading="lazy" decoding="async"></picture></div>
   <div class="card__body">
     <div class="card__meta"><a class="chip cat-playstation" href="/playstation/">PlayStation</a><time datetime="2026-12-08T12:00:00+03:00">08.12</time></div>
     <h3 class="card__title"><a href="/2026-12-08-1200-kotor-remake-tga-insayd.html">Инсайдеры: ремейк KOTOR покажут на The Game Awards</a></h3>
   </div>
 </article><article class="card card-- cat-pc">
-  <div class="card__cover"><picture><source srcset="/assets/img/joystick-requiem-grace.webp" type="image/webp"><img src="/assets/img/joystick-requiem-grace.webp" alt="" width="1600" height="900" loading="lazy" decoding="async"></picture></div>
+  <div class="card__cover"><picture><source srcset="/assets/img/joystick-requiem-grace.webp" type="image/webp"><img src="/assets/img/joystick-requiem-grace.webp" alt="" width="1200" height="675" loading="lazy" decoding="async"></picture></div>
   <div class="card__body">
     <div class="card__meta"><a class="chip cat-pc" href="/pc/">PC-игры</a><time datetime="2026-11-12T15:00:00+03:00">12.11</time></div>
     <h3 class="card__title"><a href="/2026-11-12-1500-golden-joystick-2026.html">Requiem — игра года, Capcom забрала Golden Joystick 2026</a></h3>
@@ -139,7 +139,7 @@ try {
 </section></div></div>
 </article>
 <section class="related"><h2>По теме</h2><div class="editorial-grid"><article class="card card-- cat-playstation">
-  <div class="card__cover"><picture><source srcset="/assets/img/god-of-war-ps4-cover.webp" type="image/webp"><img src="/assets/img/god-of-war-ps4-cover.webp" alt="" width="1600" height="900" loading="lazy" decoding="async"></picture></div>
+  <div class="card__cover"><picture><source srcset="/assets/img/god-of-war-ps4-cover.webp" type="image/webp"><img src="/assets/img/god-of-war-ps4-cover.webp" alt="" width="1200" height="675" loading="lazy" decoding="async"></picture></div>
   <div class="card__body">
     <div class="card__meta"><a class="chip cat-playstation" href="/playstation/">PlayStation</a><time datetime="2026-11-14T08:00:00+03:00">14.11</time></div>
     <h3 class="card__title"><a href="/2026-11-14-0800-god-of-war-ps4.html">Sony снова вспомнила PS4: консоли 13 лет</a></h3>
@@ -147,7 +147,7 @@ try {
   </div>
 </article>
 <article class="card card-- cat-playstation">
-  <div class="card__cover"><picture><source srcset="/assets/img/ps-store-sud-2-mlrd-cover.webp" type="image/webp"><img src="/assets/img/ps-store-sud-2-mlrd-cover.webp" alt="" width="1600" height="900" loading="lazy" decoding="async"></picture></div>
+  <div class="card__cover"><picture><source srcset="/assets/img/ps-store-sud-2-mlrd-cover.webp" type="image/webp"><img src="/assets/img/ps-store-sud-2-mlrd-cover.webp" alt="" width="1200" height="675" loading="lazy" decoding="async"></picture></div>
   <div class="card__body">
     <div class="card__meta"><a class="chip cat-playstation" href="/playstation/">PlayStation</a><time datetime="2026-11-17T18:00:00+03:00">17.11</time></div>
     <h3 class="card__title"><a href="/2026-11-17-1800-playstation-isk-2-mlrd.html">PlayStation отбилась от иска на £2 млрд</a></h3>
@@ -155,7 +155,7 @@ try {
   </div>
 </article>
 <article class="card card-- cat-playstation">
-  <div class="card__cover"><picture><source srcset="/assets/img/prism-collection-ps5.webp" type="image/webp"><img src="/assets/img/prism-collection-ps5.webp" alt="" width="1600" height="900" loading="lazy" decoding="async"></picture></div>
+  <div class="card__cover"><picture><source srcset="/assets/img/prism-collection-ps5.webp" type="image/webp"><img src="/assets/img/prism-collection-ps5.webp" alt="" width="1200" height="675" loading="lazy" decoding="async"></picture></div>
   <div class="card__body">
     <div class="card__meta"><a class="chip cat-playstation" href="/playstation/">PlayStation</a><time datetime="2026-11-10T08:00:00+03:00">10.11</time></div>
     <h3 class="card__title"><a href="/2026-11-10-0800-prism-collection.html">Sony вернула прозрачный пластик: Prism Collection для PS5</a></h3>

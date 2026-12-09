@@ -3904,12 +3904,6 @@ if __name__ == "__main__":
     if pruned:
         print("картинки: убрано неиспользуемых %d (%.1f МБ)" % (pruned, pruned_bytes / 1048576))
 
-    # Ужимаем то, что осталось: ширина кадра и качество решают, сколько мегабайт
-    # платформа перекачивает при каждом деплое.
-    touched, saved = shrink_images(Path(a.out))
-    if touched:
-        print("картинки: пережато %d файлов, минус %.1f МБ" % (touched, saved / 1048576))
-
     problems = image_report(ps)
     if problems:
         print("\nкартинки: проблем %d" % len(problems))
