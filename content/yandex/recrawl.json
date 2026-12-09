@@ -48,5 +48,105 @@
   "at": "2026-12-08 11:20",
   "task": "368136f1-f2e0-11f1-92a1-a72d5f878c13",
   "status": 202
+ },
+ "/gadgets/": {
+  "at": "2026-12-09 11:10",
+  "task": "ffd2f760-f3a7-11f1-92a1-a72d5f878c13",
+  "status": 202
+ },
+ "/kino/": {
+  "at": "2026-12-09 11:10",
+  "task": "00c28780-f3a8-11f1-9eca-d3deca47453a",
+  "status": 202
+ },
+ "/serialy/": {
+  "at": "2026-12-09 11:10",
+  "task": "01ae9530-f3a8-11f1-9eca-d3deca47453a",
+  "status": 202
+ },
+ "/calendar/": {
+  "at": "2026-12-09 11:10",
+  "task": "029af100-f3a8-11f1-9eca-d3deca47453a",
+  "status": 202
+ },
+ "/about.html": {
+  "at": "2026-12-09 11:10",
+  "task": "0385c630-f3a8-11f1-9eca-d3deca47453a",
+  "status": 202
+ },
+ "/avtory/": {
+  "at": "2026-12-09 11:10",
+  "task": "04738190-f3a8-11f1-9eca-d3deca47453a",
+  "status": 202
+ },
+ "2026-11-27-1500-alien-isolation-2-planeta": {
+  "at": "2026-12-09 11:10",
+  "task": "0560c7c0-f3a8-11f1-9eca-d3deca47453a",
+  "status": 202
+ },
+ "2026-11-28-0800-warframe-tau": {
+  "at": "2026-12-09 11:10",
+  "task": "064eaa30-f3a8-11f1-9eca-d3deca47453a",
+  "status": 202
+ },
+ "2026-11-27-1800-arkheron-ranij-dostup": {
+  "at": "2026-12-09 11:11",
+  "task": "1a6cf6c0-f3a8-11f1-92a1-a72d5f878c13",
+  "status": 202
+ },
+ "2026-12-04-1000-monster-hunter-wilds-switch-2": {
+  "at": "2026-12-09 11:11",
+  "task": "1b795db0-f3a8-11f1-9eca-d3deca47453a",
+  "status": 202
+ },
+ "2026-12-04-1800-gollivud-kupil-yutuberov": {
+  "at": "2026-12-09 11:20",
+  "task": "57056530-f3a9-11f1-92a1-a72d5f878c13",
+  "status": 202
+ },
+ "2026-11-06-rewrite-apps-rust": {
+  "at": "2026-12-09 11:20",
+  "task": "58017870-f3a9-11f1-9eca-d3deca47453a",
+  "status": 202
+ },
+ "2026-11-27-0800-anbernic-rg-47g1": {
+  "at": "2026-12-09 11:20",
+  "task": "58fc2c20-f3a9-11f1-9eca-d3deca47453a",
+  "status": 202
+ },
+ "2026-11-29-0800-hexed-proval-disney": {
+  "at": "2026-12-09 11:20",
+  "task": "59f3d290-f3a9-11f1-92a1-a72d5f878c13",
+  "status": 202
+ },
+ "2026-11-29-1500-samsung-gumanoid-ces-2027": {
+  "at": "2026-12-09 11:20",
+  "task": "5aee8640-f3a9-11f1-9eca-d3deca47453a",
+  "status": 202
+ },
+ "2026-12-02-1200-maykl-keyn-umer-93": {
+  "at": "2026-12-09 11:20",
+  "task": "5be62cb0-f3a9-11f1-92a1-a72d5f878c13",
+  "status": 202
+ },
+ "2026-12-02-1500-kirby-4-marta-karta-klyuch": {
+  "at": "2026-12-09 11:20",
+  "task": "5ce218e0-f3a9-11f1-9eca-d3deca47453a",
+  "status": 202
+ },
+ "2026-12-03-1500-state-of-decay-3-rannij-dostup": {
+  "at": "2026-12-09 11:20",
+  "task": "5ddc5760-f3a9-11f1-9eca-d3deca47453a",
+  "status": 202
+ },
+ "2026-12-05-1500-fortnite-final-glav": {
+  "at": "2026-12-09 11:20",
+  "task": "5ed33a80-f3a9-11f1-92a1-a72d5f878c13",
+  "status": 202
+ },
+ "2026-12-08-2100-ai-spidometr": {
+  "at": "2026-12-09 11:20",
+  "task": "5fcbf260-f3a9-11f1-9eca-d3deca47453a",
+  "status": 202
  }
 }
