@@ -395,11 +395,14 @@ def sidebar_icon(name):
 
 def nav(theme, canonical):
     if theme == "editorial":
-        links = [("/", "Блог", NAV_COUNTS["posts"], "blog"),
-                 (CATEGORIES_PATH, "Категории", len(CATS), "categories"),
+        # Счётчики в общем меню убраны намеренно: они вставлены в шапку каждой страницы,
+        # поэтому публикация одной статьи переписывала все ~570 HTML-файлов, и каждый
+        # деплой на ONREZA вёз десятки мегабайт заново, упираясь в таймаут публикации.
+        links = [("/", "Блог", None, "blog"),
+                 (CATEGORIES_PATH, "Категории", None, "categories"),
                  ("/calendar/", "Анонсы", None, "calendar"),
-                 ("/digests/", "Дайджесты", NAV_COUNTS["digests"], "digests"),
-                 (CATALOG_PATH, "Медиатека", NAV_COUNTS["titles"], "catalog")]
+                 ("/digests/", "Дайджесты", None, "digests"),
+                 (CATALOG_PATH, "Медиатека", None, "catalog")]
         route = urllib.parse.urlsplit(canonical or "").path
         section = next((path for path, *_ in links[1:] if route.startswith(path)), "/")
         if route.strip("/") in CAT_NAME:
