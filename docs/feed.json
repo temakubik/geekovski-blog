@@ -8,6 +8,44 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-09-1500-nothing-ear-note.html",
+   "url": "https://geekovski.ru/2026-12-09-1500-nothing-ear-note.html",
+   "title": "Nothing Ear (note): наушники, которые конспектируют встречи",
+   "summary": "8 декабря Nothing показала Ear (note) — наушники, у которых зарядный кейс работает диктофоном: пишет разговор с пяти метров, а приложение Essential делает из записи транскрипт, конспект и список задач. $199 за наушники и подписку, продажи по вайтлисту с 15 декабря.",
+   "date_published": "2026-12-09T15:00:00+03:00",
+   "date_modified": "2026-12-09T15:00:00+03:00",
+   "tags": [
+    "Гаджеты"
+   ],
+   "image": "https://geekovski.ru/assets/img/nothing-ear-note-cover.jpg",
+   "_sources": [
+    {
+     "name": "Nothing Community — Introducing Ear (note)",
+     "url": "https://nothing.community/d/65479-introducing-the-all-new-ear-note"
+    },
+    {
+     "name": "Nothing — Ear (note) спецификации и тарифы",
+     "url": "https://us.nothing.tech/products/ear-note"
+    },
+    {
+     "name": "TechCrunch — Nothing's $199 notetaking earbuds",
+     "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/"
+    },
+    {
+     "name": "Engadget — Nothing's Ear (Note) earbuds cost $199",
+     "url": "https://www.engadget.com/2339306/nothing-ear-note-earbuds-cost-199-and-come-with-300-monthly-minutes-of-free-transcription/"
+    },
+    {
+     "name": "CNET — Nothing unveils Ear Note headphones",
+     "url": "https://www.cnet.com/tech/computing/nothing-unveils-ear-note-headphones"
+    },
+    {
+     "name": "Android Authority — Nothing announces its Ear note",
+     "url": "https://www.androidauthority.com/nothing-ear-note-launch-3744085/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-09-1200-diski-playstation-deadline.html",
    "url": "https://geekovski.ru/2026-12-09-1200-diski-playstation-deadline.html",
    "title": "У новых дисков PlayStation остался год",
