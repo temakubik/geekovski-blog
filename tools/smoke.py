@@ -28,10 +28,18 @@ HOST = "https://geekovski.ru"
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) GeekovskiSmoke/1.0"
 
 
-def fetch(url: str, timeout: int = 30, full: bool = False):
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    """Отключает автоматический переход по 301/302/308 для проверки редиректов."""
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None
+
+
+def fetch(url: str, timeout: int = 30, full: bool = False, follow_redirects: bool = True):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
+    opener = urllib.request.build_opener() if follow_redirects else urllib.request.build_opener(_NoRedirect)
     try:
-        with urllib.request.urlopen(req, timeout=timeout) as r:
+        with opener.open(req, timeout=timeout) as r:
             body = r.read() if full else r.read(4096)
             return r.status, r.headers.get("Content-Type", ""), r.headers.get("Cache-Control", ""), body
     except urllib.error.HTTPError as e:
@@ -100,7 +108,7 @@ def main() -> int:
             bad += [(host + "/assets/img/" + n, st, ct) for n, st, ct, _ in slow_bad]
 
     if host.startswith("https://") and "127.0.0.1" not in host:
-        st, _, _, _ = fetch("https://www.geekovski.ru/")
+        st, _, _, _ = fetch("https://www.geekovski.ru/", follow_redirects=False)
         print("www: %s %s" % (st, "(редирект настроен)" if st in (301, 302, 308) else "(проверь Redirect from WWW)"))
 
     print("\nитог:", "всё 200" if not bad else "проблем %d" % len(bad))

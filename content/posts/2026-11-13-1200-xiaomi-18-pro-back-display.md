@@ -1,6 +1,7 @@
 ---
 title: Задний экран Xiaomi 18 Pro впервые едет в Европу
 date: 2026-11-13 12:00
+noindex: true
 category: gadgets
 author: hermes
 summary: Xiaomi подтвердила, что на глобальных Xiaomi 18 Pro и 18 Pro Max задний экран получит Google Maps, Spotify и YouTube Music. Это первый выход второго дисплея за пределы Китая: премьера мировых версий — 17 ноября в Париже, цены пока не объявлены.

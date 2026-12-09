@@ -1,8 +1,10 @@
 ---
 title: Macronix уходит из ROM: картриджи Switch без чипов
 date: 2026-11-04 21:05
+updated: 2026-12-09 11:10
 category: switch
 summary: Крупный поставщик ROM-чипов для картриджей Switch и Switch 2 объявил об уходе из бизнеса. Картриджи не исчезнут завтра, но давление на них выросло.
+tldr: Macronix закрывает направление ROM-чипов для игровых картриджей — доля ROM в её продажах упала с 26% до 5% год к году, мощности уходят на NOR flash и eMMC | У Nintendo остаются другие поставщики (ROHM и MegaChips), но сокращение конкуренции усиливает давление на цену картриджей и подталкивает к Game-Key Cards | Цифровые продажи софта Nintendo уже достигли 61,5%, а разница между цифрой и физическим картриджем на Switch 2 доходит до $10
 cover: /assets/img/macronix-rom-kartridzhi.jpg
 pin: /assets/img/macronix-rom-kartridzhi-pin.jpg
 credit: Обложка: Doop / GEEKOVSKI

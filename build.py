@@ -56,8 +56,8 @@ CAT_DESCRIPTION = {
     "pc": "Новости PC-игр, Steam и игровых студий. Релизы, обновления и системные требования.",
     "vr": "Игры в виртуальной реальности, шлемы VR и устройства для смешанной реальности.",
     "gadgets": "Смартфоны, портативные консоли и другая техника. Характеристики, цены и даты выхода.",
-    "kino": "Трейлеры, премьеры, кассовые сборы и новости о том, как снимают кино.",
-    "serialy": "Премьеры сериалов, новые сезоны и новости стриминговых сервисов.",
+    "kino": "Трейлеры, даты премьер, кассовые сборы, студийные сделки и разборы главных новостей киноиндустрии.",
+    "serialy": "Премьеры сериалов, даты выхода новых сезонов, трейлеры и главные новости стриминговых сервисов.",
     "ai": "Новости об искусственном интеллекте, языковых моделях и том, как ИИ меняет игры и технику.",
 }
 # старые слаги заметок → новые рубрики
@@ -1391,7 +1391,13 @@ def render_archive(months, theme):
                     f'<span>{len(items)} {plural(len(items), "материал", "материала", "материалов")}</span>'
                     f'</a></li>' for key, items in months.items())
     body = f'<ul class="archive-list archive-list--months">{links}</ul>' if links else '<p>Публикаций пока нет.</p>'
-    return archive_page(theme, "Архив публикаций", "Новости и разборы GEEKOVSKI по месяцам.", body, ARCHIVE_CRUMBS)
+    return archive_page(
+        theme,
+        "Архив публикаций",
+        "Архив публикаций GEEKOVSKI по месяцам: новости и разборы игровой индустрии, гаджетов, кино, сериалов и ИИ.",
+        body,
+        ARCHIVE_CRUMBS,
+    )
 
 
 def render_archive_month(key, items, theme):
@@ -2405,7 +2411,7 @@ def news_sitemap(posts, now=None):
 
 def robots_txt():
     """Разрешаем обход поисковым и AI-краулерам, отсекаем UTM-дубли для Яндекса."""
-    bots = ["Googlebot", "Bingbot", "GPTBot", "OAI-SearchBot", "ChatGPT-User",
+    bots = ["Googlebot", "Google-Extended", "Bingbot", "GPTBot", "OAI-SearchBot", "ChatGPT-User",
             "ClaudeBot", "Claude-SearchBot", "PerplexityBot", "Amazonbot", "Applebot",
             "Applebot-Extended"]
     lines = ["# GEEKOVSKI — robots.txt",
@@ -2432,6 +2438,7 @@ def llms_txt(posts, digests, titles=None, authors=None):
     материалы одного человека, а не весь канал целиком.
     """
     authors = AUTHORS if authors is None else authors
+    live = [p for p in posts if not is_service(p)]
     out = ["# %s" % SITE["title"],
            "",
            "> %s. Разборы новостей игровой индустрии, техники, кино и AI: проверяемые факты, "
@@ -2443,55 +2450,49 @@ def llms_txt(posts, digests, titles=None, authors=None):
            "- Язык: русский (ru-RU), часовой пояс материалов — MSK (UTC+3).",
            "- Формат: самостоятельные разборы новостей и дайджесты; у каждого материала "
            "перечислены источники, мнение автора помечено отдельно от факта.",
-           "- Лента: %s/rss.xml (RSS), %s/feed.json (JSON), %s/sitemap.xml (sitemap)." % (
-               SITE["url"], SITE["url"], SITE["url"]),
+           "- Ленты и карты: %s/rss.xml (RSS), %s/feed.json (JSON), %s/sitemap.xml (sitemap), %s/news-sitemap.xml (News sitemap)." % (
+               SITE["url"], SITE["url"], SITE["url"], SITE["url"]),
+           "- Полный корпус текстов (%d материалов): %s/llms-full.txt" % (len(live), SITE["url"]),
            "",
            "## Рубрики",
            ""]
     for c, name in CATS:
-        items = [p for p in posts if p["category"] == c]
+        items = [p for p in live if p["category"] == c]
         out.append("- [%s](%s/%s/): %d %s" % (name, SITE["url"], c, len(items),
                                               plural(len(items), "материал", "материала", "материалов")))
     out += ["- [Дайджесты](%s/digests/): короткие выпуски новостей" % SITE["url"],
-            "- [Календарь анонсов](%s/calendar/): подтверждённые даты релизов игр, фильмов и сериалов" % SITE["url"]]
+            "- [Календарь анонсов](%s/calendar/): подтверждённые даты релизов игр, фильмов и сериалов" % SITE["url"],
+            "- [Каталог тайтлов](%s%s): карточки игр, фильмов, сериалов и гаджетов" % (SITE["url"], CATALOG_PATH)]
     if authors:
         out += ["", "## Авторы", ""]
         for a in authors:
             full, _nick, _meta = _author_names(a)
-            mine = author_posts(a, posts)
+            mine = author_posts(a, live)
             out.append("- [%s](%s/avtory/%s.html): %s. %d %s; лента автора — %s/avtory/%s.xml" % (
                 full, SITE["url"], a["slug"], a["role"], len(mine),
                 plural(len(mine), "материал", "материала", "материалов"),
                 SITE["url"], a["slug"]))
-    out += ["", "## Материалы", ""]
-    for p in posts:
+    recent = live[:30]
+    out += ["", "## Свежие материалы (последние %d из %d)" % (len(recent), len(live)), ""]
+    for p in recent:
         out.append("- [%s](%s/%s.html): %s (%s)" % (
             p["title"], SITE["url"], p["slug"], (p["summary"] or plain(p["body"], 160)).replace("\n", " "),
             p["date"].strftime("%d.%m.%Y")))
-    if digests:
-        out += ["", "## Дайджесты", ""]
-        for d in digests:
-            out.append("- [%s](%s/digests/%s.html): %s" % (
-                d["title"], SITE["url"], d["slug"], (d["summary"] or "").replace("\n", " ")))
-    if titles:
-        out += ["", "## Тайтлы (страницы игр, фильмов и сериалов)", ""]
-        for slug in sorted(titles):
-            t = titles[slug]
-            out.append("- [%s](%s/titles/%s.html)%s" % (
-                t["title"], SITE["url"], slug,
-                ": %s" % (t["meta"].get("year") or "") if t["meta"].get("year") else ""))
-    out += ["", "## Служебное", "",
-            "- [О сайте и правила редакции](%s/about.html)" % SITE["url"],
-            "- [Полный текст всех материалов](%s/llms-full.txt)" % SITE["url"], ""]
+    out += ["", "## Архив и служебное", "",
+            "- [Полный текст всех %d материалов](%s/llms-full.txt)" % (len(live), SITE["url"]),
+            "- [Архив публикаций по месяцам](%s/archive/)" % SITE["url"],
+            "- [Архив дайджестов](%s/digests/)" % SITE["url"],
+            "- [О сайте и правила редакции](%s/about.html)" % SITE["url"], ""]
     return "\n".join(out)
 
 
 def llms_full_txt(posts):
     """Весь текст материалов одним файлом — для моделей, которым нужен корпус, а не карта."""
+    live = [p for p in posts if not is_service(p)]
     out = ["# %s — полный текст" % SITE["title"], "",
            "Источник: %s. Лицензия на тексты — все права принадлежат %s; цитирование "
            "со ссылкой на страницу материала." % (SITE["url"], SITE["title"]), ""]
-    for p in posts:
+    for p in live:
         out += ["---", "",
                 "## %s" % p["title"], "",
                 "- URL: %s/%s.html" % (SITE["url"], p["slug"]),
@@ -3391,8 +3392,7 @@ def title_page(slug, theme):
         ment_block)
     content = content.replace('<main class="wrap"><article class="tp">',
                               '<main class="wrap">' + back_link("К каталогу", CATALOG_PATH) + '<article class="tp">', 1)
-    return page("%s — %s | %s" % (t["title"], TITLE_KINDS[t["kind"]][0].lower(),
-                                  SITE["title"]),
+    return page(title_tag("%s — %s" % (t["title"], TITLE_KINDS[t["kind"]][0].lower())),
                 plain(t["body"], 180), content, theme,
                 canonical=SITE["url"] + "/titles/%s.html" % slug,
                 og_image=abs_cover,

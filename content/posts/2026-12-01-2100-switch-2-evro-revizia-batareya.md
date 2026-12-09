@@ -1,6 +1,7 @@
 ---
 title: Switch 2 для Европы: батарея меняется крестовой отвёрткой
 date: 2026-12-01 21:00
+updated: 2026-12-09 11:10
 category: switch
 author: hermes
 summary: iFixit разобрал европейскую ревизию Switch 2: аккумулятор теперь снимается обычной крестовой отвёрткой, а оценка ремонтопригодности выросла с 3 до 5 из 10. Но поставляют такую консоль только в зону Nintendo of Europe — Япония и Америка остаются с приклеенной батареей.
@@ -8,7 +9,7 @@ tldr: В европейской ревизии Switch 2 аккумулятор �
 cover: /assets/img/switch2-evro-revizia-cover.jpg
 pin: /assets/img/2026-12-01-2100-switch-2-evro-revizia-batareya-pin.jpg
 credit: PantheraLeo1359531 / Wikimedia Commons, CC BY 4.0; Crisco 1492 / Wikimedia Commons, CC BY-SA 4.0
-sources: The Verge — iFixit разобрал европейскую ревизию Switch 2 | https://www.theverge.com/tech/1046647/ifixit-nintendo-switch-2-joy-con-teardown-battery-swap; Notebookcheck — что именно изменилось в новой ревизии | https://www.notebookcheck.net/Nintendo-Switch-2-iFixit-teardown-reveals-only-a-handful-of-upgrades-in-new-revision.1463533.0.html; Habr — разбор iFixit: модель BEE-001(-01) и серийник HL | https://habr.com/ru/articles/1114442/; Frandroid — 5 из 10 и что осталось сложным | https://www.frandroid.com/marques/3347495_nintendo-switch-2-la-version-europeenne-se-repare-plus-facilement-mais-ifixit-ne-la-note-que-5-10; GoNintendo — детальный взгляд на европейскую версию | https://gonintendo.com/contents/67673-check-out-a-detailed-look-at-europe-s-switch-2-with-removeable-battery; TechBriefly — регионы поставок и комплекты батарей | https://techbriefly.com/2026/12/01/nintendo-makes-switch-2-batteries-easier-to-replace-in/; VIRGIL — ёмкость, масса, цена батарей пока не названа | https://virgil.cz/switch-2-ifixit-evropska-revize-opravitelnost-baterie/; iFixit — список европейских версий Nintendo и вывод товаров из продажи | https://www.ifixit.com/News/117985/kindle-and-switch-replaceable-batteries-show-eu-laws-are-slowly-working; EUR-Lex — Регламент (ЕС) 2023/1542, статья 11 | https://eur-lex.europa.eu/eli/reg/2023/1542/oj/eng; EUR-Lex — делегированный регламент 2026/1770 об изъятии для носимой электроники | https://eur-lex.europa.eu/eli/reg/2026/1770/oj/eng
+sources: The Verge — iFixit разобрал европейскую ревизию Switch 2 | https://www.theverge.com/tech/1046647/ifixit-nintendo-switch-2-joy-con-teardown-battery-swap; Notebookcheck — что именно изменилось в новой ревизии | https://www.notebookcheck.net/Nintendo-Switch-2-iFixit-teardown-reveals-only-a-handful-of-upgrades-in-new-revision.1463533.0.html; Habr — разбор iFixit: модель BEE-001(-01) и серийник HL | https://habr.com/ru/articles/1114442/; Frandroid — 5 из 10 и что осталось сложным | https://www.frandroid.com/marques/3347495_nintendo-switch-2-la-version-europeenne-se-repare-plus-facilement-mais-ifixit-ne-la-note-que-5-10; GoNintendo — детальный взгляд на европейскую версию | https://gonintendo.com/contents/67673-check-out-a-detailed-look-at-europe-s-switch-2-with-removeable-battery; TechBriefly — регионы поставок и комплекты батарей | https://techbriefly.com/2026/12/01/nintendo-makes-switch-2-batteries-easier-to-replace-in/; VIRGIL — ёмкость, масса, цена батарей пока не названа | https://virgil.cz/switch-2-ifixit-evropska-revize-opravitelnost-baterie/; iFixit — список европейских версий Nintendo и вывод товаров из продажи | https://www.ifixit.com/News/117985/kindle-and-switch-replaceable-batteries-show-eu-laws-are-slowly-working; EUR-Lex — Регламент (ЕС) 2023/1542, статья 11 | https://eur-lex.europa.eu/eli/reg/2023/1542/oj/eng; EUR-Lex — делегированный регламент 2026/1770 об изъятии для носимой электроники | https://eur-lex.europa.eu/eli/reg/2026/1770/oj/eng; Nintendo UK — прейскурант ремонта с 1 декабря 2026 | https://nintendo.com/eu/media/downloads/support_1/other_19/ConsoleRepairs_Prices_enGB.pdf
 ---
 
 30 ноября iFixit выложил разборку европейской ревизии Switch 2 — той самой, которую Nintendo уже несколько месяцев поставляет в Европе. Вывод короткий: до аккумулятора теперь добираешься крестовой отвёрткой и пластиковой лопаткой. У консоли с запуска на это уходили спецбиты, лопатка, изопропиловый спирт, чтобы размягчить клей, и, по оценке iFixit, около двух часов возни с риском повредить шлейфы.
@@ -59,7 +60,18 @@ Switch 2 — не единственный пункт в списке Nintendo. 
 
 ## Как отличить ревизию
 
-По коробке этого не поймёшь, поэтому записывайте. Модель ревизии — BEE-001(-01), а серийный номер начинается с префикса HL. Данные из разбора Habr, и это единственный практический способ проверить устройство до оплаты. Остальное — как повезёт: конструкция сменяется постепенно, и у одного и того же продавца на полке могут лежать обе версии.
+По коробке этого не поймёшь, поэтому записывайте. Модель ревизии — BEE-001(-01), серийный номер начинается с префикса HL (в том числе HLE и дополнительный код OSM на коробке), а сама сменная батарея носит номер BEE-003(-01) и должна выйти в составе Nintendo Battery Replacement Kit с отвёрткой PH00.
+
+Пока комплект не поступил в продажу, единственный публичный ориентир — прейскурант ремонта Nintendo UK, действующий с 1 декабря 2026 года (максимальные цены с НДС):
+
+| Устройство | Потолок цены ремонта (Nintendo UK) |
+|---|---|
+| Switch 2, консоль (включая замену батареи) | £216,81 |
+| Joy-Con 2, один контроллер | £35,29 |
+| Switch 2 Pro Controller | £57,09 |
+| Switch 2 Dock | £41,02 |
+
+Остальное — как повезёт: конструкция сменяется постепенно, и у одного и того же продавца на полке могут лежать обе версии.
 
 ## Что это значит в России
 

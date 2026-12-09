@@ -120,14 +120,15 @@ def main() -> int:
     if a.all:
         batch = queue
     else:
-        # Свежее — первым: непроверенные адреса, затем самые новые по дате в пути.
+        # Непроверенные свежие адреса всегда идут первыми; затем — давно не проверявшиеся.
         def freshness(u: str) -> tuple:
             m = re.search(r"/(\d{4}-\d{2}-\d{2})-", u)
-            return (u in st["urls"], -(int(m.group(1).replace("-", "")) if m else 0))
-        queue = sorted(queue, key=freshness)
-        start = st.get("pointer", 0) % max(len(queue), 1)
-        batch = (queue + queue)[start:start + a.limit]
-        st["pointer"] = (start + len(batch)) % max(len(queue), 1)
+            return (-(int(m.group(1).replace("-", "")) if m else 0), u)
+        unseen = sorted((u for u in queue if u not in st["urls"]), key=freshness)
+        seen = sorted((u for u in queue if u in st["urls"]),
+                      key=lambda u: (st["urls"][u].get("checked", ""), u))
+        batch = (unseen + seen)[:a.limit]
+        st["pointer"] = 0
 
     before = {u for u, v in st["urls"].items() if v.get("verdict") == "PASS"}
     fresh = []
