@@ -40,14 +40,29 @@ def token() -> str:
 def deployments(limit: int = 5) -> list[dict]:
     """Список деплоев через CLI: прямой маршрут API не документирован и меняется."""
     env = dict(os.environ, NRZ_WORKSPACE=os.environ.get("NRZ_WORKSPACE", "nplx"), NRZ_JSON="1")
-    out = subprocess.run(
-        ["nrz", "deployments", "--project-id", PROJECT, "--limit", str(limit)],
-        cwd=str(ROOT), env=env, capture_output=True, text=True, check=False,
-    ).stdout
-    raw = out[out.find("{"):]
-    if not raw:
-        raise SystemExit("nrz deployments ничего не вернул: %s" % out[:200])
-    return json.loads(raw)["deployments"]
+    last = ""
+    for _ in range(3):
+        out = subprocess.run(
+            ["nrz", "deployments", "--project-id", PROJECT, "--limit", str(limit)],
+            cwd=str(ROOT), env=env, capture_output=True, text=True, check=False,
+        ).stdout
+        raw = out[out.find("{"):]
+        if raw:
+            try:
+                data = json.loads(raw)
+            except json.JSONDecodeError:
+                last = out[:200]
+            else:
+                if isinstance(data, list):
+                    return data
+                for key in ("deployments", "items", "data"):
+                    if isinstance(data, dict) and isinstance(data.get(key), list):
+                        return data[key]
+                last = str(list(data)[:5])
+        else:
+            last = out[:200] or "(пусто)"
+        time.sleep(5)
+    raise SystemExit("не смог прочитать список деплоев: %s" % last)
 
 
 def latest(commit: str | None = None) -> dict:
