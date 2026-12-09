@@ -776,6 +776,64 @@ def webp_variant(path):
 
 
 
+def shrink_images(out_dir: Path, *, jpeg_w: int = 1200, jpeg_q: int = 80,
+                  webp_w: int = 1400, webp_q: int = 76) -> tuple:
+    """Ужимает картинки готовой сборки: ширина и качество.
+
+    Вес артефакта — главный фактор времени публикации на ONREZA: 215 МБ
+    доезжали 6+ минут и падали по таймауту. Идемпотентно: файл, который уже
+    в пределах ширины и веса, не перекодируется (иначе качество деградирует
+    от сборки к сборке).
+    """
+    img_dir = out_dir / "assets" / "img"
+    if not img_dir.exists():
+        return 0, 0
+    try:
+        from PIL import Image
+    except Exception:
+        return 0, 0
+    before = after = 0
+    touched = 0
+    for path in list(img_dir.rglob("*")):
+        suffix = path.suffix.lower()
+        if suffix not in (".jpg", ".jpeg", ".webp"):
+            continue
+        if not path.is_file():
+            continue
+        size = path.stat().st_size
+        before += size
+        limit_w = webp_w if suffix == ".webp" else jpeg_w
+        soft_cap = 150 * 1024 if suffix != ".webp" else 110 * 1024
+        try:
+            with Image.open(path) as im:
+                width, height = im.size
+                if width <= limit_w and size <= soft_cap:
+                    after += size
+                    continue
+                if im.mode not in ("RGB", "L"):
+                    im = im.convert("RGB")
+                if width > limit_w:
+                    ratio = limit_w / float(width)
+                    resample = getattr(getattr(Image, "Resampling", Image), "LANCZOS")
+                    im = im.resize((limit_w, max(1, round(height * ratio))), resample)
+                tmp = path.with_suffix(path.suffix + ".tmp")
+                if suffix == ".webp":
+                    im.save(tmp, "WEBP", quality=webp_q, method=6)
+                else:
+                    im.save(tmp, "JPEG", quality=jpeg_q, optimize=True, progressive=True)
+            new_size = tmp.stat().st_size
+            if new_size < size:
+                tmp.replace(path)
+                after += new_size
+                touched += 1
+            else:
+                tmp.unlink(missing_ok=True)
+                after += size
+        except Exception:
+            after += size
+    return touched, before - after
+
+
 def prune_images(out_dir: Path) -> tuple:
     """Удаляет из собранного сайта картинки, на которые никто не ссылается.
 
@@ -3845,6 +3903,12 @@ if __name__ == "__main__":
     pruned, pruned_bytes = prune_images(Path(a.out))
     if pruned:
         print("картинки: убрано неиспользуемых %d (%.1f МБ)" % (pruned, pruned_bytes / 1048576))
+
+    # Ужимаем то, что осталось: ширина кадра и качество решают, сколько мегабайт
+    # платформа перекачивает при каждом деплое.
+    touched, saved = shrink_images(Path(a.out))
+    if touched:
+        print("картинки: пережато %d файлов, минус %.1f МБ" % (touched, saved / 1048576))
 
     problems = image_report(ps)
     if problems:
