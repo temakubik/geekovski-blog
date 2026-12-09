@@ -8,6 +8,36 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-09-2100-ndsr-upskeyler-nintendo.html",
+   "url": "https://geekovski.ru/2026-12-09-2100-ndsr-upskeyler-nintendo.html",
+   "title": "Nintendo тихо сделала свой апскейлер NDSR для Switch 2",
+   "summary": "Датамайнер OatmealDome нашёл в десяти играх Switch 2 собственный апскейлер Nintendo — NDSR: сглаживание SMAA плюс нейросеть на Tensor Cores, без векторов движения. По картинке он ближе к FSR 1, чем к DLSS, и Nintendo о нём до сих пор не объявляла.",
+   "date_published": "2026-12-09T21:00:00+03:00",
+   "date_modified": "2026-12-09T21:00:00+03:00",
+   "tags": [
+    "Nintendo Switch"
+   ],
+   "image": "https://geekovski.ru/assets/img/switch-2-ndsr-dock.jpg",
+   "_sources": [
+    {
+     "name": "OatmealDome — NDSR: Nintendo's In-House Upscaling Technology for Switch 2",
+     "url": "https://oatmealdome.me/blog/ndsr-nintendos-in-house-upscaling-technology-for-switch-2/"
+    },
+    {
+     "name": "Notebookcheck — Nintendo's own AI upscaler has gone unnoticed since the Switch 2 launch",
+     "url": "https://www.notebookcheck.net/Nintendo-s-own-AI-upscaler-has-gone-unnoticed-since-the-Switch-2-launch.1472841.0.html"
+    },
+    {
+     "name": "The Otaku Authority — New Details Reveal How Nintendo's NDSR Upscaler for Switch 2 Works",
+     "url": "https://theotakuauthority.com/new-details-reveal-how-nintendos-ndsr-upscaler-for-switch-2-works"
+    },
+    {
+     "name": "Google Patents — US 12,182,966 B2, Systems and methods for machine learned image conversion",
+     "url": "https://patents.google.com/patent/US12182966B2/en"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-09-1800-sonic-4-trejler.html",
    "url": "https://geekovski.ru/2026-12-09-1800-sonic-4-trejler.html",
    "title": "«Соник 4»: в трейлере Эми Роуз и путешествия во времени",
