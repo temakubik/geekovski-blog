@@ -8,6 +8,64 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-09-1200-diski-playstation-deadline.html",
+   "url": "https://geekovski.ru/2026-12-09-1200-diski-playstation-deadline.html",
+   "title": "У новых дисков PlayStation остался год",
+   "summary": "Game File раздобыл рассылку Sony партнёрам: заказы на диски для новых игр принимают до 1 декабря 2027 года, а код и обложку советуют утвердить к 22 ноября. Sony публично это не подтверждала — но и не разворачивается.",
+   "date_published": "2026-12-09T12:00:00+03:00",
+   "date_modified": "2026-12-09T12:00:00+03:00",
+   "tags": [
+    "PlayStation"
+   ],
+   "image": "https://geekovski.ru/assets/img/diski-playstation-deadline-cover.jpg",
+   "_sources": [
+    {
+     "name": "Game File — сроки заказов дисков",
+     "url": "https://www.gamefile.news/p/playstation-disc-deadline-2027"
+    },
+    {
+     "name": "IGN — дедлайн 1 декабря 2027, слова Лин Тао",
+     "url": "https://www.ign.com/articles/playstation-gives-publishers-until-december-1-2027-to-submit-orders-for-physical-game-discs"
+    },
+    {
+     "name": "The Verge — игры можно выпустить в 2028-м",
+     "url": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline"
+    },
+    {
+     "name": "PlayStation.Blog — конец производства дисков с января 2028",
+     "url": "https://blog.playstation.com/2026/07/01/physical-disc-production-ending-in-january-2028-for-new-games-releasing-on-playstation-consoles/"
+    },
+    {
+     "name": "PlayStation.Blog — закрытие PS Store на PS3 и Vita",
+     "url": "https://blog.playstation.com/2026/07/01/an-update-on-playstation-store-for-ps3-and-ps-vita/"
+    },
+    {
+     "name": "GamesIndustry.biz — реакция издателей физических изданий",
+     "url": "https://www.gamesindustry.biz/we-are-profoundly-disappointed-by-sonys-decision-game-companies-express-dismay-at-the-end-of-playstation-disc-production"
+    },
+    {
+     "name": "The Verge — что теряют магазины и реставраторы",
+     "url": "https://www.theverge.com/games/960476/playstation-physical-games-discs-stop-production-preservation-retail-stores"
+    },
+    {
+     "name": "The Brief — цифровая доля продаж Sony за квартал",
+     "url": "https://www.thebrief.news/en/standard/article/40203/sony-ships-fewer-ps5s-but-earns-more-as-digital-sales-grow"
+    },
+    {
+     "name": "The Verge — GTA VI в коробке с кодом",
+     "url": "https://www.theverge.com/games/956389/grand-theft-auto-6-gta-digital-code-in-box-physical-games"
+    },
+    {
+     "name": "CNBC — Sony остановила продажи в России в 2022-м",
+     "url": "https://www.cnbc.com/2022/03/09/sony-suspends-all-playstation-sales-in-russia-over-ukraine-war.html"
+    },
+    {
+     "name": "News.ru — Sony подала заявки на товарные знаки PlayStation в РФ",
+     "url": "https://news.ru/russia/sony-reshila-zastolbit-playstation-v-rossii"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-09-1000-anker-qi2-patent-philips.html",
    "url": "https://geekovski.ru/2026-12-09-1000-anker-qi2-patent-philips.html",
    "title": "Суд запретил Anker продавать Qi2-зарядки в Европе",

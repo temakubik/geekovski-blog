@@ -8,13 +8,13 @@
 - Язык: русский (ru-RU), часовой пояс материалов — MSK (UTC+3).
 - Формат: самостоятельные разборы новостей и дайджесты; у каждого материала перечислены источники, мнение автора помечено отдельно от факта.
 - Ленты и карты: https://geekovski.ru/rss.xml (RSS), https://geekovski.ru/feed.json (JSON), https://geekovski.ru/sitemap.xml (sitemap), https://geekovski.ru/news-sitemap.xml (News sitemap).
-- Полный корпус текстов (298 материалов): https://geekovski.ru/llms-full.txt
+- Полный корпус текстов (299 материалов): https://geekovski.ru/llms-full.txt
 
 ## Рубрики
 
 - [Xbox](https://geekovski.ru/xbox/): 24 материала
 - [Nintendo Switch](https://geekovski.ru/switch/): 21 материал
-- [PlayStation](https://geekovski.ru/playstation/): 32 материала
+- [PlayStation](https://geekovski.ru/playstation/): 33 материала
 - [PC-игры](https://geekovski.ru/pc/): 54 материала
 - [VR](https://geekovski.ru/vr/): 9 материалов
 - [Гаджеты](https://geekovski.ru/gadgets/): 51 материал
@@ -28,11 +28,12 @@
 ## Авторы
 
 - [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 108 материалов; лента автора — https://geekovski.ru/avtory/seva.xml
-- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 140 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
+- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 141 материал; лента автора — https://geekovski.ru/avtory/mark.xml
 - [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 50 материалов; лента автора — https://geekovski.ru/avtory/anya.xml
 
-## Свежие материалы (последние 30 из 298)
+## Свежие материалы (последние 30 из 299)
 
+- [У новых дисков PlayStation остался год](https://geekovski.ru/2026-12-09-1200-diski-playstation-deadline.html): Game File раздобыл рассылку Sony партнёрам: заказы на диски для новых игр принимают до 1 декабря 2027 года, а код и обложку советуют утвердить к 22 ноября. Sony публично это не подтверждала — но и не разворачивается. (09.12.2026)
 - [Суд запретил Anker продавать Qi2-зарядки в Европе](https://geekovski.ru/2026-12-09-1000-anker-qi2-patent-philips.html): Локальная палата Единого патентного суда в Мюнхене 24 ноября признала, что беспроводные зарядки Anker на Qi 1.2, Qi 1.3, Qi2 и MagSafe нарушают патент Philips EP2867997. Запрет действует в восьми странах Европы: Anker обязан убрать товар из продажи, отозвать остатки из каналов и уничтожить их. (09.12.2026)
 - [Bonfire закрылась через 11 дней после релиза](https://geekovski.ru/2026-12-09-0800-bonfire-11-dnej.html): Студия Роба Пардо выпустила Arkheron в ранний доступ 27 ноября, а 7 декабря объявила о закрытии — не хватило игроков и выручки. Серверы отключат 31 декабря, за игру обещают полный возврат денег, а 9 декабря выйдет последний патч с двумя новыми героями и всей косметикой бесплатно. (09.12.2026)
 - [OpenAI и Anthropic раскрыли метрики, но не тормоза](https://geekovski.ru/2026-12-08-2100-ai-spidometr.html): Две ведущие ИИ-лаборатории впервые опубликовали внутренние кривые перплексии и заспорили, по какой мерке вообще решать, когда притормозить. Тормозов пока нет ни у кого. (08.12.2026)
@@ -62,11 +63,10 @@
 - [Голливуд купил ютуберов: почти миллиард без звёзд](https://geekovski.ru/2026-12-04-1800-gollivud-kupil-yutuberov.html): A24 подписала с Кейном Парсонсом, автором «Backrooms», трёхлетний контракт first-look — Puck оценивает его в $20 млн, сиквел ещё в $30 млн. Вместе с «Obsession» Карри Баркера и «Iron Lung» Markiplier три фильма выходцев с YouTube собрали около $975 млн при общем бюджете меньше $14 млн. (04.12.2026)
 - [Divinity стала главной игрой PC Gaming Show](https://geekovski.ru/2026-12-04-1500-pc-gaming-show-most-wanted.html): PC Gamer назвала двадцать самых ожидаемых игр для ПК — первое место у Divinity от Larian, следом «Ведьмак 4» и Alien: Isolation 2. Заодно шоу принесло дату The Talos Principle 3, ремастер Alien Trilogy и возвращение Prison Architect 2. (04.12.2026)
 - [Qwen открыла веса Qwen4: 35B и миллион токенов](https://geekovski.ru/2026-12-04-1200-qwen4-otkrytye-vesa.html): Alibaba выложила Qwen4-35B-A3B под Apache 2.0 — первую модель поколения Qwen4 с открытыми весами. 35 млрд параметров, около 3 млрд активных на токен, контекст 1,05 млн токенов, вход текст, картинки и видео. Ровно на следующий день после того, как DeepSeek объявила, при каких условиях будет прятать свои лучшие веса. (04.12.2026)
-- [Monster Hunter Wilds на Switch 2: 432p и карта-ключ](https://geekovski.ru/2026-12-04-1000-monster-hunter-wilds-switch-2.html): Capcom всё-таки втиснула Monster Hunter Wilds в Switch 2 — почти через два года после PS5 и ПК. Внутри все бесплатные тайтл-апдейты и кросс-плей, снаружи 30 fps, 432p в портативе и коробка с картой-ключом без данных за $39.99. (04.12.2026)
 
 ## Архив и служебное
 
-- [Полный текст всех 298 материалов](https://geekovski.ru/llms-full.txt)
+- [Полный текст всех 299 материалов](https://geekovski.ru/llms-full.txt)
 - [Архив публикаций по месяцам](https://geekovski.ru/archive/)
 - [Архив дайджестов](https://geekovski.ru/digests/)
 - [О сайте и правила редакции](https://geekovski.ru/about.html)
