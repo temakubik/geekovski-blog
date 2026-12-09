@@ -1202,70 +1202,70 @@
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-07"
+   "checked": "2026-12-09"
   },
   "https://geekovski.ru/2026-12-01-2100-switch-2-evro-revizia-batareya.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-07"
+   "checked": "2026-12-09"
   },
   "https://geekovski.ru/2026-12-01-1800-helldivers-2-essential-warbond.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-07"
+   "checked": "2026-12-09"
   },
   "https://geekovski.ru/2026-12-01-1500-duna-3-pervye-otzyvy.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-07"
+   "checked": "2026-12-09"
   },
   "https://geekovski.ru/2026-12-01-1200-xbox-series-x-deficit.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-07"
+   "checked": "2026-12-09"
   },
   "https://geekovski.ru/2026-12-01-1000-gemini-4-ceny-dabl.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-07"
+   "checked": "2026-12-09"
   },
   "https://geekovski.ru/2026-12-01-0800-valve-otmenila-next-fest.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-07"
+   "checked": "2026-12-09"
   },
   "https://geekovski.ru/2026-11-30-2100-honor-x90-pro-max-13500-mah.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-07"
+   "checked": "2026-12-09"
   },
   "https://geekovski.ru/2026-11-30-1800-amazon-quick-office-ai-agents.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-07"
+   "checked": "2026-12-09"
   },
   "https://geekovski.ru/2026-11-30-1500-evangelion-netflix.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-07"
+   "checked": "2026-12-09"
   },
   "https://geekovski.ru/2026-11-30-1200-anthropic-gs-donghae-cod.html": {
    "coverage": "URL неизвестен Google",
@@ -1828,8 +1828,8 @@
    "checked": "2026-12-08"
   }
  },
- "pointer": 106,
- "rounds": 23,
+ "pointer": 116,
+ "rounds": 24,
  "history": [
   {
    "date": "2026-11-25",
@@ -1943,6 +1943,11 @@
   },
   {
    "date": "2026-12-08",
+   "total": 261,
+   "indexed": 55
+  },
+  {
+   "date": "2026-12-09",
    "total": 261,
    "indexed": 55
   }

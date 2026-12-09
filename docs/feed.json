@@ -8,6 +8,56 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-09-1000-anker-qi2-patent-philips.html",
+   "url": "https://geekovski.ru/2026-12-09-1000-anker-qi2-patent-philips.html",
+   "title": "Суд запретил Anker продавать Qi2-зарядки в Европе",
+   "summary": "Локальная палата Единого патентного суда в Мюнхене 24 ноября признала, что беспроводные зарядки Anker на Qi 1.2, Qi 1.3, Qi2 и MagSafe нарушают патент Philips EP2867997. Запрет действует в восьми странах Европы: Anker обязан убрать товар из продажи, отозвать остатки из каналов и уничтожить их.",
+   "date_published": "2026-12-09T10:00:00+03:00",
+   "date_modified": "2026-12-09T10:00:00+03:00",
+   "tags": [
+    "Гаджеты"
+   ],
+   "image": "https://geekovski.ru/assets/img/anker-philips-sud-cover.jpg",
+   "_sources": [
+    {
+     "name": "ip fray — запрет UPC против Anker в восьми странах",
+     "url": "https://ipfray.com/upc-grants-philips-injunction-against-ankers-wireless-chargers-across-eight-countries/"
+    },
+    {
+     "name": "heise online — патентный спор и объём запрета",
+     "url": "https://www.heise.de/en/news/Patent-dispute-Anker-barred-from-selling-several-wireless-chargers-11546844.html"
+    },
+    {
+     "name": "Gizmochina — отзыв и уничтожение зарядок Qi2 и MagSafe",
+     "url": "https://www.gizmochina.com/2026/12/08/court-orders-anker-to-recall-and-destroy-unsold-qi2-and-magsafe-chargers-in-eight-european-countries/"
+    },
+    {
+     "name": "netzwelt — что Anker говорит о запрете",
+     "url": "https://www.netzwelt.de/news/261689-verkaufsverbot-anker-ladgeraete-deutschland-wissen-muesst-anker-sagt.html"
+    },
+    {
+     "name": "TechGefrickel — процедура апелляции и права покупателей",
+     "url": "https://techgefrickel.com/artikel/patentstreit-mit-philips-anker-darf-mehrere-qi-ladegeraete-nicht-mehr-verkaufen-auch-in-deutschland"
+    },
+    {
+     "name": "ShiftDelete — страны и суть патента",
+     "url": "https://shiftdelete.net/en/anker-philips-patent-qi2-magsafe-charger-recall"
+    },
+    {
+     "name": "Реестр Единого патентного суда — дело UPC_CFI_524/2025",
+     "url": "https://www.unifiedpatentcourt.org/en/node/161990"
+    },
+    {
+     "name": "Google Patents — патент EP2867997 «Wireless inductive power transfer»",
+     "url": "https://patents.google.com/patent/EP2867997B1/en"
+    },
+    {
+     "name": "Notebookcheck — перечень стран под запретом",
+     "url": "https://www.notebookcheck.net/Anker-must-recall-and-destroy-unsold-Qi2-and-MagSafe-chargers-in-eight-European-countries-after-losing-patent-case-to-Philips.1470972.0.html"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-09-0800-bonfire-11-dnej.html",
    "url": "https://geekovski.ru/2026-12-09-0800-bonfire-11-dnej.html",
    "title": "Bonfire закрылась через 11 дней после релиза",
