@@ -148,5 +148,55 @@
   "at": "2026-12-09 11:20",
   "task": "5fcbf260-f3a9-11f1-9eca-d3deca47453a",
   "status": 202
+ },
+ "2026-12-09-1500-nothing-ear-note": {
+  "at": "2026-12-10 11:20",
+  "task": "852b90f0-f472-11f1-9eca-d3deca47453a",
+  "status": 202
+ },
+ "2026-12-09-1200-diski-playstation-deadline": {
+  "at": "2026-12-10 11:20",
+  "task": "85f65b00-f472-11f1-9eca-d3deca47453a",
+  "status": 202
+ },
+ "cyberpunk-2-edgerunners": {
+  "at": "2026-12-10 11:20",
+  "task": "86aba140-f472-11f1-9eca-d3deca47453a",
+  "status": 202
+ },
+ "2026-11-25-1500-sudnyj-den-trejler-rekord": {
+  "at": "2026-12-10 11:20",
+  "task": "8772e8e0-f472-11f1-92a1-a72d5f878c13",
+  "status": 202
+ },
+ "2026-11-28-1200-tehsbor-na-elektroniku": {
+  "at": "2026-12-10 11:20",
+  "task": "883ec460-f472-11f1-92a1-a72d5f878c13",
+  "status": 202
+ },
+ "2026-11-28-1500-openai-protiv-apple-sekrety": {
+  "at": "2026-12-10 11:20",
+  "task": "890b3c20-f472-11f1-9eca-d3deca47453a",
+  "status": 202
+ },
+ "2026-11-28-1800-xbox-bez-impossible-lair": {
+  "at": "2026-12-10 11:20",
+  "task": "89d2aad0-f472-11f1-92a1-a72d5f878c13",
+  "status": 202
+ },
+ "2026-11-29-2100-xbox-elite-series-3-utechka": {
+  "at": "2026-12-10 11:20",
+  "task": "8a9648f0-f472-11f1-92a1-a72d5f878c13",
+  "status": 202
+ },
+ "2026-11-30-0800-star-wars-orca-utechka": {
+  "at": "2026-12-10 11:20",
+  "task": "8b594ad0-f472-11f1-92a1-a72d5f878c13",
+  "status": 202
+ },
+ "2026-11-30-1800-amazon-quick-office-ai-agents": {
+  "at": "2026-12-10 11:20",
+  "task": "8c20b980-f472-11f1-92a1-a72d5f878c13",
+  "status": 202
  }
 }

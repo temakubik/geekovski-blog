@@ -8,6 +8,48 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-10-1200-gus-ushyol-s-xbox-bds.html",
+   "url": "https://geekovski.ru/2026-12-10-1200-gus-ushyol-s-xbox-bds.html",
+   "title": "Гусь ушёл с Xbox: House House поддержала бойкот BDS",
+   "summary": "Untitled Goose Game пропала из магазина Xbox — карточка осталась, кнопки покупки нет. 10 декабря студия House House подтвердила The Verge, что сняла игру сама, в поддержку бойкота BDS, и перечисляет движению всю выручку с апреля 2025 года.",
+   "date_published": "2026-12-10T12:00:00+03:00",
+   "date_modified": "2026-12-10T12:00:00+03:00",
+   "tags": [
+    "Xbox"
+   ],
+   "image": "https://geekovski.ru/assets/img/gus-xbox-bds.jpg",
+   "_sources": [
+    {
+     "name": "The Verge — House House confirms it pulled Untitled Goose Game from Xbox",
+     "url": "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott"
+    },
+    {
+     "name": "TrueAchievements — Untitled Goose Game pulled from Xbox after developer joins BDS boycott",
+     "url": "https://www.trueachievements.com/news/untitled-goose-game-delisted-xbox"
+    },
+    {
+     "name": "Big Walk — Regarding Xbox",
+     "url": "https://bigwalk.game/xbox/"
+    },
+    {
+     "name": "BDS — Boycott Microsoft's Xbox",
+     "url": "https://bdsmovement.net/news/boycott-microsofts-xbox"
+    },
+    {
+     "name": "The Verge — Celeste was delisted on Xbox to support the BDS boycott",
+     "url": "https://www.theverge.com/games/1022405/indie-hit-celeste-was-delisted-on-xbox-to-support-the-bds-boycott"
+    },
+    {
+     "name": "Pure Xbox — Untitled Goose Game Becomes The Latest Surprise Delisting On Xbox",
+     "url": "https://www.purexbox.com/news/2026/12/untitled-goose-game-becomes-the-latest-surprise-delisting-on-xbox"
+    },
+    {
+     "name": "Steam — страница Untitled Goose Game",
+     "url": "https://store.steampowered.com/app/837470/Untitled_Goose_Game/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-10-1000-xiaomi-18-krizis-pamyati.html",
    "url": "https://geekovski.ru/2026-12-10-1000-xiaomi-18-krizis-pamyati.html",
    "title": "Xiaomi 18: 4999 юаней за него не будет",
