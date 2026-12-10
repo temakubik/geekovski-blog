@@ -8,7 +8,7 @@
 - Язык: русский (ru-RU), часовой пояс материалов — MSK (UTC+3).
 - Формат: самостоятельные разборы новостей и дайджесты; у каждого материала перечислены источники, мнение автора помечено отдельно от факта.
 - Ленты и карты: https://geekovski.ru/rss.xml (RSS), https://geekovski.ru/feed.json (JSON), https://geekovski.ru/sitemap.xml (sitemap), https://geekovski.ru/news-sitemap.xml (News sitemap).
-- Полный корпус текстов (306 материалов): https://geekovski.ru/llms-full.txt
+- Полный корпус текстов (307 материалов): https://geekovski.ru/llms-full.txt
 
 ## Рубрики
 
@@ -18,7 +18,7 @@
 - [PC-игры](https://geekovski.ru/pc/): 55 материалов
 - [VR](https://geekovski.ru/vr/): 9 материалов
 - [Гаджеты](https://geekovski.ru/gadgets/): 53 материала
-- [Кино](https://geekovski.ru/kino/): 36 материалов
+- [Кино](https://geekovski.ru/kino/): 37 материалов
 - [Сериалы](https://geekovski.ru/serialy/): 16 материалов
 - [AI](https://geekovski.ru/ai/): 57 материалов
 - [Дайджесты](https://geekovski.ru/digests/): короткие выпуски новостей
@@ -29,10 +29,11 @@
 
 - [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 110 материалов; лента автора — https://geekovski.ru/avtory/seva.xml
 - [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 144 материала; лента автора — https://geekovski.ru/avtory/mark.xml
-- [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 52 материала; лента автора — https://geekovski.ru/avtory/anya.xml
+- [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 53 материала; лента автора — https://geekovski.ru/avtory/anya.xml
 
-## Свежие материалы (последние 30 из 306)
+## Свежие материалы (последние 30 из 307)
 
+- [«Годзилла и Конг: Сверхновая»: Конг заражён, Годзилла пропал](https://geekovski.ru/2026-12-10-1800-godzilla-kong-supernova.html): 8 декабря Warner Bros. и Legendary показали первый тизер «Сверхновой» — шестого фильма «Вселенной монстров». На Землю падают кристаллические метеориты, Конг оказывается заражён и бьёт своих, а людям приходится искать Годзиллу. Мировая премьера — 26 марта 2027 года. (10.12.2026)
 - [«Нейромант»: Apple TV показала новый тизер сериала](https://geekovski.ru/2026-12-10-1500-neuromancer-tizer-apple-tv.html): 9 декабря Apple TV выложила 38-секундный тизер «Vitals» — экранизации «Нейроманта» Уильяма Гибсона. Десять серий, первые две — 22 января 2027 года, дальше по одной каждую пятницу до 19 марта. (10.12.2026)
 - [Гусь ушёл с Xbox: House House поддержала бойкот BDS](https://geekovski.ru/2026-12-10-1200-gus-ushyol-s-xbox-bds.html): Untitled Goose Game пропала из магазина Xbox — карточка осталась, кнопки покупки нет. 10 декабря студия House House подтвердила The Verge, что сняла игру сама, в поддержку бойкота BDS, и перечисляет движению всю выручку с апреля 2025 года. (10.12.2026)
 - [Xiaomi 18: 4999 юаней за него не будет](https://geekovski.ru/2026-12-10-1000-xiaomi-18-krizis-pamyati.html): 10 декабря в 14:00 по Москве Xiaomi показывает базовый Xiaomi 18 — последний крупный флагман года. Компания уже предупредила, что 4999 юаней за него не будет: отраслевой минимум для 2-нанометровых флагманов она называет в 5699 юаней. Год назад младший Xiaomi 17 стартовал с 4499. (10.12.2026)
@@ -62,11 +63,10 @@
 - [Кольцо Pebble за $99: одна кнопка вместо ИИ-хайпа](https://geekovski.ru/2026-12-06-0800-pebble-index-01-kolco.html): Pebble Index 01 — кольцо без экрана, зарядки и датчиков: кнопка на указательном пальце, микрофон и батарея на два-три года. Обзоры сходятся в одном — гаджет работает именно потому, что не пытается быть ассистентом. (06.12.2026)
 - [Sony открыла PlayStation Link чужим аксессуарам](https://geekovski.ru/2026-12-05-2100-playstation-link-storonnie-aksessuary.html): Sony впервые лицензировала свой беспроводной протокол PlayStation Link сторонним производителям — Audeze, Backbone, JBL, Nacon, Razer и Turtle Beach. Первый девайс уже в продаже: геймпад Backbone Neo – PlayStation Edition за $99,99, у которого Link встроен в корпус, но работает только в док-режиме. (05.12.2026)
 - [Следующую Halo делает студия ветеранов Fortnite](https://geekovski.ru/2026-12-05-1800-halo-novaya-studiya-activision.html): Activision официально назвала Methodical Games из Северной Каролины разработчиком следующей флагманской Halo — у студии за плечами четыре года работы и ни одного выпущенного проекта. (05.12.2026)
-- [Fortnite закрывает все главы: сегодня финал с Дрейком](https://geekovski.ru/2026-12-05-1500-fortnite-final-glav.html): Сегодня в 22:00 по Москве Fortnite закрывает седьмую главу — и, по формулировке Epic, всю историю нумерованных глав с 2017 года. В финале «Время на исходе» обещают снять маску с Капитана X, хедлайнером шоу выступит Дрейк, а сразу после начнётся Fortnite Infinite — без «главы 8». (05.12.2026)
 
 ## Архив и служебное
 
-- [Полный текст всех 306 материалов](https://geekovski.ru/llms-full.txt)
+- [Полный текст всех 307 материалов](https://geekovski.ru/llms-full.txt)
 - [Архив публикаций по месяцам](https://geekovski.ru/archive/)
 - [Архив дайджестов](https://geekovski.ru/digests/)
 - [О сайте и правила редакции](https://geekovski.ru/about.html)

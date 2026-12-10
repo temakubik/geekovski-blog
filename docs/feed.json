@@ -8,6 +8,68 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-10-1800-godzilla-kong-supernova.html",
+   "url": "https://geekovski.ru/2026-12-10-1800-godzilla-kong-supernova.html",
+   "title": "«Годзилла и Конг: Сверхновая»: Конг заражён, Годзилла пропал",
+   "summary": "8 декабря Warner Bros. и Legendary показали первый тизер «Сверхновой» — шестого фильма «Вселенной монстров». На Землю падают кристаллические метеориты, Конг оказывается заражён и бьёт своих, а людям приходится искать Годзиллу. Мировая премьера — 26 марта 2027 года.",
+   "date_published": "2026-12-10T18:00:00+03:00",
+   "date_modified": "2026-12-10T18:00:00+03:00",
+   "tags": [
+    "Кино"
+   ],
+   "image": "https://geekovski.ru/assets/img/godzilla-supernova-cover.jpg",
+   "_sources": [
+    {
+     "name": "Warner Bros. — официальный тизер на YouTube",
+     "url": "https://www.youtube.com/watch?v=7-H5jiGZeTM"
+    },
+    {
+     "name": "Bleeding Cool — тизер, постер, даты проката",
+     "url": "https://bleedingcool.com/movies/godzilla-x-kong-supernova-official-teaser-trailer-and-poster/"
+    },
+    {
+     "name": "AWN — режиссёр, сценаристы и состав",
+     "url": "https://www.awn.com/news/first-godzilla-x-kong-supernova-trailer-arrives"
+    },
+    {
+     "name": "Crunchyroll News — тизер и постер",
+     "url": "https://www.crunchyroll.com/news/latest/2026/12/8/godzilla-kong-supernova-teaser-trailer-poster"
+    },
+    {
+     "name": "Hypebeast — Космический Годзилла во «Вселенной монстров»",
+     "url": "https://hypebeast.com/2026/12/legendary-warner-bros-godzilla-x-kong-supernova-teaser-trailer-release-info"
+    },
+    {
+     "name": "Nerdist — разбор тизера и персонажи",
+     "url": "https://nerdist.com/article/godzilla-x-kong-supernova-teaser-trailer/"
+    },
+    {
+     "name": "Digital Spy — синопсис и последняя роль Сэма Нила",
+     "url": "https://www.digitalspy.com/movies/trailers/a74642719/godzilla-kong-supernova-trailer-sam-neill-final-movie/"
+    },
+    {
+     "name": "IANS — слова Гранта Спутора о враге",
+     "url": "https://ianslive.in/godzilla-comes-face-to-face-with-new-threat-in-godzilla-x-kong-supernova-trailer--20261209125015"
+    },
+    {
+     "name": "The Numbers — касса франшизы",
+     "url": "https://www.the-numbers.com/movies/franchise/Monsterverse"
+    },
+    {
+     "name": "The Guardian — смерть Сэма Нила",
+     "url": "https://www.theguardian.com/film/2026/jul/13/sam-neill-death-actor-dies-aged-78"
+    },
+    {
+     "name": "Wikipedia — касса и бюджеты франшизы",
+     "url": "https://en.wikipedia.org/wiki/Monsterverse"
+    },
+    {
+     "name": "Новинки кино — о российской дате",
+     "url": "https://novinkikino.com/film/godzilla-i-kong-sverhnovaya"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-10-1500-neuromancer-tizer-apple-tv.html",
    "url": "https://geekovski.ru/2026-12-10-1500-neuromancer-tizer-apple-tv.html",
    "title": "«Нейромант»: Apple TV показала новый тизер сериала",
