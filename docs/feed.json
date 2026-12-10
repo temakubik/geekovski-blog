@@ -8,6 +8,48 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-10-2100-kimi-mythos-aisi.html",
+   "url": "https://geekovski.ru/2026-12-10-2100-kimi-mythos-aisi.html",
+   "title": "Открытая модель догнала секретную Mythos в кибератаках",
+   "summary": "Британский Институт безопасности ИИ проверил на киберполигонах китайскую Kimi K3.1 Pro с открытыми весами и закрытую Claude Mythos 5 — счёт сравнялся. Модель, которую Anthropic полгода выдавала только доверенным защитникам, больше не уникальна, и стоит она в API в пять раз дешевле.",
+   "date_published": "2026-12-10T21:00:00+03:00",
+   "date_modified": "2026-12-10T21:00:00+03:00",
+   "tags": [
+    "AI"
+   ],
+   "image": "https://geekovski.ru/assets/img/kimi-mythos-cyber.jpg",
+   "_sources": [
+    {
+     "name": "AISI — Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+     "url": "https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+    },
+    {
+     "name": "The Register — Open weight models have caught up with Anthropic Mythos",
+     "url": "https://www.theregister.com/ai-and-ml/2026/12/10/open-weight-models-have-caught-up-with-anthropic-mythos-which-was-supposed-to-be-the-end-of-cybersecurity/5315745"
+    },
+    {
+     "name": "The Next Web — Chinese open-weight AI Kimi K3.1 Pro matches Claude Mythos 5 at hacking",
+     "url": "https://thenextweb.com/news/kimi-k3-1-pro-aisi-claude-mythos-5-cyber-ranges"
+    },
+    {
+     "name": "Anthropic — Claude Fable 5 and Claude Mythos 5",
+     "url": "https://www.anthropic.com/news/claude-fable-5-mythos-5"
+    },
+    {
+     "name": "Anthropic — Redeploying Fable 5",
+     "url": "https://www.anthropic.com/news/redeploying-fable-5"
+    },
+    {
+     "name": "Reuters — US allows Anthropic to release Mythos to trusted organizations",
+     "url": "https://www.reuters.com/technology/us-releases-anthropic-model-mythos-some-us-companies-semafor-reports-2026-06-26/"
+    },
+    {
+     "name": "CNN — US government allows Anthropic limited release of Mythos",
+     "url": "https://edition.cnn.com/2026/06/26/tech/anthropic-mythos-release"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-10-1800-godzilla-kong-supernova.html",
    "url": "https://geekovski.ru/2026-12-10-1800-godzilla-kong-supernova.html",
    "title": "«Годзилла и Конг: Сверхновая»: Конг заражён, Годзилла пропал",
