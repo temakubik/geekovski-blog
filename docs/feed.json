@@ -8,6 +8,56 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-10-1500-neuromancer-tizer-apple-tv.html",
+   "url": "https://geekovski.ru/2026-12-10-1500-neuromancer-tizer-apple-tv.html",
+   "title": "«Нейромант»: Apple TV показала новый тизер сериала",
+   "summary": "9 декабря Apple TV выложила 38-секундный тизер «Vitals» — экранизации «Нейроманта» Уильяма Гибсона. Десять серий, первые две — 22 января 2027 года, дальше по одной каждую пятницу до 19 марта.",
+   "date_published": "2026-12-10T15:00:00+03:00",
+   "date_modified": "2026-12-10T15:00:00+03:00",
+   "tags": [
+    "Сериалы"
+   ],
+   "image": "https://geekovski.ru/assets/img/neuromancer-molly-cover.jpg",
+   "_sources": [
+    {
+     "name": "Apple TV Press — пресс-страница «Neuromancer»",
+     "url": "https://www.apple.com/tv-pr/originals/neuromancer/"
+    },
+    {
+     "name": "Apple TV Press — премьера, состав и первые кадры с Comic-Con",
+     "url": "https://www.apple.com/tv-pr/news/2026/07/apple-tvs-highly-anticipated-cyberpunk-series-neuromancer-hacks-into-san-diego-comic-con-with-first-ever-teaser/"
+    },
+    {
+     "name": "Gizmodo — новый тизер и дата премьеры",
+     "url": "https://gizmodo.com/the-latest-teaser-for-neuromancer-reminds-you-this-is-where-cyberpunk-came-from-2000850819"
+    },
+    {
+     "name": "IGN — дата выхода и первый тизер",
+     "url": "https://www.ign.com/articles/neuromancer-release-date-first-look-revealed-for-apple-tv"
+    },
+    {
+     "name": "Entertainment Weekly — разбор первого тизера",
+     "url": "https://ew.com/callum-turner-unveils-first-teaser-neuromancer-comic-con-12027041"
+    },
+    {
+     "name": "9to5Mac — тизер «Vitals»",
+     "url": "https://9to5mac.com/2026/12/09/apple-tv-debuts-neuromancer-teaser-the-future-that-defined-all-futures/"
+    },
+    {
+     "name": "iClarified — что показывают в 38-секундном тизере",
+     "url": "https://iclarified.com/104268/apple-shares-new-neuromancer-teaser-titled-vitals-video"
+    },
+    {
+     "name": "Ars Technica — первый тизер с San Diego Comic-Con",
+     "url": "https://arstechnica.com/culture/2026/07/first-teaser-for-apple-tvs-neuromancer-debuts-at-sdcc"
+    },
+    {
+     "name": "Space.com — хронология тизеров и состав",
+     "url": "https://space.com/entertainment/space-movies-shows/neuromancer-release-date-cast-and-everything-we-know-about-apple-tvs-new-cyberpunk-series"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-10-1200-gus-ushyol-s-xbox-bds.html",
    "url": "https://geekovski.ru/2026-12-10-1200-gus-ushyol-s-xbox-bds.html",
    "title": "Гусь ушёл с Xbox: House House поддержала бойкот BDS",
