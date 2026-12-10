@@ -8,6 +8,52 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-10-1000-xiaomi-18-krizis-pamyati.html",
+   "url": "https://geekovski.ru/2026-12-10-1000-xiaomi-18-krizis-pamyati.html",
+   "title": "Xiaomi 18: 4999 юаней за него не будет",
+   "summary": "10 декабря в 14:00 по Москве Xiaomi показывает базовый Xiaomi 18 — последний крупный флагман года. Компания уже предупредила, что 4999 юаней за него не будет: отраслевой минимум для 2-нанометровых флагманов она называет в 5699 юаней. Год назад младший Xiaomi 17 стартовал с 4499.",
+   "date_published": "2026-12-10T10:00:00+03:00",
+   "date_modified": "2026-12-10T10:00:00+03:00",
+   "tags": [
+    "Гаджеты"
+   ],
+   "image": "https://geekovski.ru/assets/img/pamyat-krizis-cover.jpg",
+   "_sources": [
+    {
+     "name": "ITHome — Лу Вэйбин о цене Xiaomi 18",
+     "url": "https://www.ithome.com/1/038/634.htm"
+    },
+    {
+     "name": "Sina — 5699 юаней как отраслевой минимум",
+     "url": "https://www.sina.cn/gc/article/nkcmqtn2824574.html"
+    },
+    {
+     "name": "Sohu — Xiaomi 18 выйдет 10 декабря",
+     "url": "https://www.sohu.com/a/1111311532_115865"
+    },
+    {
+     "name": "RB.ru — Xiaomi 18 покажут 10 декабря",
+     "url": "https://rb.ru/news/smartfon-xiaomi-18-predstavyat-uzhe-10-dekabrya-ustrojstvo-vyjdet-v-novom-fioletovom-cvete-s-blyostkami"
+    },
+    {
+     "name": "Andro-News — Xiaomi 18 официально 10 декабря",
+     "url": "https://andro-news.com/en/xiaomi-18-officially-launching-december-10"
+    },
+    {
+     "name": "PCNews — характеристики Xiaomi 18 по утечкам",
+     "url": "https://pcnews.ru/news/dve_kamery_po_200_mp_akkumulator_na_7200_mac_i_100vt_xiaomi_18_vyhodit_10_dekabra-1861597.html"
+    },
+    {
+     "name": "Gartner — прогноз полупроводникового рынка на 2026 год",
+     "url": "https://www.gartner.com/en/newsroom/press-releases/2026-04-08-gartner-forecasts-worldwide-semiconductor-revenue-to-exceed-us-dollars-one-point-3-trillion-in-2026"
+    },
+    {
+     "name": "DTF — Xiaomi 17 и 17 Ultra на глобальном рынке",
+     "url": "https://dtf.ru/mobile/4816414-xiaomi-17-i-17-ultra-flagmanskie-smartfony"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-10-0800-twin-peaks-the-game.html",
    "url": "https://geekovski.ru/2026-12-10-0800-twin-peaks-the-game.html",
    "title": "Twin Peaks: The Game — Купер застрял в вигваме",
