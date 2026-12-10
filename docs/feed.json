@@ -8,6 +8,52 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-10-0800-twin-peaks-the-game.html",
+   "url": "https://geekovski.ru/2026-12-10-0800-twin-peaks-the-game.html",
+   "title": "Twin Peaks: The Game — Купер застрял в вигваме",
+   "summary": "Observer Interactive и PM Studios анонсировали Twin Peaks: The Game — изометрический детектив с хоррором о Купере в Чёрном вигваме. Игра выйдет на PS5, Xbox Series, Switch 2 и PC, но ни даты, ни цены пока нет.",
+   "date_published": "2026-12-10T08:00:00+03:00",
+   "date_modified": "2026-12-10T08:00:00+03:00",
+   "tags": [
+    "PC-игры"
+   ],
+   "image": "https://geekovski.ru/assets/img/twin-peaks-the-game-cover.jpg",
+   "_sources": [
+    {
+     "name": "Gematsu — Twin Peaks: The Game announced for PS5, Xbox Series, Switch 2, and PC",
+     "url": "https://www.gematsu.com/2026/12/twin-peaks-the-game-announced-for-ps5-xbox-series-switch-2-and-pc"
+    },
+    {
+     "name": "Game Informer — Twin Peaks The Game Is In Development, With Assistance From David Lynch’s Estate",
+     "url": "https://gameinformer.com/2026/12/09/twin-peaks-the-game-is-in-development-with-assistance-from-david-lynchs-estate"
+    },
+    {
+     "name": "Welcome to Twin Peaks — Twin Peaks: The Game Is Official",
+     "url": "https://welcometotwinpeaks.com/news/twin-peaks-the-game/"
+    },
+    {
+     "name": "Steam — Twin Peaks: The Game",
+     "url": "https://store.steampowered.com/app/3886550/Twin_Peaks_The_Game/"
+    },
+    {
+     "name": "DTF — Анонсирована игра по мотивам «Твин Пикса»",
+     "url": "https://dtf.ru/games/5463632-igra-po-motivam-tvin-piksa"
+    },
+    {
+     "name": "Disney+ Press — The Game Awards 2026 Live on December 10",
+     "url": "https://press.disneyplus.com/news/the-game-awards"
+    },
+    {
+     "name": "Observer Interactive — Rover's Tale",
+     "url": "https://observerinteractive.com/rovers-tale/"
+    },
+    {
+     "name": "Twin Peaks VR — официальный сайт VR-опыта",
+     "url": "http://www.twinpeaks-vr.com/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-09-2100-ndsr-upskeyler-nintendo.html",
    "url": "https://geekovski.ru/2026-12-09-2100-ndsr-upskeyler-nintendo.html",
    "title": "Nintendo тихо сделала свой апскейлер NDSR для Switch 2",
