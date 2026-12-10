@@ -1493,6 +1493,11 @@ def configure_title_mentions():
     global TITLE_MENTION_PATTERN
     candidates = collections.defaultdict(set)
     for slug, title in TITLES.items():
+        # Тайтл с общим родовым названием («Искусственный интеллект») не линкуем
+        # в тексте: фраза в кавычках встречается в статьях про AI и давала
+        # ложные ссылки на кинокарточку. Флаг — nomentions: true во frontmatter.
+        if (title.get("meta") or {}).get("nomentions", "").strip().lower() in ("1", "true", "yes"):
+            continue
         for name in _aliases(title):
             candidates[name.lower()].add(slug)
     TITLE_ALIASES.clear()
