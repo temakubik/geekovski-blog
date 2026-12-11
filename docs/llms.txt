@@ -8,30 +8,30 @@
 - Язык: русский (ru-RU), часовой пояс материалов — MSK (UTC+3).
 - Формат: самостоятельные разборы новостей и дайджесты; у каждого материала перечислены источники, мнение автора помечено отдельно от факта.
 - Ленты и карты: https://geekovski.ru/rss.xml (RSS), https://geekovski.ru/feed.json (JSON), https://geekovski.ru/sitemap.xml (sitemap), https://geekovski.ru/news-sitemap.xml (News sitemap).
-- Полный корпус текстов (309 материалов): https://geekovski.ru/llms-full.txt
+- Полный корпус текстов (306 материалов): https://geekovski.ru/llms-full.txt
 
 ## Рубрики
 
 - [Xbox](https://geekovski.ru/xbox/): 25 материалов
-- [Nintendo Switch](https://geekovski.ru/switch/): 22 материала
+- [Nintendo Switch](https://geekovski.ru/switch/): 21 материал
 - [PlayStation](https://geekovski.ru/playstation/): 33 материала
 - [PC-игры](https://geekovski.ru/pc/): 56 материалов
 - [VR](https://geekovski.ru/vr/): 9 материалов
-- [Гаджеты](https://geekovski.ru/gadgets/): 53 материала
+- [Гаджеты](https://geekovski.ru/gadgets/): 52 материала
 - [Кино](https://geekovski.ru/kino/): 37 материалов
 - [Сериалы](https://geekovski.ru/serialy/): 16 материалов
-- [AI](https://geekovski.ru/ai/): 58 материалов
+- [AI](https://geekovski.ru/ai/): 57 материалов
 - [Дайджесты](https://geekovski.ru/digests/): короткие выпуски новостей
 - [Календарь анонсов](https://geekovski.ru/calendar/): подтверждённые даты релизов игр, фильмов и сериалов
 - [Каталог тайтлов](https://geekovski.ru/titles/): карточки игр, фильмов, сериалов и гаджетов
 
 ## Авторы
 
-- [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 111 материалов; лента автора — https://geekovski.ru/avtory/seva.xml
-- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 145 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
+- [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 109 материалов; лента автора — https://geekovski.ru/avtory/seva.xml
+- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 144 материала; лента автора — https://geekovski.ru/avtory/mark.xml
 - [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 53 материала; лента автора — https://geekovski.ru/avtory/anya.xml
 
-## Свежие материалы (последние 30 из 309)
+## Свежие материалы (последние 30 из 306)
 
 - [The Game Awards 2026: GTA VI забрала восемь наград](https://geekovski.ru/2026-12-11-0800-tga-2026-itogi.html): Ночью на 11 декабря в лос-анджелесском Peacock Theater прошла The Game Awards 2026: GTA VI взяла восемь статуэток из девяти, Zelda отобрала у неё «Лучший арт-дирекшн», а главными сюрпризами вечера стали возвращение KOTOR, BioShock и «Симпсонов». (11.12.2026)
 - [Открытая модель догнала секретную Mythos в кибератаках](https://geekovski.ru/2026-12-10-2100-kimi-mythos-aisi.html): Британский Институт безопасности ИИ проверил на киберполигонах китайскую Kimi K3.1 Pro с открытыми весами и закрытую Claude Mythos 5 — счёт сравнялся. Модель, которую Anthropic полгода выдавала только доверенным защитникам, больше не уникальна, и стоит она в API в пять раз дешевле. (10.12.2026)
@@ -66,7 +66,7 @@
 
 ## Архив и служебное
 
-- [Полный текст всех 309 материалов](https://geekovski.ru/llms-full.txt)
+- [Полный текст всех 306 материалов](https://geekovski.ru/llms-full.txt)
 - [Архив публикаций по месяцам](https://geekovski.ru/archive/)
 - [Архив дайджестов](https://geekovski.ru/digests/)
 - [О сайте и правила редакции](https://geekovski.ru/about.html)

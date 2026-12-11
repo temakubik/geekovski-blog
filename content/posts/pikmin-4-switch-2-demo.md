@@ -2,6 +2,7 @@
 title: Pikmin 4 на Switch 2 — бесплатное демо уже в eShop, полный релиз 12 ноября
 seo_title: Pikmin 4 на Switch 2: демо в eShop и дата релиза 12 ноября
 date: 2026-11-02 10:05
+noindex: true
 category: switch
 summary: Nintendo провела Pikmin Direct за десять минут до эфира, объявила «День пикмина» и выкатила демку: стартовая зона плюс два экзамена Dandori Academy.
 tldr: Бесплатное демо уже в eShop: стартовая зона и два экзамена Dandori Academy | Полный релиз Pikmin 4 для Switch 2 выходит 12 ноября | В версии для Switch 2 — 72 этапа Dandori Academy и голосовые команды через микрофон

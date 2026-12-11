@@ -20,6 +20,7 @@ import argparse
 import concurrent.futures as cf
 import re
 import sys
+import time
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -35,17 +36,21 @@ class _NoRedirect(urllib.request.HTTPRedirectHandler):
         return None
 
 
-def fetch(url: str, timeout: int = 30, full: bool = False, follow_redirects: bool = True):
+def fetch(url: str, timeout: int = 30, full: bool = False, follow_redirects: bool = True, retries: int = 1):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     opener = urllib.request.build_opener() if follow_redirects else urllib.request.build_opener(_NoRedirect)
-    try:
-        with opener.open(req, timeout=timeout) as r:
-            body = r.read() if full else r.read(4096)
-            return r.status, r.headers.get("Content-Type", ""), r.headers.get("Cache-Control", ""), body
-    except urllib.error.HTTPError as e:
-        return e.code, e.headers.get("Content-Type", ""), "", b""
-    except Exception as e:
-        return 0, str(e)[:80], "", b""
+    for attempt in range(retries + 1):
+        try:
+            with opener.open(req, timeout=timeout) as r:
+                body = r.read() if full else r.read(4096)
+                return r.status, r.headers.get("Content-Type", ""), r.headers.get("Cache-Control", ""), body
+        except urllib.error.HTTPError as e:
+            return e.code, e.headers.get("Content-Type", ""), "", b""
+        except Exception as e:
+            if attempt < retries:
+                time.sleep(0.5)
+                continue
+            return 0, str(e)[:80], "", b""
 
 
 def main() -> int:
@@ -75,7 +80,7 @@ def main() -> int:
     print("адресов в карте: %d" % len(pages))
 
     bad = []
-    with cf.ThreadPoolExecutor(max_workers=12) as pool:
+    with cf.ThreadPoolExecutor(max_workers=6) as pool:
         for url, (st, ct, _, _) in zip(pages, pool.map(fetch, pages)):
             if st != 200 or "html" not in ct:
                 bad.append((url, st, ct))
