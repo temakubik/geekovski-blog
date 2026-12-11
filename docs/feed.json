@@ -8,6 +8,76 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-11-0800-tga-2026-itogi.html",
+   "url": "https://geekovski.ru/2026-12-11-0800-tga-2026-itogi.html",
+   "title": "The Game Awards 2026: GTA VI забрала восемь наград",
+   "summary": "Ночью на 11 декабря в лос-анджелесском Peacock Theater прошла The Game Awards 2026: GTA VI взяла восемь статуэток из девяти, Zelda отобрала у неё «Лучший арт-дирекшн», а главными сюрпризами вечера стали возвращение KOTOR, BioShock и «Симпсонов».",
+   "date_published": "2026-12-11T08:00:00+03:00",
+   "date_modified": "2026-12-11T08:00:00+03:00",
+   "tags": [
+    "PC-игры"
+   ],
+   "image": "https://geekovski.ru/assets/img/tga-2026-itogi-gta6.jpg",
+   "_sources": [
+    {
+     "name": "IGN — полный список победителей",
+     "url": "https://ign.com/articles/the-game-awards-2026-winners-the-full-list"
+    },
+    {
+     "name": "Variety — рекорд GTA VI и восемь статуэток",
+     "url": "https://variety.com/2026/gaming/awards/gta-6-game-of-the-year-game-awards-2026-all-time-record-1236972111"
+    },
+    {
+     "name": "VGC — победители и анонсы",
+     "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6"
+    },
+    {
+     "name": "Gematsu — победители 2026 года",
+     "url": "https://gematsu.com/2026/12/the-game-awards-2026-winners-announced"
+    },
+    {
+     "name": "Take-Two — пресс-релиз о рекорде первого дня",
+     "url": "https://ir.take2games.com/node/32701/pdf"
+    },
+    {
+     "name": "CD PROJEKT RED — пресс-релиз о The Witcher 4",
+     "url": "https://www.cdprojekt.com/en/media/news/lady-gaga-matthew-lewis-and-travis-fimmel-join-the-witcher-4-cinematic-trailer-revealed-at-the-game-awards/"
+    },
+    {
+     "name": "Polygon — трейлер ремейка KOTOR",
+     "url": "https://polygon.com/star-wars-knights-of-the-old-republic-remake-the-game-awards-2026"
+    },
+    {
+     "name": "RPG Site — платформы KOTOR и Game Pass",
+     "url": "https://rpgsite.net/news/21916-star-wars-knights-old-republic-remake-trailer"
+    },
+    {
+     "name": "VGC — BioShock Memento Mori и ремейк первой части",
+     "url": "https://www.videogameschronicle.com/news/bioshock-menento-mori-finally-revealed-at-the-game-awards/"
+    },
+    {
+     "name": "VGC — ремейк The Simpsons: Hit & Run",
+     "url": "https://www.videogameschronicle.com/news/the-simpsons-hit-run-remake-has-been-confirmed-in-a-trailer-parodying-the-game-awards/"
+    },
+    {
+     "name": "VGC — Injustice 3 и дата выхода",
+     "url": "https://www.videogameschronicle.com/news/injustice-3-has-been-officially-confirmed-with-an-april-2027-release-date/"
+    },
+    {
+     "name": "Push Square — Resident Evil Veronica и God of War Laufey",
+     "url": "https://www.pushsquare.com/news/2026/12/resident-evil-veronica-slated-for-fall-2027-in-new-trailer"
+    },
+    {
+     "name": "Eurogamer — всё, что показали на шоу",
+     "url": "https://eurogamer.net/heres-everything-announced-at-the-game-awards-2026"
+    },
+    {
+     "name": "IGN Nordic — Kingdom Hearts 4, God of War Laufey, Project Sanguis",
+     "url": "https://nordic.ign.com/news/116732/the-game-awards-2026-everything-announced"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-10-2100-kimi-mythos-aisi.html",
    "url": "https://geekovski.ru/2026-12-10-2100-kimi-mythos-aisi.html",
    "title": "Открытая модель догнала секретную Mythos в кибератаках",
