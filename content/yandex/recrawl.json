@@ -248,5 +248,55 @@
   "at": "2026-12-11 09:10",
   "task": "8fe1cc00-f529-11f1-bd4b-cfa7d867e60a",
   "status": 202
+ },
+ "/avtory/anya.html": {
+  "at": "2026-12-11 11:20",
+  "task": "be7d6300-f53b-11f1-bd4b-cfa7d867e60a",
+  "status": 202
+ },
+ "/categories/": {
+  "at": "2026-12-11 11:20",
+  "task": "c0700b40-f53b-11f1-bd4b-cfa7d867e60a",
+  "status": 202
+ },
+ "gta-vi-launch-galereya": {
+  "at": "2026-12-11 11:20",
+  "task": "c26bb430-f53b-11f1-bd4b-cfa7d867e60a",
+  "status": 202
+ },
+ "/titles/": {
+  "at": "2026-12-11 11:20",
+  "task": "c47280b0-f53b-11f1-b898-cbfe79d628e1",
+  "status": 202
+ },
+ "/titles/monster-hunter-wilds.html": {
+  "at": "2026-12-11 11:20",
+  "task": "c7bb4310-f53b-11f1-bd4b-cfa7d867e60a",
+  "status": 202
+ },
+ "2026-12-11-1000-ps-plus-dekabr": {
+  "at": "2026-12-11 11:20",
+  "task": "c9fd6ae0-f53b-11f1-b898-cbfe79d628e1",
+  "status": 202
+ },
+ "2026-12-11-0800-tga-2026-itogi": {
+  "at": "2026-12-11 11:21",
+  "task": "cc7ac6f1-f53b-11f1-b898-cbfe79d628e1",
+  "status": 202
+ },
+ "2026-12-10-2100-kimi-mythos-aisi": {
+  "at": "2026-12-11 11:21",
+  "task": "d0ae3770-f53b-11f1-b898-cbfe79d628e1",
+  "status": 202
+ },
+ "2026-12-10-1800-godzilla-kong-supernova": {
+  "at": "2026-12-11 11:21",
+  "task": "d2ae7440-f53b-11f1-b898-cbfe79d628e1",
+  "status": 202
+ },
+ "2026-12-10-1200-gus-ushyol-s-xbox-bds": {
+  "at": "2026-12-11 11:21",
+  "task": "d4ab2ea0-f53b-11f1-bd4b-cfa7d867e60a",
+  "status": 202
  }
 }

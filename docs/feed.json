@@ -8,6 +8,48 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-11-1800-silksong-sea-of-sorrow.html",
+   "url": "https://geekovski.ru/2026-12-11-1800-silksong-sea-of-sorrow.html",
+   "title": "Дополнение Sea of Sorrow к Silksong вышло бесплатно",
+   "summary": "11 декабря в 18:00 по Москве Hollow Knight: Silksong получила первое большое дополнение Sea of Sorrow — бесплатно на всех платформах, где есть игра. Что в нём есть, как его включить и чего Team Cherry до сих пор не сказала.",
+   "date_published": "2026-12-11T18:00:00+03:00",
+   "date_modified": "2026-12-11T18:00:00+03:00",
+   "tags": [
+    "Nintendo Switch"
+   ],
+   "image": "https://geekovski.ru/assets/img/silksong-sea-of-sorrow.jpg",
+   "_sources": [
+    {
+     "name": "Team Cherry — анонс Sea of Sorrow",
+     "url": "https://www.teamcherry.com.au/blog/its-cherry-time"
+    },
+    {
+     "name": "Steam — новость о дополнении",
+     "url": "https://store.steampowered.com/news/app/1030300/view/687523504123283104"
+    },
+    {
+     "name": "GamesRadar+ — время запуска по регионам",
+     "url": "https://www.gamesradar.com/games/action/hollow-knight-silksong-sea-of-sorrow-dlc-release-time-date/"
+    },
+    {
+     "name": "The Verge — запуск в 10:00 ET",
+     "url": "https://www.theverge.com/games/1054597/hollow-knight-silksong-sea-of-sorrow-release-date-time"
+    },
+    {
+     "name": "Game Rant — таблица времени и платформы",
+     "url": "https://gamerant.com/silksong-sea-of-sorrow-release-times-unlock"
+    },
+    {
+     "name": "Nintendo Life — дата для Switch и Switch 2",
+     "url": "https://www.nintendolife.com/news/2026/11/hollow-knight-silksong-sea-of-sorrow-dlc-finally-has-a-release-date"
+    },
+    {
+     "name": "Team Cherry — итоги года и тираж Silksong",
+     "url": "https://www.teamcherry.com.au/blog/holiday2025"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-11-1500-claude-duet-153-strany.html",
    "url": "https://geekovski.ru/2026-12-11-1500-claude-duet-153-strany.html",
    "title": "Claude Duet открыли для 153 стран, Европа ждёт",

@@ -2176,10 +2176,290 @@
    "crawled": "",
    "canonical": "",
    "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/2026-12-11-1000-ps-plus-dekabr.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/avtory/mark.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/avtory/seva.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/baidu-ernie-5-5-flash-base.html": {
+   "coverage": "Страница отправлена и проиндексирована",
+   "verdict": "PASS",
+   "crawled": "2026-12-09",
+   "canonical": "https://geekovski.ru/baidu-ernie-5-5-flash-base.html",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/bluetooth-7-0-hdt.html": {
+   "coverage": "Страница отправлена и проиндексирована",
+   "verdict": "PASS",
+   "crawled": "2026-11-05",
+   "canonical": "https://geekovski.ru/bluetooth-7-0-hdt.html",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/c64-ultimate-v-magazinah.html": {
+   "coverage": "Страница отправлена и проиндексирована",
+   "verdict": "PASS",
+   "crawled": "2026-11-06",
+   "canonical": "https://geekovski.ru/c64-ultimate-v-magazinah.html",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/calendar/": {
+   "coverage": "Страница отправлена и проиндексирована",
+   "verdict": "PASS",
+   "crawled": "2026-11-30",
+   "canonical": "https://geekovski.ru/calendar/",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/cat-wu-v-openai.html": {
+   "coverage": "Страница отправлена и проиндексирована",
+   "verdict": "PASS",
+   "crawled": "2026-12-06",
+   "canonical": "https://geekovski.ru/cat-wu-v-openai.html",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/chatgpt-gif-images-2-6.html": {
+   "coverage": "Страница отправлена и проиндексирована",
+   "verdict": "PASS",
+   "crawled": "2026-11-06",
+   "canonical": "https://geekovski.ru/chatgpt-gif-images-2-6.html",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/claude-personal-finance.html": {
+   "coverage": "Страница отправлена и проиндексирована",
+   "verdict": "PASS",
+   "crawled": "2026-12-04",
+   "canonical": "https://geekovski.ru/claude-personal-finance.html",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/cyberpunk-2-edgerunners.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/dawn-of-war-iv-data-vyhoda.html": {
+   "coverage": "Страница отправлена и проиндексирована",
+   "verdict": "PASS",
+   "crawled": "2026-12-09",
+   "canonical": "https://geekovski.ru/dawn-of-war-iv-data-vyhoda.html",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/discord-rust-gpui.html": {
+   "coverage": "Страница отправлена и проиндексирована",
+   "verdict": "PASS",
+   "crawled": "2026-12-11",
+   "canonical": "https://geekovski.ru/discord-rust-gpui.html",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/elder-scrolls-6-sentinel.html": {
+   "coverage": "Страница отправлена и проиндексирована",
+   "verdict": "PASS",
+   "crawled": "2026-11-30",
+   "canonical": "https://geekovski.ru/elder-scrolls-6-sentinel.html",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/fsr-4-xbox.html": {
+   "coverage": "Страница отправлена и проиндексирована",
+   "verdict": "PASS",
+   "crawled": "2026-11-30",
+   "canonical": "https://geekovski.ru/fsr-4-xbox.html",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/geforce-8800-gtx-20-let.html": {
+   "coverage": "Страница отправлена и проиндексирована",
+   "verdict": "PASS",
+   "crawled": "2026-12-06",
+   "canonical": "https://geekovski.ru/geforce-8800-gtx-20-let.html",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/god-of-war-ragnarok-1-4-mlrd.html": {
+   "coverage": "Страница отправлена и проиндексирована",
+   "verdict": "PASS",
+   "crawled": "2026-12-01",
+   "canonical": "https://geekovski.ru/god-of-war-ragnarok-1-4-mlrd.html",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/gpt-6-cyber.html": {
+   "coverage": "Страница отправлена и проиндексирована",
+   "verdict": "PASS",
+   "crawled": "2026-12-04",
+   "canonical": "https://geekovski.ru/gpt-6-cyber.html",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/grimes-gods-dont-give-gifts.html": {
+   "coverage": "Страница отправлена и проиндексирована",
+   "verdict": "PASS",
+   "crawled": "2026-11-30",
+   "canonical": "https://geekovski.ru/grimes-gods-dont-give-gifts.html",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/gta-vi-launch-galereya.html": {
+   "coverage": "Страница отправлена и проиндексирована",
+   "verdict": "PASS",
+   "crawled": "2026-12-05",
+   "canonical": "https://geekovski.ru/gta-vi-launch-galereya.html",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/hogwarts-legacy-dlss-5.html": {
+   "coverage": "Страница отправлена и проиндексирована",
+   "verdict": "PASS",
+   "crawled": "2026-11-30",
+   "canonical": "https://geekovski.ru/hogwarts-legacy-dlss-5.html",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/honor-700-design.html": {
+   "coverage": "Страница отправлена и проиндексирована",
+   "verdict": "PASS",
+   "crawled": "2026-11-06",
+   "canonical": "https://geekovski.ru/honor-700-design.html",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/honor-magic-9-pro-max-global.html": {
+   "coverage": "Страница отправлена и проиндексирована",
+   "verdict": "PASS",
+   "crawled": "2026-12-04",
+   "canonical": "https://geekovski.ru/honor-magic-9-pro-max-global.html",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/imax-rekord-odyssey.html": {
+   "coverage": "Страница отправлена и проиндексирована",
+   "verdict": "PASS",
+   "crawled": "2026-11-30",
+   "canonical": "https://geekovski.ru/imax-rekord-odyssey.html",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/macronix-rom-kartridzhi.html": {
+   "coverage": "Страница отправлена и проиндексирована",
+   "verdict": "PASS",
+   "crawled": "2026-11-30",
+   "canonical": "https://geekovski.ru/macronix-rom-kartridzhi.html",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/meta-usloviya-pauza.html": {
+   "coverage": "Страница отправлена и проиндексирована",
+   "verdict": "PASS",
+   "crawled": "2026-11-06",
+   "canonical": "https://geekovski.ru/meta-usloviya-pauza.html",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/motorola-signature-27.html": {
+   "coverage": "Страница отправлена и проиндексирована",
+   "verdict": "PASS",
+   "crawled": "2026-12-01",
+   "canonical": "https://geekovski.ru/motorola-signature-27.html",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/nintendo-kino-filmy.html": {
+   "coverage": "Страница отправлена и проиндексирована",
+   "verdict": "PASS",
+   "crawled": "2026-11-07",
+   "canonical": "https://geekovski.ru/nintendo-kino-filmy.html",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/nothing-ai-gadget-dekabr.html": {
+   "coverage": "Страница отправлена и проиндексирована",
+   "verdict": "PASS",
+   "crawled": "2026-11-06",
+   "canonical": "https://geekovski.ru/nothing-ai-gadget-dekabr.html",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/nyt-letterboxd.html": {
+   "coverage": "Страница отправлена и проиндексирована",
+   "verdict": "PASS",
+   "crawled": "2026-11-06",
+   "canonical": "https://geekovski.ru/nyt-letterboxd.html",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/obval-ai-akcii.html": {
+   "coverage": "Страница отправлена и проиндексирована",
+   "verdict": "PASS",
+   "crawled": "2026-11-06",
+   "canonical": "https://geekovski.ru/obval-ai-akcii.html",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/one-ui-9-svyaz.html": {
+   "coverage": "Страница отправлена и проиндексирована",
+   "verdict": "PASS",
+   "crawled": "2026-12-02",
+   "canonical": "https://geekovski.ru/one-ui-9-svyaz.html",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/openai-pokupaet-pierre.html": {
+   "coverage": "Страница отправлена и проиндексирована",
+   "verdict": "PASS",
+   "crawled": "2026-11-30",
+   "canonical": "https://geekovski.ru/openai-pokupaet-pierre.html",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/perplexity-teammates.html": {
+   "coverage": "Страница отправлена и проиндексирована",
+   "verdict": "PASS",
+   "crawled": "2026-11-06",
+   "canonical": "https://geekovski.ru/perplexity-teammates.html",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/soulframe-otkrytaya-alfa.html": {
+   "coverage": "Страница отправлена и проиндексирована",
+   "verdict": "PASS",
+   "crawled": "2026-12-08",
+   "canonical": "https://geekovski.ru/soulframe-otkrytaya-alfa.html",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/stellar-blade-switch-2.html": {
+   "coverage": "Страница отправлена и проиндексирована",
+   "verdict": "PASS",
+   "crawled": "2026-12-09",
+   "canonical": "https://geekovski.ru/stellar-blade-switch-2.html",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/telegram-htmlbubbles.html": {
+   "coverage": "Страница отправлена и проиндексирована",
+   "verdict": "PASS",
+   "crawled": "2026-11-30",
+   "canonical": "https://geekovski.ru/telegram-htmlbubbles.html",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/the-duskbloods-2027.html": {
+   "coverage": "Страница отправлена и проиндексирована",
+   "verdict": "PASS",
+   "crawled": "2026-11-06",
+   "canonical": "https://geekovski.ru/the-duskbloods-2027.html",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/titles/kotor-remake.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/titles/ostansya.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-11"
   }
  },
  "pointer": 0,
- "rounds": 26,
+ "rounds": 27,
  "history": [
   {
    "date": "2026-11-25",
@@ -2310,6 +2590,11 @@
    "date": "2026-12-11",
    "total": 311,
    "indexed": 61
+  },
+  {
+   "date": "2026-12-11",
+   "total": 351,
+   "indexed": 95
   }
  ]
 }
