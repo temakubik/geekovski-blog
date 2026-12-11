@@ -59,6 +59,24 @@ src: url("/assets/fonts/SofiaSansExtraCondensed-Variable.woff2") format("woff2")
 font-weight: 1 1000;
 font-display: swap;
 }
+@font-face {
+font-family: "Sofia Fallback";
+src: local("Arial"), local("Helvetica Neue"), local("Liberation Sans"), local("Roboto");
+font-weight: 1 1000;
+size-adjust: 63.85%;
+ascent-override: 140.96%;
+descent-override: 46.99%;
+line-gap-override: 0%;
+}
+@font-face {
+font-family: "Golos Fallback";
+src: local("Arial"), local("Helvetica Neue"), local("Liberation Sans"), local("Roboto");
+font-weight: 100 900;
+size-adjust: 106.6%;
+ascent-override: 91.93%;
+descent-override: 20.64%;
+line-gap-override: 0%;
+}
 :root {
 --bg: #f1f4f9;
 --panel: #fbfcfe;
@@ -70,8 +88,8 @@ font-display: swap;
 --active-bg: #dce7ff;
 --ink: var(--panel);
 --fg: var(--text);
---font-display: "Sofia Sans Extra Condensed", "Golos Text", sans-serif;
---font-text: "Golos Text", system-ui, sans-serif;
+--font-display: "Sofia Sans Extra Condensed", "Sofia Fallback", "Golos Text", sans-serif;
+--font-text: "Golos Text", "Golos Fallback", system-ui, sans-serif;
 --font-caps: var(--font-text);
 --font-mono: var(--font-text);
 --font-ui: var(--font-text);

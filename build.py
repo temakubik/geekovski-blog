@@ -301,7 +301,8 @@ def md(text: str) -> str:
             alt, src = mi.group(1), mi.group(2)
             # image_tag подставляет width/height из файла: без них картинка
             # занимает нулевую высоту и текст прыгает, когда она догрузится
-            out.append('<figure class="post__fig">%s</figure>' % image_tag(src, alt))
+            out.append('<figure class="post__fig">%s</figure>'
+                       % image_tag(src, alt, sizes="(max-width: 760px) 92vw, 760px"))
             continue
         m = re.match(r"^(#{2,4})\s+(.*)$", s)
         if m:
@@ -594,14 +595,19 @@ def _minify_css(css: str) -> str:
     return css.strip() + "\n"
 
 
-def preload_cover_tag(src):
-    """Preload для главной обложки (LCP), чтобы браузер качал её параллельно с CSS."""
+def preload_cover_tag(src, sizes=None):
+    """Preload для главной обложки (LCP): imagesrcset, чтобы браузер качал
+    ровно тот вариант, что потом возьмёт из srcset (иначе preload грузит
+    оригинал 1600 px и LCP-картинка на телефоне весит втрое больше нужного)."""
     if not src:
         return ""
     path = local_image(urllib.parse.urljoin(SITE["url"], src))
     webp = webp_variant(path)
     if webp and path is not None:
-        return '<link rel="preload" as="image" href="/assets/img/%s" type="image/webp" fetchpriority="high">' % webp.name
+        rel = "/assets/img/" + webp.name
+        return ('<link rel="preload" as="image" href="%s" imagesrcset="%s" imagesizes="%s" '
+                'type="image/webp" fetchpriority="high">'
+                % (img_transform(rel, 832), img_srcset(rel), sizes or HOME_LEAD_SIZES))
     return '<link rel="preload" as="image" href="%s" fetchpriority="high">' % html.escape(src, quote=True)
 
 # Счётчик Яндекс.Метрики. Скрипт остаётся в <head>, а <noscript><div><img></div></noscript>
@@ -609,14 +615,22 @@ def preload_cover_tag(src):
 # преждевременно закрывает <head>, выбрасывая JSON-LD и стили в <body>.
 METRIKA_COUNTER = """<!-- Yandex.Metrika counter -->
 <script type="text/javascript">
-    (function(m,e,t,r,i,k,a){
+    /* Грузим счётчик после load и в простое. На мобильном tag.js Метрики —
+       самый тяжёлый сторонний скрипт (70 КБ) и держит главный поток;
+       Lighthouse показывал TBT 1960 мс при локальных 260 мс. Очередь ym()
+       копит вызовы и отдаёт их, когда скрипт приедет, — визит не теряется.
+       webvisor отключён: запись DOM стоила дороже, чем давала. */
+    (function(m,e,t,r,i){
         m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
         m[i].l=1*new Date();
-        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+        var load=function(){
+            for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+            var k=e.createElement(t); k.async=1; k.src=r; e.head.appendChild(k);
+        };
+        if (m.requestIdleCallback) { m.requestIdleCallback(load, {timeout: 3000}); } else { setTimeout(load, 2500); }
     })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114070859', 'ym');
 
-    ym(114070859, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+    ym(114070859, 'init', {ssr:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
 </script>
 <!-- /Yandex.Metrika counter -->"""
 
@@ -641,14 +655,19 @@ GA_TAG = "" if not GA_ID else """<!-- Google tag (gtag.js) -->
 # Счётчик Top.Mail.Ru (Рейтинг Mail.Ru, VK). <noscript>-пиксель также вынесен в <body>.
 TMR_COUNTER = """<!-- Top.Mail.Ru counter -->
 <script type="text/javascript">
+/* Рейтинг Mail.Ru тянет цепочку скриптов (code.js → tag_phono.js → dyn-goal-config.js).
+   Ставим её в простой после load: на главном потоке она давала больше блокировки,
+   чем пользы в первые секунды, а просмотр всё равно засчитывается. */
 var _tmr = window._tmr || (window._tmr = []);
 _tmr.push({id: "3816456", type: "pageView", start: (new Date()).getTime()});
 (function (d, w, id) {
-  if (d.getElementById(id)) return;
-  var ts = d.createElement("script"); ts.type = "text/javascript"; ts.async = true; ts.id = id;
-  ts.src = "https://top-fwz1.mail.ru/js/code.js";
-  var f = function () {var s = d.getElementsByTagName("script")[0]; s.parentNode.insertBefore(ts, s);};
-  if (w.opera == "[object Opera]") { d.addEventListener("DOMContentLoaded", f, false); } else { f(); }
+  var load = function () {
+    if (d.getElementById(id)) return;
+    var ts = d.createElement("script"); ts.type = "text/javascript"; ts.async = true; ts.id = id;
+    ts.src = "https://top-fwz1.mail.ru/js/code.js";
+    var s = d.getElementsByTagName("script")[0]; s.parentNode.insertBefore(ts, s);
+  };
+  if (w.requestIdleCallback) { w.requestIdleCallback(load, {timeout: 4000}); } else { setTimeout(load, 3000); }
 })(document, window, "tmr-code");
 </script>
 <!-- /Top.Mail.Ru counter -->"""
@@ -873,21 +892,45 @@ def prune_images(out_dir: Path) -> tuple:
     return removed, size
 
 
-def image_tag(src, alt="", priority=False):
+IMG_TRANSFORM = "/_onreza/image"
+# Ступени ширины для srcset. Совпадают с лестницей ONREZA (…384, 512, 640, 768,
+# 832, 1024, 1152, 1280…), поэтому платформа не пересчитывает размер.
+IMG_WIDTHS = (384, 512, 832, 1024, 1280)
+IMG_SIZES = "(max-width: 700px) 92vw, 400px"
+HOME_LEAD_SIZES = "(max-width: 700px) 92vw, (max-width: 1100px) 55vw, 760px"
+
+
+def img_transform(rel, width, quality=75):
+    """URL ресайза на edge ONREZA: /_onreza/image?url=…&w=…&q=…
+
+    Зачем: обложки лежат 1400–1600 px (~110 КБ), а в карточке на телефоне слот
+    ~366 px. Браузер получал в 4 раза больше пикселей и байт, чем нужно
+    (Lighthouse: «properly size images» — 721 КиБ лишних). Ресайз на edge
+    кэшируется на год, артефакт деплоя не растёт.
+    """
+    return "%s?url=%s&w=%d&q=%d" % (IMG_TRANSFORM, urllib.parse.quote(rel, safe=""), width, quality)
+
+
+def img_srcset(rel, widths=IMG_WIDTHS):
+    return ", ".join("%s %dw" % (img_transform(rel, w), w) for w in widths)
+
+
+def image_tag(src, alt="", priority=False, sizes=None, widths=IMG_WIDTHS):
     if not src:
         return ""
     path = local_image(urllib.parse.urljoin(SITE["url"], src))
     size = image_size(path) if path else None
     dimensions = ' width="%d" height="%d"' % size if size else ""
     loading = 'fetchpriority="high"' if priority else 'loading="lazy" decoding="async"'
-    img = f'<img src="{html.escape(src)}" alt="{html.escape(alt)}"{dimensions} {loading}>'
     webp = webp_variant(path)
     if webp and path is not None:
         rel = "/assets/img/" + webp.name
-        # Сердце картинки — тоже webp: иначе JPEG остаётся в сборке вторым файлом
-        # и удваивает вес артефакта (а деплой льёт его целиком).
-        img = f'<img src="{rel}" alt="{html.escape(alt)}"{dimensions} {loading}>'
-        return f'<picture><source srcset="{rel}" type="image/webp">{img}</picture>'
+        # src остаётся оригиналом: клиенты без srcset и сборка превью работают
+        # без edge-трансформаций, а современные браузеры выберут вариант из srcset.
+        return ('<img src="%s" srcset="%s" sizes="%s" alt="%s"%s %s>'
+                % (rel, img_srcset(rel, widths), sizes or IMG_SIZES,
+                   html.escape(alt), dimensions, loading))
+    img = f'<img src="{html.escape(src)}" alt="{html.escape(alt)}"{dimensions} {loading}>'
     return img
 
 
@@ -1141,7 +1184,10 @@ def first_sentence(text, limit=170):
 
 def card(p, theme, big=False, summary=True, heading="h3", priority=False, time_label=None):
     cat = p["category"]
-    cover = '<div class="card__cover">%s</div>' % image_tag(p["cover"], priority=priority) if p["cover"] else ""
+    cover = ('<div class="card__cover">%s</div>'
+             % image_tag(p["cover"], priority=priority,
+                         sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px")
+             if p["cover"] else "")
     # чип рубрики — ссылка: даёт краулеру путь из каждой карточки в раздел
     return """<article class="card card--{cls} cat-{cat}">
 {cover}  <div class="card__body">
@@ -1273,7 +1319,8 @@ def home_topics(posts):
 
 
 def home_lead(p):
-    cover = f'<div class="home-lead__cover">{image_tag(p["cover"], priority=True)}</div>' if p["cover"] else ""
+    cover = (f'<div class="home-lead__cover">{image_tag(p["cover"], priority=True, sizes=HOME_LEAD_SIZES)}</div>'
+             if p["cover"] else "")
     summary = first_sentence(p["summary"] or plain(p["body"], 150), limit=150)
     return ('<article class="home-lead__big">'
             f'{cover}'
@@ -1288,7 +1335,7 @@ def home_lead(p):
 
 
 def home_rail(p):
-    pic = (f'<span class="home-rail__pic">{image_tag(p["cover"], alt="")}</span>' if p["cover"]
+    pic = (f'<span class="home-rail__pic">{image_tag(p["cover"], alt="", sizes="120px")}</span>' if p["cover"]
            else '<span class="home-rail__pic home-rail__pic--empty" aria-hidden="true"></span>')
     return (f'<a class="home-rail" href="/{p["slug"]}.html">{pic}'
             f'<span class="home-rail__text"><span class="home-rail__title">{html.escape(p["title"])}</span>'
@@ -1303,7 +1350,7 @@ def home_calendar(entries, today):
     for e in upcoming:
         kind = calendar_kind(e)
         cover = collection_cover(e["cover"])
-        thumb = f'<span class="home-cal__thumb">{image_tag(cover)}</span>' if cover else ""
+        thumb = f'<span class="home-cal__thumb">{image_tag(cover, sizes="72px")}</span>' if cover else ""
         items.append(
             f'<a class="home-cal__item" href="{e["href"]}">'
             f'<span class="home-cal__date"><b>{e["day"].day}</b><i>{MONTHS_SHORT[e["day"].month - 1]}</i></span>'
@@ -1327,7 +1374,8 @@ def home_digest(d):
 
 
 def home_longread(p):
-    cover = f'<span class="home-longread__cover">{image_tag(p["cover"])}</span>' if p["cover"] else ""
+    cover = (f'<span class="home-longread__cover">{image_tag(p["cover"], sizes="(max-width: 700px) 92vw, 360px")}</span>'
+             if p["cover"] else "")
     summary = first_sentence(p["summary"] or plain(p["body"], 160), limit=160)
     return (f'<a class="home-longread" href="/{p["slug"]}.html">{cover}'
             '<span class="home-longread__body">'
@@ -1764,7 +1812,8 @@ def render_post(p, posts, theme):
     cover = ""
     if p["cover"]:
         cover = ('<figure class="post__cover">%s</figure>' %
-                 image_tag(p["cover"], p["meta"].get("cover_alt") or p["title"], priority=True))
+                 image_tag(p["cover"], p["meta"].get("cover_alt") or p["title"], priority=True,
+                           sizes="(max-width: 900px) 100vw, 900px"))
     # CC BY / CC BY-SA требуют указания автора и лицензии: держим их мелкой строкой в конце,
     # а не подписью под картинкой. CC0 и public domain — без упоминания.
     credit_line = ""
@@ -3027,7 +3076,9 @@ def card_credit(value):
 def collection_card(title, url, summary, meta, *, cover="", facts="", details="",
                     links="", attrs="", priority=False, stub=""):
     cover = collection_cover(cover)
-    image = image_tag(cover, priority=priority).replace("<img ", '<img class="collection-card__cover" ', 1)
+    image = image_tag(cover, priority=priority,
+                      sizes="(max-width: 700px) 92vw, 340px").replace(
+                          "<img ", '<img class="collection-card__cover" ', 1)
     facts = f'<p class="collection-card__facts">{html.escape(facts)}</p>' if facts else ""
     summary = f'<p class="collection-card__summary">{html.escape(summary)}</p>' if summary else ""
     links = f'<div class="collection-card__links">{links}</div>' if links else ""

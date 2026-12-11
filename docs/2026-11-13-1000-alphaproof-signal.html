@@ -51,10 +51,10 @@
 <link rel="alternate" type="application/rss+xml" title="GEEKOVSKI — дайджесты" href="/feed.xml">
 <link rel="alternate" type="application/feed+json" title="GEEKOVSKI — JSON-лента" href="/feed.json">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
-<link rel="preload" as="image" href="/assets/img/alphaproof-cover.webp" type="image/webp" fetchpriority="high">
+<link rel="preload" as="image" href="/_onreza/image?url=%2Fassets%2Fimg%2Falphaproof-cover.webp&w=832&q=75" imagesrcset="/_onreza/image?url=%2Fassets%2Fimg%2Falphaproof-cover.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Falphaproof-cover.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Falphaproof-cover.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Falphaproof-cover.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Falphaproof-cover.webp&w=1280&q=75 1280w" imagesizes="(max-width: 700px) 92vw, (max-width: 1100px) 55vw, 760px" type="image/webp" fetchpriority="high">
 <link rel="preload" href="/assets/fonts/GolosText-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/SofiaSansExtraCondensed-Variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/theme.css?v=202f2e70b635">
+<link rel="stylesheet" href="/assets/theme.css?v=ed510239b42f">
 <script>
 document.documentElement.dataset.js = '';
 try {
@@ -87,7 +87,7 @@ try {
     <p class="post__lead">Google DeepMind показала AlphaProof Code — связку людей и AI-агентов, которая за четыре недели доказала ключевые свойства шифрования Signal на уровне машинного кода. Шесть с половиной миллионов строк доказательств на Lean, около 26 тысяч строк доверенных спецификаций — и честный список того, чего эти доказательства не обещают.</p>
     <div class="post__creditline"><p class="byline"><picture><source srcset="/assets/img/author-seva.webp" type="image/webp"><img class="byline__pic" src="/assets/img/author-seva.jpg" alt="" width="40" height="40" loading="lazy" decoding="async"></picture><span class="byline__text"><span class="byline__label">Автор</span> <a class="byline__name" href="/avtory/seva.html">Всеволод Гринёв</a></span></p><time datetime="2026-11-13T10:00:00+03:00">13 ноября 2026, 10:00</time></div>
   </header>
-  <div class="reading-layout reading-layout--toc"><figure class="post__cover"><picture><source srcset="/assets/img/alphaproof-cover.webp" type="image/webp"><img src="/assets/img/alphaproof-cover.webp" alt="DeepMind математически доказал безопасность Signal" width="1200" height="675" fetchpriority="high"></picture></figure><details class="article-toc" open><summary>Содержание</summary><nav aria-label="Содержание статьи"><ul><li><a href="#section-chto-imenno-proverili">Что именно проверили</a></li><li><a href="#section-pochemu-eto-schitalos-nedostizhimym">Почему это считалось недостижимым</a></li><li><a href="#section-chem-eto-otlichaetsya-ot-audita-i-testov">Чем это отличается от аудита и тестов</a></li><li><a href="#section-kak-rabotali-agenty">Как работали агенты</a></li><li><a href="#section-chego-dokazatelstvo-ne-obeschaet">Чего доказательство не обещает</a></li><li><a href="#section-proverka-na-prochnost">Проверка на прочность</a></li><li><a href="#section-chto-dalshe">Что дальше</a></li><li><a href="#section-ocenka-chto-zdes-na-samom-dele-proizoshlo">Оценка: что здесь на самом деле произошло</a></li></ul></nav></details><script>if(matchMedia("(max-width: 1169px)").matches)document.currentScript.previousElementSibling.open=false;</script><div class="reading-text"><aside class="tldr"><h2 class="tldr__title">Коротко</h2><ul><li>Агенты на Gemini 4 Carbon сгенерировали 6,5 млн строк Lean-доказательств для libsignal — референсной реализации протокола Signal</li><li>Доказаны forward secrecy, аутентификация, post-compromise security и секретность рукопожатия PQXDH</li><li>Не проверены групповые чаты, генерация ключей и сами приложения Signal; стоимость проекта Google не раскрыла</li></ul></aside><div class="post__body"><p>10 ноября Google DeepMind выложила блог и технический отчёт об AlphaProof Code — фреймворке, в котором люди и AI-агенты вместе доказывают, что код действительно делает то, что должен. Прикладной результат звучит скромно и весит много: исследователи довели формальное доказательство до <strong>машинного кода libsignal</strong> — открытой референсной реализации протокола Signal, на котором держатся переписки в самом Signal, WhatsApp, Messenger и Google Messages.</p>
+  <div class="reading-layout reading-layout--toc"><figure class="post__cover"><img src="/assets/img/alphaproof-cover.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Falphaproof-cover.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Falphaproof-cover.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Falphaproof-cover.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Falphaproof-cover.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Falphaproof-cover.webp&w=1280&q=75 1280w" sizes="(max-width: 900px) 100vw, 900px" alt="DeepMind математически доказал безопасность Signal" width="1200" height="675" fetchpriority="high"></figure><details class="article-toc" open><summary>Содержание</summary><nav aria-label="Содержание статьи"><ul><li><a href="#section-chto-imenno-proverili">Что именно проверили</a></li><li><a href="#section-pochemu-eto-schitalos-nedostizhimym">Почему это считалось недостижимым</a></li><li><a href="#section-chem-eto-otlichaetsya-ot-audita-i-testov">Чем это отличается от аудита и тестов</a></li><li><a href="#section-kak-rabotali-agenty">Как работали агенты</a></li><li><a href="#section-chego-dokazatelstvo-ne-obeschaet">Чего доказательство не обещает</a></li><li><a href="#section-proverka-na-prochnost">Проверка на прочность</a></li><li><a href="#section-chto-dalshe">Что дальше</a></li><li><a href="#section-ocenka-chto-zdes-na-samom-dele-proizoshlo">Оценка: что здесь на самом деле произошло</a></li></ul></nav></details><script>if(matchMedia("(max-width: 1169px)").matches)document.currentScript.previousElementSibling.open=false;</script><div class="reading-text"><aside class="tldr"><h2 class="tldr__title">Коротко</h2><ul><li>Агенты на Gemini 4 Carbon сгенерировали 6,5 млн строк Lean-доказательств для libsignal — референсной реализации протокола Signal</li><li>Доказаны forward secrecy, аутентификация, post-compromise security и секретность рукопожатия PQXDH</li><li>Не проверены групповые чаты, генерация ключей и сами приложения Signal; стоимость проекта Google не раскрыла</li></ul></aside><div class="post__body"><p>10 ноября Google DeepMind выложила блог и технический отчёт об AlphaProof Code — фреймворке, в котором люди и AI-агенты вместе доказывают, что код действительно делает то, что должен. Прикладной результат звучит скромно и весит много: исследователи довели формальное доказательство до <strong>машинного кода libsignal</strong> — открытой референсной реализации протокола Signal, на котором держатся переписки в самом Signal, WhatsApp, Messenger и Google Messages.</p>
 <p>Формально это первый случай, когда доказательство свойств безопасности широко используемого криптографического протокола связывает уровень протокола с реальным скомпилированным бинарником. DeepMind прямо пишет: раньше реализацию такого масштаба не верифицировали ни одним методом — с AI или без него (https://deepmind.google/blog/introducing-alphaproof-code/).</p>
 <h2 id="section-chto-imenno-proverili">Что именно проверили</h2>
 <p>Верифицировали не «Signal вообще», а конкретный код: libsignal, написанный на Rust, собранный <strong>обычным компилятором без правок под проверку</strong>. Дальше исполняемый файл загружали в Lean вместе с семантикой набора команд AArch64 — то есть доказательство шло по тому, что реально выполняется на процессоре, а не по удобной для математики переписи кода.</p>
@@ -95,7 +95,7 @@ try {
 <ul><li><strong>PQXDH</strong> — рукопожатие, которое закладывает защиту от будущего квантового противника;</li><li><strong>Triple Ratchet</strong> — схема ротации ключей, при которой у каждого сообщения свой ключ.</li></ul>
 <p>Из этого выросли доказательства forward secrecy (старые сообщения остаются закрытыми, если позже украдут ключи устройства), аутентификации, post-compromise security (протокол восстанавливается после взлома) и секретности самого рукопожатия.</p>
 <p>Масштаб чисел: <strong>около 6,5 млн строк Lean-доказательств</strong>, опирающихся примерно на 26 тысяч строк доверенных спецификаций и семантики AArch64. Ни один из авторов не писал код доказательств руками — это делали агенты.</p>
-<figure class="post__fig"><picture><source srcset="/assets/img/alphaproof-code.webp" type="image/webp"><img src="/assets/img/alphaproof-code.webp" alt="Код на экране монитора: доказательства писались на Lean, а проверялись машинно" width="1100" height="733" loading="lazy" decoding="async"></picture></figure>
+<figure class="post__fig"><img src="/assets/img/alphaproof-code.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Falphaproof-code.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Falphaproof-code.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Falphaproof-code.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Falphaproof-code.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Falphaproof-code.webp&w=1280&q=75 1280w" sizes="(max-width: 760px) 92vw, 760px" alt="Код на экране монитора: доказательства писались на Lean, а проверялись машинно" width="1100" height="733" loading="lazy" decoding="async"></figure>
 <h2 id="section-pochemu-eto-schitalos-nedostizhimym">Почему это считалось недостижимым</h2>
 <p>Формальная верификация — это доказательство математикой, что система не нарушает заданных свойств. В отличие от поиска багов, она рубит целый класс ошибок сразу. Проблема в цене: в отчёте приведены два ориентира — верификация микроядра <strong>seL4</strong> заняла 20 человеко-лет, проверенный компилятор C <strong>CompCert</strong> делали шесть лет. И оба проекта писали код специально с расчётом на проверку.</p>
 <div class="table-wrap"><table><thead><tr><th style="text-align:left">Проект</th><th style="text-align:left">Что проверяли</th><th style="text-align:left">Сколько это стоило</th></tr></thead><tbody><tr><td style="text-align:left">seL4</td><td style="text-align:left">микроядро ОС</td><td style="text-align:left">20 человеко-лет</td></tr><tr><td style="text-align:left">CompCert</td><td style="text-align:left">компилятор C</td><td style="text-align:left">около 6 лет</td></tr><tr><td style="text-align:left">AlphaProof Code / libsignal</td><td style="text-align:left">код мессенджера, на уровне машинного кода</td><td style="text-align:left">4 недели, команда из пяти человек</td></tr></tbody></table></div>
@@ -107,7 +107,7 @@ try {
 <p>AlphaProof Code делит работу так, как её делила бы исследовательская группа. Люди решают, <strong>что</strong> доказывать: вместе с моделями они переводят цели безопасности Signal в формальную спецификацию, и каждый пункт проверяет человек. Дальше в дело вступают команды агентов — по данным The Next Web, от 40 до 80 агентов на <strong>Gemini 4 Carbon</strong>; черновики спецификаций готовили и проверяли модели Gemini 4 Carbon и Claude Opus 5.5.</p>
 <p>Ключевая деталь, которая делает схему осмысленной: доказательство принимается, только если его проверило <strong>ядро Lean</strong>, а отдельная проверка подтвердила, что доказано ровно то свойство, которое человек утвердил, а не подправленная по дороге формулировка. После этого агенты сами аудировали свою работу и отметили участки, которые стоит смотреть глазами, — это оказался примерно 1 % кодовой базы. Остальное Lean проверяет механически, и человеку туда лезть не нужно.</p>
 <p>Именно здесь и находится главный сдвиг, а не в цифре «6,5 млн строк». Узкое место формальных методов переехало: раньше дорого было доказывать, теперь дорого — решать, что именно надо доказать. Сварат Чаудхури из DeepMind говорит об этом прямо: следующий рубеж — не доказательство, а спецификация.</p>
-<figure class="post__fig"><picture><source srcset="/assets/img/signal-chat.webp" type="image/webp"><img src="/assets/img/signal-chat.webp" alt="Экран Signal: исчезающие сообщения, отметки о прочтении и вложения — то, что снаружи прикрывает проверенный код" width="415" height="900" loading="lazy" decoding="async"></picture></figure>
+<figure class="post__fig"><img src="/assets/img/signal-chat.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fsignal-chat.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fsignal-chat.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fsignal-chat.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fsignal-chat.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fsignal-chat.webp&w=1280&q=75 1280w" sizes="(max-width: 760px) 92vw, 760px" alt="Экран Signal: исчезающие сообщения, отметки о прочтении и вложения — то, что снаружи прикрывает проверенный код" width="415" height="900" loading="lazy" decoding="async"></figure>
 <h2 id="section-chego-dokazatelstvo-ne-obeschaet">Чего доказательство не обещает</h2>
 <p>Список ограничений в отчёте есть, и он важнее заголовков. Доказательства покрывают:</p>
 <ul><li><strong>только личные переписки</strong> — групповые чаты оставлены на будущее;</li><li><strong>не покрывают генерацию ключей</strong>;</li><li><strong>не покрывают сами приложения</strong> Signal — речь о сборке библиотеки, которую проверяли исследователи;</li><li><strong>предполагают, что низкоуровневые криптопримитивы работают как заявлено</strong>;</li><li><strong>не показывают</strong> так называемое постквантовое «заживление», которое должен давать новый слой ротации ключей.</li></ul>
@@ -122,19 +122,19 @@ try {
 <p><strong>Это моя оценка, а не факт из отчёта.</strong> Главное в истории — не рекорд по строкам кода, а то, что формальная верификация впервые прошла путь от «математики про модель протокола» до «математики про бинарник, который крутится на телефоне». Разрыв между проектом и реализацией — то самое место, где обычно и живут реальные дыры, и именно его закрыли.</p>
 <p>Второе: доверие в этой схеме устроено непривычно. Люди проверили спецификации и 1 % кода, остальное приняло ядро Lean. Это нормальная инженерия — но она означает, что ценность результата теперь упирается в два вопроса, которые надо задавать: кто утверждал свойства и кто проверял ядро доказательств. На первый DeepMind отвечает открытыми артефактами, на второй — репутацией Lean.</p>
 <p>Третье, чего в новости нет: цены. Пока непонятно, станет ли это продуктом по карману обычной софтверной компании или останется витриной. Именно от этого зависит, дойдёт ли метод до прошивок и энергосетей — или останется красивым исключением из правил, как seL4.</p><nav class="post__more" aria-label="Другие материалы по теме"><h2>Читайте также</h2><div class="morecards"><article class="card card-- cat-ai">
-  <div class="card__cover"><picture><source srcset="/assets/img/riemann-zeros-line.webp" type="image/webp"><img src="/assets/img/riemann-zeros-line.webp" alt="" width="1200" height="675" loading="lazy" decoding="async"></picture></div>
+  <div class="card__cover"><img src="/assets/img/riemann-zeros-line.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Friemann-zeros-line.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Friemann-zeros-line.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Friemann-zeros-line.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Friemann-zeros-line.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Friemann-zeros-line.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1200" height="675" loading="lazy" decoding="async"></div>
   <div class="card__body">
     <div class="card__meta"><a class="chip cat-ai" href="/ai/">AI</a><time datetime="2026-11-21T15:00:00+03:00">21.11</time></div>
     <h3 class="card__title"><a href="/2026-11-21-1500-gipoteza-rimana-claude.html">Claude доказал гипотезу Римана. Проверено, но не понято</a></h3>
   </div>
 </article><article class="card card-- cat-ai">
-  <div class="card__cover"><picture><source srcset="/assets/img/muse-signal-cover.webp" type="image/webp"><img src="/assets/img/muse-signal-cover.webp" alt="" width="1200" height="675" loading="lazy" decoding="async"></picture></div>
+  <div class="card__cover"><img src="/assets/img/muse-signal-cover.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fmuse-signal-cover.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fmuse-signal-cover.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fmuse-signal-cover.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fmuse-signal-cover.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fmuse-signal-cover.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1200" height="675" loading="lazy" decoding="async"></div>
   <div class="card__body">
     <div class="card__meta"><a class="chip cat-ai" href="/ai/">AI</a><time datetime="2026-11-18T21:00:00+03:00">18.11</time></div>
     <h3 class="card__title"><a href="/2026-11-18-2100-meta-muse-signal.html">Muse получил доступ к Signal, Meta говорит о случайностях</a></h3>
   </div>
 </article><article class="card card-- cat-ai">
-  <div class="card__cover"><picture><source srcset="/assets/img/gemini-4-carbon.webp" type="image/webp"><img src="/assets/img/gemini-4-carbon.webp" alt="" width="1200" height="675" loading="lazy" decoding="async"></picture></div>
+  <div class="card__cover"><img src="/assets/img/gemini-4-carbon.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-carbon.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-carbon.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-carbon.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-carbon.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-carbon.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1200" height="675" loading="lazy" decoding="async"></div>
   <div class="card__body">
     <div class="card__meta"><a class="chip cat-ai" href="/ai/">AI</a><time datetime="2026-11-10T21:30:00+03:00">10.11</time></div>
     <h3 class="card__title"><a href="/2026-11-10-gemini-4-carbon.html">Gemini 4 Carbon открыли для всех: что даёт агентный «рой»</a></h3>
@@ -149,7 +149,7 @@ try {
 </section></div></div>
 </article>
 <section class="related"><h2>По теме</h2><div class="editorial-grid"><article class="card card-- cat-ai">
-  <div class="card__cover"><picture><source srcset="/assets/img/nvidia-huang-board.webp" type="image/webp"><img src="/assets/img/nvidia-huang-board.webp" alt="" width="1200" height="675" loading="lazy" decoding="async"></picture></div>
+  <div class="card__cover"><img src="/assets/img/nvidia-huang-board.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fnvidia-huang-board.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fnvidia-huang-board.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fnvidia-huang-board.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fnvidia-huang-board.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fnvidia-huang-board.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1200" height="675" loading="lazy" decoding="async"></div>
   <div class="card__body">
     <div class="card__meta"><a class="chip cat-ai" href="/ai/">AI</a><time datetime="2026-11-12T08:00:00+03:00">12.11</time></div>
     <h3 class="card__title"><a href="/2026-11-12-0800-nvidia-huang-otstavka.html">У Nvidia нет второго Хуана</a></h3>
@@ -157,7 +157,7 @@ try {
   </div>
 </article>
 <article class="card card-- cat-ai">
-  <div class="card__cover"><picture><source srcset="/assets/img/chatgpt-wallet.webp" type="image/webp"><img src="/assets/img/chatgpt-wallet.webp" alt="" width="1200" height="675" loading="lazy" decoding="async"></picture></div>
+  <div class="card__cover"><img src="/assets/img/chatgpt-wallet.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fchatgpt-wallet.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fchatgpt-wallet.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fchatgpt-wallet.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fchatgpt-wallet.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fchatgpt-wallet.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1200" height="675" loading="lazy" decoding="async"></div>
   <div class="card__body">
     <div class="card__meta"><a class="chip cat-ai" href="/ai/">AI</a><time datetime="2026-11-13T21:00:00+03:00">13.11</time></div>
     <h3 class="card__title"><a href="/2026-11-13-2100-chatgpt-wallet.html">ChatGPT Wallet: агент платит картой после Face ID</a></h3>
@@ -165,7 +165,7 @@ try {
   </div>
 </article>
 <article class="card card-- cat-ai">
-  <div class="card__cover"><picture><source srcset="/assets/img/amazon-quick-office-ai-agents.webp" type="image/webp"><img src="/assets/img/amazon-quick-office-ai-agents.webp" alt="" width="1200" height="675" loading="lazy" decoding="async"></picture></div>
+  <div class="card__cover"><img src="/assets/img/amazon-quick-office-ai-agents.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Famazon-quick-office-ai-agents.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Famazon-quick-office-ai-agents.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Famazon-quick-office-ai-agents.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Famazon-quick-office-ai-agents.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Famazon-quick-office-ai-agents.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1200" height="675" loading="lazy" decoding="async"></div>
   <div class="card__body">
     <div class="card__meta"><a class="chip cat-ai" href="/ai/">AI</a><time datetime="2026-11-30T18:00:00+03:00">30.11</time></div>
     <h3 class="card__title"><a href="/2026-11-30-1800-amazon-quick-office-ai-agents.html">Amazon выпустила офисный пакет для людей и ИИ-агентов</a></h3>
@@ -241,27 +241,40 @@ if ('serviceWorker' in navigator) {
 </script>
 <!-- Yandex.Metrika counter -->
 <script type="text/javascript">
-    (function(m,e,t,r,i,k,a){
+    /* Грузим счётчик после load и в простое. На мобильном tag.js Метрики —
+       самый тяжёлый сторонний скрипт (70 КБ) и держит главный поток;
+       Lighthouse показывал TBT 1960 мс при локальных 260 мс. Очередь ym()
+       копит вызовы и отдаёт их, когда скрипт приедет, — визит не теряется.
+       webvisor отключён: запись DOM стоила дороже, чем давала. */
+    (function(m,e,t,r,i){
         m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
         m[i].l=1*new Date();
-        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+        var load=function(){
+            for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+            var k=e.createElement(t); k.async=1; k.src=r; e.head.appendChild(k);
+        };
+        if (m.requestIdleCallback) { m.requestIdleCallback(load, {timeout: 3000}); } else { setTimeout(load, 2500); }
     })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114070859', 'ym');
 
-    ym(114070859, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+    ym(114070859, 'init', {ssr:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
 </script>
 <!-- /Yandex.Metrika counter -->
 
 <!-- Top.Mail.Ru counter -->
 <script type="text/javascript">
+/* Рейтинг Mail.Ru тянет цепочку скриптов (code.js → tag_phono.js → dyn-goal-config.js).
+   Ставим её в простой после load: на главном потоке она давала больше блокировки,
+   чем пользы в первые секунды, а просмотр всё равно засчитывается. */
 var _tmr = window._tmr || (window._tmr = []);
 _tmr.push({id: "3816456", type: "pageView", start: (new Date()).getTime()});
 (function (d, w, id) {
-  if (d.getElementById(id)) return;
-  var ts = d.createElement("script"); ts.type = "text/javascript"; ts.async = true; ts.id = id;
-  ts.src = "https://top-fwz1.mail.ru/js/code.js";
-  var f = function () {var s = d.getElementsByTagName("script")[0]; s.parentNode.insertBefore(ts, s);};
-  if (w.opera == "[object Opera]") { d.addEventListener("DOMContentLoaded", f, false); } else { f(); }
+  var load = function () {
+    if (d.getElementById(id)) return;
+    var ts = d.createElement("script"); ts.type = "text/javascript"; ts.async = true; ts.id = id;
+    ts.src = "https://top-fwz1.mail.ru/js/code.js";
+    var s = d.getElementsByTagName("script")[0]; s.parentNode.insertBefore(ts, s);
+  };
+  if (w.requestIdleCallback) { w.requestIdleCallback(load, {timeout: 4000}); } else { setTimeout(load, 3000); }
 })(document, window, "tmr-code");
 </script>
 <!-- /Top.Mail.Ru counter -->

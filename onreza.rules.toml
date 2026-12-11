@@ -10,6 +10,9 @@ path = { glob = "/{rest...}" }
 [rules.action]
 redirect = { target = "https://geekovski.ru/{rest}", status_code = 301, if_no_file = false }
 
+# Порядок важен: правила применяются сверху вниз, и если два правила трогают
+# один эффект, побеждает нижнее. Поэтому общее правило для HTML идёт ПЕРВЫМ,
+# а частные (статика, манифест, sw.js) — после него.
 [[rules]]
 id = "cache-html-pages"
 
@@ -19,3 +22,51 @@ not = { path = { prefix = "/assets/" } }
 
 [rules.action]
 cache = { ttl_seconds = 300, swr_seconds = 60 }
+
+# Статика: URL не меняется, файл под ним не переписывается → год в edge и в браузере.
+# Без этого правила КАЖДЫЙ запрос к /assets/ шёл в origin (x-onreza-cache: MISS
+# на theme.css, шрифтах и обложках), а на первом визите таких запросов 25.
+[[rules]]
+id = "cache-assets-immutable"
+
+[rules.when]
+methods = ["GET", "HEAD"]
+path = { prefix = "/assets/" }
+
+[rules.action]
+cache = { ttl_seconds = 31536000, swr_seconds = 86400 }
+
+# Ресайзы картинок на edge (/_onreza/image?url=…&w=…) тоже неизменяемы:
+# ключ кэша = исходник + нормализованные параметры.
+[[rules]]
+id = "cache-image-transforms"
+
+[rules.when]
+methods = ["GET", "HEAD"]
+path = { prefix = "/_onreza/image" }
+
+[rules.action]
+cache = { ttl_seconds = 31536000, swr_seconds = 86400 }
+
+# Манифест PWA меняется редко, но не никогда.
+[[rules]]
+id = "cache-webmanifest"
+
+[rules.when]
+methods = ["GET", "HEAD"]
+path = { exact = "/manifest.webmanifest" }
+
+[rules.action]
+cache = { ttl_seconds = 86400, swr_seconds = 3600 }
+
+# Service worker обязан обновляться сразу: иначе старый sw.js держит
+# закэшированный theme.css и правки вёрстки не доезжают до читателя.
+[[rules]]
+id = "no-cache-service-worker"
+
+[rules.when]
+methods = ["GET", "HEAD"]
+path = { exact = "/sw.js" }
+
+[rules.action]
+bypass_cache = {}

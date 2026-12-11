@@ -24,6 +24,15 @@
   let loading = false;
   let observer = null;
 
+  // Ступени ширины — те же, что в build.py (IMG_WIDTHS), и совпадают с лестницей
+  // ресайза ONREZA, поэтому edge отдаёт готовый кэш вместо пересчёта.
+  const IMG_WIDTHS = [384, 512, 832, 1024, 1280];
+  const CARD_SIZES = '(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px';
+  function imgSrcset(path) {
+    const q = encodeURIComponent(path);
+    return IMG_WIDTHS.map((w) => `/_onreza/image?url=${q}&w=${w}&q=75 ${w}w`).join(', ');
+  }
+
   function buildCard(it) {
     const article = document.createElement('article');
     article.className = `card card-- cat-${it.c}`;
@@ -32,7 +41,7 @@
       const cover = document.createElement('div');
       cover.className = 'card__cover';
       const img = document.createElement('img');
-      img.src = it.img;
+      img.src = it.webp || it.img;
       img.alt = '';
       if (it.w && it.h) {
         img.width = it.w;
@@ -40,17 +49,11 @@
       }
       img.loading = 'lazy';
       img.decoding = 'async';
-
       if (it.webp) {
-        const pic = document.createElement('picture');
-        const source = document.createElement('source');
-        source.srcset = it.webp;
-        source.type = 'image/webp';
-        pic.append(source, img);
-        cover.append(pic);
-      } else {
-        cover.append(img);
+        img.srcset = imgSrcset(it.webp);
+        img.sizes = CARD_SIZES;
       }
+      cover.append(img);
       article.append(cover);
     }
 

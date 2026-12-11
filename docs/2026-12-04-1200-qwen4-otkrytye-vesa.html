@@ -51,10 +51,10 @@
 <link rel="alternate" type="application/rss+xml" title="GEEKOVSKI — дайджесты" href="/feed.xml">
 <link rel="alternate" type="application/feed+json" title="GEEKOVSKI — JSON-лента" href="/feed.json">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
-<link rel="preload" as="image" href="/assets/img/qwen4-otkrytye-vesa-rack.webp" type="image/webp" fetchpriority="high">
+<link rel="preload" as="image" href="/_onreza/image?url=%2Fassets%2Fimg%2Fqwen4-otkrytye-vesa-rack.webp&w=832&q=75" imagesrcset="/_onreza/image?url=%2Fassets%2Fimg%2Fqwen4-otkrytye-vesa-rack.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fqwen4-otkrytye-vesa-rack.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fqwen4-otkrytye-vesa-rack.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fqwen4-otkrytye-vesa-rack.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fqwen4-otkrytye-vesa-rack.webp&w=1280&q=75 1280w" imagesizes="(max-width: 700px) 92vw, (max-width: 1100px) 55vw, 760px" type="image/webp" fetchpriority="high">
 <link rel="preload" href="/assets/fonts/GolosText-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/SofiaSansExtraCondensed-Variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/theme.css?v=202f2e70b635">
+<link rel="stylesheet" href="/assets/theme.css?v=ed510239b42f">
 <script>
 document.documentElement.dataset.js = '';
 try {
@@ -87,13 +87,13 @@ try {
     <p class="post__lead">Alibaba выложила Qwen4-35B-A3B под Apache 2.0 — первую модель поколения Qwen4 с открытыми весами. 35 млрд параметров, около 3 млрд активных на токен, контекст 1,05 млн токенов, вход текст, картинки и видео. Ровно на следующий день после того, как DeepSeek объявила, при каких условиях будет прятать свои лучшие веса.</p>
     <div class="post__creditline"><p class="byline"><picture><source srcset="/assets/img/author-seva.webp" type="image/webp"><img class="byline__pic" src="/assets/img/author-seva.jpg" alt="" width="40" height="40" loading="lazy" decoding="async"></picture><span class="byline__text"><span class="byline__label">Автор</span> <a class="byline__name" href="/avtory/seva.html">Всеволод Гринёв</a></span></p><time datetime="2026-12-04T12:00:00+03:00">4 декабря 2026, 12:00</time></div>
   </header>
-  <div class="reading-layout reading-layout--toc"><figure class="post__cover"><picture><source srcset="/assets/img/qwen4-otkrytye-vesa-rack.webp" type="image/webp"><img src="/assets/img/qwen4-otkrytye-vesa-rack.webp" alt="Qwen открыла веса Qwen4: 35B и миллион токенов" width="1200" height="675" fetchpriority="high"></picture></figure><details class="article-toc" open><summary>Содержание</summary><nav aria-label="Содержание статьи"><ul><li><a href="#section-chto-imenno-vylozhili">Что именно выложили</a></li><li><a href="#section-inzheneriya-tut-ne-v-razmere-a-v-keshe">Инженерия тут не в размере, а в кэше</a></li><li><a href="#section-testy-silnee-v-agentnyh-zadachah-slabee-v-obschih-znaniyah">Тесты: сильнее в агентных задачах, слабее в общих знаниях</a></li><li><a href="#section-na-chem-zapuskat-i-skolko-eto-stoit">На чём запускать и сколько это стоит</a></li><li><a href="#section-chego-v-relize-net">Чего в релизе нет</a></li><li><a href="#section-v-tot-zhe-den-deepseek-povernula-v-druguyu-storonu">В тот же день DeepSeek повернула в другую сторону</a></li><li><a href="#section-komu-eto-nado">Кому это надо</a></li><li><a href="#section-chto-dalshe">Что дальше</a></li></ul></nav></details><script>if(matchMedia("(max-width: 1169px)").matches)document.currentScript.previousElementSibling.open=false;</script><div class="reading-text"><aside class="tldr"><h2 class="tldr__title">Коротко</h2><ul><li>Qwen4-35B-A3B — первая Qwen4 с открытыми весами: Apache 2.0, 35 млрд параметров, около 3 млрд активных на токен, контекст 1 048 576 токенов</li><li>Веса лежат на Hugging Face и ModelScope в BF16, FP8 и GGUF, llama.cpp, Ollama и MLX поддерживают модель с первого дня</li><li>В тот же день DeepSeek опубликовала политику, по которой сильнейшие модели могут вообще не получить открытых весов — две китайские лаборатории разошлись в разные стороны</li></ul></aside><div class="post__body"><p>В ночь на 4 декабря Alibaba выложила на Hugging Face и ModelScope веса Qwen4-35B-A3B — первой модели поколения Qwen4, которую можно скачать. Лицензия Apache 2.0: коммерческое использование разрешено, загрузка бесплатная, рядом с BF16-версией лежит FP8, а сообщество уже выложило GGUF.</p>
+  <div class="reading-layout reading-layout--toc"><figure class="post__cover"><img src="/assets/img/qwen4-otkrytye-vesa-rack.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fqwen4-otkrytye-vesa-rack.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fqwen4-otkrytye-vesa-rack.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fqwen4-otkrytye-vesa-rack.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fqwen4-otkrytye-vesa-rack.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fqwen4-otkrytye-vesa-rack.webp&w=1280&q=75 1280w" sizes="(max-width: 900px) 100vw, 900px" alt="Qwen открыла веса Qwen4: 35B и миллион токенов" width="1200" height="675" fetchpriority="high"></figure><details class="article-toc" open><summary>Содержание</summary><nav aria-label="Содержание статьи"><ul><li><a href="#section-chto-imenno-vylozhili">Что именно выложили</a></li><li><a href="#section-inzheneriya-tut-ne-v-razmere-a-v-keshe">Инженерия тут не в размере, а в кэше</a></li><li><a href="#section-testy-silnee-v-agentnyh-zadachah-slabee-v-obschih-znaniyah">Тесты: сильнее в агентных задачах, слабее в общих знаниях</a></li><li><a href="#section-na-chem-zapuskat-i-skolko-eto-stoit">На чём запускать и сколько это стоит</a></li><li><a href="#section-chego-v-relize-net">Чего в релизе нет</a></li><li><a href="#section-v-tot-zhe-den-deepseek-povernula-v-druguyu-storonu">В тот же день DeepSeek повернула в другую сторону</a></li><li><a href="#section-komu-eto-nado">Кому это надо</a></li><li><a href="#section-chto-dalshe">Что дальше</a></li></ul></nav></details><script>if(matchMedia("(max-width: 1169px)").matches)document.currentScript.previousElementSibling.open=false;</script><div class="reading-text"><aside class="tldr"><h2 class="tldr__title">Коротко</h2><ul><li>Qwen4-35B-A3B — первая Qwen4 с открытыми весами: Apache 2.0, 35 млрд параметров, около 3 млрд активных на токен, контекст 1 048 576 токенов</li><li>Веса лежат на Hugging Face и ModelScope в BF16, FP8 и GGUF, llama.cpp, Ollama и MLX поддерживают модель с первого дня</li><li>В тот же день DeepSeek опубликовала политику, по которой сильнейшие модели могут вообще не получить открытых весов — две китайские лаборатории разошлись в разные стороны</li></ul></aside><div class="post__body"><p>В ночь на 4 декабря Alibaba выложила на Hugging Face и ModelScope веса Qwen4-35B-A3B — первой модели поколения Qwen4, которую можно скачать. Лицензия Apache 2.0: коммерческое использование разрешено, загрузка бесплатная, рядом с BF16-версией лежит FP8, а сообщество уже выложило GGUF.</p>
 <p>Репозитории стали публичными около 02:00 UTC. Это формально не новость первого порядка — не флагман, не рекорд бенчмарков, не два триллиона параметров. Но это первый раз, когда архитектура Qwen4 вообще доступна за пределами API, и обещание, которое Alibaba дала в <a href="https://geekovski.ru/2026-11-16-1200-qwen4-max-zakrytye-vesa.html">релизе Qwen4-Max 16 ноября</a>, выполнено за восемнадцать дней.</p>
 <h2 id="section-chto-imenno-vylozhili">Что именно выложили</h2>
 <p>Внутри — смесь экспертов: 256 маршрутизируемых экспертов, 40 слоёв, 35 млрд параметров в бэкбоне, из которых на каждый токен работают примерно 3 млрд. Именно на этой цифре источники расходятся: карточка на Qwen Cloud говорит «около 3 млрд активных на шаг», разбор на Хабре — около 3,8 млрд, и там же указан полный размер модели около 57 млрд параметров (лишнее — таблица эмбеддингов). Разница в 0,8 млрд на токен не меняет сути, но точных чисел без технического отчёта не будет.</p>
 <div class="table-wrap"><table><thead><tr><th style="text-align:left">Параметр</th><th style="text-align:left">Значение</th></tr></thead><tbody><tr><td style="text-align:left">Общий размер бэкбона</td><td style="text-align:left">35 млрд параметров</td></tr><tr><td style="text-align:left">Активных на токен</td><td style="text-align:left">~3 млрд (3,8 млрд по разбору Хабра)</td></tr><tr><td style="text-align:left">Полный размер с эмбеддингами</td><td style="text-align:left">~57 млрд</td></tr><tr><td style="text-align:left">Архитектура</td><td style="text-align:left">разреженная MoE, 256 экспертов, 40 слоёв</td></tr><tr><td style="text-align:left">Контекст</td><td style="text-align:left">1 048 576 токенов</td></tr><tr><td style="text-align:left">Лимиты API</td><td style="text-align:left">до 991 тыс. входных и 128 тыс. выходных; с рассуждением — 256 тыс.</td></tr><tr><td style="text-align:left">Модальности</td><td style="text-align:left">вход: текст, изображения, видео; выход: текст</td></tr><tr><td style="text-align:left">Лицензия</td><td style="text-align:left">Apache 2.0</td></tr><tr><td style="text-align:left">Форматы</td><td style="text-align:left">BF16, FP8, GGUF</td></tr></tbody></table></div>
 <p>Миллион токенов контекста — не абстракция: это примерно полторы тысячи страниц текста или репозиторий средней руки за один запрос. У прошлой открытой модели линейки, Qwen3.8-27B, окно было заметно меньше, и именно длинный контекст здесь продаётся как главная фича.</p>
-<figure class="post__fig"><picture><source srcset="/assets/img/qwen4-otkrytye-vesa-chip2.webp" type="image/webp"><img src="/assets/img/qwen4-otkrytye-vesa-chip2.webp" alt="Кремниевый кристалл на плате: вся разница между закрытым и открытым релизом — в том, отдают ли файлы с весами" width="1200" height="675" loading="lazy" decoding="async"></picture></figure>
+<figure class="post__fig"><img src="/assets/img/qwen4-otkrytye-vesa-chip2.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fqwen4-otkrytye-vesa-chip2.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fqwen4-otkrytye-vesa-chip2.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fqwen4-otkrytye-vesa-chip2.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fqwen4-otkrytye-vesa-chip2.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fqwen4-otkrytye-vesa-chip2.webp&w=1280&q=75 1280w" sizes="(max-width: 760px) 92vw, 760px" alt="Кремниевый кристалл на плате: вся разница между закрытым и открытым релизом — в том, отдают ли файлы с весами" width="1200" height="675" loading="lazy" decoding="async"></figure>
 <h2 id="section-inzheneriya-tut-ne-v-razmere-a-v-keshe">Инженерия тут не в размере, а в кэше</h2>
 <p>Qwen4-35B-A3B — не уменьшенная копия Qwen4-Max, а та же схема внимания в другом масштабе. Большинство слоёв работают на линейном внимании Gated DeltaNet: оно держит состояние фиксированного размера и не раздувает кэш по мере роста разговора. Каждый четвёртый слой — разреженное внимание Qwen Sparse Attention, которое выбирает релевантные куски контекста микроблоками вместо честного перемножения по всей последовательности.</p>
 <p>Именно поэтому миллион токенов не превращается в терабайты видеопамяти: Qwen заявляет «резко сокращённый след кэша». Это и есть причина, по которой такая модель вообще имеет смысл на одной машине, а не только в дата-центре.</p>
@@ -102,7 +102,7 @@ try {
 <div class="table-wrap"><table><thead><tr><th style="text-align:left">Бенчмарк</th><th style="text-align:left">Qwen3.8-27B</th><th style="text-align:left">Qwen3.8-Flash-Next</th><th style="text-align:left">Qwen4-35B-A3B</th></tr></thead><tbody><tr><td style="text-align:left">DeepSWE v1.1</td><td style="text-align:left">42,2</td><td style="text-align:left">58,7</td><td style="text-align:left"><strong>61,8</strong></td></tr><tr><td style="text-align:left">NL2Repo</td><td style="text-align:left">42,3</td><td style="text-align:left">48,1</td><td style="text-align:left"><strong>51,7</strong></td></tr><tr><td style="text-align:left">AutomationBench-AA</td><td style="text-align:left">48,2</td><td style="text-align:left">55,9</td><td style="text-align:left"><strong>57,9</strong></td></tr><tr><td style="text-align:left">VideoIndex</td><td style="text-align:left">51,9</td><td style="text-align:left">51,4</td><td style="text-align:left"><strong>52,9</strong></td></tr><tr><td style="text-align:left">Terminal-Bench 4.1</td><td style="text-align:left">5,6</td><td style="text-align:left"><strong>24,2</strong></td><td style="text-align:left">21,2</td></tr><tr><td style="text-align:left">FrontierCode-AA 2.0</td><td style="text-align:left">14,9</td><td style="text-align:left"><strong>27,1</strong></td><td style="text-align:left">16,1</td></tr><tr><td style="text-align:left">APEX Agents v1.1</td><td style="text-align:left">47,5</td><td style="text-align:left"><strong>61,0</strong></td><td style="text-align:left">59,0</td></tr><tr><td style="text-align:left">GPQA</td><td style="text-align:left">89,2</td><td style="text-align:left"><strong>91,7</strong></td><td style="text-align:left">86,9</td></tr></tbody></table></div>
 <p>Картина честнее, чем «новая модель лучше старой». Qwen4-35B-A3B уверенно забирает задачи, где нужно долго работать с кодом и репозиториями: DeepSWE, NL2Repo, автоматизация. И проигрывает по GPQA — 86,9 против 89,2 у Qwen3.8-27B, то есть на вопросах уровня аспирантуры по физике, химии и биологии новая модель отвечает чуть хуже прошлой, а Qwen3.8-Flash-Next лучше обеих. По чистому кодингу Terminal-Bench 4.1 её тоже обходит Flash-Next — 24,2 против 21,2.</p>
 <p>Вывод без натяжки: это модель под агентов и длинные документы, а не универсальный заменитель всего. Если задача — «пробеги по репозиторию и почини тесты», новый Qwen4 разумный выбор. Если нужен общий ассистент с широкой эрудицией — старые модели всё ещё не хуже.</p>
-<figure class="post__fig"><picture><source srcset="/assets/img/qwen4-otkrytye-vesa-desk.webp" type="image/webp"><img src="/assets/img/qwen4-otkrytye-vesa-desk.webp" alt="Домашний ПК с подсветкой: миллион токенов и 35 млрд параметров теперь влезают в настольный корпус" width="1200" height="675" loading="lazy" decoding="async"></picture></figure>
+<figure class="post__fig"><img src="/assets/img/qwen4-otkrytye-vesa-desk.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fqwen4-otkrytye-vesa-desk.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fqwen4-otkrytye-vesa-desk.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fqwen4-otkrytye-vesa-desk.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fqwen4-otkrytye-vesa-desk.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fqwen4-otkrytye-vesa-desk.webp&w=1280&q=75 1280w" sizes="(max-width: 760px) 92vw, 760px" alt="Домашний ПК с подсветкой: миллион токенов и 35 млрд параметров теперь влезают в настольный корпус" width="1200" height="675" loading="lazy" decoding="async"></figure>
 <h2 id="section-na-chem-zapuskat-i-skolko-eto-stoit">На чём запускать и сколько это стоит</h2>
 <p>Веса в FP8 — это примерно 35 ГБ (32,6 ГиБ) на диске, в 4-битном кванте — около 17,5 ГБ. То есть FP8-версия требует карты на 40–48 ГБ или нескольких карт поменьше, а квант на 4 бита реально живёт на одной 24-гиговой видеокарте — правда, с поправкой на то, что полный размер модели с таблицей эмбеддингов ближе к 57 млрд параметров, и квантуют их не одинаково.</p>
 <p>Поддержка с первого дня есть у llama.cpp, Ollama, Unsloth, mlx-vlm и LiteRT-LM для локального запуска и у vLLM, SGLang и TokenSpeed для серверного. Для Apple Silicon отдельно отмечен MLX — модель вышла с готовым путём на M-чипы, что для 35-миллиардной MoE редкость.</p>
@@ -119,19 +119,19 @@ try {
 <p>Главная ценность релиза не в цифрах, а в том, что архитектура Qwen4 теперь доступна для изучения и дообучения. Всё, что раньше можно было только щупать через API, теперь лежит файлами — включая гибридное внимание с линейными слоями, о котором до сегодняшнего дня судили по маркетинговым постам.</p>
 <h2 id="section-chto-dalshe">Что дальше</h2>
 <p>Ждём технический отчёт (без него все заявления об архитектуре — со слов вендора), независимые прогоны на честных тестах и появления Qwen4-27B. И следим за развилкой: если DeepSeek начнёт придерживать веса, а Qwen продолжит отдавать, расклад «кто в Китае открытый» перепишется в течение пары месяцев.</p><nav class="post__more" aria-label="Другие материалы по теме"><h2>Читайте также</h2><div class="morecards"><article class="card card-- cat-ai">
-  <div class="card__cover"><picture><source srcset="/assets/img/qwen4-max-alibaba-hq.webp" type="image/webp"><img src="/assets/img/qwen4-max-alibaba-hq.webp" alt="" width="1200" height="675" loading="lazy" decoding="async"></picture></div>
+  <div class="card__cover"><img src="/assets/img/qwen4-max-alibaba-hq.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fqwen4-max-alibaba-hq.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fqwen4-max-alibaba-hq.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fqwen4-max-alibaba-hq.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fqwen4-max-alibaba-hq.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fqwen4-max-alibaba-hq.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1200" height="675" loading="lazy" decoding="async"></div>
   <div class="card__body">
     <div class="card__meta"><a class="chip cat-ai" href="/ai/">AI</a><time datetime="2026-11-16T12:00:00+03:00">16.11</time></div>
     <h3 class="card__title"><a href="/2026-11-16-1200-qwen4-max-zakrytye-vesa.html">Alibaba выпустила Qwen4-Max — и закрыла веса</a></h3>
   </div>
 </article><article class="card card-- cat-ai">
-  <div class="card__cover"><picture><source srcset="/assets/img/baidu-ernie-5-5-flash-base.webp" type="image/webp"><img src="/assets/img/baidu-ernie-5-5-flash-base.webp" alt="" width="1200" height="675" loading="lazy" decoding="async"></picture></div>
+  <div class="card__cover"><img src="/assets/img/baidu-ernie-5-5-flash-base.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fbaidu-ernie-5-5-flash-base.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fbaidu-ernie-5-5-flash-base.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fbaidu-ernie-5-5-flash-base.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fbaidu-ernie-5-5-flash-base.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fbaidu-ernie-5-5-flash-base.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1200" height="675" loading="lazy" decoding="async"></div>
   <div class="card__body">
     <div class="card__meta"><a class="chip cat-ai" href="/ai/">AI</a><time datetime="2026-11-05T18:05:00+03:00">05.11</time></div>
     <h3 class="card__title"><a href="/baidu-ernie-5-5-flash-base.html">Baidu открыла веса ERNIE 5.5 Flash Base</a></h3>
   </div>
 </article><article class="card card-- cat-playstation">
-  <div class="card__cover"><picture><source srcset="/assets/img/ps-link-backbone-neo.webp" type="image/webp"><img src="/assets/img/ps-link-backbone-neo.webp" alt="" width="1200" height="675" loading="lazy" decoding="async"></picture></div>
+  <div class="card__cover"><img src="/assets/img/ps-link-backbone-neo.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fps-link-backbone-neo.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fps-link-backbone-neo.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fps-link-backbone-neo.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fps-link-backbone-neo.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fps-link-backbone-neo.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1200" height="675" loading="lazy" decoding="async"></div>
   <div class="card__body">
     <div class="card__meta"><a class="chip cat-playstation" href="/playstation/">PlayStation</a><time datetime="2026-12-05T21:00:00+03:00">05.12</time></div>
     <h3 class="card__title"><a href="/2026-12-05-2100-playstation-link-storonnie-aksessuary.html">Sony открыла PlayStation Link чужим аксессуарам</a></h3>
@@ -146,7 +146,7 @@ try {
 </section></div></div>
 </article>
 <section class="related"><h2>По теме</h2><div class="editorial-grid"><article class="card card-- cat-ai">
-  <div class="card__cover"><picture><source srcset="/assets/img/gemini-4-live.webp" type="image/webp"><img src="/assets/img/gemini-4-live.webp" alt="" width="1200" height="675" loading="lazy" decoding="async"></picture></div>
+  <div class="card__cover"><img src="/assets/img/gemini-4-live.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-live.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-live.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-live.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-live.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-live.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1200" height="675" loading="lazy" decoding="async"></div>
   <div class="card__body">
     <div class="card__meta"><a class="chip cat-ai" href="/ai/">AI</a><time datetime="2026-12-03T08:00:00+03:00">03.12</time></div>
     <h3 class="card__title"><a href="/2026-12-03-0800-gemini-4-live-golos.html">Google выпустила Gemini 4 Live: голос за 0,39 секунды</a></h3>
@@ -154,7 +154,7 @@ try {
   </div>
 </article>
 <article class="card card-- cat-ai">
-  <div class="card__cover"><picture><source srcset="/assets/img/ii-shifrovanie-nsa.webp" type="image/webp"><img src="/assets/img/ii-shifrovanie-nsa.webp" alt="" width="1200" height="675" loading="lazy" decoding="async"></picture></div>
+  <div class="card__cover"><img src="/assets/img/ii-shifrovanie-nsa.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fii-shifrovanie-nsa.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fii-shifrovanie-nsa.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fii-shifrovanie-nsa.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fii-shifrovanie-nsa.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fii-shifrovanie-nsa.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1200" height="675" loading="lazy" decoding="async"></div>
   <div class="card__body">
     <div class="card__meta"><a class="chip cat-ai" href="/ai/">AI</a><time datetime="2026-12-05T10:00:00+03:00">05.12</time></div>
     <h3 class="card__title"><a href="/2026-12-05-1000-shifrovanie-uyazvimost-ii.html">ИИ нашёл уязвимость в шифровании: АНБ просит срочной миграции</a></h3>
@@ -162,7 +162,7 @@ try {
   </div>
 </article>
 <article class="card card-- cat-ai">
-  <div class="card__cover"><picture><source srcset="/assets/img/gigachat4-cover.webp" type="image/webp"><img src="/assets/img/gigachat4-cover.webp" alt="" width="1200" height="675" loading="lazy" decoding="async"></picture></div>
+  <div class="card__cover"><img src="/assets/img/gigachat4-cover.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fgigachat4-cover.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fgigachat4-cover.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fgigachat4-cover.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fgigachat4-cover.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fgigachat4-cover.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1200" height="675" loading="lazy" decoding="async"></div>
   <div class="card__body">
     <div class="card__meta"><a class="chip cat-ai" href="/ai/">AI</a><time datetime="2026-11-28T21:00:00+03:00">28.11</time></div>
     <h3 class="card__title"><a href="/2026-11-28-2100-gigachat-4-otkrytye-vesa.html">GigaChat 4: открытые веса и ловушка лицензий</a></h3>
@@ -238,27 +238,40 @@ if ('serviceWorker' in navigator) {
 </script>
 <!-- Yandex.Metrika counter -->
 <script type="text/javascript">
-    (function(m,e,t,r,i,k,a){
+    /* Грузим счётчик после load и в простое. На мобильном tag.js Метрики —
+       самый тяжёлый сторонний скрипт (70 КБ) и держит главный поток;
+       Lighthouse показывал TBT 1960 мс при локальных 260 мс. Очередь ym()
+       копит вызовы и отдаёт их, когда скрипт приедет, — визит не теряется.
+       webvisor отключён: запись DOM стоила дороже, чем давала. */
+    (function(m,e,t,r,i){
         m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
         m[i].l=1*new Date();
-        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+        var load=function(){
+            for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+            var k=e.createElement(t); k.async=1; k.src=r; e.head.appendChild(k);
+        };
+        if (m.requestIdleCallback) { m.requestIdleCallback(load, {timeout: 3000}); } else { setTimeout(load, 2500); }
     })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114070859', 'ym');
 
-    ym(114070859, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+    ym(114070859, 'init', {ssr:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
 </script>
 <!-- /Yandex.Metrika counter -->
 
 <!-- Top.Mail.Ru counter -->
 <script type="text/javascript">
+/* Рейтинг Mail.Ru тянет цепочку скриптов (code.js → tag_phono.js → dyn-goal-config.js).
+   Ставим её в простой после load: на главном потоке она давала больше блокировки,
+   чем пользы в первые секунды, а просмотр всё равно засчитывается. */
 var _tmr = window._tmr || (window._tmr = []);
 _tmr.push({id: "3816456", type: "pageView", start: (new Date()).getTime()});
 (function (d, w, id) {
-  if (d.getElementById(id)) return;
-  var ts = d.createElement("script"); ts.type = "text/javascript"; ts.async = true; ts.id = id;
-  ts.src = "https://top-fwz1.mail.ru/js/code.js";
-  var f = function () {var s = d.getElementsByTagName("script")[0]; s.parentNode.insertBefore(ts, s);};
-  if (w.opera == "[object Opera]") { d.addEventListener("DOMContentLoaded", f, false); } else { f(); }
+  var load = function () {
+    if (d.getElementById(id)) return;
+    var ts = d.createElement("script"); ts.type = "text/javascript"; ts.async = true; ts.id = id;
+    ts.src = "https://top-fwz1.mail.ru/js/code.js";
+    var s = d.getElementsByTagName("script")[0]; s.parentNode.insertBefore(ts, s);
+  };
+  if (w.requestIdleCallback) { w.requestIdleCallback(load, {timeout: 4000}); } else { setTimeout(load, 3000); }
 })(document, window, "tmr-code");
 </script>
 <!-- /Top.Mail.Ru counter -->
