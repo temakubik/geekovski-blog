@@ -8,7 +8,7 @@
 - Язык: русский (ru-RU), часовой пояс материалов — MSK (UTC+3).
 - Формат: самостоятельные разборы новостей и дайджесты; у каждого материала перечислены источники, мнение автора помечено отдельно от факта.
 - Ленты и карты: https://geekovski.ru/rss.xml (RSS), https://geekovski.ru/feed.json (JSON), https://geekovski.ru/sitemap.xml (sitemap), https://geekovski.ru/news-sitemap.xml (News sitemap).
-- Полный корпус текстов (308 материалов): https://geekovski.ru/llms-full.txt
+- Полный корпус текстов (309 материалов): https://geekovski.ru/llms-full.txt
 
 ## Рубрики
 
@@ -20,19 +20,20 @@
 - [Гаджеты](https://geekovski.ru/gadgets/): 53 материала
 - [Кино](https://geekovski.ru/kino/): 37 материалов
 - [Сериалы](https://geekovski.ru/serialy/): 16 материалов
-- [AI](https://geekovski.ru/ai/): 57 материалов
+- [AI](https://geekovski.ru/ai/): 58 материалов
 - [Дайджесты](https://geekovski.ru/digests/): короткие выпуски новостей
 - [Календарь анонсов](https://geekovski.ru/calendar/): подтверждённые даты релизов игр, фильмов и сериалов
 - [Каталог тайтлов](https://geekovski.ru/titles/): карточки игр, фильмов, сериалов и гаджетов
 
 ## Авторы
 
-- [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 110 материалов; лента автора — https://geekovski.ru/avtory/seva.xml
+- [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 111 материалов; лента автора — https://geekovski.ru/avtory/seva.xml
 - [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 145 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
 - [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 53 материала; лента автора — https://geekovski.ru/avtory/anya.xml
 
-## Свежие материалы (последние 30 из 308)
+## Свежие материалы (последние 30 из 309)
 
+- [Claude Duet открыли для 153 стран, Европа ждёт](https://geekovski.ru/2026-12-11-1500-claude-duet-153-strany.html): 10 декабря Anthropic сняла лист ожидания и вывела персонального агента Claude Duet из тестового режима — приложение для iOS, Android, Mac и веба, планы Pro, Max, Ultra и Team, 153 страны. Европа, Британия и Швейцария в релиз не вошли, и сроков для них компания не называет. (11.12.2026)
 - [Умные очки Google вышли: Gemini хвалят, камеру ругают](https://geekovski.ru/2026-12-11-1200-google-ochki-obzory.html): 10 декабря Intelligent Eyewear от Google, Samsung, Warby Parker и Gentle Monster поступили в продажу, и в тот же день вышли первые полные обзоры. Обозреватели почти единодушны: Gemini в очках умнее Meta AI, а вот камера, громкость и софт на старте получились первым поколением со всеми оговорками. (11.12.2026)
 - [Astro Bot и Mass Effect приходят в PS Plus](https://geekovski.ru/2026-12-11-1000-ps-plus-dekabr.html): Sony открыла декабрьский каталог PS Plus для Extra и Premium: 15 декабря в подписку приходят Astro Bot, Mass Effect Legendary Edition и Dynasty Warriors Origins, 22-го — LEGO Party!, Marvel Cosmic Invasion и Tales of the Shire. В тот же день каталог покидают Granblue Fantasy Relink и ещё две игры. (11.12.2026)
 - [The Game Awards 2026: GTA VI забрала восемь наград](https://geekovski.ru/2026-12-11-0800-tga-2026-itogi.html): Ночью на 11 декабря в лос-анджелесском Peacock Theater прошла The Game Awards 2026: GTA VI взяла восемь статуэток из девяти, Zelda отобрала у неё «Лучший арт-дирекшн», а главными сюрпризами вечера стали возвращение KOTOR, BioShock и «Симпсонов». (11.12.2026)
@@ -62,11 +63,10 @@
 - [Path of Exile 2 выходит из раннего доступа 11 декабря](https://geekovski.ru/2026-12-07-0800-poe2-1-0-vyhod-iz-rannego-dostupa.html): Через четыре дня Grinding Gear Games закрывает ранний доступ: 11 декабря Path of Exile 2 становится бесплатной, получает акты 5 и 6, классы Duelist и Shadow и лигу Conquerors of Wraeclast, где нужно набирать армию и отбивать замки на общем Атласе. Патчноутов ещё нет, поэтому часть цифр — из репортажей с ExileCon, а не из финальной сборки. (07.12.2026)
 - [Autumn Ring возвращается в Gran Turismo 7 10 декабря](https://geekovski.ru/2026-12-06-2100-gt7-autumn-ring-spec-iv.html): Вторая часть бесплатного обновления Spec IV выходит 10 декабря — вместе с трассой Autumn Ring из самой первой Gran Turismo в пяти конфигурациях, семью машинами и Family Mode. Но главное в патче 1.73 не трасса и не машины, а GT Sophy 3.0, которая переезжает в базовую игру без платного Power Pack. (06.12.2026)
 - [YouTube перестаёт платить за музыку, сделанную целиком ИИ](https://geekovski.ru/2026-12-06-1800-youtube-ai-muzyka-vyplaty.html): 4 декабря YouTube объявил, что полностью сгенерированные ИИ треки выпадают из пула подписочных выплат, а артисты получают детектор ИИ-клонов собственного голоса. Треки при этом никто не удаляет, рекламную выручку не трогают, а главное слово в этой политике — «полностью» — компания не определила. (06.12.2026)
-- [OpenAI объявила гладкую гипотезу Пуанкаре в 4D ложной](https://geekovski.ru/2026-12-06-1500-poincare-4d-openai.html): OpenAI выложила в открытый репозиторий шесть рукописей, главная из которых на 177 страницах начинается словами «мы опровергаем гладкую четырёхмерную гипотезу Пуанкаре». Если это подтвердится, закроется последняя нерешённая версия вопроса, который топология держит с 1904 года; пока рукописи не рецензированы, а топологи только начали читать. (06.12.2026)
 
 ## Архив и служебное
 
-- [Полный текст всех 308 материалов](https://geekovski.ru/llms-full.txt)
+- [Полный текст всех 309 материалов](https://geekovski.ru/llms-full.txt)
 - [Архив публикаций по месяцам](https://geekovski.ru/archive/)
 - [Архив дайджестов](https://geekovski.ru/digests/)
 - [О сайте и правила редакции](https://geekovski.ru/about.html)
