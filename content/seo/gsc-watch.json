@@ -2106,10 +2106,80 @@
    "crawled": "",
    "canonical": "",
    "checked": "2026-12-10"
+  },
+  "https://geekovski.ru/2026-12-11-0800-tga-2026-itogi.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/2026-12-10-1200-gus-ushyol-s-xbox-bds.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/2026-12-10-1500-neuromancer-tizer-apple-tv.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/2026-12-10-1800-godzilla-kong-supernova.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/2026-12-10-2100-kimi-mythos-aisi.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/archive/2026-10/": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/archive/2026-11/": {
+   "coverage": "Страница отправлена и проиндексирована",
+   "verdict": "PASS",
+   "crawled": "2026-12-09",
+   "canonical": "https://geekovski.ru/archive/2026-11/",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/archive/2026-12/": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/avtory/": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/avtory/anya.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-11"
   }
  },
  "pointer": 0,
- "rounds": 25,
+ "rounds": 26,
  "history": [
   {
    "date": "2026-11-25",
@@ -2235,6 +2305,11 @@
    "date": "2026-12-10",
    "total": 301,
    "indexed": 60
+  },
+  {
+   "date": "2026-12-11",
+   "total": 311,
+   "indexed": 61
   }
  ]
 }

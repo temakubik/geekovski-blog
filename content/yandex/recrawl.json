@@ -198,5 +198,55 @@
   "at": "2026-12-10 11:20",
   "task": "8c20b980-f472-11f1-92a1-a72d5f878c13",
   "status": 202
+ },
+ "2026-12-01-1500-duna-3-pervye-otzyvy": {
+  "at": "2026-12-11 09:10",
+  "task": "7fd4c1f0-f529-11f1-b898-cbfe79d628e1",
+  "status": 202
+ },
+ "2026-12-01-1800-helldivers-2-essential-warbond": {
+  "at": "2026-12-11 09:10",
+  "task": "82138e60-f529-11f1-bd4b-cfa7d867e60a",
+  "status": 202
+ },
+ "2026-12-02-0800-arkane-lyon-pokupatel-blade-2028": {
+  "at": "2026-12-11 09:10",
+  "task": "841fb210-f529-11f1-b898-cbfe79d628e1",
+  "status": 202
+ },
+ "2026-12-02-1000-siri-ai-limit-20-zaprosov": {
+  "at": "2026-12-11 09:10",
+  "task": "858e0f21-f529-11f1-bd4b-cfa7d867e60a",
+  "status": 202
+ },
+ "2026-12-04-0800-iron-man-ea-motive": {
+  "at": "2026-12-11 09:10",
+  "task": "86fe6800-f529-11f1-b898-cbfe79d628e1",
+  "status": 202
+ },
+ "2026-12-05-0800-gta6-pk-piratstvo-torrent": {
+  "at": "2026-12-11 09:10",
+  "task": "890c3961-f529-11f1-b898-cbfe79d628e1",
+  "status": 202
+ },
+ "2026-12-09-0800-bonfire-11-dnej": {
+  "at": "2026-12-11 09:10",
+  "task": "8a7650b0-f529-11f1-b898-cbfe79d628e1",
+  "status": 202
+ },
+ "2026-12-09-1000-anker-qi2-patent-philips": {
+  "at": "2026-12-11 09:10",
+  "task": "8c66d610-f529-11f1-b898-cbfe79d628e1",
+  "status": 202
+ },
+ "2026-12-10-1500-neuromancer-tizer-apple-tv": {
+  "at": "2026-12-11 09:10",
+  "task": "8e45a830-f529-11f1-bd4b-cfa7d867e60a",
+  "status": 202
+ },
+ "/archive/2026-10/": {
+  "at": "2026-12-11 09:10",
+  "task": "8fe1cc00-f529-11f1-bd4b-cfa7d867e60a",
+  "status": 202
  }
 }
