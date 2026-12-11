@@ -8,6 +8,64 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-11-1000-ps-plus-dekabr.html",
+   "url": "https://geekovski.ru/2026-12-11-1000-ps-plus-dekabr.html",
+   "title": "Astro Bot и Mass Effect приходят в PS Plus",
+   "summary": "Sony открыла декабрьский каталог PS Plus для Extra и Premium: 15 декабря в подписку приходят Astro Bot, Mass Effect Legendary Edition и Dynasty Warriors Origins, 22-го — LEGO Party!, Marvel Cosmic Invasion и Tales of the Shire. В тот же день каталог покидают Granblue Fantasy Relink и ещё две игры.",
+   "date_published": "2026-12-11T10:00:00+03:00",
+   "date_modified": "2026-12-11T10:00:00+03:00",
+   "tags": [
+    "PlayStation"
+   ],
+   "image": "https://geekovski.ru/assets/img/ps-plus-dekabr-cover.jpg",
+   "_sources": [
+    {
+     "name": "PlayStation.Blog — PlayStation Plus Game Catalog for December",
+     "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/"
+    },
+    {
+     "name": "IGN — PS Plus Catalog December 2026 Lineup",
+     "url": "https://www.ign.com/articles/astro-bot-ps-plus-catalog-mass-effect-legendary-edition-dynasty-warriors-origins"
+    },
+    {
+     "name": "Eurogamer — PS Plus Extra and Premium games for December",
+     "url": "https://www.eurogamer.net/playstation-plus-december-2026-games"
+    },
+    {
+     "name": "Push Square — 3 PS Plus Extra Game Removals for December 2026",
+     "url": "https://www.pushsquare.com/news/2026/11/3-ps-plus-extra-game-removals-for-december-2026-confirmed"
+    },
+    {
+     "name": "ScreenRant — Six games leaving the catalog",
+     "url": "https://screenrant.com/playstation-plus-december-15-games-leaving-confirmed"
+    },
+    {
+     "name": "Gaming Route — состав каталога и региональные даты",
+     "url": "https://gamingroute.com/ps-plus-game-catalog-december-2026"
+    },
+    {
+     "name": "Metacritic — Dynasty Warriors: Origins",
+     "url": "https://www.metacritic.com/game/dynasty-warriors-origins/"
+    },
+    {
+     "name": "Insider Gaming — рекордный Metacritic серии",
+     "url": "https://insider-gaming.com/what-is-dynasty-warriors-origins-metacritic-score/"
+    },
+    {
+     "name": "Eurogamer — Somerville и Dino Patti из Playdead",
+     "url": "https://www.eurogamer.net/inside-dev-dino-patti-reveals-more-about-new-game-somerville-and-why-he-left-playdead"
+    },
+    {
+     "name": "PlayStation.Blog — Monthly Games for December",
+     "url": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker/"
+    },
+    {
+     "name": "GEEKOVSKI — BioWare закрылась после 31 года",
+     "url": "https://geekovski.ru/2026-11-23-1500-bioware-zakrylas-31-god.html"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-11-0800-tga-2026-itogi.html",
    "url": "https://geekovski.ru/2026-12-11-0800-tga-2026-itogi.html",
    "title": "The Game Awards 2026: GTA VI забрала восемь наград",
