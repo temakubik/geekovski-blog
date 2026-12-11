@@ -8,6 +8,44 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-11-2100-cyberpunk-night-city-stories.html",
+   "url": "https://geekovski.ru/2026-12-11-2100-cyberpunk-night-city-stories.html",
+   "title": "Netflix снимет антологию Cyberpunk с Кеану Ривзом",
+   "summary": "Ночью на The Game Awards Netflix и CD Projekt RED объявили Cyberpunk: Night City Stories — восемь самостоятельных анимационных эпизодов от семи студий, премьера в 2027 году. Кеану Ривз снова озвучит Джонни Сильверхенда в эпизоде про турне SAMURAI.",
+   "date_published": "2026-12-11T21:00:00+03:00",
+   "date_modified": "2026-12-11T21:00:00+03:00",
+   "tags": [
+    "Сериалы"
+   ],
+   "image": "https://geekovski.ru/assets/img/cyberpunk-night-city-stories.jpg",
+   "_sources": [
+    {
+     "name": "CD PROJEKT RED — пресс-релиз об анонсе",
+     "url": "https://www.cdprojekt.com/en/media/news/keanu-reeves-returns-to-cyberpunk-in-night-city-stories-on-netflix/"
+    },
+    {
+     "name": "Netflix — пресс-релиз и аниме-топы ноября",
+     "url": "http://thefutoncritic.com/news/2026/12/10/from-the-world-of-cyberpunk-2077-comes-the-new-anthology-series-cyberpunk-night-city-stories-coming-to-netflix-in-2027-928015/20261210netflix07"
+    },
+    {
+     "name": "Cyberpunk 2077 — страница сериала",
+     "url": "https://www.cyberpunk.net/en/night-city-stories"
+    },
+    {
+     "name": "Anime News Network — антология без японских студий",
+     "url": "https://www.animenewsnetwork.com/interest/2026-12-11/cyberpunk-2077-game-gets-animated-anthology-series-on-netflix-in-2027/.244686"
+    },
+    {
+     "name": "DTF — анонс на русском",
+     "url": "https://dtf.ru/cinema/5466475-cd-projekt-red-anonsirovala-animatsionnuyu-antologiyu-cyberpunk-night-city-stories"
+    },
+    {
+     "name": "CD PROJEKT RED — инвесторская презентация",
+     "url": "https://www.cdprojekt.com/en/wp-content/uploads-en/2026/09/cd-projekt-red-group-presentation-h1-2026.pdf"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-11-1800-silksong-sea-of-sorrow.html",
    "url": "https://geekovski.ru/2026-12-11-1800-silksong-sea-of-sorrow.html",
    "title": "Дополнение Sea of Sorrow к Silksong вышло бесплатно",

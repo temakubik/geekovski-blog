@@ -8,7 +8,7 @@
 - Язык: русский (ru-RU), часовой пояс материалов — MSK (UTC+3).
 - Формат: самостоятельные разборы новостей и дайджесты; у каждого материала перечислены источники, мнение автора помечено отдельно от факта.
 - Ленты и карты: https://geekovski.ru/rss.xml (RSS), https://geekovski.ru/feed.json (JSON), https://geekovski.ru/sitemap.xml (sitemap), https://geekovski.ru/news-sitemap.xml (News sitemap).
-- Полный корпус текстов (310 материалов): https://geekovski.ru/llms-full.txt
+- Полный корпус текстов (311 материалов): https://geekovski.ru/llms-full.txt
 
 ## Рубрики
 
@@ -19,7 +19,7 @@
 - [VR](https://geekovski.ru/vr/): 9 материалов
 - [Гаджеты](https://geekovski.ru/gadgets/): 53 материала
 - [Кино](https://geekovski.ru/kino/): 37 материалов
-- [Сериалы](https://geekovski.ru/serialy/): 16 материалов
+- [Сериалы](https://geekovski.ru/serialy/): 17 материалов
 - [AI](https://geekovski.ru/ai/): 58 материалов
 - [Дайджесты](https://geekovski.ru/digests/): короткие выпуски новостей
 - [Календарь анонсов](https://geekovski.ru/calendar/): подтверждённые даты релизов игр, фильмов и сериалов
@@ -29,10 +29,11 @@
 
 - [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 111 материалов; лента автора — https://geekovski.ru/avtory/seva.xml
 - [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 146 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
-- [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 53 материала; лента автора — https://geekovski.ru/avtory/anya.xml
+- [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 54 материала; лента автора — https://geekovski.ru/avtory/anya.xml
 
-## Свежие материалы (последние 30 из 310)
+## Свежие материалы (последние 30 из 311)
 
+- [Netflix снимет антологию Cyberpunk с Кеану Ривзом](https://geekovski.ru/2026-12-11-2100-cyberpunk-night-city-stories.html): Ночью на The Game Awards Netflix и CD Projekt RED объявили Cyberpunk: Night City Stories — восемь самостоятельных анимационных эпизодов от семи студий, премьера в 2027 году. Кеану Ривз снова озвучит Джонни Сильверхенда в эпизоде про турне SAMURAI. (11.12.2026)
 - [Дополнение Sea of Sorrow к Silksong вышло бесплатно](https://geekovski.ru/2026-12-11-1800-silksong-sea-of-sorrow.html): 11 декабря в 18:00 по Москве Hollow Knight: Silksong получила первое большое дополнение Sea of Sorrow — бесплатно на всех платформах, где есть игра. Что в нём есть, как его включить и чего Team Cherry до сих пор не сказала. (11.12.2026)
 - [Claude Duet открыли для 153 стран, Европа ждёт](https://geekovski.ru/2026-12-11-1500-claude-duet-153-strany.html): 10 декабря Anthropic сняла лист ожидания и вывела персонального агента Claude Duet из тестового режима — приложение для iOS, Android, Mac и веба, планы Pro, Max, Ultra и Team, 153 страны. Европа, Британия и Швейцария в релиз не вошли, и сроков для них компания не называет. (11.12.2026)
 - [Умные очки Google вышли: Gemini хвалят, камеру ругают](https://geekovski.ru/2026-12-11-1200-google-ochki-obzory.html): 10 декабря Intelligent Eyewear от Google, Samsung, Warby Parker и Gentle Monster поступили в продажу, и в тот же день вышли первые полные обзоры. Обозреватели почти единодушны: Gemini в очках умнее Meta AI, а вот камера, громкость и софт на старте получились первым поколением со всеми оговорками. (11.12.2026)
@@ -62,11 +63,10 @@
 - [Первый трейлер «Человека-паука: За пределами Вселенной»](https://geekovski.ru/2026-12-07-1200-spider-verse-3-treyler.html): Sony выложила в сеть первый полноценный трейлер финала трилогии о Майлзе Моралесе — 2 минуты 44 секунды, Праулер, Мигель О’Хара и обещание «выбор сделает тебя». Премьера — 18 июня 2027 года. (07.12.2026)
 - [Кредитный риск SoftBank — максимум с 2009 года](https://geekovski.ru/2026-12-07-1000-softbank-cds-openai.html): Страховка от дефолта SoftBank подорожала до максимума с августа 2009 года: рынок пересчитал риски после того, как выяснилось, что годовая выручка OpenAI не выросла за два месяца и почти на 20 % отстала от внутреннего плана. (07.12.2026)
 - [Path of Exile 2 выходит из раннего доступа 11 декабря](https://geekovski.ru/2026-12-07-0800-poe2-1-0-vyhod-iz-rannego-dostupa.html): Через четыре дня Grinding Gear Games закрывает ранний доступ: 11 декабря Path of Exile 2 становится бесплатной, получает акты 5 и 6, классы Duelist и Shadow и лигу Conquerors of Wraeclast, где нужно набирать армию и отбивать замки на общем Атласе. Патчноутов ещё нет, поэтому часть цифр — из репортажей с ExileCon, а не из финальной сборки. (07.12.2026)
-- [Autumn Ring возвращается в Gran Turismo 7 10 декабря](https://geekovski.ru/2026-12-06-2100-gt7-autumn-ring-spec-iv.html): Вторая часть бесплатного обновления Spec IV выходит 10 декабря — вместе с трассой Autumn Ring из самой первой Gran Turismo в пяти конфигурациях, семью машинами и Family Mode. Но главное в патче 1.73 не трасса и не машины, а GT Sophy 3.0, которая переезжает в базовую игру без платного Power Pack. (06.12.2026)
 
 ## Архив и служебное
 
-- [Полный текст всех 310 материалов](https://geekovski.ru/llms-full.txt)
+- [Полный текст всех 311 материалов](https://geekovski.ru/llms-full.txt)
 - [Архив публикаций по месяцам](https://geekovski.ru/archive/)
 - [Архив дайджестов](https://geekovski.ru/digests/)
 - [О сайте и правила редакции](https://geekovski.ru/about.html)
