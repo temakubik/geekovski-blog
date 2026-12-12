@@ -8,6 +8,56 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-12-2100-cs2-c-945000-fps.html",
+   "url": "https://geekovski.ru/2026-12-12-2100-cs2-c-945000-fps.html",
+   "title": "945 000 FPS: энтузиаст переписал CS2 с нуля",
+   "summary": "Разработчик Эллиот Арледж выложил в открытый доступ cs2.c - чистую реализацию движка Counter-Strike 2 на C, C++ и CUDA с трассировкой лучей через OptiX 9. На одной профессиональной RTX PRO 6000 Blackwell проект выдаёт 944 606 FPS, но это суммарная скорость четырёх тысяч крошечных окружений по 64 × 64 пикселя, а не кадры одного матча: в 720p тот же рендер идёт на 441 FPS.",
+   "date_published": "2026-12-12T21:00:00+03:00",
+   "date_modified": "2026-12-12T21:00:00+03:00",
+   "tags": [
+    "PC-игры"
+   ],
+   "image": "https://geekovski.ru/assets/img/cs2-c-945k-cover.jpg",
+   "_sources": [
+    {
+     "name": "Elliot Arledge — анонс cs2.c в X",
+     "url": "https://x.com/elliotarledge/status/2131454310420803700"
+    },
+    {
+     "name": "GitHub — репозиторий cs2.c, README",
+     "url": "https://github.com/Infatoshi/cs2.c"
+    },
+    {
+     "name": "GitHub — BENCHMARKS.md: замеры, PSNR и roofline",
+     "url": "https://github.com/Infatoshi/cs2.c/blob/main/docs/BENCHMARKS.md"
+    },
+    {
+     "name": "Wccftech — разбор цифр проекта",
+     "url": "https://wccftech.com/developer-rewrites-counter-strike-2-from-scratch-achieves-a-mind-blowing-945000-fps-on-a-single-nvidia-gpu/"
+    },
+    {
+     "name": "VGTimes — проект и его ограничения",
+     "url": "https://vgtimes.com/gaming-news/177663-counter-strike-2-recreated-in-ccuda-hits-945000-fps-on-one-nvidia-gpu.html"
+    },
+    {
+     "name": "NVIDIA Newsroom — анонс RTX PRO Blackwell с 96 ГБ",
+     "url": "https://nvidianews.nvidia.com/news/nvidia-blackwell-rtx-pro-workstations-servers-agentic-ai"
+    },
+    {
+     "name": "Tom's Hardware — цена RTX PRO 6000 Blackwell у ретейлера",
+     "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-rtx-pro-6000-blackwell-gpu-is-listed-for-usd8-565-at-us-retailer-26-percent-more-expensive-than-the-last-gen-rtx-6000-ada"
+    },
+    {
+     "name": "Hugging Face — датасет CounterStrike-1K",
+     "url": "https://huggingface.co/datasets/ArnieRamesh/CounterStrike-1K"
+    },
+    {
+     "name": "Steam — Counter-Strike 2",
+     "url": "https://store.steampowered.com/app/730/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-12-1800-pura-x-max-global.html",
    "url": "https://geekovski.ru/2026-12-12-1800-pura-x-max-global.html",
    "title": "Складной Pura X Max выехал в мир за €1849",

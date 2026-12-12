@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="editorial">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>945 000 FPS: энтузиаст переписал CS2 с нуля — GEEKOVSKI</title>
+<meta name="description" content="Разработчик Эллиот Арледж выложил в открытый доступ cs2.c - чистую реализацию движка Counter-Strike 2 на C, C++ и CUDA с трассировкой лучей через OptiX 9.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<link rel="canonical" href="https://geekovski.ru/2026-12-12-2100-cs2-c-945000-fps.html">
+<meta property="og:title" content="945 000 FPS: энтузиаст переписал CS2 с нуля — GEEKOVSKI">
+<meta property="og:description" content="Разработчик Эллиот Арледж выложил в открытый доступ cs2.c - чистую реализацию движка Counter-Strike 2 на C, C++ и CUDA с трассировкой лучей через OptiX 9.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GEEKOVSKI">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:url" content="https://geekovski.ru/2026-12-12-2100-cs2-c-945000-fps.html">
+<meta property="og:image" content="https://geekovski.ru/assets/img/cs2-c-945k-cover.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="945 000 FPS: энтузиаст переписал CS2 с нуля">
+<meta name="twitter:image" content="https://geekovski.ru/assets/img/cs2-c-945k-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="945 000 FPS: энтузиаст переписал CS2 с нуля — GEEKOVSKI">
+<meta name="twitter:description" content="Разработчик Эллиот Арледж выложил в открытый доступ cs2.c - чистую реализацию движка Counter-Strike 2 на C, C++ и CUDA с трассировкой лучей через OptiX 9.">
+<meta property="article:published_time" content="2026-12-12T21:00:00+03:00">
+<meta property="article:modified_time" content="2026-12-12T21:00:00+03:00">
+<meta property="article:section" content="PC-игры">
+<meta property="article:author" content="Марк Стрельцов">
+<!--  — бренд-набор 2026-11-13: абсолютные URL и чистый SVG в корне по рекомендациям
+     Яндекса; при следующей замене знака поднять версионированное имя .ico. -->
+<link rel="icon" href="https://geekovski.ru/favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="icon" href="https://geekovski.ru/favicon-geekovski.ico" type="image/x-icon" sizes="16x16 32x32 48x48 64x64 128x128 256x256">
+<link rel="shortcut icon" href="https://geekovski.ru/favicon-geekovski.ico" type="image/x-icon">
+<link rel="icon" type="image/png" sizes="32x32" href="https://geekovski.ru/assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="https://geekovski.ru/assets/img/favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="https://geekovski.ru/assets/img/favicon-96.png">
+<link rel="icon" type="image/png" sizes="120x120" href="https://geekovski.ru/assets/img/favicon-120.png">
+<link rel="icon" type="image/png" sizes="192x192" href="https://geekovski.ru/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="https://geekovski.ru/assets/img/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#F1F4F9">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="GEEKOVSKI">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="yandex-verification" content="acc866b9b963f469">
+<meta name="google-site-verification" content="uUeHD2KQz6pOgp63U6-2QRPlFduyGq86nMIWJnW7u10">
+<meta name="zen-verification" content="fcazccy74hGDyQJiYWhzVO7N3Kee8a2dhQQxuO7BiCeonKzNJ8udV93xNXeCPUpJ" />
+<meta name="msvalidate.01" content="33ABC2041F579485D300D1B060C62DD0" />
+<link rel="alternate" type="application/rss+xml" title="GEEKOVSKI — лента" href="/rss.xml">
+<link rel="alternate" type="application/rss+xml" title="GEEKOVSKI — дайджесты" href="/feed.xml">
+<link rel="alternate" type="application/feed+json" title="GEEKOVSKI — JSON-лента" href="/feed.json">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="preload" as="image" href="/_onreza/image?url=%2Fassets%2Fimg%2Fcs2-c-945k-cover.webp&w=832&q=75" imagesrcset="/_onreza/image?url=%2Fassets%2Fimg%2Fcs2-c-945k-cover.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fcs2-c-945k-cover.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fcs2-c-945k-cover.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fcs2-c-945k-cover.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fcs2-c-945k-cover.webp&w=1280&q=75 1280w" imagesizes="(max-width: 700px) 92vw, (max-width: 1100px) 55vw, 760px" type="image/webp" fetchpriority="high">
+<link rel="preload" href="/assets/fonts/GolosText-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/SofiaSansExtraCondensed-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/theme.css?v=ed510239b42f">
+<script>
+document.documentElement.dataset.js = '';
+try {
+  const mode = localStorage.getItem('gv-mode');
+  if (mode) document.documentElement.dataset.mode = mode;
+} catch (e) {}
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://geekovski.ru/#organization","name":"GEEKOVSKI","url":"https://geekovski.ru/","description":"Технологии, игры и кино без маркетингового сиропа","sameAs":["https://t.me/geekovski_ru","https://vk.ru/geekovskiread","https://dzen.ru/geekovski"],"logo":{"@type":"ImageObject","url":"https://geekovski.ru/assets/img/icon-512.png","width":512,"height":512}},{"@type":"WebSite","@id":"https://geekovski.ru/#website","url":"https://geekovski.ru/","name":"GEEKOVSKI","description":"Технологии, игры и кино без маркетингового сиропа","inLanguage":"ru-RU","publisher":{"@id":"https://geekovski.ru/#organization"}},{"@type":"NewsArticle","@id":"https://geekovski.ru/2026-12-12-2100-cs2-c-945000-fps.html#article","headline":"945 000 FPS: энтузиаст переписал CS2 с нуля","description":"Разработчик Эллиот Арледж выложил в открытый доступ cs2.c - чистую реализацию движка Counter-Strike 2 на C, C++ и CUDA с трассировкой лучей через OptiX 9.","datePublished":"2026-12-12T21:00:00+03:00","dateModified":"2026-12-12T21:00:00+03:00","inLanguage":"ru-RU","mainEntityOfPage":{"@type":"WebPage","@id":"https://geekovski.ru/2026-12-12-2100-cs2-c-945000-fps.html"},"author":{"@type":"Person","@id":"https://geekovski.ru/avtory/mark.html#person","name":"Марк Стрельцов","url":"https://geekovski.ru/avtory/mark.html"},"publisher":{"@id":"https://geekovski.ru/#organization"},"isAccessibleForFree":true,"articleSection":"PC-игры","keywords":["PC-игры","Counter-Strike 2"],"wordCount":1148,"isPartOf":{"@id":"https://geekovski.ru/#website"},"mentions":[{"@id":"https://geekovski.ru/titles/counter-strike-2.html#entity","name":"Counter-Strike 2"}],"image":[{"@type":"ImageObject","url":"https://geekovski.ru/assets/img/cs2-c-945k-cover.jpg","width":1600,"height":900}],"citation":["https://x.com/elliotarledge/status/2131454310420803700","https://github.com/Infatoshi/cs2.c","https://github.com/Infatoshi/cs2.c/blob/main/docs/BENCHMARKS.md","https://wccftech.com/developer-rewrites-counter-strike-2-from-scratch-achieves-a-mind-blowing-945000-fps-on-a-single-nvidia-gpu/","https://vgtimes.com/gaming-news/177663-counter-strike-2-recreated-in-ccuda-hits-945000-fps-on-one-nvidia-gpu.html","https://nvidianews.nvidia.com/news/nvidia-blackwell-rtx-pro-workstations-servers-agentic-ai","https://www.tomshardware.com/pc-components/gpus/nvidia-rtx-pro-6000-blackwell-gpu-is-listed-for-usd8-565-at-us-retailer-26-percent-more-expensive-than-the-last-gen-rtx-6000-ada","https://huggingface.co/datasets/ArnieRamesh/CounterStrike-1K","https://store.steampowered.com/app/730/"],"abstract":"cs2.c — открытый (MIT) движок CS2 на C/C++/CUDA: семь карт Active Duty, 492 модели, физика на 64 Гц и три рендерера, включая аппаратный OptiX 9 944 606 FPS — это агрегат 4 096 окружений по 64 × 64 пикселя; на одной карте помещается 29 519 одновременных матчей Dust2 на 32 Гц при 16,1 КБ видеопамяти на окружение В 720p с полной картинкой Dust2 идёт на 441 FPS, а схожесть с записью настоящей CS2 — 17,7–20,6 dB PSNR: похоже, но не то же самое"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Блог","item":"https://geekovski.ru/"},{"@type":"ListItem","position":2,"name":"Категории","item":"https://geekovski.ru/categories/"},{"@type":"ListItem","position":3,"name":"PC-игры","item":"https://geekovski.ru/pc/"},{"@type":"ListItem","position":4,"name":"945 000 FPS: энтузиаст переписал CS2 с нуля","item":"https://geekovski.ru/2026-12-12-2100-cs2-c-945000-fps.html"}]}]}</script>
+
+</head>
+<body class="t-editorial">
+<noscript><div><img src="https://mc.yandex.ru/watch/114070859" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<noscript><div><img src="https://top-fwz1.mail.ru/counter?id=3816456;js=na" style="position:absolute;left:-9999px;" alt="" /></div></noscript>
+<a class="skip-link" href="#main-content">К содержанию</a>
+<header class="top">
+  <div class="wrap top__in">
+    <a class="brand" href="/" aria-label="GEEKOVSKI — блог"><img class="brand__mark" src="/assets/img/geekovski-icon.svg" alt="" width="32" height="32"><img class="brand__logo brand__logo--dark" src="/assets/img/geekovski-logo.svg" alt="" width="418" height="80"><img class="brand__logo brand__logo--light" src="/assets/img/geekovski-logo-light.svg" alt="" width="418" height="80"></a>
+    <nav class="nav" id="site-nav" aria-label="Основное меню"><a class="nav__link nav__link--active" href="/" title="Блог"><svg class="sidebar-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><rect x="4" y="3" width="16" height="18"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><span class="nav__label">Блог</span></a><a class="nav__link" href="/categories/" title="Категории"><svg class="sidebar-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg><span class="nav__label">Категории</span></a><a class="nav__link" href="/calendar/" title="Анонсы"><svg class="sidebar-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="15"/><path d="M8 3v4m8-4v4M4 10h16m-12 4h2m4 0h2"/></svg><span class="nav__label">Анонсы</span></a><a class="nav__link" href="/digests/" title="Дайджесты"><svg class="sidebar-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><path d="M7 7h13v13H7zM4 17V4h13m-7 7h7m-7 4h7"/></svg><span class="nav__label">Дайджесты</span></a><a class="nav__link" href="/titles/" title="Медиатека"><svg class="sidebar-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><path d="M3 5h7v15H3zM14 5h4l3 14-4 1zM6 8h2m-2 4h2"/></svg><span class="nav__label">Медиатека</span></a></nav>
+    <div class="top__actions">
+      <button class="theme-toggle" type="button" title="Сменить тему" aria-label="Сменить тему">◐</button>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Открыть меню"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main-content" tabindex="-1" class="wrap post-page">
+<nav class="breadcrumbs" aria-label="Путь к странице"><ol><li><a href="/">Блог</a></li><li><a href="/categories/">Категории</a></li><li><a href="/pc/">PC-игры</a></li></ol></nav>
+<article class="post cat-pc">
+  <header class="post__head">
+    <h1>945 000 FPS: энтузиаст переписал CS2 с нуля</h1>
+    <p class="post__lead">Разработчик Эллиот Арледж выложил в открытый доступ cs2.c - чистую реализацию движка Counter-Strike 2 на C, C++ и CUDA с трассировкой лучей через OptiX 9. На одной профессиональной RTX PRO 6000 Blackwell проект выдаёт 944 606 FPS, но это суммарная скорость четырёх тысяч крошечных окружений по 64 × 64 пикселя, а не кадры одного матча: в 720p тот же рендер идёт на 441 FPS.</p>
+    <div class="post__creditline"><p class="byline"><picture><source srcset="/assets/img/author-mark.webp" type="image/webp"><img class="byline__pic" src="/assets/img/author-mark.jpg" alt="" width="40" height="40" loading="lazy" decoding="async"></picture><span class="byline__text"><span class="byline__label">Автор</span> <a class="byline__name" href="/avtory/mark.html">Марк Стрельцов</a></span></p><time datetime="2026-12-12T21:00:00+03:00">12 декабря 2026, 21:00</time></div>
+  </header>
+  <div class="reading-layout reading-layout--toc"><figure class="post__cover"><img src="/assets/img/cs2-c-945k-cover.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fcs2-c-945k-cover.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fcs2-c-945k-cover.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fcs2-c-945k-cover.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fcs2-c-945k-cover.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fcs2-c-945k-cover.webp&w=1280&q=75 1280w" sizes="(max-width: 900px) 100vw, 900px" alt="945 000 FPS: энтузиаст переписал CS2 с нуля" width="1600" height="900" fetchpriority="high"></figure><details class="article-toc" open><summary>Содержание</summary><nav aria-label="Содержание статьи"><ul><li><a href="#section-chto-imenno-vylozhili">Что именно выложили</a></li><li><a href="#section-chto-vnutri">Что внутри</a></li><li><a href="#section-cifry">Цифры</a></li><li><a href="#section-pochemu-945-000-fps-eto-ne-cs2-v-million-kadrov">Почему «945 000 FPS» — это не CS2 в миллион кадров</a></li><li><a href="#section-naskolko-eto-pohozhe-na-nastoyaschuyu-cs2">Насколько это похоже на настоящую CS2</a></li><li><a href="#section-zachem-eto-voobsche-nuzhno-esli-igrat-v-eto-nelzya">Зачем это вообще нужно, если играть в это нельзя</a></li><li><a href="#section-gde-podvoh">Где подвох</a></li></ul></nav></details><script>if(matchMedia("(max-width: 1169px)").matches)document.currentScript.previousElementSibling.open=false;</script><div class="reading-text"><aside class="tldr"><h2 class="tldr__title">Коротко</h2><ul><li>cs2.c — открытый (MIT) движок CS2 на C/C++/CUDA: семь карт Active Duty, 492 модели, физика на 64 Гц и три рендерера, включая аппаратный OptiX 9</li><li>944 606 FPS — это агрегат 4 096 окружений по 64 × 64 пикселя; на одной карте помещается 29 519 одновременных матчей Dust2 на 32 Гц при 16,1 КБ видеопамяти на окружение</li><li>В 720p с полной картинкой Dust2 идёт на 441 FPS, а схожесть с записью настоящей CS2 — 17,7–20,6 dB PSNR: похоже, но не то же самое</li></ul></aside><div class="post__body"><p>Ровно тот тип новости, ради которого существует этот блог: человек взял чужую игру, переписал её движок с нуля и получил почти миллион кадров в секунду. Разбираем, что там на самом деле измерено.</p>
+<h2 id="section-chto-imenno-vylozhili">Что именно выложили</h2>
+<p>11 декабря разработчик Эллиот Арледж, известный под ником Infatoshi и открытыми курсами по CUDA, опубликовал в X анонс проекта <a class="tlink" href="/titles/counter-strike-2.html">cs2</a>.c: «переписал Counter-Strike 2 на чистом C/CUDA и разогнал до 945 000 FPS на одной GPU». В тот же день на GitHub появился репозиторий — тот же номер сборки, что и в посте, лицензия MIT, ни одного файла Valve внутри.</p>
+<p>Формулировка «переписал Counter-Strike 2» здесь честнее, чем в большинстве заголовков: речь не о моде и не о патче, а о собственной реализации игры с нуля. В репозитории — движок, сетевой сервер на 64 Гц, боты, оружие, отдача, физика гранат и три разных рендерера. Карты, модели и текстуры он не выкладывает: их надо выпекать из собственной легальной копии CS2 в Steam, инструкция лежит в docs/SETUP.md. В комплекте — тесты, которые проходят без установленной игры, на синтетических данных.</p>
+<h2 id="section-chto-vnutri">Что внутри</h2>
+<p>Масштаб для проекта, которому сутки:</p>
+<ul><li>семь карт Active Duty — Dust2, Mirage, Inferno, Nuke, Ancient, Anubis и Train;</li><li>492 упакованные 3D-модели и скининг скелета прямо на GPU;</li><li>физика движения, стрельбы и гранат на 64 Гц с покадровой сверкой;</li><li>освещение и постобработка из файлов Valve формата .vpost;</li><li>три рендер-пути: собственный трассировщик лучей, «волновой» путь на чистом CUDA и аппаратный путь через OptiX 9 на RT-ядрах;</li><li>сборка под Ampere, Ada, Hopper и Blackwell, конфиг в одном YAML и C-библиотека libcs2.so для внешних вызовов.</li></ul>
+<p>Сцены он тоже не рисовал руками: в 720p рендерер сравнивался кадр в кадр с записями реальных матчей из датасета CounterStrike-1K, пока не совпали освещение, туман, скины и позы. Это важная деталь — большинство «своих движков» на этом шаге заканчиваются.</p>
+<figure class="post__fig"><img src="/assets/img/cs2-c-945k-rtx-pro-6000.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fcs2-c-945k-rtx-pro-6000.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fcs2-c-945k-rtx-pro-6000.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fcs2-c-945k-rtx-pro-6000.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fcs2-c-945k-rtx-pro-6000.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fcs2-c-945k-rtx-pro-6000.webp&w=1280&q=75 1280w" sizes="(max-width: 760px) 92vw, 760px" alt="Рендер профессиональной карты NVIDIA RTX PRO 6000 Blackwell" width="1600" height="850" loading="lazy" decoding="async"></figure>
+<h2 id="section-cifry">Цифры</h2>
+<p>Все замеры сделаны на одной карте — NVIDIA RTX PRO 6000 Blackwell: 188 мультипроцессоров, 3 090 МГц в бусте, 97,9 ГБ GDDR7 и пропускная способность 1 792 ГБ/с. Сцена Dust2 — 4,6 млн видимых треугольников, Inferno — 8,8 млн.</p>
+<div class="table-wrap"><table><thead><tr><th style="text-align:left">Разрешение и путь рендера</th><th style="text-align:right">Dust2, FPS</th><th style="text-align:right">Inferno, FPS</th></tr></thead><tbody><tr><td style="text-align:left">64 × 64, OptiX 9 (RT-ядра)</td><td style="text-align:right">944 606</td><td style="text-align:right">743 471</td></tr><tr><td style="text-align:left">64 × 64, чистый CUDA</td><td style="text-align:right">333 810</td><td style="text-align:right">234 093</td></tr><tr><td style="text-align:left">64 × 64, нативный трассировщик</td><td style="text-align:right">106 956</td><td style="text-align:right">88 672</td></tr><tr><td style="text-align:left">128 × 128, OptiX 9</td><td style="text-align:right">305 424</td><td style="text-align:right">250 572</td></tr><tr><td style="text-align:left">256 × 256, OptiX 9</td><td style="text-align:right">90 899</td><td style="text-align:right">76 474</td></tr><tr><td style="text-align:left">720p, полная картинка и сглаживание</td><td style="text-align:right">441</td><td style="text-align:right">389</td></tr></tbody></table></div>
+<p>Ключевая строчка — последняя. Когда проект рендерит нормальный кадр 1280 × 720 с полным освещением, сглаживанием и скинингом, он выдаёт 441 FPS на Dust2. Это отличный результат для программного трассировщика лучей на одной карте — но это ровно в 2 140 раз меньше, чем в заголовке.</p>
+<p>Откуда тогда 944 606? Из параллельности. Проект запускает сразу 4 096 независимых окружений и рендерит их одним пакетом по 64 × 64 пикселя, а число в таблице — суммарная пропускная способность. Каждому окружению хватает 16,1 КБ видеопамяти (плюс 3,89 ГБ общих карт и моделей), поэтому на одной карте помещается 29 519 матчей Dust2, идущих одновременно на 32 Гц, или 23 233 на Inferno.</p>
+<h2 id="section-pochemu-945-000-fps-eto-ne-cs2-v-million-kadrov">Почему «945 000 FPS» — это не CS2 в миллион кадров</h2>
+<p>Считать это число частотой кадров шутера нельзя, и сам автор этого не утверждает. 64 × 64 пикселя — это 4 096 точек на кадр, а бюджет времени 944 606 FPS — около 1,06 микросекунды на пакет. В бенчмарке в это время входит запуск ядра, подготовка окружений, трассировка и шейдинг; не входит ни игровой цикл с вводом и сетью, ни переключение буферов для настоящего вывода на экран. Собственный замер через ncu показывает, что упирается всё в L2-кэш: DRAM загружена на 14 %, а не на 90 %, то есть карта в этом режиме ещё и не выжата до конца.</p>
+<p>Мнение, и сразу помеченное как мнение: как демонстрация пропускной способности RT-ядер это очень сильный результат, а как новость «CS2 стала быстрее» — нет. Читателю, который надеется на прирост в своей игре, тут ловить нечего: Valve не меняла ничего, а рендерер Arledge не совместим ни с античитом, ни с матчмейкингом.</p>
+<h2 id="section-naskolko-eto-pohozhe-na-nastoyaschuyu-cs2">Насколько это похоже на настоящую CS2</h2>
+<p>В документации есть два разных числа похожести, и путать их нельзя. Внутренняя сверка «быстрый путь против нативного» даёт 48,5 dB на Dust2 и 56,3 dB на Inferno — это почти попиксельное совпадение двух его собственных рендереров при 1 сэмпле на пиксель и запечённых тенях.</p>
+<p>А вот сравнение с настоящей игрой скромнее: 20,55 dB на Dust2, 18,56 dB, 18,24 dB на Mirage, 18,20 dB на Inferno и 17,65 dB на Nuke. Такой PSNR означает «похоже по композиции и свету, но не идентично» — разницу дают HUD, динамическое освещение и то, что демо-запись не совпадает с кадром один в один. Для проекта, который собирался по видео, это нормальный результат, но это не копия движка Valve, а его приближение.</p>
+<p>Собственные тесты автор тоже приводит: 126 из 126 игровых тестов, 217 из 217 градиентных проверок, ошибка движения по семи картам от 0,0033 до 0,0144 дюйма и 1 563 выстрела с нулевым расхождением. Числа взяты из его же отчёта, независимо их пока никто не воспроизводил — проект опубликован сутки назад.</p>
+<figure class="post__fig"><img src="/assets/img/cs2-c-945k-inferno.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fcs2-c-945k-inferno.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fcs2-c-945k-inferno.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fcs2-c-945k-inferno.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fcs2-c-945k-inferno.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fcs2-c-945k-inferno.webp&w=1280&q=75 1280w" sizes="(max-width: 760px) 92vw, 760px" alt="Перестрелка на Inferno в Counter-Strike 2" width="1600" height="900" loading="lazy" decoding="async"></figure>
+<h2 id="section-zachem-eto-voobsche-nuzhno-esli-igrat-v-eto-nelzya">Зачем это вообще нужно, если играть в это нельзя</h2>
+<p>Не для рекорда в таблице. Главный сценарий — обучение ИИ-агентов и world-моделей: вместо одного матча за раз тысячи параллельных копий игры дают тысячи часов опыта за то же время, и именно об этом датасет CounterStrike-1K с 1 000+ часами профессиональных записей. Собственно, проект Arledge — заготовка среды для обучения: у него есть C-API, конфиг со всеми ручками и 16 КБ на окружение.</p>
+<p>Второй сценарий — полигон для трассировки лучей. Тут видно, что RT-ядра Blackwell на маленьких кадрах упираются не в память и не в вычисления, а в латентность кэша: полезная цифра для тех, кто делает собственные рендереры, а не для геймеров.</p>
+<h2 id="section-gde-podvoh">Где подвох</h2>
+<ul><li>Без своей копии CS2 в Steam проект умеет только синтетический тест: карт, моделей и текстур в репозитории нет и не будет.</li><li>Это не игра: нет сетевой игры, матчмейкинга, античита и интерфейса. Сервер на 64 Гц есть, но он для симуляции, а не для матчей с людьми.</li><li>Заголовочные файлы OptiX 9 приходят отдельно, из репозитория NVIDIA, и в git не входят — сборка требует своей установки CUDA-тулчейна.</li><li>Карта, на которой всё измерено, стоит как несколько игровых ПК: у ретейлера Connection RTX PRO 6000 Blackwell в 2025 году выставляли за $8 435–8 565. Это рабочая станция для рендера и обучения моделей, покупка «чтобы посмотреть» экономически бессмысленна.</li><li>Проекту один день. Ни тегов, ни релизов, ни чужих воспроизведённых замеров пока нет — всё написанное выше опирается на документацию автора и его пост.</li></ul>
+<p>Кому это интересно: тем, кто делает свои среды для обучения агентов, и тем, кто следит за тем, как далеко зашла самодельная графика на CUDA. Кому нет — тем, кто ждал патч для CS2: его не будет.</p><nav class="post__more" aria-label="Другие материалы по теме"><h2>Читайте также</h2><div class="morecards"><article class="card card-- cat-pc">
+  <div class="card__cover"><img src="/assets/img/tga-2026-itogi-gta6.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Ftga-2026-itogi-gta6.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Ftga-2026-itogi-gta6.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Ftga-2026-itogi-gta6.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Ftga-2026-itogi-gta6.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Ftga-2026-itogi-gta6.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1600" height="900" loading="lazy" decoding="async"></div>
+  <div class="card__body">
+    <div class="card__meta"><a class="chip cat-pc" href="/pc/">PC-игры</a><time datetime="2026-12-11T08:00:00+03:00">11.12</time></div>
+    <h3 class="card__title"><a href="/2026-12-11-0800-tga-2026-itogi.html">The Game Awards 2026: GTA VI забрала восемь наград</a></h3>
+  </div>
+</article><article class="card card-- cat-pc">
+  <div class="card__cover"><img src="/assets/img/gta6-pk-port-vice.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fgta6-pk-port-vice.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fgta6-pk-port-vice.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fgta6-pk-port-vice.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fgta6-pk-port-vice.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fgta6-pk-port-vice.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1200" height="675" loading="lazy" decoding="async"></div>
+  <div class="card__body">
+    <div class="card__meta"><a class="chip cat-pc" href="/pc/">PC-игры</a><time datetime="2026-12-05T08:00:00+03:00">05.12</time></div>
+    <h3 class="card__title"><a href="/2026-12-05-0800-gta6-pk-piratstvo-torrent.html">Пиратский порт GTA 6 выжил после 7 850 удалений</a></h3>
+  </div>
+</article><article class="card card-- cat-switch">
+  <div class="card__cover"><img src="/assets/img/tga-2026-nominacii-cover.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Ftga-2026-nominacii-cover.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Ftga-2026-nominacii-cover.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Ftga-2026-nominacii-cover.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Ftga-2026-nominacii-cover.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Ftga-2026-nominacii-cover.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1200" height="675" loading="lazy" decoding="async"></div>
+  <div class="card__body">
+    <div class="card__meta"><a class="chip cat-switch" href="/switch/">Nintendo Switch</a><time datetime="2026-11-18T08:00:00+03:00">18.11</time></div>
+    <h3 class="card__title"><a href="/2026-11-18-0800-tga-2026-nominacii.html">Nintendo обошла всех в номинациях The Game Awards</a></h3>
+  </div>
+</article></div></nav></div><section class="sources"><h2>Источники</h2><ol><li><a href="https://x.com/elliotarledge/status/2131454310420803700" rel="nofollow noopener" target="_blank">Elliot Arledge — анонс cs2.c в X</a></li><li><a href="https://github.com/Infatoshi/cs2.c" rel="nofollow noopener" target="_blank">GitHub — репозиторий cs2.c, README</a></li><li><a href="https://github.com/Infatoshi/cs2.c/blob/main/docs/BENCHMARKS.md" rel="nofollow noopener" target="_blank">GitHub — BENCHMARKS.md: замеры, PSNR и roofline</a></li><li><a href="https://wccftech.com/developer-rewrites-counter-strike-2-from-scratch-achieves-a-mind-blowing-945000-fps-on-a-single-nvidia-gpu/" rel="nofollow noopener" target="_blank">Wccftech — разбор цифр проекта</a></li><li><a href="https://vgtimes.com/gaming-news/177663-counter-strike-2-recreated-in-ccuda-hits-945000-fps-on-one-nvidia-gpu.html" rel="nofollow noopener" target="_blank">VGTimes — проект и его ограничения</a></li><li><a href="https://nvidianews.nvidia.com/news/nvidia-blackwell-rtx-pro-workstations-servers-agentic-ai" rel="nofollow noopener" target="_blank">NVIDIA Newsroom — анонс RTX PRO Blackwell с 96 ГБ</a></li><li><a href="https://www.tomshardware.com/pc-components/gpus/nvidia-rtx-pro-6000-blackwell-gpu-is-listed-for-usd8-565-at-us-retailer-26-percent-more-expensive-than-the-last-gen-rtx-6000-ada" rel="nofollow noopener" target="_blank">Tom&#x27;s Hardware — цена RTX PRO 6000 Blackwell у ретейлера</a></li><li><a href="https://huggingface.co/datasets/ArnieRamesh/CounterStrike-1K" rel="nofollow noopener" target="_blank">Hugging Face — датасет CounterStrike-1K</a></li><li><a href="https://store.steampowered.com/app/730/" rel="nofollow noopener" target="_blank">Steam — Counter-Strike 2</a></li></ol></section><section class="share" data-share-root>
+  <span class="share__label">Поделиться</span>
+  <a class="share__btn" href="https://t.me/share/url?url=https%3A%2F%2Fgeekovski.ru%2F2026-12-12-2100-cs2-c-945000-fps.html&text=945%20000%20FPS%3A%20%D1%8D%D0%BD%D1%82%D1%83%D0%B7%D0%B8%D0%B0%D1%81%D1%82%20%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%B8%D1%81%D0%B0%D0%BB%20CS2%20%D1%81%20%D0%BD%D1%83%D0%BB%D1%8F" target="_blank" rel="noopener nofollow">Telegram</a>
+  <a class="share__btn" href="https://vk.com/share.php?url=https%3A%2F%2Fgeekovski.ru%2F2026-12-12-2100-cs2-c-945000-fps.html&title=945%20000%20FPS%3A%20%D1%8D%D0%BD%D1%82%D1%83%D0%B7%D0%B8%D0%B0%D1%81%D1%82%20%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%B8%D1%81%D0%B0%D0%BB%20CS2%20%D1%81%20%D0%BD%D1%83%D0%BB%D1%8F" target="_blank" rel="noopener nofollow">ВКонтакте</a>
+  <a class="share__btn" href="https://x.com/intent/tweet?url=https%3A%2F%2Fgeekovski.ru%2F2026-12-12-2100-cs2-c-945000-fps.html&text=945%20000%20FPS%3A%20%D1%8D%D0%BD%D1%82%D1%83%D0%B7%D0%B8%D0%B0%D1%81%D1%82%20%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%B8%D1%81%D0%B0%D0%BB%20CS2%20%D1%81%20%D0%BD%D1%83%D0%BB%D1%8F" target="_blank" rel="noopener nofollow">X</a>
+  <a class="share__btn" href="https://ru.pinterest.com/pin/create/button/?url=https%3A%2F%2Fgeekovski.ru%2F2026-12-12-2100-cs2-c-945000-fps.html&media=https%3A%2F%2Fgeekovski.ru%2Fassets%2Fimg%2F2026-12-12-2100-cs2-c-945000-fps-pin.jpg&description=945%20000%20FPS%3A%20%D1%8D%D0%BD%D1%82%D1%83%D0%B7%D0%B8%D0%B0%D1%81%D1%82%20%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%B8%D1%81%D0%B0%D0%BB%20CS2%20%D1%81%20%D0%BD%D1%83%D0%BB%D1%8F" target="_blank" rel="noopener nofollow">Pinterest</a>
+  <button class="share__btn share__btn--copy" type="button" data-copy="https%3A%2F%2Fgeekovski.ru%2F2026-12-12-2100-cs2-c-945000-fps.html">Пошерить</button>
+</section></div></div>
+</article>
+<section class="related"><h2>По теме</h2><div class="editorial-grid"><article class="card card-- cat-pc">
+  <div class="card__cover"><img src="/assets/img/amd-pk-padenie-2027.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Famd-pk-padenie-2027.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Famd-pk-padenie-2027.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Famd-pk-padenie-2027.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Famd-pk-padenie-2027.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Famd-pk-padenie-2027.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1200" height="675" loading="lazy" decoding="async"></div>
+  <div class="card__body">
+    <div class="card__meta"><a class="chip cat-pc" href="/pc/">PC-игры</a><time datetime="2026-11-05T10:05:00+03:00">05.11</time></div>
+    <h3 class="card__title"><a href="/amd-pk-padenie-2027.html">AMD: рекордный квартал, но рынок ПК падает</a></h3>
+    <p class="card__sum">AMD закрыла третий квартал с рекордной выручкой $13,4 млрд, но на 2027 год сама себе прогнозирует двузначное падение мировых…</p>
+  </div>
+</article>
+<article class="card card-- cat-pc">
+  <div class="card__cover"><img src="/assets/img/twin-peaks-the-game-cover.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Ftwin-peaks-the-game-cover.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Ftwin-peaks-the-game-cover.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Ftwin-peaks-the-game-cover.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Ftwin-peaks-the-game-cover.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Ftwin-peaks-the-game-cover.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1600" height="900" loading="lazy" decoding="async"></div>
+  <div class="card__body">
+    <div class="card__meta"><a class="chip cat-pc" href="/pc/">PC-игры</a><time datetime="2026-12-10T08:00:00+03:00">10.12</time></div>
+    <h3 class="card__title"><a href="/2026-12-10-0800-twin-peaks-the-game.html">Twin Peaks: The Game — Купер застрял в вигваме</a></h3>
+    <p class="card__sum">Observer Interactive и PM Studios анонсировали Twin Peaks: The Game — изометрический детектив с хоррором о Купере в Чёрном…</p>
+  </div>
+</article>
+<article class="card card-- cat-pc">
+  <div class="card__cover"><img src="/assets/img/arkheron-proshchanie-cover.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Farkheron-proshchanie-cover.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Farkheron-proshchanie-cover.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Farkheron-proshchanie-cover.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Farkheron-proshchanie-cover.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Farkheron-proshchanie-cover.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1200" height="675" loading="lazy" decoding="async"></div>
+  <div class="card__body">
+    <div class="card__meta"><a class="chip cat-pc" href="/pc/">PC-игры</a><time datetime="2026-12-09T08:00:00+03:00">09.12</time></div>
+    <h3 class="card__title"><a href="/2026-12-09-0800-bonfire-11-dnej.html">Bonfire закрылась через 11 дней после релиза</a></h3>
+    <p class="card__sum">Студия Роба Пардо выпустила Arkheron в ранний доступ 27 ноября, а 7 декабря объявила о закрытии — не хватило игроков и…</p>
+  </div>
+</article></div></section>
+</main>
+<footer class="foot">
+  <div class="wrap foot__in">
+    <span class="foot__brand"><img src="/assets/img/favicon.svg" alt="" width="18" height="18">© 2026 GEEKOVSKI</span>
+    <span class="foot__note">Мнение в текстах отделено от факта. Источники — в конце каждой заметки.</span>
+    <span class="foot__social">
+      <a class="foot__soc" href="https://t.me/geekovski_ru" target="_blank" rel="noopener" aria-label="Telegram" title="Telegram"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.8 19c-.2 1-.8 1.2-1.7.8l-4.6-3.4-2.2 2.1c-.2.2-.4.4-.9.4l.3-4.6 8.4-7.6c.4-.3-.1-.5-.6-.2L7.1 12.6 2.6 11.2c-1-.3-1-1 .2-1.4L20.5 2.9c.8-.3 1.5.2 1.4 1.4z"/></svg></a>
+      <a class="foot__soc" href="https://vk.ru/geekovskiread" target="_blank" rel="noopener" aria-label="ВКонтакте" title="ВКонтакте"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><text x="12" y="16.6" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13.5" font-weight="700" letter-spacing="-.4" fill="currentColor">VK</text></svg></a>
+      <a class="foot__soc" href="https://dzen.ru/geekovski" target="_blank" rel="noopener" aria-label="Дзен" title="Дзен"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><text x="12" y="17.6" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15.5" font-weight="700" fill="currentColor">Д</text></svg></a>
+    </span>
+    <span class="foot__links"><a href="/archive/">Архив</a><a href="/avtory/">Авторы</a><a href="/about.html">О сайте</a><a href="/rss.xml">RSS</a></span>
+  </div>
+</footer>
+<script>
+document.querySelector('.theme-toggle')?.addEventListener('click', () => {
+  const r = document.documentElement;
+  const mode = r.dataset.mode || (r.dataset.theme === 'editorial' ? 'light' : 'dark');
+  r.dataset.mode = mode === 'light' ? 'dark' : 'light';
+  try { localStorage.setItem('gv-mode', r.dataset.mode); } catch (e) {}
+});
+const menuButton = document.querySelector('.menu-toggle');
+const siteNav = document.querySelector('#site-nav');
+function closeMenu() {
+  menuButton?.setAttribute('aria-expanded', 'false');
+  menuButton?.setAttribute('aria-label', 'Открыть меню');
+  siteNav?.classList.remove('nav--open');
+}
+menuButton?.addEventListener('click', () => {
+  const open = menuButton.getAttribute('aria-expanded') !== 'true';
+  menuButton.setAttribute('aria-expanded', String(open));
+  menuButton.setAttribute('aria-label', open ? 'Закрыть меню' : 'Открыть меню');
+  siteNav?.classList.toggle('nav--open', open);
+});
+siteNav?.addEventListener('click', (event) => { if (event.target.closest('a')) closeMenu(); });
+const rubrics = document.querySelector('.nav__rubrics');
+document.addEventListener('click', (event) => { if (rubrics?.open && !rubrics.contains(event.target)) rubrics.open = false; });
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape') {
+    if (menuButton?.getAttribute('aria-expanded') === 'true') menuButton.focus();
+    closeMenu();
+    if (rubrics) rubrics.open = false;
+  }
+});
+if (document.documentElement.dataset.theme !== 'editorial') {
+  const route = location.pathname;
+  const active = route === '/' ? '.nav__link--blog' : route.startsWith('/digests/') ? '.nav__link--digests' : '.nav__rubrics > summary';
+  document.querySelector(active)?.classList.add('nav__link--active');
+}
+</script>
+<script>
+(() => {
+  const btn = document.querySelector('[data-copy]');
+  if (btn) btn.addEventListener('click', async () => {
+    const url = decodeURIComponent(btn.dataset.copy);
+    try {
+      await navigator.clipboard.writeText(url);
+      const old = btn.textContent; btn.textContent = 'Ссылка скопирована'; btn.classList.add('share__btn--done');
+      setTimeout(() => { btn.textContent = old; btn.classList.remove('share__btn--done'); }, 1800);
+    } catch (e) { window.prompt('Скопируйте ссылку', url); }
+  });
+})();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
+}
+</script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    /* Грузим счётчик после load и в простое. На мобильном tag.js Метрики —
+       самый тяжёлый сторонний скрипт (70 КБ) и держит главный поток;
+       Lighthouse показывал TBT 1960 мс при локальных 260 мс. Очередь ym()
+       копит вызовы и отдаёт их, когда скрипт приедет, — визит не теряется.
+       webvisor отключён: запись DOM стоила дороже, чем давала. */
+    (function(m,e,t,r,i){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        var load=function(){
+            for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+            var k=e.createElement(t); k.async=1; k.src=r; e.head.appendChild(k);
+        };
+        if (m.requestIdleCallback) { m.requestIdleCallback(load, {timeout: 3000}); } else { setTimeout(load, 2500); }
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114070859', 'ym');
+
+    ym(114070859, 'init', {ssr:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<!-- /Yandex.Metrika counter -->
+
+<!-- Top.Mail.Ru counter -->
+<script type="text/javascript">
+/* Рейтинг Mail.Ru тянет цепочку скриптов (code.js → tag_phono.js → dyn-goal-config.js).
+   Ставим её в простой после load: на главном потоке она давала больше блокировки,
+   чем пользы в первые секунды, а просмотр всё равно засчитывается. */
+var _tmr = window._tmr || (window._tmr = []);
+_tmr.push({id: "3816456", type: "pageView", start: (new Date()).getTime()});
+(function (d, w, id) {
+  var load = function () {
+    if (d.getElementById(id)) return;
+    var ts = d.createElement("script"); ts.type = "text/javascript"; ts.async = true; ts.id = id;
+    ts.src = "https://top-fwz1.mail.ru/js/code.js";
+    var s = d.getElementsByTagName("script")[0]; s.parentNode.insertBefore(ts, s);
+  };
+  if (w.requestIdleCallback) { w.requestIdleCallback(load, {timeout: 4000}); } else { setTimeout(load, 3000); }
+})(document, window, "tmr-code");
+</script>
+<!-- /Top.Mail.Ru counter -->
+</body>
+</html>
