@@ -8,6 +8,48 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-12-1800-pura-x-max-global.html",
+   "url": "https://geekovski.ru/2026-12-12-1800-pura-x-max-global.html",
+   "title": "Складной Pura X Max выехал в мир за €1849",
+   "summary": "10 декабря в Стамбуле Huawei вывела Pura X Max за пределы Китая — это горизонтальный складной «паспортного» формата с 7,7-дюймовым внутренним экраном, телефото-перископом и ценой €1849 за базовую версию. Глобальная модель работает на EMUI 16 без сервисов Google, а первые обзоры хвалят камеры и экраны, но ругают софт и импортные сложности.",
+   "date_published": "2026-12-12T18:00:00+03:00",
+   "date_modified": "2026-12-12T18:00:00+03:00",
+   "tags": [
+    "Гаджеты"
+   ],
+   "image": "https://geekovski.ru/assets/img/pura-x-max-cover.jpg",
+   "_sources": [
+    {
+     "name": "Android Authority — глобальный запуск Pura X Max",
+     "url": "https://www.androidauthority.com/huawei-pura-x-max-global-launch-2-3743440/"
+    },
+    {
+     "name": "GSMArena — обзор Pura X Max",
+     "url": "https://www.gsmarena.com/huawei_pura_x_max-review-3016.php"
+    },
+    {
+     "name": "GSMArena — глобальный дебют и цены",
+     "url": "https://www.gsmarena.com/the_wide_huawei_pura_x_max_foldable_has_finally_made_its_global_debut-news-75829.php"
+    },
+    {
+     "name": "AndroidHeadlines — обзор и тесты батареи",
+     "url": "https://www.androidheadlines.com/huawei-pura-x-max-review"
+    },
+    {
+     "name": "Notebookcheck — почему импорт годится немногим",
+     "url": "https://www.notebookcheck.net/Huawei-Pura-X-Max-Why-importing-it-is-only-worthwhile-for-a-select-few.1421967.0.html"
+    },
+    {
+     "name": "Huawei — страница Pura X Max",
+     "url": "https://consumer.huawei.com/en/phones/pura-x-max/"
+    },
+    {
+     "name": "Samsung Newsroom — цены Galaxy Z Fold 8",
+     "url": "https://news.samsung.com/us/samsung-galaxy-z-fold8-ultra-fold8-flip8-foldables-perfected-every-way-of-living/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-12-1500-garri-potter-hbo-serial.html",
    "url": "https://geekovski.ru/2026-12-12-1500-garri-potter-hbo-serial.html",
    "title": "«Гарри Поттер» на HBO: серии оказались длиннее часа",
