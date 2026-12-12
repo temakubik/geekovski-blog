@@ -8,6 +8,48 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-12-0800-gpt-6-3-astra.html",
+   "url": "https://geekovski.ru/2026-12-12-0800-gpt-6-3-astra.html",
+   "title": "GPT-6.3 Astra: дешевле конкурентов, опаснее в кибератаках",
+   "summary": "11 декабря OpenAI выпустила GPT-6.3 Astra — флагман, который продают не рекордами, а ценой задачи: по собственной таблице компании модель обходит Claude и Gemini в кодинге, но уступает Fable 5.2 по сводному индексу интеллекта. В system card — Critical по кибербезопасности: 90% успешных эксплуатаций уязвимостей Chrome против 60% у предыдущей версии.",
+   "date_published": "2026-12-12T08:00:00+03:00",
+   "date_modified": "2026-12-12T08:00:00+03:00",
+   "tags": [
+    "AI"
+   ],
+   "image": "https://geekovski.ru/assets/img/astra-h100-cover.jpg",
+   "_sources": [
+    {
+     "name": "OpenAI — Introducing GPT-6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+     "name": "OpenAI Deployment Safety Hub — system card GPT-6.3 Astra",
+     "url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+    },
+    {
+     "name": "CNBC — OpenAI announces GPT-6.3 Astra",
+     "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+    },
+    {
+     "name": "Reuters — OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+     "url": "https://live.euronext.com/en/financial-news/openai-unveils-gpt-63-astra-it-seeks-keep-pace-anthropic"
+    },
+    {
+     "name": "MacRumors — OpenAI Launches GPT-6.3 Astra",
+     "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/"
+    },
+    {
+     "name": "OpenAI Community — таблица бенчмарков GPT-6.3 Astra",
+     "url": "https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732"
+    },
+    {
+     "name": "Anthropic — Risk Report Updates",
+     "url": "https://www.anthropic.com/news/risk-report-updates"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-11-2100-cyberpunk-night-city-stories.html",
    "url": "https://geekovski.ru/2026-12-11-2100-cyberpunk-night-city-stories.html",
    "title": "Netflix снимет антологию Cyberpunk с Кеану Ривзом",
