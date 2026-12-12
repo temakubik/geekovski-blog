@@ -8,6 +8,52 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-12-1000-until-dawn-2-shoukejs.html",
+   "url": "https://geekovski.ru/2026-12-12-1000-until-dawn-2-shoukejs.html",
+   "title": "Until Dawn 2: тропический рай, который убивает",
+   "summary": "В ночь на 12 декабря Sony провела 75-минутный Until Dawn 2 Live из кинотеатра Alamo Drafthouse: расширенный геймплей, панель с актёрами и дебют главной темы «Your Eyes» в исполнении Ella Boh. Игра выходит 28 января 2027 года только на PS5 — это отдельная история про команду фейковых охотников за призраками на острове Акисима, и из первой части в ней вернулся один доктор Хилл.",
+   "date_published": "2026-12-12T10:00:00+03:00",
+   "date_modified": "2026-12-12T10:00:00+03:00",
+   "tags": [
+    "PlayStation"
+   ],
+   "image": "https://geekovski.ru/assets/img/until-dawn-2-cover.jpg",
+   "_sources": [
+    {
+     "name": "PlayStation Blog — The music of Until Dawn 2: composer revealed, soundtrack detailed",
+     "url": "https://blog.playstation.com/2026/12/11/the-music-of-until-dawn-2-composer-revealed-soundtrack-detailed/"
+    },
+    {
+     "name": "PlayStation — Until Dawn 2, страница игры",
+     "url": "https://www.playstation.com/en-us/games/until-dawn-2/"
+    },
+    {
+     "name": "PlayStation Store — Until Dawn 2 Digital Deluxe Edition",
+     "url": "https://store.playstation.com/en-us/product/EP9000-PPSA05719_00-UNTILDAWN2DDE001"
+    },
+    {
+     "name": "Firesprite — UNTIL DAWN 2 LIVE",
+     "url": "https://firesprite.com/news/until-dawn-2-live"
+    },
+    {
+     "name": "Firesprite — Until Dawn 2",
+     "url": "https://firesprite.com/games/untildawn2"
+    },
+    {
+     "name": "Worthplaying — пресс-релиз Sony о шоукейсе",
+     "url": "https://worthplaying.com/article/2026/12/9/news/151619-until-dawn-2-showcase-will-give-an-in-depth-look-at-how-every-choice-has-a-consequence-tune-in-friday/"
+    },
+    {
+     "name": "PlayStation Blog — Until Dawn 2 launches January 28",
+     "url": "https://blog.playstation.com/2026/09/03/until-dawn-2-launches-january-28/"
+    },
+    {
+     "name": "PlayStation Blog — Until Dawn 2 is coming to PS5 in 2027",
+     "url": "https://blog.playstation.com/2026/06/02/until-dawn-2-is-coming-to-ps5-in-2027/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-12-0800-gpt-6-3-astra.html",
    "url": "https://geekovski.ru/2026-12-12-0800-gpt-6-3-astra.html",
    "title": "GPT-6.3 Astra: дешевле конкурентов, опаснее в кибератаках",
