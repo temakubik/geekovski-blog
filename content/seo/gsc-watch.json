@@ -2456,10 +2456,80 @@
    "crawled": "",
    "canonical": "",
    "checked": "2026-12-11"
+  },
+  "https://geekovski.ru/2026-12-12-0800-gpt-6-3-astra.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-12"
+  },
+  "https://geekovski.ru/2026-12-11-1200-google-ochki-obzory.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-12"
+  },
+  "https://geekovski.ru/2026-12-11-1500-claude-duet-153-strany.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-12"
+  },
+  "https://geekovski.ru/2026-12-11-1800-silksong-sea-of-sorrow.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-12"
+  },
+  "https://geekovski.ru/2026-12-11-2100-cyberpunk-night-city-stories.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-12"
+  },
+  "https://geekovski.ru/titles/rainbow-six-siege.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-12"
+  },
+  "https://geekovski.ru/titles/spider-man-beyond-the-spider-verse.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-12"
+  },
+  "https://geekovski.ru/titles/subnautica-2.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-12"
+  },
+  "https://geekovski.ru/titles/the-hunger-games-sunrise-on-the-reaping.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-12"
+  },
+  "https://geekovski.ru/titles/untitled-goose-game.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-12"
   }
  },
  "pointer": 0,
- "rounds": 27,
+ "rounds": 28,
  "history": [
   {
    "date": "2026-11-25",
@@ -2594,6 +2664,11 @@
   {
    "date": "2026-12-11",
    "total": 351,
+   "indexed": 95
+  },
+  {
+   "date": "2026-12-12",
+   "total": 361,
    "indexed": 95
   }
  ]
