@@ -8,6 +8,40 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-12-1200-duskbloods-data-i-switch-2.html",
+   "url": "https://geekovski.ru/2026-12-12-1200-duskbloods-data-i-switch-2.html",
+   "title": "The Duskbloods выйдет 18 марта с кровавой Switch 2",
+   "summary": "11 декабря на The Game Awards FromSoftware и Nintendo наконец назвали точную дату — The Duskbloods выходит 18 марта 2027 года эксклюзивно на Switch 2. Вместе с игрой открылись предзаказы на лимитированную консоль за $519,99, в комплект которой сама игра не входит.",
+   "date_published": "2026-12-12T12:00:00+03:00",
+   "date_modified": "2026-12-12T12:00:00+03:00",
+   "tags": [
+    "Nintendo Switch"
+   ],
+   "image": "https://geekovski.ru/assets/img/duskbloods-switch-2-console.jpg",
+   "_sources": [
+    {
+     "name": "Nintendo — анонс даты, изданий и лимитированной системы",
+     "url": "https://www.nintendo.com/us/whatsnew/fromsoftwares-the-duskbloods-launch-date-announced-at-the-game-awards-2026-coming-exclusively-for-nintendo-switch-2-on-march-18-2027/"
+    },
+    {
+     "name": "FromSoftware / KADOKAWA — пресс-релиз о мировом релизе 18 марта 2027",
+     "url": "https://group.kadokawa.co.jp/global/information/news_release/2026121102_en.html"
+    },
+    {
+     "name": "Nintendo — пересмотр цены Switch 2 с 1 сентября 2026",
+     "url": "https://www.nintendo.com/us/whatsnew/price-revision-for-nintendo-switch-2-system/"
+    },
+    {
+     "name": "Nintendo — Creator's Voice: Хидэтака Миядзаки о The Duskbloods",
+     "url": "https://www.nintendo.com/us/whatsnew/creators-voice-the-duskbloods-part-1/"
+    },
+    {
+     "name": "StopGame — все анонсы The Game Awards 2026",
+     "url": "https://stopgame.ru/newsdata/73857/vse_anonsy_na_the_game_awards_2026_novaya_bioshock_judas_the_witcher_iv"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-12-1000-until-dawn-2-shoukejs.html",
    "url": "https://geekovski.ru/2026-12-12-1000-until-dawn-2-shoukejs.html",
    "title": "Until Dawn 2: тропический рай, который убивает",
