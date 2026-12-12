@@ -8,6 +8,60 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-12-1500-garri-potter-hbo-serial.html",
+   "url": "https://geekovski.ru/2026-12-12-1500-garri-potter-hbo-serial.html",
+   "title": "«Гарри Поттер» на HBO: серии оказались длиннее часа",
+   "summary": "За две недели до премьеры в расписании на сайте HBO появились длительности первых двух эпизодов - 1 час 2 минуты и 1 час 6 минут, то есть в Рождество зрители получат два часа восемь минут Хогвартса. Первый сезон «Философского камня» стартует 25 декабря на HBO и HBO Max одновременно в 110 странах, а по производственной отчётности его бюджет уже превысил $170 млн.",
+   "date_published": "2026-12-12T15:00:00+03:00",
+   "date_modified": "2026-12-12T15:00:00+03:00",
+   "tags": [
+    "Сериалы"
+   ],
+   "image": "https://geekovski.ru/assets/img/hp-hbo-great-hall.jpg",
+   "_sources": [
+    {
+     "name": "HBO / Warner Bros. Discovery - пресс-релиз о премьере 25 декабря и расписании",
+     "url": "https://press.wbd.com/us/media-release/hbo-original-series-harry-potter-and-philosophers-stone-debut-around-world-christmas"
+    },
+    {
+     "name": "Variety - HBO Sets Release Dates for All 8 Episodes",
+     "url": "https://variety.com/2026/tv/global/harry-potter-hbo-release-dates-episodes-1236961724/"
+    },
+    {
+     "name": "Deadline - HBO Unveils Full-Length Look At Series",
+     "url": "https://deadline.com/2026/12/hbo-unveils-harry-potter-trailer-christmas-premiere-1237244185/"
+    },
+    {
+     "name": "The GEEK - длительности первых серий",
+     "url": "https://the-geek.ru/news/harry-potter-hbo-prodolzhitelnost-pervyh-serij"
+    },
+    {
+     "name": "Deadline - Inside Hogwarts: How HBO Spent $170M",
+     "url": "https://deadline.com/2026/12/inside-hogwarts-how-hbo-created-harry-potter-set-1237231736/"
+    },
+    {
+     "name": "Deadline - производственная отчётность и оценка бюджета",
+     "url": "https://deadline.com/2026/10/harry-potter-accounts-clue-about-budget-hbo-series-1237170454/"
+    },
+    {
+     "name": "Deadline - Mylod: not one gigabyte of AI",
+     "url": "https://deadline.com/2026/12/harry-potter-mark-mylod-no-ai-hbo-1237233995/"
+    },
+    {
+     "name": "Deadline - ответ шоураннера на вопрос Криса Коламбуса",
+     "url": "https://deadline.com/2026/12/harry-potter-showrunners-respond-chris-columbus-hbo-1237234023/"
+    },
+    {
+     "name": "Variety - состав ролей первого сезона",
+     "url": "https://variety.com/2026/tv/news/harry-potter-hbo-cast-sorting-hat-nearly-headless-nick-1236935101/"
+    },
+    {
+     "name": "Deadline - планы арт-департамента на третий сезон",
+     "url": "https://deadline.com/2026/12/harry-potter-art-director-plans-season-3-1237240577/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-12-1200-duskbloods-data-i-switch-2.html",
    "url": "https://geekovski.ru/2026-12-12-1200-duskbloods-data-i-switch-2.html",
    "title": "The Duskbloods выйдет 18 марта с кровавой Switch 2",
