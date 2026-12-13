@@ -8,6 +8,44 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-13-2100-unreal-engine-5-9-eula.html",
+   "url": "https://geekovski.ru/2026-12-13-2100-unreal-engine-5-9-eula.html",
+   "title": "Unreal Engine 5.9: Epic разрешила публиковать форки движка",
+   "summary": "10 декабря Epic выпустила Unreal Engine 5.9 с новым лицензионным соглашением: исходники движка теперь можно публиковать публично, включая собственные модификации, порог бесплатной сид-лицензии поднят до 10 миллионов долларов, а ИИ-агенты перестали считаться отдельными рабочими местами. Роялти не изменились.",
+   "date_published": "2026-12-13T21:00:00+03:00",
+   "date_modified": "2026-12-13T21:00:00+03:00",
+   "tags": [
+    "PC-игры"
+   ],
+   "image": "https://geekovski.ru/assets/img/unreal-engine-5-9-eula.jpg",
+   "_sources": [
+    {
+     "name": "Epic Games — что меняется в EULA с выходом 5.9",
+     "url": "https://www.unrealengine.com/news/whats-changing-in-the-unreal-engine-eula-with-5-9"
+    },
+    {
+     "name": "Epic Games — анонс релиза Unreal Engine 5.9",
+     "url": "https://forums.unrealengine.com/t/unreal-engine-5-9-released/2880274"
+    },
+    {
+     "name": "Epic Games — Unreal Engine 5.9 Release Notes",
+     "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-5-9-release-notes"
+    },
+    {
+     "name": "Epic Games — текст лицензии Unreal Engine",
+     "url": "https://www.unrealengine.com/eula/unreal"
+    },
+    {
+     "name": "ai-game.dev — разбор новых условий EULA",
+     "url": "https://ai-game.dev/blog/unreal-engine-5-9-eula-changes"
+    },
+    {
+     "name": "Техносводка — короткая сводка по релизу",
+     "url": "https://technosvodka.ru/news/2026-12-13-epic-games-vypustila-unreal-engine-5-9-i-razreshila-publikov/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-13-1800-zero-a-d-oboshel-golodnye-igry.html",
    "url": "https://geekovski.ru/2026-12-13-1800-zero-a-d-oboshel-golodnye-igry.html",
    "title": "Библейский триллер Angel Studios обошёл «Голодные игры»",
