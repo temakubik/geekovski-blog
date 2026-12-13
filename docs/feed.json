@@ -8,6 +8,52 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-13-1500-injustice-3-sostav-izdaniya.html",
+   "url": "https://geekovski.ru/2026-12-13-1500-injustice-3-sostav-izdaniya.html",
+   "title": "Injustice 3: полный состав и три издания",
+   "summary": "На The Game Awards NetherRealm показала Injustice 3 — 27 апреля 2027 года на PS5, Xbox Series X|S, Switch 2 и ПК. За два дня издания собрали полный список подтверждённых бойцов, а Warner раскрыла цены трёх изданий: $69,99, $109,99 и $299,99, причём коллекционное выходит только на физике и не во всех регионах.",
+   "date_published": "2026-12-13T15:00:00+03:00",
+   "date_modified": "2026-12-13T15:00:00+03:00",
+   "tags": [
+    "PlayStation"
+   ],
+   "image": "https://geekovski.ru/assets/img/injustice3-cover.jpg",
+   "_sources": [
+    {
+     "name": "Warner Bros. Games — пресс-релиз об Injustice 3",
+     "url": "https://warnerbrosgames.com/article/warner-bros-games-announces-injustice-3"
+    },
+    {
+     "name": "Injustice — страница предзаказа",
+     "url": "https://www.injustice.com/page/preorder"
+    },
+    {
+     "name": "Steam — страница Injustice 3",
+     "url": "https://store.steampowered.com/app/4266320/Injustice_3/"
+    },
+    {
+     "name": "Variety — анонс на The Game Awards и шутка Буна про утечку",
+     "url": "https://variety.com/2026/gaming/news/injustice-3-static-shock-constantine-beast-boy-batwoman-1236972226"
+    },
+    {
+     "name": "Player.one — одиннадцать бойцов, бета и цены изданий",
+     "url": "https://www.player.one/injustice-3-officially-revealed-11-fighters-april-2027-release-date-164812"
+    },
+    {
+     "name": "Nintendo Life — сводный список бойцов и DLC",
+     "url": "https://www.nintendolife.com/news/2026/12/injustice-3-character-roster-revealed"
+    },
+    {
+     "name": "Push Square — утечка состава до анонса",
+     "url": "https://www.pushsquare.com/news/2026/12/injustice-3-roster-all-confirmed-characters-and-rumours"
+    },
+    {
+     "name": "Know It All Nation — детали официального FAQ: порты и регионы беты",
+     "url": "https://knowitallnation.com/news/injustice-3-release-date-april-27-2027-reveal-trailer"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-13-1200-whatsapp-ai-agenty.html",
    "url": "https://geekovski.ru/2026-12-13-1200-whatsapp-ai-agenty.html",
    "title": "WhatsApp выгоняет чужих ИИ-агентов с 14 декабря",
