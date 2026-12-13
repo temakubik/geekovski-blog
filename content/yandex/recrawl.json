@@ -348,5 +348,55 @@
   "at": "2026-12-12 11:21",
   "task": "fd292430-f604-11f1-b898-cbfe79d628e1",
   "status": 202
+ },
+ "2026-12-12-1800-pura-x-max-global": {
+  "at": "2026-12-13 11:21",
+  "task": "2f0b6d90-f6ce-11f1-bd4b-cfa7d867e60a",
+  "status": 202
+ },
+ "2026-12-12-2100-cs2-c-945000-fps": {
+  "at": "2026-12-13 11:21",
+  "task": "30452610-f6ce-11f1-bd4b-cfa7d867e60a",
+  "status": 202
+ },
+ "2026-12-13-1000-meta-vr-start-million": {
+  "at": "2026-12-13 11:21",
+  "task": "317bd150-f6ce-11f1-b898-cbfe79d628e1",
+  "status": 202
+ },
+ "2026-12-13-0800-xbox-signals": {
+  "at": "2026-12-13 11:21",
+  "task": "3e058100-f6ce-11f1-b898-cbfe79d628e1",
+  "status": 202
+ },
+ "2026-12-12-1500-garri-potter-hbo-serial": {
+  "at": "2026-12-13 11:21",
+  "task": "3f404af0-f6ce-11f1-bd4b-cfa7d867e60a",
+  "status": 202
+ },
+ "2026-12-12-1200-duskbloods-data-i-switch-2": {
+  "at": "2026-12-13 11:22",
+  "task": "53a2f380-f6ce-11f1-bd4b-cfa7d867e60a",
+  "status": 202
+ },
+ "2026-12-08-1800-teamviewer-cve-10-0": {
+  "at": "2026-12-13 11:23",
+  "task": "7387ede0-f6ce-11f1-bd4b-cfa7d867e60a",
+  "status": 202
+ },
+ "2026-12-08-1500-iqoo-16-vyshel-v-mir": {
+  "at": "2026-12-13 11:23",
+  "task": "75f48110-f6ce-11f1-bd4b-cfa7d867e60a",
+  "status": 202
+ },
+ "2026-12-08-1200-kotor-remake-tga-insayd": {
+  "at": "2026-12-13 11:23",
+  "task": "7a2c8570-f6ce-11f1-bd4b-cfa7d867e60a",
+  "status": 202
+ },
+ "2026-12-08-1000-blizzcon-2027-propusk": {
+  "at": "2026-12-13 11:23",
+  "task": "7d309db0-f6ce-11f1-bd4b-cfa7d867e60a",
+  "status": 202
  }
 }

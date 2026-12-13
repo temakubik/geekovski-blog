@@ -8,6 +8,40 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-13-1200-whatsapp-ai-agenty.html",
+   "url": "https://geekovski.ru/2026-12-13-1200-whatsapp-ai-agenty.html",
+   "title": "WhatsApp выгоняет чужих ИИ-агентов с 14 декабря",
+   "summary": "С 14 декабря Meta применяет запрет на сторонних ИИ-ассистентов в WhatsApp Business API: Instinct уходит из США и большинства стран, но остаётся в Европе, Бразилии и Турции. За пять дней до этого Британия открыла антимонопольное дело, а Евросоюз с июня держит Meta на промежуточных мерах.",
+   "date_published": "2026-12-13T12:00:00+03:00",
+   "date_modified": "2026-12-13T12:00:00+03:00",
+   "tags": [
+    "AI"
+   ],
+   "image": "https://geekovski.ru/assets/img/whatsapp-agenty-cover.jpg",
+   "_sources": [
+    {
+     "name": "Engadget — Meta is banning a Muse rival from WhatsApp in the US and most other countries",
+     "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/"
+    },
+    {
+     "name": "CNET — Meta Will Start Blocking AI Agents From WhatsApp",
+     "url": "https://www.cnet.com/tech/services-and-software/meta-is-blocking-ai-agents-from-whatsapp/"
+    },
+    {
+     "name": "TechCrunch — AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+     "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+    },
+    {
+     "name": "CMA (GOV.UK) — CMA launches investigation into Meta preventing rival AI agents being used via WhatsApp",
+     "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp"
+    },
+    {
+     "name": "European Commission — Commission imposes interim measures on Meta",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1276"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-13-1000-meta-vr-start-million.html",
    "url": "https://geekovski.ru/2026-12-13-1000-meta-vr-start-million.html",
    "title": "Meta раздала $1 млн за VR без контроллеров",
