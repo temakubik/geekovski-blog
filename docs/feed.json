@@ -8,6 +8,64 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-13-1800-zero-a-d-oboshel-golodnye-igry.html",
+   "url": "https://geekovski.ru/2026-12-13-1800-zero-a-d-oboshel-golodnye-igry.html",
+   "title": "Библейский триллер Angel Studios обошёл «Голодные игры»",
+   "summary": "«Zero A.D.: The Birth of Christ» за первый уикенд собирает около $14,85 млн и впервые в истории Angel Studios выводит студию на первое место в американском прокате. «Голодные игры: Восход на жатве» ушли на второе место, но главное испытание у новичка впереди — 18 декабря стартует «Дюнсдей».",
+   "date_published": "2026-12-13T18:00:00+03:00",
+   "date_modified": "2026-12-13T18:00:00+03:00",
+   "tags": [
+    "Кино"
+   ],
+   "image": "https://geekovski.ru/assets/img/zero-ad-maria.jpg",
+   "_sources": [
+    {
+     "name": "Deadline — оценки уикенда, CinemaScore и демография зрителя",
+     "url": "https://deadline.com/2026/12/box-office-zero-a-d-birth-of-christ-hunger-games-1237248222/"
+    },
+    {
+     "name": "Variety — пятница и расклад топ-5",
+     "url": "https://variety.com/2026/film/box-office/box-office-zero-ad-hunger-games-sunrise-on-the-reaping-1236973111/"
+    },
+    {
+     "name": "TheWrap — первый номер один в истории Angel и контекст «Дюнсдея»",
+     "url": "https://www.thewrap.com/creative-content/movies/zero-a-d-saturday-box-office/"
+    },
+    {
+     "name": "Angel Studios — пресс-релиз о пятничном первом месте",
+     "url": "https://angel.com/press/release/zero-a-d-the-birth-of-christ-is-projected-to-top-fridays-domestic-box-office-with-a-studio-estimated-5-5-million"
+    },
+    {
+     "name": "Angel Studios — страница фильма: хронометраж, рейтинг, каст",
+     "url": "https://www.angel.com/movies/zero-ad"
+    },
+    {
+     "name": "Inquisitr — CinemaScore, PostTrak и сравнение с прошлыми релизами Angel",
+     "url": "https://www.inquisitr.com/zero-ad-hunger-games-box-office/"
+    },
+    {
+     "name": "Screendollars — сколько осталось до $10 млрд и прогноз «Дюнсдея»",
+     "url": "https://screendollars.com/blog/editorials/road-to-10-billion-box-office-dunesday/"
+    },
+    {
+     "name": "Box Office Theory — трекинг «Судного дня» и «Дюны»",
+     "url": "https://boxofficetheory.com/box-office-tracking-avengers-doomsday-dune-part-three-2026-box-office-records/"
+    },
+    {
+     "name": "Popped — данные Reuters о рекордном уикенде",
+     "url": "https://poppednews.com/2026/12/05/avengers-doomsday-dune-part-three-box-office-tracking/"
+    },
+    {
+     "name": "Home Cinema Advisor — даты проката по странам",
+     "url": "https://homecinemaadvisor.com/film/1408207-zero-a-d-the-birth-of-christ"
+    },
+    {
+     "name": "Iowa Park Leader — съёмки в Марокко, рейтинг и причины PG-13",
+     "url": "https://www.iowaparkleader.com/zero-a-d-the-birth-of-christ-gael-garcia-bernal-stars-premieres-december-11"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-13-1500-injustice-3-sostav-izdaniya.html",
    "url": "https://geekovski.ru/2026-12-13-1500-injustice-3-sostav-izdaniya.html",
    "title": "Injustice 3: полный состав и три издания",
