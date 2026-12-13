@@ -8,6 +8,52 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-13-0800-xbox-signals.html",
+   "url": "https://geekovski.ru/2026-12-13-0800-xbox-signals.html",
+   "title": "Утечка: сотрудники Xbox не верят своему руководству",
+   "summary": "10 декабря Vertical Slice опубликовал результаты внутреннего опроса Microsoft Signals для Xbox, а 12 декабря их пересказал Eurogamer: общий балл «процветания» упал до 72 из 100, чувство принадлежности — до 47, доверие к руководству — до 53, и заполнять анкету стало меньше сотрудников. Microsoft цифры не подтверждала, а сам документ журналисты Eurogamer не видели.",
+   "date_published": "2026-12-13T08:00:00+03:00",
+   "date_modified": "2026-12-13T08:00:00+03:00",
+   "tags": [
+    "Xbox"
+   ],
+   "image": "https://geekovski.ru/assets/img/xbox-signals-cover.jpg",
+   "_sources": [
+    {
+     "name": "Eurogamer — утечка внутреннего опроса Xbox",
+     "url": "https://www.eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence"
+    },
+    {
+     "name": "Vertical Slice — оригинал публикации",
+     "url": "https://www.verticalslice.news/internal-xbox-employee-survey-indicates-workers-arent-exactly-sold-on-ceo-asha-sharma"
+    },
+    {
+     "name": "Xbox Wire — меморандум «Next 100 Days: Xbox Reset»",
+     "url": "https://news.xbox.com/en-us/2026/06/10/next-100-days-xbox-reset/"
+    },
+    {
+     "name": "Eurogamer — 3200 увольнений и четыре студии",
+     "url": "https://www.eurogamer.net/microsoft-xbox-layoffs-2026-double-fine-compulsion-ninja-theory"
+    },
+    {
+     "name": "Eurogamer — интервью с разработчиком id Software",
+     "url": "https://www.eurogamer.net/id-software-slams-xbox-interview-impossible-aaa-games"
+    },
+    {
+     "name": "Eurogamer — продажа Arkane Lyon и Marvel's Blade в 2028",
+     "url": "https://www.eurogamer.net/arkane-lyon-xbox-microsoft-buyer-deathloop-dishonored-blade"
+    },
+    {
+     "name": "The Verge — четыре дня в офисе с февраля 2027",
+     "url": "https://www.theverge.com/report/1015733/xbox-return-to-office-policy-four-days"
+    },
+    {
+     "name": "HBR — как Microsoft считает «thriving»",
+     "url": "https://hbr.org/2022/06/why-microsoft-measures-employee-thriving-not-engagement"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-12-2100-cs2-c-945000-fps.html",
    "url": "https://geekovski.ru/2026-12-12-2100-cs2-c-945000-fps.html",
    "title": "945 000 FPS: энтузиаст переписал CS2 с нуля",
