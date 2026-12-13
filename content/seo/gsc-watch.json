@@ -1053,9 +1053,9 @@
   "https://geekovski.ru/2026-11-24-1800-ii-slishkom-opasno-vypuskat.html": {
    "coverage": "Страница отправлена и проиндексирована",
    "verdict": "PASS",
-   "crawled": "2026-11-24",
+   "crawled": "2026-12-09",
    "canonical": "https://geekovski.ru/2026-11-24-1800-ii-slishkom-opasno-vypuskat.html",
-   "checked": "2026-12-01"
+   "checked": "2026-12-13"
   },
   "https://geekovski.ru/2026-11-24-2100-tarkov-unity-6.html": {
    "coverage": "Страница отправлена и проиндексирована",
@@ -2589,10 +2589,73 @@
    "crawled": "2026-12-03",
    "canonical": "https://geekovski.ru/xbox-pc-app-redesign.html",
    "checked": "2026-12-12"
+  },
+  "https://geekovski.ru/2026-12-13-0800-xbox-signals.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-13"
+  },
+  "https://geekovski.ru/2026-12-12-1200-duskbloods-data-i-switch-2.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-13"
+  },
+  "https://geekovski.ru/2026-12-12-1500-garri-potter-hbo-serial.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-13"
+  },
+  "https://geekovski.ru/2026-12-12-1800-pura-x-max-global.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-13"
+  },
+  "https://geekovski.ru/2026-12-12-2100-cs2-c-945000-fps.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-13"
+  },
+  "https://geekovski.ru/titles/counter-strike-2.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-13"
+  },
+  "https://geekovski.ru/titles/harry-potter-serial.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-13"
+  },
+  "https://geekovski.ru/titles/metroid-ravenous.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-13"
+  },
+  "https://geekovski.ru/titles/the-duskbloods.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-13"
   }
  },
  "pointer": 0,
- "rounds": 29,
+ "rounds": 30,
  "history": [
   {
    "date": "2026-11-25",
@@ -2737,6 +2800,11 @@
   {
    "date": "2026-12-12",
    "total": 370,
+   "indexed": 100
+  },
+  {
+   "date": "2026-12-13",
+   "total": 379,
    "indexed": 100
   }
  ]

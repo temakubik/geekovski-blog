@@ -8,6 +8,52 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-13-1000-meta-vr-start-million.html",
+   "url": "https://geekovski.ru/2026-12-13-1000-meta-vr-start-million.html",
+   "title": "Meta раздала $1 млн за VR без контроллеров",
+   "summary": "11 декабря Meta назвала 20 победителей конкурса VR Start и разделила между ними $1 млн. К утру 12 декабря поиграть можно было в три проекта: два в магазине и один по ссылке в браузере — остальные семнадцать существуют пока только в видеобзорах.",
+   "date_published": "2026-12-13T10:00:00+03:00",
+   "date_modified": "2026-12-13T10:00:00+03:00",
+   "tags": [
+    "VR"
+   ],
+   "image": "https://geekovski.ru/assets/img/vr-start-cover.jpg",
+   "_sources": [
+    {
+     "name": "VR.org — все 20 победителей и где их взять",
+     "url": "https://vr.org/articles/meta-vr-start-competition-winners-20-projects-two-on-store-2026"
+    },
+    {
+     "name": "VR.org — 2105 заявок на 20 призов",
+     "url": "https://vr.org/articles/meta-vr-start-competition-2105-entries-20-prizes-one-in-three-web-2026"
+    },
+    {
+     "name": "Devpost — условия конкурса и призы",
+     "url": "https://start-developer-competition-26.devpost.com/"
+    },
+    {
+     "name": "VR.org — неделя в VR: награды TGA и скидки",
+     "url": "https://vr.org/articles/this-week-in-vr-2026-12-12"
+    },
+    {
+     "name": "UploadVR — итоги VR Games Showcase",
+     "url": "https://www.uploadvr.com/vr-games-showcase-recap-december-2026/"
+    },
+    {
+     "name": "Lumines — Lumines Arise на Quest 3/3S 14 декабря",
+     "url": "https://lumines.game/2026/12/08/lumines-arise-coming-to-meta-quest-3-s-on-december-14/"
+    },
+    {
+     "name": "Steam — Lumines Arise",
+     "url": "https://store.steampowered.com/app/2370000/Lumines_Arise/"
+    },
+    {
+     "name": "Steam — Little Nightmares VR: Altered Echoes",
+     "url": "https://store.steampowered.com/app/2482940/Little_Nightmares_VR_Altered_Echoes/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-13-0800-xbox-signals.html",
    "url": "https://geekovski.ru/2026-12-13-0800-xbox-signals.html",
    "title": "Утечка: сотрудники Xbox не верят своему руководству",
