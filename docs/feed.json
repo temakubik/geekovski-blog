@@ -8,6 +8,56 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-14-1000-koreya-ii-dlya-vseh.html",
+   "url": "https://geekovski.ru/2026-12-14-1000-koreya-ii-dlya-vseh.html",
+   "title": "Корея запускает бесплатный ИИ для всех",
+   "summary": "14 декабря министерство науки и ИКТ Южной Кореи показало проект «AI for All» — три бесплатных ИИ-сервиса от SK Telecom, KT и Kakao, которые с 15 декабря открываются через приложение, обычный телефон, СМС, KakaoTalk и телевизор. Государство обещает «почти 90 % возможностей платных иностранных сервисов», но независимый индекс ставит модели участников в разы ниже топовых.",
+   "date_published": "2026-12-14T10:00:00+03:00",
+   "date_modified": "2026-12-14T10:00:00+03:00",
+   "tags": [
+    "AI"
+   ],
+   "image": "https://geekovski.ru/assets/img/koreya-ii-gos-kompleks.jpg",
+   "_sources": [
+    {
+     "name": "Reuters / CNA — Южная Корея запускает бесплатный ИИ",
+     "url": "https://www.channelnewsasia.com/east-asia/south-korea-launch-free-ai-service-chatgpt-6714296"
+    },
+    {
+     "name": "Newsis — презентация «모두의 AI»",
+     "url": "https://www.newsis.com/view/NISX20261214_0003907373"
+    },
+    {
+     "name": "DigitalToday — три сервиса и их различия",
+     "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722377"
+    },
+    {
+     "name": "DigitalToday — запуск проекта и его условия",
+     "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722326"
+    },
+    {
+     "name": "Newspim — детали запуска 15 декабря",
+     "url": "https://newspim.com/news/view/20261214000830"
+    },
+    {
+     "name": "JoongAng Economy — функции SKT, KT и Kakao",
+     "url": "https://www.joongangenews.com/news/articleView.html?idxno=570971"
+    },
+    {
+     "name": "eDaily — сервис Kakao TokTok Doctor",
+     "url": "http://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02548566645678520"
+    },
+    {
+     "name": "Donga — правила проекта, GPU и доли корейских моделей",
+     "url": "https://www.donga.com/news/It/article/all/20261203/135139799/1"
+    },
+    {
+     "name": "Artificial Analysis — индекс моделей",
+     "url": "https://artificialanalysis.ai/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-14-0800-silver-palace-zapusk.html",
    "url": "https://geekovski.ru/2026-12-14-0800-silver-palace-zapusk.html",
    "title": "Silver Palace вышла после 35 млн предрегистраций",
