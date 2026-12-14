@@ -138,8 +138,41 @@ def parse_post(path: Path):
         items, body_lines = [], body.splitlines()
     else:
         body_lines = []
+
+    # ---------- подборка: список из body, если в frontmatter стоит `podbor:` ----------
+    # Формат (тот же, что у дайджеста, но пункты нумеруются и имеют пояснение):
+    #
+    #   - rank: 1                      # необязательно: порядок задаётся порядком строк
+    #     title: «Хоттабыч»
+    #     meta: Кино · премьера 1 января · рейтинг 7.4
+    #     why: Почему стоит посмотреть — одно-два предложения.
+    #     slug: hottabych              # внутренний слаг (статья, тайтл, календарь)
+    #     url: https://…               # внешняя ссылка, если своего материала нет
+    podbor_items = []
+    if meta.get("podbor", "").strip().lower() in ("1", "true", "yes", "да"):
+        cur = None
+        for line in body.splitlines():
+            s = line.strip()
+            if not s:
+                continue
+            m = re.match(r"^(-\s+)?(rank|title|meta|why|slug|url|note|source):\s*(.*)$", s)
+            if not m:
+                continue
+            starts = m.group(1) is not None
+            key, val = m.group(2), m.group(3).strip()
+            if key == "title" and (starts or cur is None):
+                cur = {"title": "", "meta": "", "why": "", "slug": "", "url": "",
+                       "note": "", "source": ""}
+                podbor_items.append(cur)
+            if cur is not None:
+                cur[key] = val
+        body_lines = []
+    else:
+        podbor_items = []
+
     return {
         "items": items,
+        "podbor_items": podbor_items,
         "tldr": tldr,
         "kind": kind,
         "slug": slug,
@@ -384,6 +417,7 @@ SIDEBAR_ICONS = {
     "calendar": '<rect x="4" y="5" width="16" height="15"/><path d="M8 3v4m8-4v4M4 10h16m-12 4h2m4 0h2"/>',
     "digests": '<path d="M7 7h13v13H7zM4 17V4h13m-7 7h7m-7 4h7"/>',
     "catalog": '<path d="M3 5h7v15H3zM14 5h4l3 14-4 1zM6 8h2m-2 4h2"/>',
+    "collections": '<path d="M4 7h3v13H4zM10 4h3v16h-3zM16 9h3v11h-3z"/>',
     "collapse": '<path d="M15 6l-6 6 6 6"/>',
 }
 
@@ -403,7 +437,8 @@ def nav(theme, canonical):
                  (CATEGORIES_PATH, "Категории", None, "categories"),
                  ("/calendar/", "Анонсы", None, "calendar"),
                  ("/digests/", "Дайджесты", None, "digests"),
-                 (CATALOG_PATH, "Медиатека", None, "catalog")]
+                 (CATALOG_PATH, "Медиатека", None, "catalog"),
+                 ("/podborki/", "Подборки", None, "collections")]
         route = urllib.parse.urlsplit(canonical or "").path
         section = next((path for path, *_ in links[1:] if route.startswith(path)), "/")
         if route.strip("/") in CAT_NAME:
@@ -1501,6 +1536,37 @@ def archive_page(theme, heading, description, body, crumbs, items=None):
                               ld_itemlist(items, heading) if items else None))
 
 
+def render_podbor_index(posts, theme):
+    """`/podborki/` — витрина всех подборок. Одна страница, карточки как в ленте.
+
+    Подборки — материалы с podbor: true. Сначала свежие; рубрики видны чипом
+    и по ним же считаются группы (без отдельных подстраниц: список короткий).
+    """
+    items = [p for p in posts if (p.get("meta") or {}).get("podbor", "").strip().lower()
+             in ("1", "true", "yes", "да")]
+    intro = ('<p class="lead__intro">Подборки и списки GEEKOVSKI: что смотреть, во что играть и что покупать — '
+             'с датами выхода, ценами и коротким объяснением, почему это стоит внимания. '
+             'Каждая подборка выходит за отдельной картинкой, её можно сохранить в Pinterest '
+             'или поделиться с кем-то, кто ищет именно это.</p>')
+    if items:
+        grid = "editorial-grid" if theme == "editorial" else "grid grid--cards"
+        body = f'<div class="{grid}">' + "\n".join(card(p, theme, heading="h2") for p in items) + '</div>'
+    else:
+        body = ('<p class="lead__empty">Подборки скоро появятся. Пока загляните в '
+                '<a href="/">блог</a> или <a href="/digests/">дайджесты</a>.</p>')
+    content = (f'<main class="wrap archive-page">{breadcrumbs([("Блог", "/"), ("Подборки", "/podborki/")], include_current=False)}'
+               f'<header class="collection-head"><h1>Подборки</h1>{intro}</header>{body}</main>')
+    url = SITE["url"] + "/podborki/"
+    desc = "Подборки GEEKOVSKI: лучшие игры, фильмы и сериалы, подборки техники — с датами, ценами и источниками."
+    return page(title_tag("Подборки — игры, фильмы, сериалы и техника"), desc, content, theme,
+                canonical=url, og_alt="GEEKOVSKI — подборки",
+                jsonld=ldjson(ld_org(), ld_website(), ld_breadcrumb([("Блог", "/"), ("Подборки", "/podborki/")]),
+                              {"@type": "CollectionPage", "@id": url + "#page", "url": url,
+                               "name": "Подборки", "description": desc, "inLanguage": "ru-RU",
+                               "isPartOf": {"@id": WEBSITE_ID}},
+                              ld_itemlist(items, "Подборки GEEKOVSKI") if items else None))
+
+
 def render_archive(months, theme):
     links = "".join(f'<li><a href="{archive_month_path(key)}">{archive_month_name(key)} '
                     f'<span>{len(items)} {plural(len(items), "материал", "материала", "материалов")}</span>'
@@ -1794,7 +1860,160 @@ def related_links(p, posts, exclude_slugs, limit=3):
     return picked[:limit]
 
 
+def podbor_css():
+    """CSS подборок — инлайном в <head> страницы подборки.
+
+    В theme.css правила лучше не складывать: файл большой, и хвост его
+    Chromium разбирает не всегда (см. references/design-system.md).
+    """
+    path = ROOT / "static" / "assets" / "podbor.css"
+    if not path.exists():
+        return ""
+    return "<style>\n%s\n</style>" % path.read_text(encoding="utf-8")
+
+
+def _podbor_link(item):
+    """Куда ведёт пункт подборки: свой материал (статья, тайтл, календарь) или внешний URL."""
+    slug = (item.get("slug") or "").strip()
+    url = (item.get("url") or "").strip()
+    if slug:
+        post = next((x for x in ALL_POSTS if x["slug"] == slug), None)
+        if post and post["kind"] == "digest":
+            return "/digests/%s.html" % slug
+        if post and post["kind"] == "calendar":
+            return "/calendar/"
+        if post:
+            return "/%s.html" % slug
+        if slug in TITLES:
+            return "/titles/%s.html" % slug
+    if url.startswith("http://") or url.startswith("https://"):
+        return url
+    if url.startswith("/"):
+        return url
+    return ""
+
+
+def podbor_items_html(p):
+    """Нумерованный список «N. Название — мета — почему стоит»."""
+    out = []
+    for i, it in enumerate(p.get("podbor_items") or [], 1):
+        title = html.escape(it["title"])
+        href = _podbor_link(it)
+        meta = it.get("meta") or ""
+        meta_html = ('<p class="podbor-item__meta">%s</p>' % html.escape(meta)) if meta else ""
+        why = it.get("why") or ""
+        why_html = ('<p class="podbor-item__why">%s</p>' % md_inline(why)) if why else ""
+        note = it.get("note") or ""
+        note_html = ('<p class="podbor-item__why">%s</p>' % md_inline(note)) if note else ""
+        title_html = ('<a href="%s">%s</a>' % (html.escape(href), title)) if href else title
+        link_html = ""
+        if href and not href.startswith("http"):
+            link_html = '<p class="podbor-item__link"><a href="%s">Читать разбор →</a></p>' % html.escape(href)
+        elif href:
+            link_html = '<p class="podbor-item__link"><a href="%s" rel="nofollow noopener" target="_blank">Источник ↗</a></p>' % html.escape(href)
+        out.append(
+            '<li class="podbor-item">'
+            '<span class="podbor-item__num" aria-hidden="true"></span>'
+            '<div class="podbor-item__body">'
+            '<div class="podbor-item__head"><h2 class="podbor-item__title">%s</h2></div>'
+            '%s%s%s%s'
+            '</div></li>' % (title_html, meta_html, why_html, note_html, link_html)
+        )
+    return "\n".join(out)
+
+
+def render_podbor(p, posts, theme):
+    """Страница подборки: как статья, но с нумерованным списком вместо текста.
+
+    Может быть и без собственного slug (тогда slug = подборка), потому что
+    главное здесь — список. Обложка и пин — как у обычной статьи.
+    """
+    p = dict(p)
+    editorial = theme == "editorial"
+    cat = p["category"]
+    catname = CAT_NAME[cat]
+    path = publication_path(p)
+    cover = ""
+    if p.get("cover"):
+        cover = ('<figure class="post__cover">%s</figure>' %
+                 image_tag(p["cover"], p["meta"].get("cover_alt") or p["title"], priority=True,
+                           sizes="(max-width: 900px) 100vw, 900px"))
+    items_html = podbor_items_html(p)
+    lead = ('<p class="post__lead podbor-lead">%s</p>' % html.escape(p["summary"])) if p.get("summary") else ""
+    note = p["meta"].get("podbor_note") or ""
+    note_html = ('<p class="podbor-note">%s</p>' % md_inline(note)) if note else ""
+    srcs = ""
+    if p["sources"]:
+        srcs = '<section class="sources"><h2>Источники</h2><ol>%s</ol></section>' % "".join(
+            '<li><a href="%s" rel="nofollow noopener" target="_blank">%s</a></li>' % (html.escape(s["url"]), html.escape(s["name"]))
+            if s["url"] else "<li>%s</li>" % html.escape(s["name"]) for s in p["sources"])
+    share = share_block(SITE["url"] + path, p["title"],
+                        SITE["url"] + (p["pin"] or p["cover"]) if (p["pin"] or p["cover"]) else None)
+    tldr = ""
+    if p.get("tldr"):
+        tldr = ('<aside class="tldr"><h2 class="tldr__title">Коротко</h2><ul>%s</ul></aside>'
+                % "".join("<li>%s</li>" % md_inline(x) for x in p["tldr"]))
+    # «По теме» — свежие материалы рубрики подборки, чтобы страница не была тупиком
+    rel_items = [x for x in posts if x["category"] == cat and x["slug"] != p["slug"]][:3]
+    rel = ""
+    if rel_items:
+        grid = "editorial-grid" if editorial else "grid grid--list"
+        rel = '<section class="related podbor-related"><h2>Ещё из рубрики</h2><div class="%s">%s</div></section>' % (
+            grid, "\n".join(card(x, theme) for x in rel_items))
+    more_items = [x for x in posts if x["slug"] != p["slug"]][:4]
+    if more_items:
+        grid = "editorial-grid" if editorial else "grid grid--list"
+        rel += ('<section class="related"><h2>Свежие материалы</h2><div class="%s">%s</div></section>'
+                % (grid, "\n".join(card(x, theme) for x in more_items)))
+    byline = ""
+    _author = AUTHOR_BY_CAT.get(cat)
+    if _author:
+        byline = ('<p class="byline"><img class="byline__pic" src="%s" alt="" width="40" height="40" '
+                  'loading="lazy" decoding="async"><span class="byline__text"><span class="byline__label">Автор</span> '
+                  '<a class="byline__name" href="/avtory/%s.html">%s</a></span></p>'
+                  % (html.escape(_author["avatar"]), _author["slug"],
+                     html.escape(_author["full_name"] or _author["name"])))
+    content = """<main class="wrap post-page">
+{back}
+<article class="post cat-{cat}">
+  <header class="post__head">
+    <div class="post__meta"><a class="chip chip--solid cat-{cat}" href="/{cat}/">{catname}</a>
+    <span class="podbor-kicker">Подборка</span></div>
+    <h1>{title}</h1>
+    {lead}
+    {byline}
+  </header>
+  <div class="reading-layout">
+    {cover}
+    <div class="reading-text">{tldr}
+      <ol class="podbor-list">{items}</ol>
+      {note}
+      {srcs}
+      {share}
+    </div>
+  </div>
+</article>
+{rel}
+</main>""".format(
+        back=breadcrumbs([("Блог", "/"), ("Подборки", "/podborki/"), (catname, f'/{cat}/'), (p["title"], path)], include_current=False) if editorial else back_link("Назад", f'/{cat}/'),
+        cat=cat, catname=html.escape(catname), title=html.escape(p["title"]), lead=lead,
+        byline=byline, cover=cover, tldr=tldr, items=items_html, note=note_html,
+        srcs=srcs, share=share, rel=rel,
+    )
+    og = SITE["url"] + p["cover"] if p.get("cover") else None
+    url = SITE["url"] + path
+    return page(p["meta"].get("seo_title") or title_tag(p["title"]),
+                article_description(p), content, theme, og_image=og, canonical=url,
+                og_type="article", article=p, og_alt=p["title"],
+                head_extra=preload_cover_tag(p["cover"]) + podbor_css(),
+                robots=ROBOTS_NOINDEX if is_service(p) else ROBOTS_INDEX,
+                jsonld=ldjson(ld_org(), ld_website(), ld_article(p, url),
+                              ld_breadcrumb([("Блог", "/"), (catname, f'/{cat}/'), (p["title"], path)])))
+
+
 def render_post(p, posts, theme):
+    if (p.get("meta", {}).get("podbor") or "").strip().lower() in ("1", "true", "yes", "да"):
+        return render_podbor(p, posts, theme)
     more = contextual_links(p, posts)
     _more_slugs = {x["slug"] for x in more}
     related = related_links(p, posts, _more_slugs, limit=3)
@@ -2395,20 +2614,26 @@ def _pin_text(text, limit):
 
 
 def pinterest_selection(posts, now=None):
-    """Свежие материалы с вертикальным пином на диске — по одной ленте на рубрику."""
+    """Что уходит в Pinterest-ленты.
+
+    Свежие материалы с вертикальным пином на диске (окно PINTEREST_WINDOW_DAYS)
+    плюс все подборки с `podbor: true` — вечнозелёные списки, ради которых
+    канал и заводится, независимо от даты. Лента обновляется при каждой
+    пересборке, Пинтерест забирает новое в течение суток.
+    """
     now = now or datetime.now()
     floor = now - timedelta(days=PINTEREST_WINDOW_DAYS)
     picked = []
     for p in posts:
         if p["kind"] != "post" or p["draft"]:
             continue
-        if not (floor <= p["date"] <= now):
-            continue
         rel = p.get("pin") or ""
         path = ROOT / "static" / rel.replace("/assets/", "", 1)
         if not rel or not path.exists():
             continue
-        picked.append(p)
+        evergreen = (p.get("meta") or {}).get("podbor", "").strip().lower() in ("1", "true", "yes", "да")
+        if evergreen or (floor <= p["date"] <= now):
+            picked.append(p)
     return sorted(picked, key=lambda p: p["date"], reverse=True)
 
 
@@ -2577,6 +2802,11 @@ def sitemap(posts, digests=None, titles=None, with_calendar=False, authors=None,
         urls.extend(author_entries)
 
     # архив и служебные страницы
+    # подборки — витрина под Pinterest: дата = последняя обновлённая подборка
+    pod_latest = max((p.get("updated") or p["date"] for p in live
+                      if (p.get("meta") or {}).get("podbor", "").strip().lower() in ("1", "true", "yes", "да")),
+                     default=None)
+    urls.append(entry(SITE["url"] + "/podborki/", day(pod_latest)))
     if archive_keys:
         urls.append(entry(SITE["url"] + "/archive/", day(latest)))
         for key in archive_keys:
@@ -2665,6 +2895,7 @@ def llms_txt(posts, digests, titles=None, authors=None):
         out.append("- [%s](%s/%s/): %d %s" % (name, SITE["url"], c, len(items),
                                               plural(len(items), "материал", "материала", "материалов")))
     out += ["- [Дайджесты](%s/digests/): короткие выпуски новостей" % SITE["url"],
+            "- [Подборки](%s/podborki/): списки «что смотреть, во что играть, что купить» с датами и ценами" % SITE["url"],
             "- [Календарь анонсов](%s/calendar/): подтверждённые даты релизов игр, фильмов и сериалов" % SITE["url"],
             "- [Каталог тайтлов](%s%s): карточки игр, фильмов, сериалов и гаджетов" % (SITE["url"], CATALOG_PATH)]
     if authors:
@@ -2929,6 +3160,9 @@ def build(theme, out_dir, content_dir=None):
     NAV_COUNTS["titles"] = len(TITLES)
     NAV_COUNTS["calendars"] = sum(1 for e in cal_entries if e["day"] >= datetime.now().date())
     (out / "index.html").write_text(render_index(posts, theme, digests, cal_entries), encoding="utf-8")
+    pod_dir = out / "podborki"
+    pod_dir.mkdir(exist_ok=True)
+    (pod_dir / "index.html").write_text(render_podbor_index(posts, theme), encoding="utf-8")
     archive_dir = out / "archive"
     archive_dir.mkdir(exist_ok=True)
     (archive_dir / "index.html").write_text(render_archive(months, theme), encoding="utf-8")

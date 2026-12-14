@@ -1,0 +1,141 @@
+/* Подборки: страница-список под Pinterest.
+   Рендерится инлайном в <head> страницы подборки (podbor_css()), поэтому не
+   зависит от сборки theme.css. Цвета — только токены темы: --text, --muted,
+   --panel, --line, --accent, --cat (рубрика приходит классом cat-<slug> на
+   <article class="post cat-…">). Литеральных светлых/тёмных цветов нет:
+   тема бывает и светлой, и тёмной (data-mode="dark"). */
+
+.podbor-lead {
+  max-width: 760px;
+  margin: 0 0 28px;
+  font: var(--fs-lead, 1.25rem)/1.5 var(--font-text, inherit);
+  color: var(--muted);
+}
+
+.podbor-kicker {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font: 400 var(--fs-meta, 0.75rem)/1 var(--font-caps, inherit);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  vertical-align: middle;
+}
+
+.podbor-list {
+  list-style: none;
+  counter-reset: pb;
+  margin: 40px 0;
+  padding: 0;
+  display: grid;
+  gap: 14px;
+}
+
+.podbor-item {
+  counter-increment: pb;
+  display: grid;
+  grid-template-columns: 78px minmax(0, 1fr);
+  gap: 18px;
+  padding: 18px 20px 18px 18px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--panel);
+  align-items: start;
+}
+
+.podbor-item__num {
+  font-family: var(--font-display, inherit);
+  font-weight: var(--fw-display, 700);
+  font-size: clamp(40px, 4.6vw, 56px);
+  line-height: .9;
+  letter-spacing: -.03em;
+  color: var(--cat, var(--accent));
+  font-variant-numeric: tabular-nums;
+}
+
+.podbor-item__num::before {
+  content: counter(pb, decimal-leading-zero);
+}
+
+.podbor-item__body {
+  min-width: 0;
+}
+
+.podbor-item__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 12px;
+  margin: 0 0 6px;
+}
+
+.podbor-item__title {
+  margin: 0;
+  font-size: clamp(22px, 2.2vw, 30px);
+  line-height: var(--lh-snug, 1.2);
+  color: var(--text);
+}
+
+.podbor-item__title a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.podbor-item__title a:hover {
+  text-decoration: underline;
+}
+
+.podbor-item__meta {
+  margin: 0 0 8px;
+  font: 400 var(--fs-meta, 0.78rem)/1.4 var(--font-caps, inherit);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.podbor-item__why {
+  margin: 0 0 6px;
+  color: var(--text);
+  max-width: 68ch;
+  font-size: var(--fs-body, 1rem);
+  line-height: 1.5;
+}
+
+.podbor-item__link {
+  margin: 0;
+  font-size: var(--fs-small, 0.9rem);
+  color: var(--muted);
+}
+
+.podbor-item__link a {
+  color: var(--accent);
+}
+
+.podbor-note {
+  max-width: 720px;
+  margin: 0 0 36px;
+  padding: 16px 18px;
+  border-left: 3px solid var(--cat, var(--accent));
+  background: var(--bg);
+  border-radius: 0 12px 12px 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.podbor-related {
+  margin-top: 8px;
+}
+
+@media (max-width: 640px) {
+  .podbor-item {
+    grid-template-columns: 56px minmax(0, 1fr);
+    gap: 12px;
+    padding: 14px;
+  }
+  .podbor-item__num {
+    font-size: 34px;
+  }
+}

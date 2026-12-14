@@ -8,6 +8,142 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-14-2100-gemini-agent-odin-chat.html",
+   "url": "https://geekovski.ru/2026-12-14-2100-gemini-agent-odin-chat.html",
+   "title": "Gemini стала агентом: звонки в магазины и покупки",
+   "summary": "14 декабря Google открыла в Gemini вкладку Agent — один непрерывный чат, который читает Gmail и календарь, сам звонит в магазины, следит за ценами и платит через Google Pay в пределах заданного бюджета. Бесплатно новинка работает в США, Канаде, Австралии и Южной Корее; Великобританию и ЕЭЗ Google в список не включила.",
+   "date_published": "2026-12-14T21:00:00+03:00",
+   "date_modified": "2026-12-14T21:00:00+03:00",
+   "tags": [
+    "AI"
+   ],
+   "image": "https://geekovski.ru/assets/img/gemini-agent-2026.jpg",
+   "_sources": [
+    {
+     "name": "Google — анонс нового Gemini agent",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+    },
+    {
+     "name": "Google — новые возможности Gemini Live",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
+    },
+    {
+     "name": "CNBC — Google переделывает агента Gemini",
+     "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html"
+    },
+    {
+     "name": "TechCrunch — новый агент Gemini против Muse и Instinct",
+     "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+    },
+    {
+     "name": "9to5Google — вкладка Agent в приложении Gemini",
+     "url": "https://9to5google.com/2026/12/14/gemini-app-agent/"
+    },
+    {
+     "name": "Wired — Google отвечает на Muse",
+     "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/"
+    },
+    {
+     "name": "The Verge — Spark стал Tasks и стал бесплатным",
+     "url": "https://www.theverge.com/tech/1035756/google-spark-ai-tasks-free"
+    }
+   ]
+  },
+  {
+   "id": "https://geekovski.ru/luchshie-igry-2026.html",
+   "url": "https://geekovski.ru/luchshie-igry-2026.html",
+   "title": "Лучшие игры 2026 года: 10 тайтлов, которые стоит пройти",
+   "summary": "Десять игр 2026 года, которые заслуживают места в списке «надо пройти»: GTA VI, DOOM: The Dark Ages, Crimson Desert, Monster Hunter Wilds, CONTROL Resonant, Marvel Cosmic Invasion и другие. Все — с платформами и коротким объяснением, почему именно они.",
+   "date_published": "2026-12-14T18:50:00+03:00",
+   "date_modified": "2026-12-14T18:50:00+03:00",
+   "tags": [
+    "PC-игры"
+   ],
+   "image": "https://geekovski.ru/assets/img/igry-2026-podbor.jpg",
+   "_sources": [
+    {
+     "name": "Rockstar Games — GTA VI",
+     "url": "https://www.rockstargames.com/VI"
+    },
+    {
+     "name": "Bethesda — DOOM: The Dark Ages",
+     "url": "https://bethesda.net"
+    },
+    {
+     "name": "Pearl Abyss — Crimson Desert",
+     "url": "https://crimsondesert.pearlabyss.com"
+    },
+    {
+     "name": "Capcom — Monster Hunter Wilds",
+     "url": "https://www.monsterhunter.com/wilds/"
+    },
+    {
+     "name": "Remedy — CONTROL Resonant",
+     "url": "https://www.remedygames.com"
+    }
+   ]
+  },
+  {
+   "id": "https://geekovski.ru/luchshie-filmy-novogodnie-prazdniki.html",
+   "url": "https://geekovski.ru/luchshie-filmy-novogodnie-prazdniki.html",
+   "title": "Что посмотреть на Новый год: 10 фильмов декабря и января",
+   "summary": "Десять фильмов, которые выходят на новогодние каникулы и сразу после них: от «Хоттабыча» и «Чебурашки 3» до «Мстителей: Судный день» и «Бункера» с Пенелопой Крус. Только подтверждённые даты.",
+   "date_published": "2026-12-14T18:45:00+03:00",
+   "date_modified": "2026-12-14T18:45:00+03:00",
+   "tags": [
+    "Кино"
+   ],
+   "image": "https://geekovski.ru/assets/img/filmy-novogod-2026.jpg",
+   "_sources": [
+    {
+     "name": "ПрофиСинема — премьеры января 2027",
+     "url": "https://proficinema.com/news/detail.php?ID=466046"
+    },
+    {
+     "name": "Мосфильм — музыка к «Хоттабычу»",
+     "url": "https://mosfilm.ru/about/news/na-mosfilme-zapisyvayut-muzyku-k-filmu-khottabych"
+    },
+    {
+     "name": "BG — «Бункер»",
+     "url": "https://bg.ru/bg/weekend/weekend-news/34119-bunker"
+    },
+    {
+     "name": "Film.ru — премьеры декабря 2026",
+     "url": "https://www.film.ru/soon/russia-12-2026"
+    }
+   ]
+  },
+  {
+   "id": "https://geekovski.ru/luchshie-serialy-novyj-god.html",
+   "url": "https://geekovski.ru/luchshie-serialy-novyj-god.html",
+   "title": "Сериалы на новогодние праздники: 10 премьер декабря и января",
+   "summary": "Десять сериальных премьер, ради которых стоит сесть у экрана на каникулах — от «Гарри Поттера» на HBO и «Голода» Netflix до «Асоки» и «Задачи трёх тел» в январе. Все даты — из подтверждённых анонсов платформ.",
+   "date_published": "2026-12-14T18:40:00+03:00",
+   "date_modified": "2026-12-14T18:40:00+03:00",
+   "tags": [
+    "Сериалы"
+   ],
+   "image": "https://geekovski.ru/assets/img/serialy-novogod-2026.jpg",
+   "_sources": [
+    {
+     "name": "HBO — «Гарри Поттер», сезон 1",
+     "url": "https://www.hbo.com"
+    },
+    {
+     "name": "Netflix Tudum — «Задача трёх тел»",
+     "url": "https://www.netflix.com/tudum/articles/3-body-problem-season-2-teaser"
+    },
+    {
+     "name": "StarWars.com — «Асока», сезон 2",
+     "url": "https://www.starwars.com/news/ahsoka-season-2"
+    },
+    {
+     "name": "Variety — The Pitt, сезон 3",
+     "url": "https://variety.com/2026/tv/news/the-pitt-season-3-release-date-hbo-max-1236958110/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-14-1800-universal-2-mlrd-ssha.html",
    "url": "https://geekovski.ru/2026-12-14-1800-universal-2-mlrd-ssha.html",
    "title": "Universal первой взяла $2 млрд в прокате США",
