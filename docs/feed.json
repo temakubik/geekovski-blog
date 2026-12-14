@@ -8,6 +8,52 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-14-1500-xbox-achivka-gta6-bany.html",
+   "url": "https://geekovski.ru/2026-12-14-1500-xbox-achivka-gta6-bany.html",
+   "title": "Xbox отменил баны за ачивку GTA 6",
+   "summary": "14 декабря Xbox Support признала, что системы модерации ошибочно блокировали аккаунты игроков GTA VI: достижение за вторую главу с бранным названием само публиковалось в ленте активности, другие игроки жаловались на него, а двухдневное ограничение получал владелец профиля. Компания говорит, что выпустила исправление и снимает баны, но не называет ни числа пострадавших, ни судьбу страйков.",
+   "date_published": "2026-12-14T15:00:00+03:00",
+   "date_modified": "2026-12-14T15:00:00+03:00",
+   "tags": [
+    "Xbox"
+   ],
+   "image": "https://geekovski.ru/assets/img/xbox-achivka-gta6-cover.jpg",
+   "_sources": [
+    {
+     "name": "The Verge — Xbox отменяет блокировки за достижение GTA VI",
+     "url": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban"
+    },
+    {
+     "name": "Windows Central — разбор волны блокировок и настройки приватности",
+     "url": "https://www.windowscentral.com/gaming/xbox/xbox-is-banning-users-for-no-reason-this-time-for-a-gta-6-achievement-update"
+    },
+    {
+     "name": "DTF — Xbox подтвердила ошибку",
+     "url": "https://dtf.ru/gameindustry/5472504-xbox-priznala-oshibku-v-blokirovke-polzovateley-iz-za-gta-vi"
+    },
+    {
+     "name": "Dexerto — ответ Xbox и детали достижения",
+     "url": "https://www.dexerto.com/gta/xbox-responds-as-gta-6-players-get-banned-for-completing-missions-3436383"
+    },
+    {
+     "name": "PowerUpGaming — официальное признание и реакция игроков",
+     "url": "https://powerupgaming.co.uk/2026/12/14/xbox-incorrect-communication-bans-gta-6-achievement"
+    },
+    {
+     "name": "Eurogamer — похожий случай с Baldur's Gate 3 в 2024 году",
+     "url": "https://www.eurogamer.net/baldurs-gate-3-devs-working-with-microsoft-to-sort-annoying-and-uncool-xbox-bans"
+    },
+    {
+     "name": "PC Gamer — правила Xbox для записей и баны в Baldur's Gate 3",
+     "url": "https://www.pcgamer.com/larian-and-microsoft-working-to-address-annoying-and-uncool-xbox-account-bans-caused-by-the-unfortunate-combination-of-baldurs-gate-3s-notorious-horniness-and-automatic-gameplay-uploads"
+    },
+    {
+     "name": "Playground.ru — Microsoft снимает блокировки",
+     "url": "https://playground.ru/gta_6/news/microsoft_priznala_oshibochnye_blokirovki_igrokov_gta_vi_na_xbox_za_poluchenie_syuzhetnogo_dostizheniya-1899414"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-14-1200-poe2-958-tysyach.html",
    "url": "https://geekovski.ru/2026-12-14-1200-poe2-958-tysyach.html",
    "title": "Path of Exile 2 собрала 958 тысяч игроков разом",
