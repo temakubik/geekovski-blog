@@ -8,6 +8,52 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-14-0800-silver-palace-zapusk.html",
+   "url": "https://geekovski.ru/2026-12-14-0800-silver-palace-zapusk.html",
+   "title": "Silver Palace вышла после 35 млн предрегистраций",
+   "summary": "Elementa открыла серверы Silver Palace 14 декабря в 06:00 мск — бесплатной детективной action-RPG на Unreal Engine 5 для PS5, ПК, iOS и Android. Издатель заявляет 35 млн предрегистраций, фокусный пятизвёздочный персонаж гарантирован за 100 круток, но базовый шанс в релизе вдвое ниже, чем был в бете.",
+   "date_published": "2026-12-14T08:00:00+03:00",
+   "date_modified": "2026-12-14T08:00:00+03:00",
+   "tags": [
+    "PlayStation"
+   ],
+   "image": "https://geekovski.ru/assets/img/silver-palace-gorod.jpg",
+   "_sources": [
+    {
+     "name": "Games Press — пресс-релиз о запуске",
+     "url": "https://www.gamespress.com/Silver-Palace-Officially-Launches-Today"
+    },
+    {
+     "name": "Elementa — официальный сайт Silver Palace",
+     "url": "https://silverpalace.elementagames.com/en-us"
+    },
+    {
+     "name": "PlayStation Store — страница Silver Palace",
+     "url": "https://store.playstation.com/en-us/concept/10015692"
+    },
+    {
+     "name": "GachaFans — запуск, серверы, место на диске, привязка аккаунта",
+     "url": "https://gachafans.com/ru/silver-palace/news/launch-time-december-14-pre-download-open"
+    },
+    {
+     "name": "GachaFans — баннеры запуска: ставки и гарантии",
+     "url": "https://gachafans.com/silver-palace/news/launch-banners-cinderella-rates-and-pity"
+    },
+    {
+     "name": "Game Chosun — динамика предрегистраций: 15, 30 и 35 млн",
+     "url": "https://www.gamechosun.co.kr/webzine/article/view.php?no=228830"
+    },
+    {
+     "name": "Game8 — впечатления по бете «Dichotomy»",
+     "url": "https://game8.co/reviews/silver-palace/silver-palace-review-dichotomy-beta-test"
+    },
+    {
+     "name": "iXBT Games — предзагрузка и описание игры",
+     "url": "https://ixbt.games/news/2026/12/13/ubiica-genshin-impact-s-viktorianskim-anturazem-startovala-predzagruzka-silver-palace.html"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-13-2100-unreal-engine-5-9-eula.html",
    "url": "https://geekovski.ru/2026-12-13-2100-unreal-engine-5-9-eula.html",
    "title": "Unreal Engine 5.9: Epic разрешила публиковать форки движка",
