@@ -8,6 +8,76 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-14-1200-poe2-958-tysyach.html",
+   "url": "https://geekovski.ru/2026-12-14-1200-poe2-958-tysyach.html",
+   "title": "Path of Exile 2 собрала 958 тысяч игроков разом",
+   "summary": "Утром 14 декабря по Новой Зеландии Grinding Gear Games объявила, что в Path of Exile 2 одновременно играли 958 тысяч человек на всех платформах — почти миллион. На Steam третий день подряд рос рекорд: 682 105 игроков 13 декабря, на 103 536 больше, чем в раннем доступе; очереди, краши на PS5 и восемь хотфиксов за трое суток бесплатному запуску 1.0 не помешали.",
+   "date_published": "2026-12-14T12:00:00+03:00",
+   "date_modified": "2026-12-14T12:00:00+03:00",
+   "tags": [
+    "PC-игры"
+   ],
+   "image": "https://geekovski.ru/assets/img/poe2-rekord-cover.jpg",
+   "_sources": [
+    {
+     "name": "Grinding Gear Games — объявление о 958 000 игроков",
+     "url": "https://pathofexile2.com/news/6727"
+    },
+    {
+     "name": "Grinding Gear Games — ход полного релиза и хотфиксы",
+     "url": "https://pathofexile2.com/en/news/1758"
+    },
+    {
+     "name": "Grinding Gear Games — FAQ полного релиза",
+     "url": "https://pathofexile2.com/news/93"
+    },
+    {
+     "name": "Steam — страница Path of Exile 2",
+     "url": "https://store.steampowered.com/app/2694490/Path_of_Exile_2/"
+    },
+    {
+     "name": "Steam News (SteamDB) — пик 682 105 игроков",
+     "url": "https://store.steampowered.com/news/group/4777282/view/539965477266391721"
+    },
+    {
+     "name": "Inven Global — Kakao Games подтвердила 958 000 игроков",
+     "url": "https://www.invenglobal.com/articles/29952/path-of-exile-2-hits-958000-global-concurrent-players-following-official-launch"
+    },
+    {
+     "name": "GameFragger — очереди, краши на PS5 и первые хотфиксы",
+     "url": "https://gamefragger.com/multiplatform/action-rpg/path-of-exile-2-10-launch-day-login-queues-ps5-crashes-and-three-hotfixes-in-the-first-ten-hours-a30317"
+    },
+    {
+     "name": "poe2.mgn.gg — сводка хотфиксов 1.0",
+     "url": "https://poe2.mgn.gg/1-0-patch-notes"
+    },
+    {
+     "name": "GameFlash — проблемы PS5 не закрыты",
+     "url": "https://gameflash.net/article/path-of-exile-2-launch-draws-five-hotfixes-as-ps5-league-crashes-persist"
+    },
+    {
+     "name": "Insider Gaming — 682 тысячи игроков на Steam",
+     "url": "https://insider-gaming.com/path-of-exile-2-surpasses-682k-steam-players-with-1-0-launch/"
+    },
+    {
+     "name": "Output Lag — день релиза и сравнение с первой игрой",
+     "url": "https://outputlag.com/news/path-of-exile-2-1-0-launch-hits-572900-on-steam-2-5-times-path-of-exile-1s-best-day/"
+    },
+    {
+     "name": "GameBeacon — место в чарте Steam и контекст рекорда",
+     "url": "https://gamebeacon.co/path-of-exile-2-steam-record-682105-players/"
+    },
+    {
+     "name": "Steam Dashboard — онлайн перед релизом",
+     "url": "https://steamdb.com/en/steam/path-of-exile-2-steam-record"
+    },
+    {
+     "name": "Playground.ru — сводка по рекорду",
+     "url": "https://www.playground.ru/path_of_exile_2/news/na_vyhodnyh_path_of_exile_2_zapustili_pochti_million_chelovek_odnovremenno-1899379"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-14-1000-koreya-ii-dlya-vseh.html",
    "url": "https://geekovski.ru/2026-12-14-1000-koreya-ii-dlya-vseh.html",
    "title": "Корея запускает бесплатный ИИ для всех",
