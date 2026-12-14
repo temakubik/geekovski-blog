@@ -8,6 +8,68 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-14-1800-universal-2-mlrd-ssha.html",
+   "url": "https://geekovski.ru/2026-12-14-1800-universal-2-mlrd-ssha.html",
+   "title": "Universal первой взяла $2 млрд в прокате США",
+   "summary": "14 декабря Universal Film объявила, что первой из студий перешагнула $2 млрд в прокате США и Канады за 2026 год — во второй раз в истории после 2015-го. Рубеж взяли три больших фильма и пять премьер на первом месте, но впереди у Disney «Мстители: Судный день», и спор за первое место по итогам года не решён.",
+   "date_published": "2026-12-14T18:00:00+03:00",
+   "date_modified": "2026-12-14T18:00:00+03:00",
+   "tags": [
+    "Кино"
+   ],
+   "image": "https://geekovski.ru/assets/img/universal-2mlrd-odyssey.jpg",
+   "_sources": [
+    {
+     "name": "NBCUniversal — пресс-релиз о $2 млрд в Северной Америке",
+     "url": "https://www.nbcuniversal.com/article/universal-film-surpasses-2-billion-domestic-box-office-becoming-first-studio-reach-milestone-2026"
+    },
+    {
+     "name": "Deadline — первая студия с $2 млрд и оговорка про Focus",
+     "url": "https://deadline.com/2026/12/box-office-universal-2026-1237249106/"
+    },
+    {
+     "name": "Variety — разбор рубежа и сравнение с 2015 годом",
+     "url": "https://variety.com/2026/film/box-office/universal-domestic-box-office-odyssey-super-mario-obsession-1236973337/"
+    },
+    {
+     "name": "The Hollywood Reporter — пять премьер на первом месте и цитата Джима Орра",
+     "url": "https://www.hollywoodreporter.com/movies/movie-news/universal-first-studio-2-billion-2026-domestic-box-office-1236775592/"
+    },
+    {
+     "name": "NBCUniversal — $5 млрд мировых сборов 25 сентября",
+     "url": "https://www.nbcuniversal.com/article/universal-film-sails-past-5-billion-global-box-office-becoming-first-studio-reach-milestone-2026"
+    },
+    {
+     "name": "NBCUniversal — $3 млрд международных сборов 31 августа",
+     "url": "https://nbcuniversal.com/article/universal-becomes-first-studio-2026-cross-3-billion-international-box-office"
+    },
+    {
+     "name": "NBCUniversal — возврат «Одиссеи» в кинотеатры 11 декабря",
+     "url": "https://www.nbcuniversal.com/article/universal-pictures-announces-theatrical-re-release-christopher-nolans-odyssey"
+    },
+    {
+     "name": "Deadline — итоги 2015 года ($2,446 млрд)",
+     "url": "https://deadline.com/2016/01/2015-11-billion-domestic-box-office-star-wars-universal-disney-1201674121/"
+    },
+    {
+     "name": "Box Office Mojo — касса 2015 года по фильмам",
+     "url": "https://www.boxofficemojo.com/article/ed3210740740/"
+    },
+    {
+     "name": "NBCUniversal — «Obsession» и рекорд Focus Features",
+     "url": "https://www.nbcuniversal.com/article/obsession-crosses-200m-globally-becomes-focus-features-highest-grossing-film-all-time"
+    },
+    {
+     "name": "Screendollars — путь домашнего проката к $10 млрд",
+     "url": "https://screendollars.com/blog/editorials/road-to-10-billion-box-office-dunesday/"
+    },
+    {
+     "name": "WDWNT — контекст «Судного дня»",
+     "url": "https://wdwnt.com/2026/12/universal-reaches-2-billion-domestic-box-office-milestone-for-the-first-time-since-2015/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-14-1500-xbox-achivka-gta6-bany.html",
    "url": "https://geekovski.ru/2026-12-14-1500-xbox-achivka-gta6-bany.html",
    "title": "Xbox отменил баны за ачивку GTA 6",
