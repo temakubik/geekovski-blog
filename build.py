@@ -697,6 +697,10 @@ YANDEX_VERIFICATION = "acc866b9b963f469"
 GOOGLE_VERIFICATION = "uUeHD2KQz6pOgp63U6-2QRPlFduyGq86nMIWJnW7u10"
 ZEN_VERIFICATION = "fcazccy74hGDyQJiYWhzVO7N3Kee8a2dhQQxuO7BiCeonKzNJ8udV93xNXeCPUpJ"
 BING_VERIFICATION = "33ABC2041F579485D300D1B060C62DD0"
+# Pinterest → Settings → Claimed accounts → Claim website → «HTML tag»:
+# вставить content сюда, сборка сама положит <meta name="p:domain_verify"> в <head>.
+# Без подтверждённого домена штатная автопубликация из RSS не подключается.
+PINTEREST_VERIFICATION = ""
 
 ORG_ID = SITE["url"] + "/#organization"
 WEBSITE_ID = SITE["url"] + "/#website"
@@ -1108,6 +1112,8 @@ def verify_meta():
         tags.append('<meta name="zen-verification" content="%s" />' % ZEN_VERIFICATION)
     if BING_VERIFICATION:
         tags.append('<meta name="msvalidate.01" content="%s" />' % BING_VERIFICATION)
+    if PINTEREST_VERIFICATION:
+        tags.append('<meta name="p:domain_verify" content="%s" />' % PINTEREST_VERIFICATION)
     return "\n".join(tags)
 
 
@@ -2200,20 +2206,26 @@ def _feed_abs(fragment):
     return re.sub(r'\b(src|href)="/(?!/)', r'\1="%s/' % SITE["url"], fragment)
 
 
-def _feed_cover(p):
-    """<enclosure> и <media:content> обложки.
+def _feed_cover(p, key="cover", single=False):
+    """<enclosure> и <media:content> картинки записи.
 
     Без них лента выглядит списком строк: превью в Telegram-ботах и агрегаторах
     (в том числе Дзен-РСС) строится из enclosure, а не из ссылки на статью.
+    `key` выбирает поле frontmatter: cover (16:9) или pin (вертикаль 1000×1500
+    для Pinterest). `single=True` — только enclosure: Пинтерест делает пин из
+    каждой картинки записи, и две ссылки на один файл в одном item лишние.
     """
-    if not p["cover"]:
+    rel = p.get(key) or ""
+    if not rel:
         return ""
-    path = ROOT / "static" / p["cover"].replace("/assets/", "", 1)
+    path = ROOT / "static" / rel.replace("/assets/", "", 1)
     length = path.stat().st_size if path.exists() else 0
     mime = _MIME.get(path.suffix.lower(), "image/jpeg")
-    url = html.escape(SITE["url"] + p["cover"], quote=True)
-    return ('<enclosure url="%s" length="%d" type="%s"/>'
-            '<media:content url="%s" medium="image" type="%s"/>' % (url, length, mime, url, mime))
+    url = html.escape(SITE["url"] + rel, quote=True)
+    closure = '<enclosure url="%s" length="%d" type="%s"/>' % (url, length, mime)
+    if single:
+        return closure
+    return closure + '<media:content url="%s" medium="image" type="%s"/>' % (url, mime)
 
 
 def _feed_html(p):
@@ -2241,7 +2253,7 @@ def _feed_html(p):
 
 
 def rss(posts, title=None, path="", self_name="rss.xml", limit=None, with_content=None,
-        desc=None):
+        desc=None, image_key="cover", single_image=False):
     """RSS 2.0: канал сайта (rss.xml), канал дайджестов (feed.xml) и лента автора.
 
     self-ссылка, lastBuildDate, рубрика, автор и полный текст — минимум, по
@@ -2261,7 +2273,7 @@ def rss(posts, title=None, path="", self_name="rss.xml", limit=None, with_conten
                  "<dc:creator>%s</dc:creator>" % html.escape(byline),
                  "<category>%s</category>" % html.escape(CAT_NAME.get(p["category"]) or p["category"]),
                  "<description>%s</description>" % html.escape(p["summary"] or plain(p["body"], 300)),
-                 _feed_cover(p)]
+                 _feed_cover(p, image_key, single_image)]
         full = _feed_html(p) if with_content else ""
         if full:
             chunk.append("<content:encoded>%s</content:encoded>" % html.escape(full))
@@ -2338,6 +2350,83 @@ def vk_feed(posts):
     return rss(vk_selection(posts), title="%s — для ВКонтакте" % SITE["title"],
                self_name="vk.xml", limit=VK_FEED_LIMIT,
                with_content=VK_FEED_FULL_TEXT)
+
+
+# ---------- Pinterest: отдельная RSS-лента на каждую доску ----------
+#
+# У Пинтереста есть штатная автопубликация из RSS (Business-аккаунт →
+# Settings → Create Pins in bulk → Connect RSS feed), и лента там привязывается
+# к ОДНОЙ доске. Поэтому на каждую рубрику — своя лента: блог пишет статью,
+# лента меняется, Пинтерест в течение суток делает из записи пин на нужной
+# доске. Работает без приложения разработчика и без ревью (в отличие от API,
+# который стартует в Trial и виден только автору).
+#
+# Что важно для этой ленты: ровно одна картинка в записи — вертикальный пин
+# 1000×1500 (Пинтерест делает пин из каждой картинки item'а, поэтому
+# content:encoded и обложка 16:9 сюда не идут), ссылка на статью на своём
+# (подтверждённом) домене, заголовок до 100 символов, описание до 500.
+# Главный rss.xml Пинтересту не отдавать: там полный текст с десятками картинок
+# и 40 записей — он зальёт архив и нарежет пинов из каждого кадра.
+PINTEREST_WINDOW_DAYS = 3   # окно: при подключении ленты Пинтерест заберёт
+                            # только свежее, а не весь архив (6 статей/сутки →
+                            # ~18 записей на все ленты разом)
+PINTEREST_FEED_LIMIT = 10
+PINTEREST_BOARDS = {
+    "xbox": "Xbox: игры и новости",
+    "switch": "Nintendo Switch: игры и новости",
+    "playstation": "PlayStation: игры и новости",
+    "pc": "PC-игры: релизы и новости",
+    "vr": "VR-игры и шлемы",
+    "gadgets": "Гаджеты и техника",
+    "kino": "Кино: что посмотреть",
+    "serialy": "Сериалы: что посмотреть",
+    "ai": "Нейросети и ИИ",
+}
+
+
+def _pin_text(text, limit):
+    """Текст для пина: одна строка без markdown, не длиннее лимита."""
+    s = re.sub(r"\s+", " ", text or "").strip()
+    s = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", s)
+    s = s.replace("**", "").replace("__", "")
+    if len(s) > limit:
+        s = s[:limit - 1].rsplit(" ", 1)[0].rstrip(",;:.-—– ") + "…"
+    return s
+
+
+def pinterest_selection(posts, now=None):
+    """Свежие материалы с вертикальным пином на диске — по одной ленте на рубрику."""
+    now = now or datetime.now()
+    floor = now - timedelta(days=PINTEREST_WINDOW_DAYS)
+    picked = []
+    for p in posts:
+        if p["kind"] != "post" or p["draft"]:
+            continue
+        if not (floor <= p["date"] <= now):
+            continue
+        rel = p.get("pin") or ""
+        path = ROOT / "static" / rel.replace("/assets/", "", 1)
+        if not rel or not path.exists():
+            continue
+        picked.append(p)
+    return sorted(picked, key=lambda p: p["date"], reverse=True)
+
+
+def pinterest_feed(posts, category, now=None):
+    """pinterest/<рубрика>.xml — лента под одну доску Пинтереста."""
+    items = []
+    for p in pinterest_selection(posts, now):
+        if p["category"] != category:
+            continue
+        item = dict(p)
+        item["title"] = _pin_text(p["title"], 95)
+        item["summary"] = _pin_text(p["summary"] or plain(p["body"], 400), 480)
+        items.append(item)
+    name = PINTEREST_BOARDS.get(category, CAT_NAME.get(category, category))
+    return rss(items[:PINTEREST_FEED_LIMIT], title="%s — %s" % (SITE["title"], name),
+               self_name="pinterest/%s.xml" % category, limit=PINTEREST_FEED_LIMIT,
+               with_content=False, desc=CAT_DESCRIPTION.get(category, SITE["tagline"]),
+               image_key="pin", single_image=True)
 
 
 DZEN_WINDOW_DAYS = 3
@@ -2863,6 +2952,10 @@ def build(theme, out_dir, content_dir=None):
     # windows-1251 — русские заголовки приезжают «РѕС‚Р±РёР»Р°СЃСЊ». BOM
     # заставляет читать поток как UTF-8. Для обычных читалок он безвреден.
     (out / "vk.xml").write_text("\ufeff" + vk_feed(posts), encoding="utf-8")
+    pdir = out / "pinterest"
+    pdir.mkdir(exist_ok=True)
+    for c, _name in CATS:
+        (pdir / ("%s.xml" % c)).write_text(pinterest_feed(posts, c), encoding="utf-8")
     dgdir = out / "digests"
     dgdir.mkdir(exist_ok=True)
     (dgdir / "index.html").write_text(render_digests_index(digests, theme), encoding="utf-8")
@@ -3945,6 +4038,11 @@ if __name__ == "__main__":
         print("тонкий контент: %d статей короче 600 слов (не блокер, но растёт медленнее)" % len(thin))
     vk_items = vk_selection(ps)
     print("vk.xml: %d анонсов (%s)" % (len(vk_items), ", ".join(p["slug"] for p in vk_items)))
+    pin_items = pinterest_selection(ps)
+    pin_by_cat = collections.Counter(p["category"] for p in pin_items)
+    print("pinterest: %d пинов в %d лентах (%s)" % (
+        len(pin_items), len(pin_by_cat),
+        ", ".join("%s=%d" % kv for kv in sorted(pin_by_cat.items())) or "пусто"))
     # WebP-копии рождаются во время рендера, то есть уже после первого копирования
     # static/img → out/assets/img. Досыпаем их в собранный сайт.
     webp_src = ROOT / "static" / "img"
