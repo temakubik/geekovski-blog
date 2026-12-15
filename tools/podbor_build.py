@@ -61,10 +61,10 @@ def parse(spec_text):
             continue
         m = re.match(r"^- title:\s*(.+)$", s)
         if m:
-            cur = {"title": m.group(1).strip(), "meta": "", "why": "", "slug": "", "url": ""}
+            cur = {"title": m.group(1).strip(), "meta": "", "why": "", "slug": "", "url": "", "ru": ""}
             items.append(cur)
             continue
-        m = re.match(r"^(meta|why|slug|url|note):\s*(.+)$", s)
+        m = re.match(r"^(meta|why|slug|url|note|ru):\s*(.+)$", s)
         if m and cur is not None:
             cur[m.group(1)] = m.group(2).strip()
             continue
@@ -93,6 +93,8 @@ def emit(fm, items, note):
     out.append("")
     for it in items:
         out.append("- title: %s" % it["title"])
+        if it.get("ru"):
+            out.append("  ru: %s" % it["ru"])
         if it.get("meta"):
             out.append("  meta: %s" % it["meta"])
         if it.get("why"):

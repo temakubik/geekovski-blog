@@ -2726,10 +2726,80 @@
    "crawled": "",
    "canonical": "",
    "checked": "2026-12-14"
+  },
+  "https://geekovski.ru/2026-12-15-0800-zvyozdnyj-put-hbo-kurtzman.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-15"
+  },
+  "https://geekovski.ru/2026-12-14-1200-poe2-958-tysyach.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-15"
+  },
+  "https://geekovski.ru/2026-12-14-1500-xbox-achivka-gta6-bany.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-15"
+  },
+  "https://geekovski.ru/2026-12-14-1800-universal-2-mlrd-ssha.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-15"
+  },
+  "https://geekovski.ru/2026-12-14-2100-gemini-agent-odin-chat.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-15"
+  },
+  "https://geekovski.ru/luchshie-filmy-novogodnie-prazdniki.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-15"
+  },
+  "https://geekovski.ru/luchshie-igry-2026.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-15"
+  },
+  "https://geekovski.ru/luchshie-serialy-novyj-god.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-15"
+  },
+  "https://geekovski.ru/podborki/": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-15"
+  },
+  "https://geekovski.ru/titles/marvel-cosmic-invasion.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-15"
   }
  },
  "pointer": 0,
- "rounds": 33,
+ "rounds": 34,
  "history": [
   {
    "date": "2026-11-25",
@@ -2894,6 +2964,11 @@
   {
    "date": "2026-12-14",
    "total": 390,
+   "indexed": 100
+  },
+  {
+   "date": "2026-12-15",
+   "total": 400,
    "indexed": 100
   }
  ]
