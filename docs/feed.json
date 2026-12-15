@@ -8,6 +8,48 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-15-1800-palworld-side-by-side.html",
+   "url": "https://geekovski.ru/2026-12-15-1800-palworld-side-by-side.html",
+   "title": "Palworld 1.1: боссы башен переходят на твою сторону",
+   "summary": "15 декабря Pocketpair выпустила первое крупное обновление Palworld со времён полного релиза — v1.1 Side by Side. Всех боссов башен теперь можно завербовать в напарники, в игре появились 22 новых скина палов, «Экстремальная» сложность и квест на уникального пала Astralym, а сама игра в тот же день вышла в Epic Games Store.",
+   "date_published": "2026-12-15T18:00:00+03:00",
+   "date_modified": "2026-12-15T18:00:00+03:00",
+   "tags": [
+    "PC-игры"
+   ],
+   "image": "https://geekovski.ru/assets/img/palworld-side-by-side-cover.jpg",
+   "_sources": [
+    {
+     "name": "Pocketpair — обновление Side by Side вышло",
+     "url": "https://www.pocketpair.jp/en/game-news/palworld-side-by-side-is-out-now/"
+    },
+    {
+     "name": "Steam News — полный список изменений v1.1",
+     "url": "https://store.steampowered.com/news/app/1623730/view/674013973523203753"
+    },
+    {
+     "name": "Pocketpair — выход в Epic Games Store",
+     "url": "https://www.pocketpair.jp/en/game-news/palworld-launches-on-the-epic-games-store-december-15"
+    },
+    {
+     "name": "Steam — страница Palworld",
+     "url": "https://store.steampowered.com/app/1623730/Palworld/"
+    },
+    {
+     "name": "DTF — обзор изменений и скидка 30 %",
+     "url": "https://dtf.ru/games/5474609-obnovlenie-palworld-verbovka-bossov-novye-obliky-i-uroven-slozhnosti"
+    },
+    {
+     "name": "Playground.ru — первый крупный патч после релиза",
+     "url": "https://playground.ru/palworld/news/palworld_poluchila_pervoe_krupnoe_obnovlenie_posle_reliza_teper_mozhno_priruchit_bossov_bashen_i_mnogoe_drugoe-1899730"
+    },
+    {
+     "name": "GamingTrend — вербовка боссов и скидка",
+     "url": "https://www.gamingtrend.com/news/palworlds-side-by-side-update-lets-you-recruit-the-tower-bosses-on-december-15"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-15-1500-oneplus-turbo-7.html",
    "url": "https://geekovski.ru/2026-12-15-1500-oneplus-turbo-7.html",
    "title": "OnePlus Turbo 7: вентилятор на спине",
