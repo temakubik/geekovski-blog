@@ -8,6 +8,56 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-15-1500-oneplus-turbo-7.html",
+   "url": "https://geekovski.ru/2026-12-15-1500-oneplus-turbo-7.html",
+   "title": "OnePlus Turbo 7: вентилятор на спине",
+   "summary": "17 декабря OnePlus покажет в Китае Turbo 7 и Turbo 7 Pro. У старшей модели Snapdragon 8 Gen 5, экран 165 Гц с разгоном до 185 Гц в отдельных играх и съёмный кулер Wind God Armor на 32 грамма, у младшей — первая в истории OnePlus батарея на 10 000 мАч. Цены компания держит в секрете до презентации.",
+   "date_published": "2026-12-15T15:00:00+03:00",
+   "date_modified": "2026-12-15T15:00:00+03:00",
+   "tags": [
+    "Гаджеты"
+   ],
+   "image": "https://geekovski.ru/assets/img/oneplus-turbo-7-cover.jpg",
+   "_sources": [
+    {
+     "name": "iXBT — дата презентации, характеристики Turbo 7 и Turbo 7 Pro",
+     "url": "https://ixbt.com/news/2026/12/14/samaia-bolsaia-batareia-v-istorii-oneplus-100-vattnaia-zariadka-200-mp-ip69-i-185-gc-smartfony-oneplus-turbo-7-pro-i-oneplus-turbo-7-predstaviat-17-dekabria.html"
+    },
+    {
+     "name": "iXBT — лабораторный тест 184,27 FPS, температура и кулер",
+     "url": "https://ixbt.com/live/mobile/oneplus-turbo-7-pro-uderzhal-184-kadra-v-sekundu-za-tri-chasa-igry.html"
+    },
+    {
+     "name": "iXBT — внешний вид Turbo 7 Pro со съёмным кулером",
+     "url": "https://ixbt.com/live/mobile/oneplus-turbo-7-pro-zasvetilsya-s-ventilyatorom-na-spine-ohlazhdenie-sdelali-semnym.html"
+    },
+    {
+     "name": "iXBT — что известно о Turbo 7 Pro",
+     "url": "https://ixbt.com/live/mobile/oneplus-turbo-7-pro-vyydet-s-vneshnim-kulerom-i-metallicheskoy-ramkoy-chto-uzhe-izvestno.html"
+    },
+    {
+     "name": "Notebookcheck — кулер Wind God Armor и частота 185 Гц",
+     "url": "https://www.notebookcheck.net/OnePlus-reveals-clip-on-cooling-fan-for-its-next-gaming-phone.1473807.0.html"
+    },
+    {
+     "name": "Techtember — 10 000 мАч и 80 Вт у Turbo 7, итоги тизеров",
+     "url": "https://techtember.news/article/oneplus-turbo-7-series-launches-december-17-china-turbo-7-pro-snapdragon-8-gen-5-185hz-display-clip-on-fan-turbo-7-10000mah-december-14/"
+    },
+    {
+     "name": "DGL — презентация 17 декабря, 10 000 мАч и кулер в комплекте",
+     "url": "https://www.dgl.ru/technique/smartphones/oneplus-turbo-7-data-vyhoda.html"
+    },
+    {
+     "name": "FoneArena — дата запуска и официальные тизеры",
+     "url": "https://www.fonearena.com/blog/498681/oneplus-turbo-7-launch-date.html"
+    },
+    {
+     "name": "GSMArena — vivo S70 с батареей 8 000 мАч",
+     "url": "https://www.gsmarena.com/vivo_s70_and_s70_flagship_edition_debut_with_8000mah_batteries-news-75911.php"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-15-1200-mstiteli-sudnyj-den-pervye-otzyvy.html",
    "url": "https://geekovski.ru/2026-12-15-1200-mstiteli-sudnyj-den-pervye-otzyvy.html",
    "title": "«Мстители: Судный день»: первые отзывы — Дум хорош, фильм спорный",

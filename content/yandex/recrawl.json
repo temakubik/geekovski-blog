@@ -448,5 +448,55 @@
   "at": "2026-12-14 11:22",
   "task": "8887ce80-f797-11f1-b898-cbfe79d628e1",
   "status": 202
+ },
+ "2026-12-01-1200-xbox-series-x-deficit": {
+  "at": "2026-12-15 11:20",
+  "task": "737803b0-f860-11f1-b306-cbfe79d628e1",
+  "status": 202
+ },
+ "2026-12-15-1000-deepseek-v41-flash-1214": {
+  "at": "2026-12-15 11:21",
+  "task": "7c530340-f860-11f1-b0ce-9d947cc03195",
+  "status": 202
+ },
+ "2026-12-15-0800-zvyozdnyj-put-hbo-kurtzman": {
+  "at": "2026-12-15 11:21",
+  "task": "7de62660-f860-11f1-b0ce-9d947cc03195",
+  "status": 202
+ },
+ "luchshie-serialy-novyj-god": {
+  "at": "2026-12-15 11:21",
+  "task": "7f7cf300-f860-11f1-b306-cbfe79d628e1",
+  "status": 202
+ },
+ "luchshie-igry-2026": {
+  "at": "2026-12-15 11:21",
+  "task": "81b7eee0-f860-11f1-b306-cbfe79d628e1",
+  "status": 202
+ },
+ "luchshie-filmy-novogodnie-prazdniki": {
+  "at": "2026-12-15 11:21",
+  "task": "85ffaab0-f860-11f1-b0ce-9d947cc03195",
+  "status": 202
+ },
+ "2026-12-14-2100-gemini-agent-odin-chat": {
+  "at": "2026-12-15 11:21",
+  "task": "88d22ba0-f860-11f1-b0ce-9d947cc03195",
+  "status": 202
+ },
+ "2026-12-14-1800-universal-2-mlrd-ssha": {
+  "at": "2026-12-15 11:21",
+  "task": "8ba018b0-f860-11f1-b306-cbfe79d628e1",
+  "status": 202
+ },
+ "2026-12-14-1500-xbox-achivka-gta6-bany": {
+  "at": "2026-12-15 11:21",
+  "task": "8fd732b0-f860-11f1-b306-cbfe79d628e1",
+  "status": 202
+ },
+ "2026-12-14-1200-poe2-958-tysyach": {
+  "at": "2026-12-15 11:21",
+  "task": "92f78580-f860-11f1-b306-cbfe79d628e1",
+  "status": 202
  }
 }
