@@ -8,6 +8,60 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-15-0800-zvyozdnyj-put-hbo-kurtzman.html",
+   "url": "https://geekovski.ru/2026-12-15-0800-zvyozdnyj-put-hbo-kurtzman.html",
+   "title": "«Звёздный путь» уходит на HBO: конец эпохи Куртцмана",
+   "summary": "14 декабря Deadline сообщил со ссылкой на источники, что новый сериал по «Звёздному пути» готовят для HBO, а не для Paramount+, — впервые за десятилетие франшиза меняет телевизионный дом. В тот же день стало известно, что Алекс Куртцман, пятнадцать лет отвечавший за «Звёздный путь» на ТВ, уходит из CBS Studios по истечении контракта.",
+   "date_published": "2026-12-15T08:00:00+03:00",
+   "date_modified": "2026-12-15T08:00:00+03:00",
+   "tags": [
+    "Сериалы"
+   ],
+   "image": "https://geekovski.ru/assets/img/trek-kurtzman-nycc.jpg",
+   "_sources": [
+    {
+     "name": "Deadline — эксклюзив о новом сериале для HBO",
+     "url": "https://deadline.com/2026/12/star-trek-series-hbo-development-1237248859/"
+    },
+    {
+     "name": "Deadline — Алекс Куртцман уходит из CBS Studios",
+     "url": "https://deadline.com/2026/12/alex-kurtzman-leaving-cbs-studios-star-trek-whats-next-1237248890/"
+    },
+    {
+     "name": "Variety — уход Куртцмана и итоги 15 лет",
+     "url": "https://variety.com/2026/tv/news/star-trek-alex-kurtzman-exit-cbs-studios-deal-end-2026-1236974074"
+    },
+    {
+     "name": "The Hollywood Reporter — восемь проектов Куртцмана",
+     "url": "https://www.hollywoodreporter.com/tv/tv-news/star-trek-alex-kurtzman-leaving-cbs-studios-1236776312"
+    },
+    {
+     "name": "TrekCore — подробности отчёта Deadline и отказ от комментариев",
+     "url": "https://blog.trekcore.com/2026/12/star-trek-television-development-headed-for-hbo"
+    },
+    {
+     "name": "Skydance — пресс-релиз о завершении покупки Warner Bros. Discovery",
+     "url": "https://ir.skydance.com/news-releases/news-release-details/paramount-completes-acquisition-warner-bros-discovery-creating"
+    },
+    {
+     "name": "The Verge — закрытие сделки на $110 млрд",
+     "url": "https://www.theverge.com/entertainment/1005480/paramount-warner-bros-discovey-merger-closed"
+    },
+    {
+     "name": "ScreenRant — финальный сезон «Академии Звёздного флота»",
+     "url": "https://screenrant.com/star-trek-starfleet-academy-season-2-explained"
+    },
+    {
+     "name": "ScreenRant — финальные сезоны и 26 оставшихся эпизодов",
+     "url": "https://screenrant.com/star-trek-26-episodes-strange-new-worlds-starfleet-academy"
+    },
+    {
+     "name": "ScreenRant — новый фильм Голдстайна и Дэйли",
+     "url": "https://screenrant.com/star-trek-new-movie-different-timeline-not-jj-abrams-kelvin-no-legacy-characters"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-14-2100-gemini-agent-odin-chat.html",
    "url": "https://geekovski.ru/2026-12-14-2100-gemini-agent-odin-chat.html",
    "title": "Gemini стала агентом: звонки в магазины и покупки",
