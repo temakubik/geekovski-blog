@@ -8,6 +8,72 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-15-1200-mstiteli-sudnyj-den-pervye-otzyvy.html",
+   "url": "https://geekovski.ru/2026-12-15-1200-mstiteli-sudnyj-den-pervye-otzyvy.html",
+   "title": "«Мстители: Судный день»: первые отзывы — Дум хорош, фильм спорный",
+   "summary": "14 декабря в Intuit Dome в Инглвуде прошла мировая премьера «Мстителей: Судного дня». Первые реакции смешанные: Роберта Дауни-младшего в роли Доктора Дума хвалят почти все, а сам фильм называют и «перезапуском, который нужен киновселенной», и «перегруженным фансервисом». Полные рецензии выйдут 15 декабря.",
+   "date_published": "2026-12-15T12:00:00+03:00",
+   "date_modified": "2026-12-15T12:00:00+03:00",
+   "tags": [
+    "Кино"
+   ],
+   "image": "https://geekovski.ru/assets/img/sudnyj-den-dum-zakat.jpg",
+   "_sources": [
+    {
+     "name": "Variety — первые реакции и цитаты критиков",
+     "url": "https://variety.com/2026/film/news/avengers-doomsday-first-reactions-robert-downey-jr-1236973793/"
+    },
+    {
+     "name": "The Hollywood Reporter — подборка реакций и прогноз сборов",
+     "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-first-reactions-1236776874/"
+    },
+    {
+     "name": "Comic Basics — сводка отзывов, дата выхода рецензий, «Дюнсдей»",
+     "url": "https://www.comicbasics.com/avengers-doomsday-first-reactions-are-in-robert-downey-jr-s-doctor-doom-steals-the-spotlight-but-overall-response-is-mixed/"
+    },
+    {
+     "name": "Variety — фото с премьеры и список гостей",
+     "url": "https://variety.com/gallery/avengers-doomsday-premiere-photos-robert-downey-jr-chris-evans/"
+    },
+    {
+     "name": "TheWrap — зелёная дорожка и последняя роль Патрика Стюарта",
+     "url": "https://www.thewrap.com/culture-lifestyle/culture/avengers-doomsday-premiere-photos-red-carpet/"
+    },
+    {
+     "name": "The Disney Scoop — Руссо посвятил премьеру Патрику Стюарту",
+     "url": "https://thedisneyscoop.com/joe-russo-dedicates-avengers-doomsday-patrick-stewart-la-premiere-video/"
+    },
+    {
+     "name": "The Disney Scoop — трансляция премьеры в Disney+",
+     "url": "https://thedisneyscoop.com/disney-plus-livestream-avengers-doomsday-world-premiere-december-14/"
+    },
+    {
+     "name": "ABC7 — цитаты Эванса, Хемсворта и Лю с дорожки",
+     "url": "https://6abc.com/post/avengers-doomsday-stars-celebrate-world-premiere-intuit-dome-inglewood/20164444"
+    },
+    {
+     "name": "Lifestyles News Agency — слова Дауни-младшего на премьере",
+     "url": "https://lifenewsagency.com/avengers-assemble-doomsday-stars-take-the-stage-and-greet-fans-at-world-premiere-in-los-angeles"
+    },
+    {
+     "name": "Disney UK Press — дата выхода в Британии, состав и эмбарго",
+     "url": "https://press.disney.co.uk/news/the-all-star-cast-of-marvel-studios-avengers-doomsday-unite-in-london-for-uk-photocall"
+    },
+    {
+     "name": "Variety — открытое письмо братьев Руссо с просьбой не спойлерить",
+     "url": "https://variety.com/2026/film/news/avengersdoomsday-russo-brothers-ask-fans-not-spoil-1236969871/"
+    },
+    {
+     "name": "Shazoo — время снятия эмбарго на рецензии",
+     "url": "https://shazoo.ru/2026/12/01/194929/embargo-na-recenzii-mstitelej-snimut-za-neskolko-casov-do-premernyx-pokazov"
+    },
+    {
+     "name": "Cybersport — дата проката в СНГ и рекорд трейлера",
+     "url": "https://cybersport.metaratings.ru/news/finalnyj-trejler-mstitelej-sudnyj-den-stal-samym-populyarnym-v-istorii-disney-674423/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-15-1000-deepseek-v41-flash-1214.html",
    "url": "https://geekovski.ru/2026-12-15-1000-deepseek-v41-flash-1214.html",
    "title": "DeepSeek V4.1 Flash: открытая модель почти догнала GPT-6.2",
