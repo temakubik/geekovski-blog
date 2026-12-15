@@ -2,8 +2,8 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/"><channel><title>GEEKOVSKI — Nintendo Switch: игры и новости</title><link>https://geekovski.ru/</link>
 <description>Игры для Nintendo Switch и Switch 2, обновления консолей и новости Nintendo.</description><language>ru</language>
 <copyright>© GEEKOVSKI — Nintendo Switch: игры и новости</copyright>
-<lastBuildDate>Tue, 15 Dec 2026 19:36:18 +0300</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 21:00:00 +0300</lastBuildDate>
 <generator>GEEKOVSKI build.py</generator>
 <atom:link href="https://geekovski.ru/pinterest/switch.xml" rel="self" type="application/rss+xml"/>
 <image><url>https://geekovski.ru/assets/img/icon-512.png</url><title>GEEKOVSKI — Nintendo Switch: игры и новости</title><link>https://geekovski.ru/</link></image>
-</channel></rss>
+<item><title>Nintendo закрывает eShop для клонов и ИИ-шлака</title><link>https://geekovski.ru/2026-12-15-2100-nintendo-eshop-pravila.html</link><guid isPermaLink="true">https://geekovski.ru/2026-12-15-2100-nintendo-eshop-pravila.html</guid><pubDate>Tue, 15 Dec 2026 21:00:00 +0300</pubDate><dc:creator>Марк Стрельцов</dc:creator><category>Nintendo Switch</category><description>Nintendo обновила правила контента для eShop: с 6 января 2027 года игры с повторяющимися ассетами, клоны чужих франшиз и конвейерные серии почти одинаковых релизов можно скрыть из выдачи, снять с продажи или закрыть вместе с аккаунтом издателя. Генеративный ИИ в тексте правил не упомянут, но именно им объясняют, откуда взялась эта волна.</description><enclosure url="https://geekovski.ru/assets/img/2026-12-15-2100-nintendo-eshop-pravila-pin.jpg" length="176824" type="image/jpeg"/></item></channel></rss>

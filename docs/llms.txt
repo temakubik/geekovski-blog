@@ -8,12 +8,12 @@
 - Язык: русский (ru-RU), часовой пояс материалов — MSK (UTC+3).
 - Формат: самостоятельные разборы новостей и дайджесты; у каждого материала перечислены источники, мнение автора помечено отдельно от факта.
 - Ленты и карты: https://geekovski.ru/rss.xml (RSS), https://geekovski.ru/feed.json (JSON), https://geekovski.ru/sitemap.xml (sitemap), https://geekovski.ru/news-sitemap.xml (News sitemap).
-- Полный корпус текстов (337 материалов): https://geekovski.ru/llms-full.txt
+- Полный корпус текстов (338 материалов): https://geekovski.ru/llms-full.txt
 
 ## Рубрики
 
 - [Xbox](https://geekovski.ru/xbox/): 27 материалов
-- [Nintendo Switch](https://geekovski.ru/switch/): 23 материала
+- [Nintendo Switch](https://geekovski.ru/switch/): 24 материала
 - [PlayStation](https://geekovski.ru/playstation/): 37 материалов
 - [PC-игры](https://geekovski.ru/pc/): 61 материал
 - [VR](https://geekovski.ru/vr/): 10 материалов
@@ -29,11 +29,12 @@
 ## Авторы
 
 - [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 118 материалов; лента автора — https://geekovski.ru/avtory/seva.xml
-- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 158 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
+- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 159 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
 - [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 61 материал; лента автора — https://geekovski.ru/avtory/anya.xml
 
-## Свежие материалы (последние 30 из 337)
+## Свежие материалы (последние 30 из 338)
 
+- [Nintendo закрывает eShop для клонов и ИИ-шлака](https://geekovski.ru/2026-12-15-2100-nintendo-eshop-pravila.html): Nintendo обновила правила контента для eShop: с 6 января 2027 года игры с повторяющимися ассетами, клоны чужих франшиз и конвейерные серии почти одинаковых релизов можно скрыть из выдачи, снять с продажи или закрыть вместе с аккаунтом издателя. Генеративный ИИ в тексте правил не упомянут, но именно им объясняют, откуда взялась эта волна. (15.12.2026)
 - [Palworld 1.1: боссы башен переходят на твою сторону](https://geekovski.ru/2026-12-15-1800-palworld-side-by-side.html): 15 декабря Pocketpair выпустила первое крупное обновление Palworld со времён полного релиза — v1.1 Side by Side. Всех боссов башен теперь можно завербовать в напарники, в игре появились 22 новых скина палов, «Экстремальная» сложность и квест на уникального пала Astralym, а сама игра в тот же день вышла в Epic Games Store. (15.12.2026)
 - [OnePlus Turbo 7: вентилятор на спине](https://geekovski.ru/2026-12-15-1500-oneplus-turbo-7.html): 17 декабря OnePlus покажет в Китае Turbo 7 и Turbo 7 Pro. У старшей модели Snapdragon 8 Gen 5, экран 165 Гц с разгоном до 185 Гц в отдельных играх и съёмный кулер Wind God Armor на 32 грамма, у младшей — первая в истории OnePlus батарея на 10 000 мАч. Цены компания держит в секрете до презентации. (15.12.2026)
 - [«Мстители: Судный день»: первые отзывы — Дум хорош, фильм спорный](https://geekovski.ru/2026-12-15-1200-mstiteli-sudnyj-den-pervye-otzyvy.html): 14 декабря в Intuit Dome в Инглвуде прошла мировая премьера «Мстителей: Судного дня». Первые реакции смешанные: Роберта Дауни-младшего в роли Доктора Дума хвалят почти все, а сам фильм называют и «перезапуском, который нужен киновселенной», и «перегруженным фансервисом». Полные рецензии выйдут 15 декабря. (15.12.2026)
@@ -63,11 +64,10 @@
 - [Netflix снимет антологию Cyberpunk с Кеану Ривзом](https://geekovski.ru/2026-12-11-2100-cyberpunk-night-city-stories.html): Ночью на The Game Awards Netflix и CD Projekt RED объявили Cyberpunk: Night City Stories — восемь самостоятельных анимационных эпизодов от семи студий, премьера в 2027 году. Кеану Ривз снова озвучит Джонни Сильверхенда в эпизоде про турне SAMURAI. (11.12.2026)
 - [Дополнение Sea of Sorrow к Silksong вышло бесплатно](https://geekovski.ru/2026-12-11-1800-silksong-sea-of-sorrow.html): 11 декабря в 18:00 по Москве Hollow Knight: Silksong получила первое большое дополнение Sea of Sorrow — бесплатно на всех платформах, где есть игра. Что в нём есть, как его включить и чего Team Cherry до сих пор не сказала. (11.12.2026)
 - [Claude Duet открыли для 153 стран, Европа ждёт](https://geekovski.ru/2026-12-11-1500-claude-duet-153-strany.html): 10 декабря Anthropic сняла лист ожидания и вывела персонального агента Claude Duet из тестового режима — приложение для iOS, Android, Mac и веба, планы Pro, Max, Ultra и Team, 153 страны. Европа, Британия и Швейцария в релиз не вошли, и сроков для них компания не называет. (11.12.2026)
-- [Умные очки Google вышли: Gemini хвалят, камеру ругают](https://geekovski.ru/2026-12-11-1200-google-ochki-obzory.html): 10 декабря Intelligent Eyewear от Google, Samsung, Warby Parker и Gentle Monster поступили в продажу, и в тот же день вышли первые полные обзоры. Обозреватели почти единодушны: Gemini в очках умнее Meta AI, а вот камера, громкость и софт на старте получились первым поколением со всеми оговорками. (11.12.2026)
 
 ## Архив и служебное
 
-- [Полный текст всех 337 материалов](https://geekovski.ru/llms-full.txt)
+- [Полный текст всех 338 материалов](https://geekovski.ru/llms-full.txt)
 - [Архив публикаций по месяцам](https://geekovski.ru/archive/)
 - [Архив дайджестов](https://geekovski.ru/digests/)
 - [О сайте и правила редакции](https://geekovski.ru/about.html)

@@ -8,6 +8,60 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-15-2100-nintendo-eshop-pravila.html",
+   "url": "https://geekovski.ru/2026-12-15-2100-nintendo-eshop-pravila.html",
+   "title": "Nintendo закрывает eShop для клонов и ИИ-шлака",
+   "summary": "Nintendo обновила правила контента для eShop: с 6 января 2027 года игры с повторяющимися ассетами, клоны чужих франшиз и конвейерные серии почти одинаковых релизов можно скрыть из выдачи, снять с продажи или закрыть вместе с аккаунтом издателя. Генеративный ИИ в тексте правил не упомянут, но именно им объясняют, откуда взялась эта волна.",
+   "date_published": "2026-12-15T21:00:00+03:00",
+   "date_modified": "2026-12-15T21:00:00+03:00",
+   "tags": [
+    "Nintendo Switch"
+   ],
+   "image": "https://geekovski.ru/assets/img/eshop-pravila-cover.jpg",
+   "_sources": [
+    {
+     "name": "GamesIndustry.biz — новые правила eShop и дата вступления",
+     "url": "https://gamesindustry.biz/nintendo-to-crack-down-on-misleading-and-low-quality-eshop-games-from-january"
+    },
+    {
+     "name": "Game Developer — проверка подлинности скриншота",
+     "url": "https://gamedeveloper.com/console/nintendo-appears-to-update-eshop-guidelines-to-bar-extremely-low-effort-games"
+    },
+    {
+     "name": "Kotaku — полный текст правил и разбор",
+     "url": "https://kotaku.com/nintendo-makes-a-big-move-in-its-ongoing-war-with-eshop-slop-2001008525"
+    },
+    {
+     "name": "Polygon — критерии и примеры клонов",
+     "url": "https://www.polygon.com/nintendo-switch-eshop-content-guidelines-copycat-slop"
+    },
+    {
+     "name": "Eurogamer — как eShop менял чарты в 2025 году",
+     "url": "https://eurogamer.net/nintendo-alters-switch-eshop-charts-ranking-to-deprioritise-shovelware"
+    },
+    {
+     "name": "Eurogamer — жалобы авторов Unpacking на клоны",
+     "url": "https://eurogamer.net/unpacking-developer-calls-out-nintendo-after-reporting-cheap-fakes-on-its-eshop"
+    },
+    {
+     "name": "GamesChart — доля релизов Steam с ИИ-дисклеймером",
+     "url": "https://gameschart.com/guides/steam-ai-games-next-fest-filter/"
+    },
+    {
+     "name": "Fortune — 83 % ноябрьских релизов Steam не набрали 10 игроков",
+     "url": "https://fortune.com/2026/12/02/steam-ai-slop-video-games-independent-developers/"
+    },
+    {
+     "name": "Kotaku — рост ИИ-шлака в Steam на 500 %",
+     "url": "https://kotaku.com/steams-ai-slop-problem-is-up-500-percent-even-if-nobodys-playing-2001002633"
+    },
+    {
+     "name": "Gamenotif — дата и отсутствие комментария Nintendo",
+     "url": "https://www.gamenotif.com/en/news/nintendo-eshop-shovelware-rules"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-15-1800-palworld-side-by-side.html",
    "url": "https://geekovski.ru/2026-12-15-1800-palworld-side-by-side.html",
    "title": "Palworld 1.1: боссы башен переходят на твою сторону",
