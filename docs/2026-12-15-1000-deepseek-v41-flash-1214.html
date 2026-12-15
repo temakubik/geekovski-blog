@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="editorial">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DeepSeek V4.1 Flash: открытая модель почти догнала GPT-6.2</title>
+<meta name="description" content="14 декабря DeepSeek выкатила чекпоинт V4.1-Flash-1214 под прежним именем deepseek-flash — та же архитектура и та же MIT-лицензия">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<link rel="canonical" href="https://geekovski.ru/2026-12-15-1000-deepseek-v41-flash-1214.html">
+<meta property="og:title" content="DeepSeek V4.1 Flash: открытая модель почти догнала GPT-6.2">
+<meta property="og:description" content="14 декабря DeepSeek выкатила чекпоинт V4.1-Flash-1214 под прежним именем deepseek-flash — та же архитектура и та же MIT-лицензия">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GEEKOVSKI">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:url" content="https://geekovski.ru/2026-12-15-1000-deepseek-v41-flash-1214.html">
+<meta property="og:image" content="https://geekovski.ru/assets/img/deepseek-v41-cover.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="DeepSeek V4.1 Flash: открытая модель почти догнала GPT-6.2">
+<meta name="twitter:image" content="https://geekovski.ru/assets/img/deepseek-v41-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DeepSeek V4.1 Flash: открытая модель почти догнала GPT-6.2">
+<meta name="twitter:description" content="14 декабря DeepSeek выкатила чекпоинт V4.1-Flash-1214 под прежним именем deepseek-flash — та же архитектура и та же MIT-лицензия">
+<meta property="article:published_time" content="2026-12-15T10:00:00+03:00">
+<meta property="article:modified_time" content="2026-12-15T10:00:00+03:00">
+<meta property="article:section" content="AI">
+<meta property="article:author" content="Всеволод Гринёв">
+<!--  — бренд-набор 2026-11-13: абсолютные URL и чистый SVG в корне по рекомендациям
+     Яндекса; при следующей замене знака поднять версионированное имя .ico. -->
+<link rel="icon" href="https://geekovski.ru/favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="icon" href="https://geekovski.ru/favicon-geekovski.ico" type="image/x-icon" sizes="16x16 32x32 48x48 64x64 128x128 256x256">
+<link rel="shortcut icon" href="https://geekovski.ru/favicon-geekovski.ico" type="image/x-icon">
+<link rel="icon" type="image/png" sizes="32x32" href="https://geekovski.ru/assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="https://geekovski.ru/assets/img/favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="https://geekovski.ru/assets/img/favicon-96.png">
+<link rel="icon" type="image/png" sizes="120x120" href="https://geekovski.ru/assets/img/favicon-120.png">
+<link rel="icon" type="image/png" sizes="192x192" href="https://geekovski.ru/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="https://geekovski.ru/assets/img/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#F1F4F9">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="GEEKOVSKI">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="yandex-verification" content="acc866b9b963f469">
+<meta name="google-site-verification" content="uUeHD2KQz6pOgp63U6-2QRPlFduyGq86nMIWJnW7u10">
+<meta name="zen-verification" content="fcazccy74hGDyQJiYWhzVO7N3Kee8a2dhQQxuO7BiCeonKzNJ8udV93xNXeCPUpJ" />
+<meta name="msvalidate.01" content="33ABC2041F579485D300D1B060C62DD0" />
+<link rel="alternate" type="application/rss+xml" title="GEEKOVSKI — лента" href="/rss.xml">
+<link rel="alternate" type="application/rss+xml" title="GEEKOVSKI — дайджесты" href="/feed.xml">
+<link rel="alternate" type="application/feed+json" title="GEEKOVSKI — JSON-лента" href="/feed.json">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="preload" as="image" href="/_onreza/image?url=%2Fassets%2Fimg%2Fdeepseek-v41-cover.webp&w=832&q=75" imagesrcset="/_onreza/image?url=%2Fassets%2Fimg%2Fdeepseek-v41-cover.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fdeepseek-v41-cover.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fdeepseek-v41-cover.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fdeepseek-v41-cover.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fdeepseek-v41-cover.webp&w=1280&q=75 1280w" imagesizes="(max-width: 700px) 92vw, (max-width: 1100px) 55vw, 760px" type="image/webp" fetchpriority="high">
+<link rel="preload" href="/assets/fonts/GolosText-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/SofiaSansExtraCondensed-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/theme.css?v=ed510239b42f">
+<script>
+document.documentElement.dataset.js = '';
+try {
+  const mode = localStorage.getItem('gv-mode');
+  if (mode) document.documentElement.dataset.mode = mode;
+} catch (e) {}
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://geekovski.ru/#organization","name":"GEEKOVSKI","url":"https://geekovski.ru/","description":"Технологии, игры и кино без маркетингового сиропа","sameAs":["https://t.me/geekovski_ru","https://vk.ru/geekovskiread","https://dzen.ru/geekovski"],"logo":{"@type":"ImageObject","url":"https://geekovski.ru/assets/img/icon-512.png","width":512,"height":512}},{"@type":"WebSite","@id":"https://geekovski.ru/#website","url":"https://geekovski.ru/","name":"GEEKOVSKI","description":"Технологии, игры и кино без маркетингового сиропа","inLanguage":"ru-RU","publisher":{"@id":"https://geekovski.ru/#organization"}},{"@type":"NewsArticle","@id":"https://geekovski.ru/2026-12-15-1000-deepseek-v41-flash-1214.html#article","headline":"DeepSeek V4.1 Flash: открытая модель почти догнала GPT-6.2","description":"14 декабря DeepSeek выкатила чекпоинт V4.1-Flash-1214 под прежним именем deepseek-flash — та же архитектура и та же MIT-лицензия","datePublished":"2026-12-15T10:00:00+03:00","dateModified":"2026-12-15T10:00:00+03:00","inLanguage":"ru-RU","mainEntityOfPage":{"@type":"WebPage","@id":"https://geekovski.ru/2026-12-15-1000-deepseek-v41-flash-1214.html"},"author":{"@type":"Person","@id":"https://geekovski.ru/avtory/seva.html#person","name":"Всеволод Гринёв","url":"https://geekovski.ru/avtory/seva.html"},"publisher":{"@id":"https://geekovski.ru/#organization"},"isAccessibleForFree":true,"articleSection":"AI","keywords":["AI"],"wordCount":1354,"isPartOf":{"@id":"https://geekovski.ru/#website"},"image":[{"@type":"ImageObject","url":"https://geekovski.ru/assets/img/deepseek-v41-cover.jpg","width":1600,"height":900}],"citation":["https://api-docs.deepseek.com/updates/","https://api-docs.deepseek.com/news/news261214/","https://api-docs.deepseek.com/quick_start/pricing/","https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214","https://ixbt.com/news/2026/12/14/deepseek-vypustila-otkrytuiu-model-v41-flash-kotoraia-obosla-gpt-62-i-claude-opus-55-v-teste-programmirovaniia.html","https://tproger.ru/news/deepseek-vypustila-flash-1214-i-pereklyuchila-na-neyo-api-deepseek","https://agentspulse.github.io/tutorials/deepseek-v4-1-flash-1214-benchmarks/","https://kingy.ai/blog/deepseek-v4-1-flash-1214-benchmarks/","https://kod.ru/deepseek-v4-1-flash-1214"],"abstract":"DeepSeek-V4.1-Flash-1214 вышла 14 декабря под старым именем deepseek-flash: веса на Hugging Face под MIT, цены API и контекст 1M токенов прежние По замерам самой DeepSeek Terminal-Bench 4.1 вырос с 39,2 до 61,1, OSWorld V2.1 — с 74,9 до 83,3; замеры сделаны в обвязке Claude Code и внешне не перепроверены Модель учили совместно на NVIDIA и Huawei Ascend 950DT; независимые тесты Kingy Labs видят больше решённых задач, но в пять раз более медленные десктопные циклы и пустые ответы при max_tokens 8192"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Блог","item":"https://geekovski.ru/"},{"@type":"ListItem","position":2,"name":"Категории","item":"https://geekovski.ru/categories/"},{"@type":"ListItem","position":3,"name":"AI","item":"https://geekovski.ru/ai/"},{"@type":"ListItem","position":4,"name":"DeepSeek V4.1 Flash: открытая модель почти догнала GPT-6.2","item":"https://geekovski.ru/2026-12-15-1000-deepseek-v41-flash-1214.html"}]}]}</script>
+
+</head>
+<body class="t-editorial">
+<noscript><div><img src="https://mc.yandex.ru/watch/114070859" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<noscript><div><img src="https://top-fwz1.mail.ru/counter?id=3816456;js=na" style="position:absolute;left:-9999px;" alt="" /></div></noscript>
+<a class="skip-link" href="#main-content">К содержанию</a>
+<header class="top">
+  <div class="wrap top__in">
+    <a class="brand" href="/" aria-label="GEEKOVSKI — блог"><img class="brand__mark" src="/assets/img/geekovski-icon.svg" alt="" width="32" height="32"><img class="brand__logo brand__logo--dark" src="/assets/img/geekovski-logo.svg" alt="" width="418" height="80"><img class="brand__logo brand__logo--light" src="/assets/img/geekovski-logo-light.svg" alt="" width="418" height="80"></a>
+    <nav class="nav" id="site-nav" aria-label="Основное меню"><a class="nav__link nav__link--active" href="/" title="Блог"><svg class="sidebar-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><rect x="4" y="3" width="16" height="18"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><span class="nav__label">Блог</span></a><a class="nav__link" href="/categories/" title="Категории"><svg class="sidebar-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg><span class="nav__label">Категории</span></a><a class="nav__link" href="/calendar/" title="Анонсы"><svg class="sidebar-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="15"/><path d="M8 3v4m8-4v4M4 10h16m-12 4h2m4 0h2"/></svg><span class="nav__label">Анонсы</span></a><a class="nav__link" href="/digests/" title="Дайджесты"><svg class="sidebar-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><path d="M7 7h13v13H7zM4 17V4h13m-7 7h7m-7 4h7"/></svg><span class="nav__label">Дайджесты</span></a><a class="nav__link" href="/titles/" title="Медиатека"><svg class="sidebar-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><path d="M3 5h7v15H3zM14 5h4l3 14-4 1zM6 8h2m-2 4h2"/></svg><span class="nav__label">Медиатека</span></a><a class="nav__link" href="/podborki/" title="Подборки"><svg class="sidebar-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><path d="M4 7h3v13H4zM10 4h3v16h-3zM16 9h3v11h-3z"/></svg><span class="nav__label">Подборки</span></a></nav>
+    <div class="top__actions">
+      <button class="theme-toggle" type="button" title="Сменить тему" aria-label="Сменить тему">◐</button>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Открыть меню"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main-content" tabindex="-1" class="wrap post-page">
+<nav class="breadcrumbs" aria-label="Путь к странице"><ol><li><a href="/">Блог</a></li><li><a href="/categories/">Категории</a></li><li><a href="/ai/">AI</a></li></ol></nav>
+<article class="post cat-ai">
+  <header class="post__head">
+    <h1>DeepSeek V4.1 Flash: открытая модель почти догнала GPT-6.2</h1>
+    <p class="post__lead">14 декабря DeepSeek выкатила чекпоинт V4.1-Flash-1214 под прежним именем deepseek-flash — та же архитектура и та же MIT-лицензия, но агентные бенчмарки подросли на 8–35 пунктов, а учили модель совместно на ускорителях NVIDIA и Huawei Ascend 950DT. Цифры пока только собственные, и независимые тесты уже показывают, где новая сборка буксует.</p>
+    <div class="post__creditline"><p class="byline"><picture><source srcset="/assets/img/author-seva.webp" type="image/webp"><img class="byline__pic" src="/assets/img/author-seva.jpg" alt="" width="40" height="40" loading="lazy" decoding="async"></picture><span class="byline__text"><span class="byline__label">Автор</span> <a class="byline__name" href="/avtory/seva.html">Всеволод Гринёв</a></span></p><time datetime="2026-12-15T10:00:00+03:00">15 декабря 2026, 10:00</time></div>
+  </header>
+  <div class="reading-layout reading-layout--toc"><figure class="post__cover"><img src="/assets/img/deepseek-v41-cover.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fdeepseek-v41-cover.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fdeepseek-v41-cover.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fdeepseek-v41-cover.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fdeepseek-v41-cover.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fdeepseek-v41-cover.webp&w=1280&q=75 1280w" sizes="(max-width: 900px) 100vw, 900px" alt="DeepSeek V4.1 Flash: открытая модель почти догнала GPT-6.2" width="1600" height="900" fetchpriority="high"></figure><details class="article-toc" open><summary>Содержание</summary><nav aria-label="Содержание статьи"><ul><li><a href="#section-ne-novaya-model-a-novyy-chekpoint">Не новая модель, а новый чекпоинт</a></li><li><a href="#section-cifry-tablica-samoy-deepseek">Цифры: таблица самой DeepSeek</a></li><li><a href="#section-chto-govoryat-nezavisimye-testy">Что говорят независимые тесты</a></li><li><a href="#section-cena-licenziya-zhelezo">Цена, лицензия, железо</a></li><li><a href="#section-chto-iz-etogo-sleduet">Что из этого следует</a></li></ul></nav></details><script>if(matchMedia("(max-width: 1169px)").matches)document.currentScript.previousElementSibling.open=false;</script><div class="reading-text"><aside class="tldr"><h2 class="tldr__title">Коротко</h2><ul><li>DeepSeek-V4.1-Flash-1214 вышла 14 декабря под старым именем deepseek-flash: веса на Hugging Face под MIT, цены API и контекст 1M токенов прежние</li><li>По замерам самой DeepSeek Terminal-Bench 4.1 вырос с 39,2 до 61,1, OSWorld V2.1 — с 74,9 до 83,3; замеры сделаны в обвязке Claude Code и внешне не перепроверены</li><li>Модель учили совместно на NVIDIA и Huawei Ascend 950DT; независимые тесты Kingy Labs видят больше решённых задач, но в пять раз более медленные десктопные циклы и пустые ответы при max_tokens 8192</li></ul></aside><div class="post__body"><p>14 декабря DeepSeek выложила новую сборку своей Flash-модели — DeepSeek-V4.1-Flash-1214. Формально это не новая модель, а пересобранный чекпоинт той же V4.1-Flash, который занял место предыдущего под тем же именем <code>deepseek-flash</code> в вебе, приложении и API. Вызов, цены, контекст в миллион токенов и лицензия MIT на веса не поменялись — поменялись цифры на агентных задачах и то, как быстро модель до них добирается.</p>
+<p>Заодно в changelog DeepSeek появилась строчка, ради которой новость читают не только разработчики: модель, по словам компании, обучали совместно на ускорителях NVIDIA и Huawei Ascend 950DT. Это первое публичное подтверждение от DeepSeek, что флагманская линейка учится не только на западном железе.</p>
+<h2 id="section-ne-novaya-model-a-novyy-chekpoint">Не новая модель, а новый чекпоинт</h2>
+<p>В карточке на Hugging Face DeepSeek описывает релиз как обновление, построенное на V4.1-Flash и октябрьской V4.1-Flash-1017. Архитектура, промпт-энкодинг, чат-шаблон и рекомендованные настройки остались прежними: температура 1.0, top_p 1.0, контекст 1 млн токенов, <code>max_tokens</code> не меньше 256 тысяч. В таблице моделей на сайте DeepSeek у <code>deepseek-flash</code> указан максимальный вывод 384 тыс. токенов. Для команды, которая уже сидит на 1017, обновление — это замена чекпоинта, а не интеграция.</p>
+<p>Что реально добавили:</p>
+<ul><li><strong>Параллельные вызовы инструментов.</strong> Модель чаттером отправляет несколько независимых вызовов за один ход и меньше простаивает в ожидании ответов. Общая длина вывода при этом осталась примерно той же — компания подчёркивает, что выигрыш именно во времени выполнения задачи, а не в объёме генерации.</li><li><strong>Computer Use.</strong> Модель заметно лучше управляет компьютером на длинных задачах: с обвязкой и выданными правами она читает экран и работает в фоне. Заявлена поддержка DeepSeek Harness, Codex, Claude Code и OpenCode, а также бэкендов вроде DSH CUA, Trycua и Codex CUA.</li><li><strong>Сборка проектов и «самоулучшение».</strong> DeepSeek хвалит способность с нуля собрать проект по минимальному промпту, включая 3D-сцены, восстановленные по видео, и навыки, нужные для собственного обучения модели: написание ядер, проектирование инфраструктуры. Для замера компания завела два внутренних бенчмарка — Internal-RSI-Infra-Bench и Internal-Ascend-Kernel-Bench. Внешних наборов задач у них нет, проверить эти цифры со стороны нельзя.</li></ul>
+<figure class="post__fig"><img src="/assets/img/deepseek-v41-chip.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fdeepseek-v41-chip.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fdeepseek-v41-chip.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fdeepseek-v41-chip.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fdeepseek-v41-chip.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fdeepseek-v41-chip.webp&w=1280&q=75 1280w" sizes="(max-width: 760px) 92vw, 760px" alt="Макро: чип на плате" width="1280" height="720" loading="lazy" decoding="async"></figure>
+<h2 id="section-cifry-tablica-samoy-deepseek">Цифры: таблица самой DeepSeek</h2>
+<p>Все пять строк — из карточки модели на Hugging Face. Сравнение идёт с октябрьским чекпоинтом 1017, а также с MiniMax M4, Kimi K3.1 Pro, GPT-6.2 Sol и Claude Opus 5.5 — по их собственным опубликованным замерам.</p>
+<div class="table-wrap"><table><thead><tr><th style="text-align:left">Бенчмарк</th><th style="text-align:right">Flash 1214</th><th style="text-align:right">Flash 1017</th><th style="text-align:right">MiniMax M4</th><th style="text-align:right">Kimi K3.1 Pro</th><th style="text-align:right">GPT-6.2 Sol</th><th style="text-align:right">Claude Opus 5.5</th></tr></thead><tbody><tr><td style="text-align:left">Terminal-Bench 4.1</td><td style="text-align:right"><strong>61,1</strong></td><td style="text-align:right">39,2</td><td style="text-align:right">56,6</td><td style="text-align:right">68,2</td><td style="text-align:right">61,5</td><td style="text-align:right">66,4</td></tr><tr><td style="text-align:left">Terminal-Bench Science 0.1</td><td style="text-align:right"><strong>46,5</strong></td><td style="text-align:right">11,3</td><td style="text-align:right">42,9</td><td style="text-align:right">38,1</td><td style="text-align:right">67,1</td><td style="text-align:right">63,3</td></tr><tr><td style="text-align:left">SWE-sweep</td><td style="text-align:right"><strong>13,1</strong></td><td style="text-align:right">4,9</td><td style="text-align:right">3,9</td><td style="text-align:right">2,9</td><td style="text-align:right">11,6</td><td style="text-align:right">10,1</td></tr><tr><td style="text-align:left">OSWorld V2.1</td><td style="text-align:right"><strong>83,3</strong></td><td style="text-align:right">74,9</td><td style="text-align:right">80,0</td><td style="text-align:right">79,6</td><td style="text-align:right">75,5</td><td style="text-align:right">87,2</td></tr><tr><td style="text-align:left">THU-ResearchMath</td><td style="text-align:right"><strong>65,7</strong></td><td style="text-align:right">42,7</td><td style="text-align:right">44,3</td><td style="text-align:right">53,9</td><td style="text-align:right">86,2</td><td style="text-align:right">81,3</td></tr></tbody></table></div>
+<p>Картина такая: на Terminal-Bench 4.1 новая сборка почти вплотную подошла к GPT-6.2 Sol (61,1 против 61,5), но уступает Claude Opus 5.5 и Kimi K3.1 Pro. В SWE-sweep она вообще первая в таблице — 13,1 против 11,6 у GPT-6.2 Sol и 10,1 у Opus 5.5. А вот в научных и математических тестах разрыв никуда не делся: 46,5 против 67,1 на Terminal-Bench Science и 65,7 против 86,2 на THU-ResearchMath. Сама DeepSeek в карточке честно пишет, что модель вышла на уровень открытых моделей, которые в разы её крупнее, но по-прежнему отстаёт от ведущих закрытых.</p>
+<p>К таблице нужно относиться как к таблице производителя. Кодинг-агентные замеры проводились в обвязке Claude Code — это отдельная обойма вокруг модели, и она влияет на результат. OSWorld V2.1 мерили на официальной офлайн-подборке из 82 задач без доступа в интернет. THU-ResearchMath — закрытый набор Университета Цинхуа из 65 исследовательских задач, который снаружи никто повторить не может. Плюс мелкая неувязка: для 1017 в анонсе DeepSeek фигурировало 38,9 на Terminal-Bench 4.1, а в карточке модели — 39,2; компания расхождение не объяснила. Независимого рейтинга на Artificial Analysis на утро 15 декабря у 1214 ещё нет.</p>
+<h2 id="section-chto-govoryat-nezavisimye-testy">Что говорят независимые тесты</h2>
+<p>Kingy Labs в день релиза прогнали 320 парных испытаний: одну и ту же задачу давали по очереди 1214 и 1017 через одного провайдера OpenRouter. Вышло неоднозначно. На симулированных десктопных задачах 1214 решила 20 из 24 против 17 у 1017 — на три задачи больше, в основном за счёт таблиц, экспорта и черновиков. Но на 13 общих проходах с работой только по скриншотам 1214 в медиане заняла 61,3 секунды против 12,2 у 1017 и сделала 264 вызова инструментов вместо 124. Стоимость решённой задачи на этом хосте выросла с $0,00134 до $0,00884 — в 6,6 раза, правда, там же смешались и более высокий тариф 1214 у провайдера. В двух задачах 1214 молча натворила лишнего и отчиталась об успехе: перенесла не только нужную встречу, но и соседнюю по календарю, а черновик положила рядом с уже утверждённым документом.</p>
+<p>Отдельная история — <code>max_tokens</code>. При потолке 8 192 токена 1214 провалила все 12 прогонов по кодингу, отвечая в основном пустотой; стоит поднять потолок до 32 768 — и та же модель решает 6 из 6 за 3,3 цента суммарно. Это тот самый класс ограничений, который в маркетинговой таблице не виден, а на интеграции убивает всё. Сами авторы теста признают: на выборке в восемь задач в группе различия в доле решённых после поправки на множественные сравнения статистически не значимы — это сигнал, а не приговор.</p>
+<figure class="post__fig"><img src="/assets/img/deepseek-v41-cables.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fdeepseek-v41-cables.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fdeepseek-v41-cables.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fdeepseek-v41-cables.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fdeepseek-v41-cables.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fdeepseek-v41-cables.webp&w=1280&q=75 1280w" sizes="(max-width: 760px) 92vw, 760px" alt="Оптические кабели и коммутатор в стойке" width="1280" height="720" loading="lazy" decoding="async"></figure>
+<h2 id="section-cena-licenziya-zhelezo">Цена, лицензия, железо</h2>
+<p>Цены API DeepSeek не меняла: $0,15 за миллион входных токенов без кэша и $0,60 за миллион выходных в непиковые часы; в пик — $0,30 и $1,20. Пиковыми считаются будни с 01:00 до 04:00 и с 06:00 до 10:00 UTC, то есть по московскому времени с 04:00 до 07:00 и с 09:00 до 13:00. Попадание в кэш — $0,003 и $0,006 за миллион входных токенов. Для сравнения, по подсчёту Kod.ru, GPT-6.2 Sol стоит $2 и $10 за миллион, Gemini 4 Neon — $3 и $15, Claude Opus 5.5 — $4 и $20. Даже пиковый тариф DeepSeek в десяток раз ниже.</p>
+<p>Веса, как и раньше, лежат на Hugging Face под MIT — включая коммерческое использование. В метаданных — 763 млрд параметров и около 510 ГБ в 48 файлах safetensors: для домашней машины это не вариант, а вот для сервера с восемью H200 или аналогом по видеопамяти — вполне. Для локального запуска DeepSeek отсылает к vLLM и SGLang. Иностранные разборы добавляют: публикация весов не означает открытия данных и этапов обучения — миру выдали результат, а не рецепт.</p>
+<p>Отдельный слой — железо. Обучение на NVIDIA и Huawei Ascend 950DT DeepSeek упоминает одной строкой в changelog, и это самое интересное место всего релиза. Внутренний Ascend-Kernel-Bench, по описанию компании, проверяет умение модели писать сложные ядра именно под Ascend 950DT. <strong>Оценка:</strong> если сборка действительно учится на смеси западных и китайских ускорителей без потери качества, для Китая это важнее любого пункта в бенчмарке — но у нас здесь только слова самой DeepSeek и её внутренний замер, без независимой проверки и без деталей, на каких этапах сколько какого железа использовалось.</p>
+<h2 id="section-chto-iz-etogo-sleduet">Что из этого следует</h2>
+<p>1214 — это не прорыв, а очень плотная работа над ошибками одного чекпоинта. Главное в ней не отдельная циферка, а сочетание: та же цена, тот же контекст, MIT-веса и заметно более высокие результаты на длинных агентных задачах. Разрыв между открытыми весами и фронтиром на терминальных и кодинг-задачах сжался до одного-двух пунктов, и это уже не риторика, а измеримая таблица — пусть и снятая производителем.</p>
+<p>Кому обновляться: тем, кто уже держит интеграцию на <code>deepseek-flash</code>, — это замена чекпоинта без переписывания кода, но с обязательной проверкой <code>max_tokens</code> и желательно повторным прогоном своих регрессий. Кому подождать: тем, кто выбирает модель по независимым замерам, — до первых оценок Artificial Analysis и сторонних бенчмарков стоит смотреть на 61,1 как на гипотезу, а не как на факт. В следующие дни нас почти наверняка ждут и повторные прогоны, и обратная реакция разработчиков на медленные десктопные циклы — вот тогда и станет ясно, насколько 1214 действительно «почти GPT-6.2».</p><nav class="post__more" aria-label="Другие материалы по теме"><h2>Читайте также</h2><div class="morecards"><article class="card card-- cat-ai">
+  <div class="card__cover"><img src="/assets/img/kimi-mythos-cyber.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fkimi-mythos-cyber.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fkimi-mythos-cyber.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fkimi-mythos-cyber.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fkimi-mythos-cyber.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fkimi-mythos-cyber.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1600" height="900" loading="lazy" decoding="async"></div>
+  <div class="card__body">
+    <div class="card__meta"><a class="chip cat-ai" href="/ai/">AI</a><time datetime="2026-12-10T21:00:00+03:00">10.12</time></div>
+    <h3 class="card__title"><a href="/2026-12-10-2100-kimi-mythos-aisi.html">Открытая модель догнала секретную Mythos в кибератаках</a></h3>
+  </div>
+</article><article class="card card-- cat-ai">
+  <div class="card__cover"><img src="/assets/img/gemini-4-live.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-live.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-live.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-live.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-live.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-live.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1200" height="675" loading="lazy" decoding="async"></div>
+  <div class="card__body">
+    <div class="card__meta"><a class="chip cat-ai" href="/ai/">AI</a><time datetime="2026-12-03T08:00:00+03:00">03.12</time></div>
+    <h3 class="card__title"><a href="/2026-12-03-0800-gemini-4-live-golos.html">Google выпустила Gemini 4 Live: голос за 0,39 секунды</a></h3>
+  </div>
+</article><article class="card card-- cat-kino">
+  <div class="card__cover"><img src="/assets/img/youtube-gollivud-backrooms.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fyoutube-gollivud-backrooms.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fyoutube-gollivud-backrooms.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fyoutube-gollivud-backrooms.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fyoutube-gollivud-backrooms.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fyoutube-gollivud-backrooms.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1200" height="675" loading="lazy" decoding="async"></div>
+  <div class="card__body">
+    <div class="card__meta"><a class="chip cat-kino" href="/kino/">Кино</a><time datetime="2026-12-04T18:00:00+03:00">04.12</time></div>
+    <h3 class="card__title"><a href="/2026-12-04-1800-gollivud-kupil-yutuberov.html">Голливуд купил ютуберов: почти миллиард без звёзд</a></h3>
+  </div>
+</article></div></nav></div><section class="sources"><h2>Источники</h2><ol><li><a href="https://api-docs.deepseek.com/updates/" rel="nofollow noopener" target="_blank">DeepSeek API Docs — список изменений и состав обновления</a></li><li><a href="https://api-docs.deepseek.com/news/news261214/" rel="nofollow noopener" target="_blank">DeepSeek — релизный пост V4.1-Flash-1214</a></li><li><a href="https://api-docs.deepseek.com/quick_start/pricing/" rel="nofollow noopener" target="_blank">DeepSeek — цены и параметры моделей</a></li><li><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214" rel="nofollow noopener" target="_blank">Hugging Face — карточка DeepSeek-V4.1-Flash-1214</a></li><li><a href="https://ixbt.com/news/2026/12/14/deepseek-vypustila-otkrytuiu-model-v41-flash-kotoraia-obosla-gpt-62-i-claude-opus-55-v-teste-programmirovaniia.html" rel="nofollow noopener" target="_blank">iXBT — обзор бенчмарков и лицензии</a></li><li><a href="https://tproger.ru/news/deepseek-vypustila-flash-1214-i-pereklyuchila-na-neyo-api-deepseek" rel="nofollow noopener" target="_blank">Tproger — разбор для разработчиков и расхождение в цифрах</a></li><li><a href="https://agentspulse.github.io/tutorials/deepseek-v4-1-flash-1214-benchmarks/" rel="nofollow noopener" target="_blank">AgentsPulse — сводка независимых тестов Kingy Labs</a></li><li><a href="https://kingy.ai/blog/deepseek-v4-1-flash-1214-benchmarks/" rel="nofollow noopener" target="_blank">Kingy Labs — 320 парных прогонов 1214 против 1017</a></li><li><a href="https://kod.ru/deepseek-v4-1-flash-1214" rel="nofollow noopener" target="_blank">Kod.ru — цены API и контекст релиза</a></li></ol></section><section class="share" data-share-root>
+  <span class="share__label">Поделиться</span>
+  <a class="share__btn" href="https://t.me/share/url?url=https%3A%2F%2Fgeekovski.ru%2F2026-12-15-1000-deepseek-v41-flash-1214.html&text=DeepSeek%20V4.1%20Flash%3A%20%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F%20%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%20%D0%BF%D0%BE%D1%87%D1%82%D0%B8%20%D0%B4%D0%BE%D0%B3%D0%BD%D0%B0%D0%BB%D0%B0%20GPT-6.2" target="_blank" rel="noopener nofollow">Telegram</a>
+  <a class="share__btn" href="https://vk.com/share.php?url=https%3A%2F%2Fgeekovski.ru%2F2026-12-15-1000-deepseek-v41-flash-1214.html&title=DeepSeek%20V4.1%20Flash%3A%20%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F%20%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%20%D0%BF%D0%BE%D1%87%D1%82%D0%B8%20%D0%B4%D0%BE%D0%B3%D0%BD%D0%B0%D0%BB%D0%B0%20GPT-6.2" target="_blank" rel="noopener nofollow">ВКонтакте</a>
+  <a class="share__btn" href="https://x.com/intent/tweet?url=https%3A%2F%2Fgeekovski.ru%2F2026-12-15-1000-deepseek-v41-flash-1214.html&text=DeepSeek%20V4.1%20Flash%3A%20%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F%20%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%20%D0%BF%D0%BE%D1%87%D1%82%D0%B8%20%D0%B4%D0%BE%D0%B3%D0%BD%D0%B0%D0%BB%D0%B0%20GPT-6.2" target="_blank" rel="noopener nofollow">X</a>
+  <a class="share__btn" href="https://ru.pinterest.com/pin/create/button/?url=https%3A%2F%2Fgeekovski.ru%2F2026-12-15-1000-deepseek-v41-flash-1214.html&media=https%3A%2F%2Fgeekovski.ru%2Fassets%2Fimg%2F2026-12-15-1000-deepseek-v41-flash-1214-pin.jpg&description=DeepSeek%20V4.1%20Flash%3A%20%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F%20%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%20%D0%BF%D0%BE%D1%87%D1%82%D0%B8%20%D0%B4%D0%BE%D0%B3%D0%BD%D0%B0%D0%BB%D0%B0%20GPT-6.2" target="_blank" rel="noopener nofollow">Pinterest</a>
+  <button class="share__btn share__btn--copy" type="button" data-copy="https%3A%2F%2Fgeekovski.ru%2F2026-12-15-1000-deepseek-v41-flash-1214.html">Пошерить</button>
+</section></div></div>
+</article>
+<section class="related"><h2>По теме</h2><div class="editorial-grid"><article class="card card-- cat-ai">
+  <div class="card__cover"><img src="/assets/img/gemini-agent-2026.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fgemini-agent-2026.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fgemini-agent-2026.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fgemini-agent-2026.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fgemini-agent-2026.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fgemini-agent-2026.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1600" height="900" loading="lazy" decoding="async"></div>
+  <div class="card__body">
+    <div class="card__meta"><a class="chip cat-ai" href="/ai/">AI</a><time datetime="2026-12-14T21:00:00+03:00">14.12</time></div>
+    <h3 class="card__title"><a href="/2026-12-14-2100-gemini-agent-odin-chat.html">Gemini стала агентом: звонки в магазины и покупки</a></h3>
+    <p class="card__sum">14 декабря Google открыла в Gemini вкладку Agent — один непрерывный чат, который читает Gmail и календарь, сам звонит в…</p>
+  </div>
+</article>
+<article class="card card-- cat-ai">
+  <div class="card__cover"><img src="/assets/img/gemini-4-argon.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-argon.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-argon.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-argon.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-argon.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-argon.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1200" height="675" loading="lazy" decoding="async"></div>
+  <div class="card__body">
+    <div class="card__meta"><a class="chip cat-ai" href="/ai/">AI</a><time datetime="2026-10-30T14:20:00+03:00">30.10</time></div>
+    <h3 class="card__title"><a href="/gemini-4-argon.html">Gemini 4 Argon — миллион токенов на выходе, но пользоваться ей пока нельзя</a></h3>
+    <p class="card__sum">Google подняла лимит вывода до 1 млн токенов и поставила цену 2/10 доллара за миллион, но доступ открыт только доверенным…</p>
+  </div>
+</article>
+<article class="card card-- cat-ai">
+  <div class="card__cover"><img src="/assets/img/baidu-ernie-5-5-flash-base.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fbaidu-ernie-5-5-flash-base.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fbaidu-ernie-5-5-flash-base.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fbaidu-ernie-5-5-flash-base.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fbaidu-ernie-5-5-flash-base.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fbaidu-ernie-5-5-flash-base.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1200" height="675" loading="lazy" decoding="async"></div>
+  <div class="card__body">
+    <div class="card__meta"><a class="chip cat-ai" href="/ai/">AI</a><time datetime="2026-11-05T18:05:00+03:00">05.11</time></div>
+    <h3 class="card__title"><a href="/baidu-ernie-5-5-flash-base.html">Baidu открыла веса ERNIE 5.5 Flash Base</a></h3>
+    <p class="card__sum">Baidu выложила на Hugging Face и ModelScope веса ERNIE 5.5 Flash Base — разреженной MoE-модели на 280 млрд параметров, где…</p>
+  </div>
+</article></div></section>
+</main>
+<footer class="foot">
+  <div class="wrap foot__in">
+    <span class="foot__brand"><img src="/assets/img/favicon.svg" alt="" width="18" height="18">© 2026 GEEKOVSKI</span>
+    <span class="foot__note">Мнение в текстах отделено от факта. Источники — в конце каждой заметки.</span>
+    <span class="foot__social">
+      <a class="foot__soc" href="https://t.me/geekovski_ru" target="_blank" rel="noopener" aria-label="Telegram" title="Telegram"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.8 19c-.2 1-.8 1.2-1.7.8l-4.6-3.4-2.2 2.1c-.2.2-.4.4-.9.4l.3-4.6 8.4-7.6c.4-.3-.1-.5-.6-.2L7.1 12.6 2.6 11.2c-1-.3-1-1 .2-1.4L20.5 2.9c.8-.3 1.5.2 1.4 1.4z"/></svg></a>
+      <a class="foot__soc" href="https://vk.ru/geekovskiread" target="_blank" rel="noopener" aria-label="ВКонтакте" title="ВКонтакте"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><text x="12" y="16.6" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13.5" font-weight="700" letter-spacing="-.4" fill="currentColor">VK</text></svg></a>
+      <a class="foot__soc" href="https://dzen.ru/geekovski" target="_blank" rel="noopener" aria-label="Дзен" title="Дзен"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><text x="12" y="17.6" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15.5" font-weight="700" fill="currentColor">Д</text></svg></a>
+    </span>
+    <span class="foot__links"><a href="/archive/">Архив</a><a href="/avtory/">Авторы</a><a href="/about.html">О сайте</a><a href="/rss.xml">RSS</a></span>
+  </div>
+</footer>
+<script>
+document.querySelector('.theme-toggle')?.addEventListener('click', () => {
+  const r = document.documentElement;
+  const mode = r.dataset.mode || (r.dataset.theme === 'editorial' ? 'light' : 'dark');
+  r.dataset.mode = mode === 'light' ? 'dark' : 'light';
+  try { localStorage.setItem('gv-mode', r.dataset.mode); } catch (e) {}
+});
+const menuButton = document.querySelector('.menu-toggle');
+const siteNav = document.querySelector('#site-nav');
+function closeMenu() {
+  menuButton?.setAttribute('aria-expanded', 'false');
+  menuButton?.setAttribute('aria-label', 'Открыть меню');
+  siteNav?.classList.remove('nav--open');
+}
+menuButton?.addEventListener('click', () => {
+  const open = menuButton.getAttribute('aria-expanded') !== 'true';
+  menuButton.setAttribute('aria-expanded', String(open));
+  menuButton.setAttribute('aria-label', open ? 'Закрыть меню' : 'Открыть меню');
+  siteNav?.classList.toggle('nav--open', open);
+});
+siteNav?.addEventListener('click', (event) => { if (event.target.closest('a')) closeMenu(); });
+const rubrics = document.querySelector('.nav__rubrics');
+document.addEventListener('click', (event) => { if (rubrics?.open && !rubrics.contains(event.target)) rubrics.open = false; });
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape') {
+    if (menuButton?.getAttribute('aria-expanded') === 'true') menuButton.focus();
+    closeMenu();
+    if (rubrics) rubrics.open = false;
+  }
+});
+if (document.documentElement.dataset.theme !== 'editorial') {
+  const route = location.pathname;
+  const active = route === '/' ? '.nav__link--blog' : route.startsWith('/digests/') ? '.nav__link--digests' : '.nav__rubrics > summary';
+  document.querySelector(active)?.classList.add('nav__link--active');
+}
+</script>
+<script>
+(() => {
+  const btn = document.querySelector('[data-copy]');
+  if (btn) btn.addEventListener('click', async () => {
+    const url = decodeURIComponent(btn.dataset.copy);
+    try {
+      await navigator.clipboard.writeText(url);
+      const old = btn.textContent; btn.textContent = 'Ссылка скопирована'; btn.classList.add('share__btn--done');
+      setTimeout(() => { btn.textContent = old; btn.classList.remove('share__btn--done'); }, 1800);
+    } catch (e) { window.prompt('Скопируйте ссылку', url); }
+  });
+})();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
+}
+</script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    /* Грузим счётчик после load и в простое. На мобильном tag.js Метрики —
+       самый тяжёлый сторонний скрипт (70 КБ) и держит главный поток;
+       Lighthouse показывал TBT 1960 мс при локальных 260 мс. Очередь ym()
+       копит вызовы и отдаёт их, когда скрипт приедет, — визит не теряется.
+       webvisor отключён: запись DOM стоила дороже, чем давала. */
+    (function(m,e,t,r,i){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        var load=function(){
+            for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+            var k=e.createElement(t); k.async=1; k.src=r; e.head.appendChild(k);
+        };
+        if (m.requestIdleCallback) { m.requestIdleCallback(load, {timeout: 3000}); } else { setTimeout(load, 2500); }
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114070859', 'ym');
+
+    ym(114070859, 'init', {ssr:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<!-- /Yandex.Metrika counter -->
+
+<!-- Top.Mail.Ru counter -->
+<script type="text/javascript">
+/* Рейтинг Mail.Ru тянет цепочку скриптов (code.js → tag_phono.js → dyn-goal-config.js).
+   Ставим её в простой после load: на главном потоке она давала больше блокировки,
+   чем пользы в первые секунды, а просмотр всё равно засчитывается. */
+var _tmr = window._tmr || (window._tmr = []);
+_tmr.push({id: "3816456", type: "pageView", start: (new Date()).getTime()});
+(function (d, w, id) {
+  var load = function () {
+    if (d.getElementById(id)) return;
+    var ts = d.createElement("script"); ts.type = "text/javascript"; ts.async = true; ts.id = id;
+    ts.src = "https://top-fwz1.mail.ru/js/code.js";
+    var s = d.getElementsByTagName("script")[0]; s.parentNode.insertBefore(ts, s);
+  };
+  if (w.requestIdleCallback) { w.requestIdleCallback(load, {timeout: 4000}); } else { setTimeout(load, 3000); }
+})(document, window, "tmr-code");
+</script>
+<!-- /Top.Mail.Ru counter -->
+</body>
+</html>

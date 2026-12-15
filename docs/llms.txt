@@ -8,7 +8,7 @@
 - Язык: русский (ru-RU), часовой пояс материалов — MSK (UTC+3).
 - Формат: самостоятельные разборы новостей и дайджесты; у каждого материала перечислены источники, мнение автора помечено отдельно от факта.
 - Ленты и карты: https://geekovski.ru/rss.xml (RSS), https://geekovski.ru/feed.json (JSON), https://geekovski.ru/sitemap.xml (sitemap), https://geekovski.ru/news-sitemap.xml (News sitemap).
-- Полный корпус текстов (333 материалов): https://geekovski.ru/llms-full.txt
+- Полный корпус текстов (334 материалов): https://geekovski.ru/llms-full.txt
 
 ## Рубрики
 
@@ -20,7 +20,7 @@
 - [Гаджеты](https://geekovski.ru/gadgets/): 54 материала
 - [Кино](https://geekovski.ru/kino/): 40 материалов
 - [Сериалы](https://geekovski.ru/serialy/): 20 материалов
-- [AI](https://geekovski.ru/ai/): 62 материала
+- [AI](https://geekovski.ru/ai/): 63 материала
 - [Дайджесты](https://geekovski.ru/digests/): короткие выпуски новостей
 - [Подборки](https://geekovski.ru/podborki/): списки «что смотреть, во что играть, что купить» с датами и ценами
 - [Календарь анонсов](https://geekovski.ru/calendar/): подтверждённые даты релизов игр, фильмов и сериалов
@@ -28,12 +28,13 @@
 
 ## Авторы
 
-- [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 116 материалов; лента автора — https://geekovski.ru/avtory/seva.xml
+- [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 117 материалов; лента автора — https://geekovski.ru/avtory/seva.xml
 - [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 157 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
 - [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 60 материалов; лента автора — https://geekovski.ru/avtory/anya.xml
 
-## Свежие материалы (последние 30 из 333)
+## Свежие материалы (последние 30 из 334)
 
+- [DeepSeek V4.1 Flash: открытая модель почти догнала GPT-6.2](https://geekovski.ru/2026-12-15-1000-deepseek-v41-flash-1214.html): 14 декабря DeepSeek выкатила чекпоинт V4.1-Flash-1214 под прежним именем deepseek-flash — та же архитектура и та же MIT-лицензия, но агентные бенчмарки подросли на 8–35 пунктов, а учили модель совместно на ускорителях NVIDIA и Huawei Ascend 950DT. Цифры пока только собственные, и независимые тесты уже показывают, где новая сборка буксует. (15.12.2026)
 - [«Звёздный путь» уходит на HBO: конец эпохи Куртцмана](https://geekovski.ru/2026-12-15-0800-zvyozdnyj-put-hbo-kurtzman.html): 14 декабря Deadline сообщил со ссылкой на источники, что новый сериал по «Звёздному пути» готовят для HBO, а не для Paramount+, — впервые за десятилетие франшиза меняет телевизионный дом. В тот же день стало известно, что Алекс Куртцман, пятнадцать лет отвечавший за «Звёздный путь» на ТВ, уходит из CBS Studios по истечении контракта. (15.12.2026)
 - [Gemini стала агентом: звонки в магазины и покупки](https://geekovski.ru/2026-12-14-2100-gemini-agent-odin-chat.html): 14 декабря Google открыла в Gemini вкладку Agent — один непрерывный чат, который читает Gmail и календарь, сам звонит в магазины, следит за ценами и платит через Google Pay в пределах заданного бюджета. Бесплатно новинка работает в США, Канаде, Австралии и Южной Корее; Великобританию и ЕЭЗ Google в список не включила. (14.12.2026)
 - [Лучшие игры 2026 года: 10 тайтлов, которые стоит пройти](https://geekovski.ru/luchshie-igry-2026.html): Десять игр 2026 года, которые заслуживают места в списке «надо пройти»: GTA VI, DOOM: The Dark Ages, Crimson Desert, Monster Hunter Wilds, CONTROL Resonant, Marvel Cosmic Invasion и другие. Все — с платформами и коротким объяснением, почему именно они. (14.12.2026)
@@ -63,11 +64,10 @@
 - [Astro Bot и Mass Effect приходят в PS Plus](https://geekovski.ru/2026-12-11-1000-ps-plus-dekabr.html): Sony открыла декабрьский каталог PS Plus для Extra и Premium: 15 декабря в подписку приходят Astro Bot, Mass Effect Legendary Edition и Dynasty Warriors Origins, 22-го — LEGO Party!, Marvel Cosmic Invasion и Tales of the Shire. В тот же день каталог покидают Granblue Fantasy Relink и ещё две игры. (11.12.2026)
 - [The Game Awards 2026: GTA VI забрала восемь наград](https://geekovski.ru/2026-12-11-0800-tga-2026-itogi.html): Ночью на 11 декабря в лос-анджелесском Peacock Theater прошла The Game Awards 2026: GTA VI взяла восемь статуэток из девяти, Zelda отобрала у неё «Лучший арт-дирекшн», а главными сюрпризами вечера стали возвращение KOTOR, BioShock и «Симпсонов». (11.12.2026)
 - [Открытая модель догнала секретную Mythos в кибератаках](https://geekovski.ru/2026-12-10-2100-kimi-mythos-aisi.html): Британский Институт безопасности ИИ проверил на киберполигонах китайскую Kimi K3.1 Pro с открытыми весами и закрытую Claude Mythos 5 — счёт сравнялся. Модель, которую Anthropic полгода выдавала только доверенным защитникам, больше не уникальна, и стоит она в API в пять раз дешевле. (10.12.2026)
-- [«Годзилла и Конг: Сверхновая»: Конг заражён, Годзилла пропал](https://geekovski.ru/2026-12-10-1800-godzilla-kong-supernova.html): 8 декабря Warner Bros. и Legendary показали первый тизер «Сверхновой» — шестого фильма «Вселенной монстров». На Землю падают кристаллические метеориты, Конг оказывается заражён и бьёт своих, а людям приходится искать Годзиллу. Мировая премьера — 26 марта 2027 года. (10.12.2026)
 
 ## Архив и служебное
 
-- [Полный текст всех 333 материалов](https://geekovski.ru/llms-full.txt)
+- [Полный текст всех 334 материалов](https://geekovski.ru/llms-full.txt)
 - [Архив публикаций по месяцам](https://geekovski.ru/archive/)
 - [Архив дайджестов](https://geekovski.ru/digests/)
 - [О сайте и правила редакции](https://geekovski.ru/about.html)

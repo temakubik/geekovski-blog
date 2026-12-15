@@ -8,6 +8,56 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-15-1000-deepseek-v41-flash-1214.html",
+   "url": "https://geekovski.ru/2026-12-15-1000-deepseek-v41-flash-1214.html",
+   "title": "DeepSeek V4.1 Flash: открытая модель почти догнала GPT-6.2",
+   "summary": "14 декабря DeepSeek выкатила чекпоинт V4.1-Flash-1214 под прежним именем deepseek-flash — та же архитектура и та же MIT-лицензия, но агентные бенчмарки подросли на 8–35 пунктов, а учили модель совместно на ускорителях NVIDIA и Huawei Ascend 950DT. Цифры пока только собственные, и независимые тесты уже показывают, где новая сборка буксует.",
+   "date_published": "2026-12-15T10:00:00+03:00",
+   "date_modified": "2026-12-15T10:00:00+03:00",
+   "tags": [
+    "AI"
+   ],
+   "image": "https://geekovski.ru/assets/img/deepseek-v41-cover.jpg",
+   "_sources": [
+    {
+     "name": "DeepSeek API Docs — список изменений и состав обновления",
+     "url": "https://api-docs.deepseek.com/updates/"
+    },
+    {
+     "name": "DeepSeek — релизный пост V4.1-Flash-1214",
+     "url": "https://api-docs.deepseek.com/news/news261214/"
+    },
+    {
+     "name": "DeepSeek — цены и параметры моделей",
+     "url": "https://api-docs.deepseek.com/quick_start/pricing/"
+    },
+    {
+     "name": "Hugging Face — карточка DeepSeek-V4.1-Flash-1214",
+     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    },
+    {
+     "name": "iXBT — обзор бенчмарков и лицензии",
+     "url": "https://ixbt.com/news/2026/12/14/deepseek-vypustila-otkrytuiu-model-v41-flash-kotoraia-obosla-gpt-62-i-claude-opus-55-v-teste-programmirovaniia.html"
+    },
+    {
+     "name": "Tproger — разбор для разработчиков и расхождение в цифрах",
+     "url": "https://tproger.ru/news/deepseek-vypustila-flash-1214-i-pereklyuchila-na-neyo-api-deepseek"
+    },
+    {
+     "name": "AgentsPulse — сводка независимых тестов Kingy Labs",
+     "url": "https://agentspulse.github.io/tutorials/deepseek-v4-1-flash-1214-benchmarks/"
+    },
+    {
+     "name": "Kingy Labs — 320 парных прогонов 1214 против 1017",
+     "url": "https://kingy.ai/blog/deepseek-v4-1-flash-1214-benchmarks/"
+    },
+    {
+     "name": "Kod.ru — цены API и контекст релиза",
+     "url": "https://kod.ru/deepseek-v4-1-flash-1214"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-15-0800-zvyozdnyj-put-hbo-kurtzman.html",
    "url": "https://geekovski.ru/2026-12-15-0800-zvyozdnyj-put-hbo-kurtzman.html",
    "title": "«Звёздный путь» уходит на HBO: конец эпохи Куртцмана",
