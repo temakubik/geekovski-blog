@@ -8,6 +8,64 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-16-0800-genshin-7-3-tsaritsa.html",
+   "url": "https://geekovski.ru/2026-12-16-0800-genshin-7-3-tsaritsa.html",
+   "title": "Genshin Impact 7.3: Царица вышла, Тейват у финала",
+   "summary": "16 декабря Genshin Impact получила обновление 7.3 «Мир, который она так любит»: глава VII подходит к финальной схватке Тейвата с Небесным порядком, а Царица Снежной Анастасия впервые стала играбельной — вместе со своей старшей горничной Даникой.",
+   "date_published": "2026-12-16T08:00:00+03:00",
+   "date_modified": "2026-12-16T08:00:00+03:00",
+   "tags": [
+    "PC-игры"
+   ],
+   "image": "https://geekovski.ru/assets/img/genshin-7-3-tsaritsa-cover.jpg",
+   "_sources": [
+    {
+     "name": "HoYoverse — пресс-релиз версии 7.3",
+     "url": "https://www.hoyoverse.com/ru-ru/news/168375"
+    },
+    {
+     "name": "Genshin Impact — подробности обновления 7.3",
+     "url": "https://genshin.hoyoverse.com/ru/news/detail/168359"
+    },
+    {
+     "name": "Genshin Impact — события молитв 7.3, выпуск I",
+     "url": "https://genshin.hoyoverse.com/ru/news/detail/168308"
+    },
+    {
+     "name": "Genshin Impact — техработы и компенсация 7.3",
+     "url": "https://genshin.hoyoverse.com/ru/news/detail/168312"
+    },
+    {
+     "name": "HoYoBuild — разбор трансляции 7.3 и календарь событий",
+     "url": "https://hoyobuild.com/en/genshin/news/version-7-3-special-program-recap"
+    },
+    {
+     "name": "GameSpark — интервью команде разработки о финале Тейвата",
+     "url": "https://en.gamespark.jp/article/2026/12/16/3431.html"
+    },
+    {
+     "name": "HoYoverse — пресс-релиз версии 7.0",
+     "url": "https://www.hoyoverse.com/en-us/news/165689"
+    },
+    {
+     "name": "HoYoverse — пресс-релиз версии 7.1",
+     "url": "https://www.hoyoverse.com/en-us/news/166386"
+    },
+    {
+     "name": "HoYoverse — пресс-релиз версии 7.2",
+     "url": "https://www.hoyoverse.com/ru-ru/news/167180"
+    },
+    {
+     "name": "DTF — что нового в 7.3",
+     "url": "https://dtf.ru/games/5472491-obnovlenie-genshin-impact-novye-geroi-i-syuzhet"
+    },
+    {
+     "name": "StopGame — что ждёт в версии 7.3",
+     "url": "https://stopgame.ru/newsdata/73766/krio_arhont_i_bitva_za_sudbu_teyvata_chto_zhdet_v_genshin_impact_versii_73"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-15-2100-nintendo-eshop-pravila.html",
    "url": "https://geekovski.ru/2026-12-15-2100-nintendo-eshop-pravila.html",
    "title": "Nintendo закрывает eShop для клонов и ИИ-шлака",
