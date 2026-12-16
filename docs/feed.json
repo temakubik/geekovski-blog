@@ -8,6 +8,84 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-16-2100-metroid-ravenous-direct.html",
+   "url": "https://geekovski.ru/2026-12-16-2100-metroid-ravenous-direct.html",
+   "title": "Nintendo назначила отдельный Direct по Metroid Ravenous",
+   "summary": "Nintendo объявила, что 7 января проведёт отдельный 15-минутный Metroid Ravenous Direct — за три недели до выхода игры. Собрали всё, что уже подтверждено: время по регионам, цены и издания с amiibo, новые механики двухмерной Metroid и её место в графике Switch 2.",
+   "date_published": "2026-12-16T21:00:00+03:00",
+   "date_modified": "2026-12-16T21:00:00+03:00",
+   "tags": [
+    "Nintendo Switch"
+   ],
+   "image": "https://geekovski.ru/assets/img/metroid-ravenous-samus.jpg",
+   "_sources": [
+    {
+     "name": "Nintendo — анонс Metroid Ravenous Direct",
+     "url": "https://www.nintendo.com/us/whatsnew/tune-in-to-the-metroid-ravenous-direct-on-jan-7-at-6am-pt/"
+    },
+    {
+     "name": "Nintendo — страница Metroid Ravenous Direct 1.7.2027",
+     "url": "https://www.nintendo.com/us/nintendo-direct/1-7-2027/"
+    },
+    {
+     "name": "Nintendo Store — Metroid Ravenous",
+     "url": "https://www.nintendo.com/us/store/products/metroid-ravenous-switch-2/"
+    },
+    {
+     "name": "Nintendo Store — Metroid Ravenous Special Edition",
+     "url": "https://www.nintendo.com/us/store/products/metroid-ravenous-special-edition-128115/"
+    },
+    {
+     "name": "Nintendo — итоги Direct 9 сентября 2026",
+     "url": "https://www.nintendo.com/us/whatsnew/nintendo-direct-reveals-metroid-ravenous-kirby-and-the-world-beyond-and-more-games-for-nintendo-switch-2-and-nintendo-switch/"
+    },
+    {
+     "name": "Nintendo Store — Kirby and the World Beyond",
+     "url": "https://www.nintendo.com/us/store/products/kirby-and-the-world-beyond-switch-2/"
+    },
+    {
+     "name": "FromSoftware — дата релиза The Duskbloods",
+     "url": "https://www.fromsoftware.jp/ww/pressrelease/20261211_theduskbloods_releasedate.html"
+    },
+    {
+     "name": "GameInformer — анонс Direct и контекст",
+     "url": "https://gameinformer.com/2026/12/15/metroid-ravenous-gets-its-own-nintendo-direct-next-month"
+    },
+    {
+     "name": "GoNintendo — анонс Direct и описание сюжета",
+     "url": "https://gonintendo.com/contents/68225-metroid-ravenous-direct-announced-for-jan-7th-2027"
+    },
+    {
+     "name": "Video Game Registry — время показа и цены",
+     "url": "https://videogameregistry.com/news/metroid-ravenous-direct-january-7-switch-2/"
+    },
+    {
+     "name": "Nintendo Everything — пересказ превью IGN",
+     "url": "https://nintendoeverything.com/new-details-leaked-for-metroid-ravenous/"
+    },
+    {
+     "name": "The Otaku Authority — новые механики по превью",
+     "url": "https://theotakuauthority.com/metroid-ravenous-introduces-major-exploration-gameplay-changes"
+    },
+    {
+     "name": "Wikipedia — Metroid Ravenous",
+     "url": "https://en.wikipedia.org/wiki/Metroid_Ravenous"
+    },
+    {
+     "name": "Wikipedia — Metroid Dread",
+     "url": "https://en.wikipedia.org/wiki/Metroid_Dread"
+    },
+    {
+     "name": "Nintendo — Financial Results за 2021/2022 (Metroid Dread 2,9 млн)",
+     "url": "https://www.nintendo.co.jp/ir/pdf/2022/220510_6e.pdf"
+    },
+    {
+     "name": "Omega Metroid — Metroid Prime 4: Beyond и миллион копий",
+     "url": "https://omegametroid.com/icymi-metroid-prime-4-beyond-did-in-fact-achieve-one-million-total-sales-in-one-month/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-16-1800-spyro-bez-generativnogo-ii.html",
    "url": "https://geekovski.ru/2026-12-16-1800-spyro-bez-generativnogo-ii.html",
    "title": "Новая Spyro: два года работы без генеративного ИИ",
