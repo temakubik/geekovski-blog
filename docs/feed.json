@@ -8,6 +8,68 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-16-1800-spyro-bez-generativnogo-ii.html",
+   "url": "https://geekovski.ru/2026-12-16-1800-spyro-bez-generativnogo-ii.html",
+   "title": "Новая Spyro: два года работы без генеративного ИИ",
+   "summary": "Toys for Bob в интервью Kotaku рассказала, что Spyro: A Realm Beyond находилась в разработке около двух лет и что генеративный ИИ не использовали ни на одном этапе — ни в коде, ни в графике. Первая оригинальная Spyro почти за двадцать лет выходит 2 апреля 2027 года на PS5, Xbox Series, Switch 2 и PC.",
+   "date_published": "2026-12-16T18:00:00+03:00",
+   "date_modified": "2026-12-16T18:00:00+03:00",
+   "tags": [
+    "PC-игры"
+   ],
+   "image": "https://geekovski.ru/assets/img/spyro-realm-beyond-cover.jpg",
+   "_sources": [
+    {
+     "name": "Kotaku — Toys for Bob о двух годах разработки без генеративного ИИ",
+     "url": "https://kotaku.com/spyro-a-realm-beyond-used-no-generative-ai-in-development-were-hand-wittled-2001007105"
+    },
+    {
+     "name": "PC Gamer — «We move like a speedboat»",
+     "url": "https://www.pcgamer.com/games/action/spyro-a-realm-beyond-was-made-in-2-years-without-generative-ai-we-move-like-a-speedboat"
+    },
+    {
+     "name": "GamesRadar+ — «We're a bunch of craftspeople»",
+     "url": "https://gamesradar.com/games/platformer/spyro-a-realm-beyond-was-made-completely-without-ai-were-a-bunch-of-craftspeople"
+    },
+    {
+     "name": "Activision — анонс даты выхода и трейлер с The Game Awards",
+     "url": "https://blog.activision.com/spyro/2026/12/spyro-a-realm-beyond-launch-announcement"
+    },
+    {
+     "name": "Activision — анонс игры на Xbox Games Showcase",
+     "url": "https://blog.activision.com/spyro/2026/06/spyro-a-realm-beyond-announcement"
+    },
+    {
+     "name": "Eurogamer — анонс на Xbox Games Showcase и Unreal Engine 5",
+     "url": "https://www.eurogamer.net/spyro-a-realm-beyond-reveal-xbox-showcase"
+    },
+    {
+     "name": "Steam — страница Spyro: A Realm Beyond",
+     "url": "https://store.steampowered.com/app/4245560/Spyro_A_Realm_Beyond"
+    },
+    {
+     "name": "Variety — Toys for Bob стала независимой и заключила сделку с Xbox",
+     "url": "https://variety.com/2024/gaming/news/toys-for-bob-xbox-game-1236021070"
+    },
+    {
+     "name": "GDC — State of the Game Industry, ноябрь 2026",
+     "url": "https://gdconf.com/article/gdc-2026-state-of-the-game-industry-reveals-impact-of-layoffs-generative-ai-and-more"
+    },
+    {
+     "name": "GamesIndustry.biz — 40% разработчиков используют генеративный ИИ",
+     "url": "https://gamesindustry.biz/gdc-state-of-the-game-industry-report-40-of-developers-are-using-generative-ai-for-work"
+    },
+    {
+     "name": "GamesRadar+ — разбор опроса GDC",
+     "url": "https://www.gamesradar.com/uk/games/more-game-devs-are-using-gen-ai-compared-to-last-year-but-survey-finds-most-still-think-it-has-a-negative-impact-on-the-industry"
+    },
+    {
+     "name": "iXBT Games — пересказ интервью",
+     "url": "https://ixbt.games/news/2026/12/16/toys-for-bob-obieiasnila-kak-sozdala-novuiu-spyro-za-dva-goda-bez-generativnogo-ii.html"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-16-1500-gipoteza-bila-openai.html",
    "url": "https://geekovski.ru/2026-12-16-1500-gipoteza-bila-openai.html",
    "title": "OpenAI предъявила доказательство гипотезы Била на $1 млн",
