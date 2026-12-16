@@ -8,14 +8,14 @@
 - Язык: русский (ru-RU), часовой пояс материалов — MSK (UTC+3).
 - Формат: самостоятельные разборы новостей и дайджесты; у каждого материала перечислены источники, мнение автора помечено отдельно от факта.
 - Ленты и карты: https://geekovski.ru/rss.xml (RSS), https://geekovski.ru/feed.json (JSON), https://geekovski.ru/sitemap.xml (sitemap), https://geekovski.ru/news-sitemap.xml (News sitemap).
-- Полный корпус текстов (340 материалов): https://geekovski.ru/llms-full.txt
+- Полный корпус текстов (341 материалов): https://geekovski.ru/llms-full.txt
 
 ## Рубрики
 
 - [Xbox](https://geekovski.ru/xbox/): 27 материалов
 - [Nintendo Switch](https://geekovski.ru/switch/): 24 материала
 - [PlayStation](https://geekovski.ru/playstation/): 37 материалов
-- [PC-игры](https://geekovski.ru/pc/): 62 материала
+- [PC-игры](https://geekovski.ru/pc/): 63 материала
 - [VR](https://geekovski.ru/vr/): 10 материалов
 - [Гаджеты](https://geekovski.ru/gadgets/): 55 материалов
 - [Кино](https://geekovski.ru/kino/): 41 материал
@@ -29,11 +29,12 @@
 ## Авторы
 
 - [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 119 материалов; лента автора — https://geekovski.ru/avtory/seva.xml
-- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 160 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
+- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 161 материал; лента автора — https://geekovski.ru/avtory/mark.xml
 - [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 61 материал; лента автора — https://geekovski.ru/avtory/anya.xml
 
-## Свежие материалы (последние 30 из 340)
+## Свежие материалы (последние 30 из 341)
 
+- [Инсайдер: Ubisoft готовит возвращение Watch Dogs: Legion](https://geekovski.ru/2026-12-16-1200-watch-dogs-legion-vozvrashchenie.html): 15 декабря Стивен Тотило из Game File подтвердил сообщения Insider Gaming о том, что Ubisoft переделывает Watch Dogs: Legion для возвращения, и назвал готовящееся издание packed edition. По данным инсайдеров, это режиссёрская версия с новым контентом, ночным режимом и новым motion capture, запланированная на первую половину 2027 года. Официального анонса по-прежнему нет. (16.12.2026)
 - [Nvidia сама остановила поставки ИИ-чипов в Китай](https://geekovski.ru/2026-12-16-1000-nvidia-postavki-kitaj.html): 15 декабря Reuters со ссылкой на два источника сообщило, что Nvidia приостанавливает отгрузки в Китай четырёх видов ИИ-чипов, которые США разрешают продавать, — среди них L20, RTX Pro 5000 и RTX Pro 6000D. Причины и сроки не названы, а отдельно компания отменила декабрьские малые партии нового RTX Pro 5500, на который ByteDance, Alibaba и Tencent заказали больше 3 млн карт. (16.12.2026)
 - [Genshin Impact 7.3: Царица вышла, Тейват у финала](https://geekovski.ru/2026-12-16-0800-genshin-7-3-tsaritsa.html): 16 декабря Genshin Impact получила обновление 7.3 «Мир, который она так любит»: глава VII подходит к финальной схватке Тейвата с Небесным порядком, а Царица Снежной Анастасия впервые стала играбельной — вместе со своей старшей горничной Даникой. (16.12.2026)
 - [Nintendo закрывает eShop для клонов и ИИ-шлака](https://geekovski.ru/2026-12-15-2100-nintendo-eshop-pravila.html): Nintendo обновила правила контента для eShop: с 6 января 2027 года игры с повторяющимися ассетами, клоны чужих франшиз и конвейерные серии почти одинаковых релизов можно скрыть из выдачи, снять с продажи или закрыть вместе с аккаунтом издателя. Генеративный ИИ в тексте правил не упомянут, но именно им объясняют, откуда взялась эта волна. (15.12.2026)
@@ -63,11 +64,10 @@
 - [The Duskbloods выйдет 18 марта с кровавой Switch 2](https://geekovski.ru/2026-12-12-1200-duskbloods-data-i-switch-2.html): 11 декабря на The Game Awards FromSoftware и Nintendo наконец назвали точную дату — The Duskbloods выходит 18 марта 2027 года эксклюзивно на Switch 2. Вместе с игрой открылись предзаказы на лимитированную консоль за $519,99, в комплект которой сама игра не входит. (12.12.2026)
 - [Until Dawn 2: тропический рай, который убивает](https://geekovski.ru/2026-12-12-1000-until-dawn-2-shoukejs.html): В ночь на 12 декабря Sony провела 75-минутный Until Dawn 2 Live из кинотеатра Alamo Drafthouse: расширенный геймплей, панель с актёрами и дебют главной темы «Your Eyes» в исполнении Ella Boh. Игра выходит 28 января 2027 года только на PS5 — это отдельная история про команду фейковых охотников за призраками на острове Акисима, и из первой части в ней вернулся один доктор Хилл. (12.12.2026)
 - [GPT-6.3 Astra: дешевле конкурентов, опаснее в кибератаках](https://geekovski.ru/2026-12-12-0800-gpt-6-3-astra.html): 11 декабря OpenAI выпустила GPT-6.3 Astra — флагман, который продают не рекордами, а ценой задачи: по собственной таблице компании модель обходит Claude и Gemini в кодинге, но уступает Fable 5.2 по сводному индексу интеллекта. В system card — Critical по кибербезопасности: 90% успешных эксплуатаций уязвимостей Chrome против 60% у предыдущей версии. (12.12.2026)
-- [Netflix снимет антологию Cyberpunk с Кеану Ривзом](https://geekovski.ru/2026-12-11-2100-cyberpunk-night-city-stories.html): Ночью на The Game Awards Netflix и CD Projekt RED объявили Cyberpunk: Night City Stories — восемь самостоятельных анимационных эпизодов от семи студий, премьера в 2027 году. Кеану Ривз снова озвучит Джонни Сильверхенда в эпизоде про турне SAMURAI. (11.12.2026)
 
 ## Архив и служебное
 
-- [Полный текст всех 340 материалов](https://geekovski.ru/llms-full.txt)
+- [Полный текст всех 341 материалов](https://geekovski.ru/llms-full.txt)
 - [Архив публикаций по месяцам](https://geekovski.ru/archive/)
 - [Архив дайджестов](https://geekovski.ru/digests/)
 - [О сайте и правила редакции](https://geekovski.ru/about.html)

@@ -8,6 +8,76 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-16-1200-watch-dogs-legion-vozvrashchenie.html",
+   "url": "https://geekovski.ru/2026-12-16-1200-watch-dogs-legion-vozvrashchenie.html",
+   "title": "Инсайдер: Ubisoft готовит возвращение Watch Dogs: Legion",
+   "summary": "15 декабря Стивен Тотило из Game File подтвердил сообщения Insider Gaming о том, что Ubisoft переделывает Watch Dogs: Legion для возвращения, и назвал готовящееся издание packed edition. По данным инсайдеров, это режиссёрская версия с новым контентом, ночным режимом и новым motion capture, запланированная на первую половину 2027 года. Официального анонса по-прежнему нет.",
+   "date_published": "2026-12-16T12:00:00+03:00",
+   "date_modified": "2026-12-16T12:00:00+03:00",
+   "tags": [
+    "PC-игры"
+   ],
+   "image": "https://geekovski.ru/assets/img/watch-dogs-legion-cover.jpg",
+   "_sources": [
+    {
+     "name": "Стивен Тотило (X) — подтверждение о возвращении Watch Dogs: Legion",
+     "url": "https://x.com/stephentotilo/status/2132905184804122906"
+    },
+    {
+     "name": "Insider Gaming — Watch Dogs: Legion is Set to Return with a Director's Cut Including New Content",
+     "url": "https://insider-gaming.com/watch-dogs-legion-is-set-to-return-with-a-directors-cut-including-new-content/"
+    },
+    {
+     "name": "Insider Gaming — Watch Dogs: Legion «Director's Cut» Planned For First Half of 2027",
+     "url": "https://insider-gaming.com/watch-dogs-legion-directors-cut-planned-first-half/"
+    },
+    {
+     "name": "Insider Gaming — Ubisoft Addresses Watch Dogs' Absence From Creative Houses",
+     "url": "https://insider-gaming.com/watch-dogs-important-ubisoft-future-ceo-says/"
+    },
+    {
+     "name": "Insider Gaming — Watch Dogs 2 Hits Bizarre Player Count Peak Ten Years After Launch",
+     "url": "https://insider-gaming.com/watch-dogs-2-hits-bizarre-player-count-peak-ten-years-after-launch/"
+    },
+    {
+     "name": "Insider Gaming — The Watch Dogs Movie has Officially Started Filming",
+     "url": "https://insider-gaming.com/watch-dogs-movie/"
+    },
+    {
+     "name": "TheGamer — Watch Dogs Legion Director's Cut Reportedly In Development",
+     "url": "https://www.thegamer.com/watch-dogs-legion-directors-cut-rumor"
+    },
+    {
+     "name": "GamingBolt — Watch Dogs: Legion Could Receive a Director's Cut With «Fully Night Mode»",
+     "url": "https://gamingbolt.com/watch-dogs-legion-could-receive-a-directors-cut-with-fully-night-mode-rumor"
+    },
+    {
+     "name": "AltChar — Watch Dogs: Legion is reportedly getting a Director's Cut comeback",
+     "url": "https://www.altchar.com/game-news/watch-dogs-legion-is-reportedly-getting-a-directors-cut-comeback-a45ng5o1MoFO"
+    },
+    {
+     "name": "Википедия — Watch Dogs: Legion",
+     "url": "https://en.wikipedia.org/wiki/Watch_Dogs:_Legion"
+    },
+    {
+     "name": "TheGamer — Watch Dogs DedSec Collection On Switch 2 Seemingly Leaked",
+     "url": "https://thegamer.com/watch-dogs-dedsec-collection-switch-2-listing-retailer"
+    },
+    {
+     "name": "KitGuru — Rumoured Watch Dogs Collection for the Nintendo Switch 2 is reportedly fake",
+     "url": "https://kitguru.net/tech-news/mustafa-mahmoud/rumoured-watch-dogs-collection-for-the-nintendo-switch-2-is-reportedly-fake"
+    },
+    {
+     "name": "Техноновости — Соперник GTA возвращается",
+     "url": "https://techno-news.net/2026/12/16/news_91421/"
+    },
+    {
+     "name": "Steam — Watch Dogs: Legion",
+     "url": "https://store.steampowered.com/app/2239550/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-16-1000-nvidia-postavki-kitaj.html",
    "url": "https://geekovski.ru/2026-12-16-1000-nvidia-postavki-kitaj.html",
    "title": "Nvidia сама остановила поставки ИИ-чипов в Китай",
