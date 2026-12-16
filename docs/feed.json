@@ -8,6 +8,48 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-16-1000-nvidia-postavki-kitaj.html",
+   "url": "https://geekovski.ru/2026-12-16-1000-nvidia-postavki-kitaj.html",
+   "title": "Nvidia сама остановила поставки ИИ-чипов в Китай",
+   "summary": "15 декабря Reuters со ссылкой на два источника сообщило, что Nvidia приостанавливает отгрузки в Китай четырёх видов ИИ-чипов, которые США разрешают продавать, — среди них L20, RTX Pro 5000 и RTX Pro 6000D. Причины и сроки не названы, а отдельно компания отменила декабрьские малые партии нового RTX Pro 5500, на который ByteDance, Alibaba и Tencent заказали больше 3 млн карт.",
+   "date_published": "2026-12-16T10:00:00+03:00",
+   "date_modified": "2026-12-16T10:00:00+03:00",
+   "tags": [
+    "AI"
+   ],
+   "image": "https://geekovski.ru/assets/img/nvidia-kitay-cover.jpg",
+   "_sources": [
+    {
+     "name": "Reuters (через Yahoo Finance) — эксклюзив о приостановке поставок",
+     "url": "https://finance.yahoo.com/news/exclusive-nvidia-halts-china-shipments-050918231.html"
+    },
+    {
+     "name": "The Hindu (Reuters) — полный текст с контекстом скандала и слушаний",
+     "url": "https://www.thehindu.com/sci-tech/technology/nvidia-halts-china-shipments-of-several-ai-chips-that-meet-us-export-rules-sources-say/article71820813.ece"
+    },
+    {
+     "name": "Tom's Hardware (через Yahoo) — отмена RTX Pro 5500 и стоечной системы",
+     "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-suspends-china-shipments-ai-115526807.html"
+    },
+    {
+     "name": "IntelliNews (через Yahoo) — доли IDC, Huawei и рынок ускорителей Китая",
+     "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-freeze-hands-chinas-ai-042126919.html"
+    },
+    {
+     "name": "Nvidia — комментарий CFO по итогам третьего квартала 2027 фискального года",
+     "url": "https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q327/Q3FY27-CFO-Commentary.pdf"
+    },
+    {
+     "name": "Nvidia — стенограмма звонка по итогам квартала",
+     "url": "https://s201.q4cdn.com/141608511/files/content_files/NVDA-3Q27-Earnings-Transcript.pdf"
+    },
+    {
+     "name": "CNBC — итоги квартала и прогноз на четвёртый квартал",
+     "url": "https://cnbc.com/2026/11/17/nvidia-nvda-earnings-report-q3-2027.html"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-16-0800-genshin-7-3-tsaritsa.html",
    "url": "https://geekovski.ru/2026-12-16-0800-genshin-7-3-tsaritsa.html",
    "title": "Genshin Impact 7.3: Царица вышла, Тейват у финала",
