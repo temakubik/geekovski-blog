@@ -8,6 +8,80 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-17-1800-squadron-42-data-vyhoda.html",
+   "url": "https://geekovski.ru/2026-12-17-1800-squadron-42-data-vyhoda.html",
+   "title": "Squadron 42 выйдет 30 июня 2027 года",
+   "summary": "Cloud Imperium Games 16 декабря поставила дату выходу Squadron 42 — 30 июня 2027 года, на PC через Steam и RSI Platform и с полным VR на старте. До этой строчки у игры было несколько сдвинутых сроков, а последний перенос Крис Робертс объяснял нежеланием выходить в одно инфополе с GTA 6.",
+   "date_published": "2026-12-17T18:00:00+03:00",
+   "date_modified": "2026-12-17T18:00:00+03:00",
+   "tags": [
+    "PC-игры"
+   ],
+   "image": "https://geekovski.ru/assets/img/squadron-42-hangar.jpg",
+   "_sources": [
+    {
+     "name": "Cloud Imperium Games — пресс-релиз о дате выхода (Games Press)",
+     "url": "https://www.gamespress.com/PREPARE-FOR-LAUNCH-SQUADRON-42-SETS-COURSE-FOR-JUNE-30-2027-RELEASE"
+    },
+    {
+     "name": "Steam — страница Squadron 42 и системные требования",
+     "url": "https://store.steampowered.com/app/4045720/Squadron_42/"
+    },
+    {
+     "name": "VGTimes — пересказ интервью Робертса Entertainment Weekly: 40+ часов и около 300 говорящих ролей",
+     "url": "https://vgtimes.com/gaming-news/178026-squadron-42-sets-june-30-2027-release-date-for-its-single-player-space-campaign.html"
+    },
+    {
+     "name": "PC Gamer — перенос на Q2 2027 из-за GTA 6",
+     "url": "https://www.pcgamer.com/games/fps/star-citizens-squadron-42-delayed-again-this-time-to-avoid-the-attention-buzz-saw-of-gta-6-says-chris-roberts/"
+    },
+    {
+     "name": "VideoCardz — детали августовского письма Робертса",
+     "url": "https://videocardz.com/newz/squadron-42-delayed-to-q2-2027-to-avoid-gta-vi-launch-coverage"
+    },
+    {
+     "name": "Крис Робертс — Letter From The Chairman, 27 августа 2026",
+     "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21301-Letter-From-The-Chairman"
+    },
+    {
+     "name": "Variety — Star Citizen собрал $1 млрд",
+     "url": "https://variety.com/2026/gaming/news/star-citizen-1-billion-funding-squadron-42-release-update-1236757420"
+    },
+    {
+     "name": "Eurogamer — краудфандинг Star Citizen перевалил за $1 млрд",
+     "url": "https://www.eurogamer.net/star-citizen-tops-1-billion-sells-5000-unflyable-spaceship"
+    },
+    {
+     "name": "GameReactor — дата 30 июня 2027 года",
+     "url": "https://gamereactor.eu/squadron-42-release-date-june-30-2027"
+    },
+    {
+     "name": "CBR — 15 лет разработки и полный VR на старте",
+     "url": "https://cbr.com/squadron-42-release-date-trailer-star-citizen"
+    },
+    {
+     "name": "This Week in Star Citizen — итоги манчестерского плейтеста, 12 октября 2026",
+     "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21374-This-Week-In-Star-Citizen"
+    },
+    {
+     "name": "PixelHerald — впечатления участника плейтеста",
+     "url": "https://pixelherald.com/squadron-42-playtest-impressions-manchester-attendee-calls-it-cinematic-but-on-rails/"
+    },
+    {
+     "name": "TheImpound — разбор отзывов 13 участников плейтеста",
+     "url": "https://theimpound.com/blogs/star-citizen-news/squadron-42-playtest-reactions-what-manchester-s-players-loved-and-what-needs-work"
+    },
+    {
+     "name": "iheldtheline — хроника плейтеста в Манчестере",
+     "url": "https://iheldtheline.com/playtest-event"
+    },
+    {
+     "name": "Star Citizen Wiki — Squadron 42 playtest",
+     "url": "https://starcitizen.tools/Squadron_42_playtest"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-17-1500-keenadu-preduprezhdenie-na-ekrane.html",
    "url": "https://geekovski.ru/2026-12-17-1500-keenadu-preduprezhdenie-na-ekrane.html",
    "title": "BSI предупредил владельцев заражённых планшетов прямо на экране",
