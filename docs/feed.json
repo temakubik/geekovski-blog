@@ -8,6 +8,52 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-17-1200-halo-novye-rukovoditeli.html",
+   "url": "https://geekovski.ru/2026-12-17-1200-halo-novye-rukovoditeli.html",
+   "title": "Halo сменила руководителей, к франшизе вернулся ветеран Bungie",
+   "summary": "Руководитель Halo Studios Пьер Хинце покинул студию: её поддержкой вышедших игр займутся ветеран франшизы Дэймон Конн и Анджела Хешион. А в Methodical Games, которая делает следующую Halo, пришёл СиДжей Коуэн — 13 лет в Bungie, «Halo 2», «Halo 3», ODST и Reach.",
+   "date_published": "2026-12-17T12:00:00+03:00",
+   "date_modified": "2026-12-17T12:00:00+03:00",
+   "tags": [
+    "Xbox"
+   ],
+   "image": "https://geekovski.ru/assets/img/halo-studios-novye-rukovoditeli.jpg",
+   "_sources": [
+    {
+     "name": "Variety — Halo Studios Boss Pierre Hintze Exits, New Game Adds Bungie's CJ Cowan",
+     "url": "https://variety.com/2026/gaming/news/halo-studios-pierre-hintze-exits-new-game-bungie-cj-cowan-1236976097/"
+    },
+    {
+     "name": "Inven Global — Halo Studios head Pierre Hintze to leave as Bungie veteran CJ Cowan joins Methodical",
+     "url": "https://labs.invenglobal.com/articles/30096/halo-studios-head-pierre-hintze-to-leave-as-bungie-veteran-cj-cowan-joins-methodical"
+    },
+    {
+     "name": "Kotaku — Classic Halo Lead Is Now Helping Build Activision's New Halo",
+     "url": "https://kotaku.com/classic-halo-lead-is-now-helping-build-activisions-new-halo-2001010042"
+    },
+    {
+     "name": "TheGamer — Halo Studios Head Accused Of Abuse And Mismanagement",
+     "url": "https://thegamer.com/halo-studios-head-pierre-hintz-allegations"
+    },
+    {
+     "name": "Windows Central — Xbox and Halo Studios head Pierre Hintze reportedly referred to HR for antagonistic behavior",
+     "url": "https://www.windowscentral.com/gaming/i-was-verbally-blasted-by-pierre-xbox-and-halo-studios-pierre-hintze-has-reportedly-repeatedly-been-referred-to-hr-for-antagonistic-behavior"
+    },
+    {
+     "name": "XBOX Wire — Continuing Our Reset",
+     "url": "https://news.xbox.com/en-us/2026/09/22/continuing-our-reset/"
+    },
+    {
+     "name": "Activision — Methodical Games joins Activision to lead development of the next Halo",
+     "url": "https://blog.activision.com/activision/2026/methodical-games-joins-activision-to-lead-development-of-the-next-halo"
+    },
+    {
+     "name": "Halo Waypoint — Firefight Winter Update",
+     "url": "https://halowaypoint.com/news/firefight-winter-update-firefight-theater-and-more"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-17-1000-detroit-20-mln.html",
    "url": "https://geekovski.ru/2026-12-17-1000-detroit-20-mln.html",
    "title": "Detroit: Become Human разошлась тиражом 20 млн копий",
