@@ -8,6 +8,56 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-17-2100-klark-geybl-ii-korol-gollivuda.html",
+   "url": "https://geekovski.ru/2026-12-17-2100-klark-geybl-ii-korol-gollivuda.html",
+   "title": "ИИ вернул Кларка Гейбла на экраны",
+   "summary": "17 декабря в приложении Shortical вышла микродрама «Король Голливуда» — 20 эпизодов по 90–120 секунд, где главную роль играет сгенерированная ИИ версия Кларка Гейбла, умершего в 1960 году. Права на образы Гейбла и Бетти Пейдж лицензированы через CMG Worldwide с одобрения семьи актёра.",
+   "date_published": "2026-12-17T21:00:00+03:00",
+   "date_modified": "2026-12-17T21:00:00+03:00",
+   "tags": [
+    "Кино"
+   ],
+   "image": "https://geekovski.ru/assets/img/geybl-ii-korol-gollivuda.jpg",
+   "_sources": [
+    {
+     "name": "Entertainment Weekly — эксклюзив с семьёй Гейбла и кадры из микродрамы",
+     "url": "https://ew.com/ai-generated-clark-gable-bettie-page-star-online-microdrama-12377999"
+    },
+    {
+     "name": "Variety — сын актёра о решении и детали проекта",
+     "url": "https://variety.com/2026/film/news/clarke-gable-resurrected-ai-microdrama-son-defends-choice-1236977414/"
+    },
+    {
+     "name": "Deadline — о Shortical и роли Бетти Пейдж",
+     "url": "https://deadline.com/2026/12/clark-gable-ai-microdrama-series-1237252780/"
+    },
+    {
+     "name": "The Guardian — 20 эпизодов и цитата сына",
+     "url": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama"
+    },
+    {
+     "name": "BroadwayWorld — пресс-релиз Shortical: сюжет, роли, 20 эпизодов на старте",
+     "url": "https://www.broadwayworld.com/bwwmusic/article/Clark-Gable-and-Bettie-Page-Star-in-Holiday-Microdrama-THE-KING-OF-HOLLYWOOD-on-Shortical-20261217"
+    },
+    {
+     "name": "Shortical — приложение",
+     "url": "https://shortical.com/"
+    },
+    {
+     "name": "Variety — Вэл Килмер и фильм As Deep as the Grave",
+     "url": "https://variety.com/2026/film/news/val-kilmer-ai-film-as-deep-as-the-grave-1236691042"
+    },
+    {
+     "name": "ABC News — новый клип с ИИ-Килмером, 3 декабря 2026",
+     "url": "https://abcnews.com/gma/news/ai-generated-val-kilmer-featured-new-clip-upcoming/story?id=138629027"
+    },
+    {
+     "name": "Variety — SAG-AFTRA об «ИИ-актрисе» Тилли Норвуд",
+     "url": "https://variety.com/2025/film/news/sag-aftra-tilly-norwood-ai-actress-1236534779"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-17-1800-squadron-42-data-vyhoda.html",
    "url": "https://geekovski.ru/2026-12-17-1800-squadron-42-data-vyhoda.html",
    "title": "Squadron 42 выйдет 30 июня 2027 года",
