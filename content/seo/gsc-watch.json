@@ -1283,28 +1283,28 @@
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "https://geekovski.ru/2026-11-29-2100-xbox-elite-series-3-utechka.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "https://geekovski.ru/2026-11-29-1800-subnautica-2-tar-trek.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "https://geekovski.ru/2026-11-29-1500-samsung-gumanoid-ces-2027.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "https://geekovski.ru/2026-11-29-1200-ps5-oboshel-switch-2-v-yaponii.html": {
    "coverage": "URL неизвестен Google",
@@ -2852,10 +2852,52 @@
    "crawled": "",
    "canonical": "",
    "checked": "2026-12-16"
+  },
+  "https://geekovski.ru/2026-12-17-0800-google-1-mlrd-ftc-gemini-deti.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-17"
+  },
+  "https://geekovski.ru/2026-12-16-1200-watch-dogs-legion-vozvrashchenie.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-17"
+  },
+  "https://geekovski.ru/2026-12-16-1500-gipoteza-bila-openai.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-17"
+  },
+  "https://geekovski.ru/2026-12-16-1800-spyro-bez-generativnogo-ii.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-17"
+  },
+  "https://geekovski.ru/2026-12-16-2100-metroid-ravenous-direct.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-17"
+  },
+  "https://geekovski.ru/titles/spyro-a-realm-beyond.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-17"
   }
  },
  "pointer": 0,
- "rounds": 36,
+ "rounds": 37,
  "history": [
   {
    "date": "2026-11-25",
@@ -3035,6 +3077,11 @@
   {
    "date": "2026-12-16",
    "total": 408,
+   "indexed": 100
+  },
+  {
+   "date": "2026-12-17",
+   "total": 414,
    "indexed": 100
   }
  ]
