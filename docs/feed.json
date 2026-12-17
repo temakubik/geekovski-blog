@@ -8,6 +8,76 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-17-1000-detroit-20-mln.html",
+   "url": "https://geekovski.ru/2026-12-17-1000-detroit-20-mln.html",
+   "title": "Detroit: Become Human разошлась тиражом 20 млн копий",
+   "summary": "Quantic Dream 16 декабря объявила, что Detroit: Become Human разошлась тиражом 20 млн копий. С января студия прибавила 5 млн — больше, чем за любой другой год после релиза 2018-го, пока её новый онлайн-проект закрывали, а штат сокращали.",
+   "date_published": "2026-12-17T10:00:00+03:00",
+   "date_modified": "2026-12-17T10:00:00+03:00",
+   "tags": [
+    "PlayStation"
+   ],
+   "image": "https://geekovski.ru/assets/img/detroit-20-mln-cover.jpg",
+   "_sources": [
+    {
+     "name": "Quantic Dream — пост в X о 20 млн копий",
+     "url": "https://x.com/Quantic_Dream/status/2133230696139215310"
+    },
+    {
+     "name": "StopGame — продажи достигли 20 млн копий",
+     "url": "https://stopgame.ru/newsdata/73927/prodazhi_detroit_become_human_dostigli_20_millionov_kopiy"
+    },
+    {
+     "name": "Inven Global — Detroit: Become Human passes 20 million sales",
+     "url": "https://labs.invenglobal.com/articles/30085/detroit-become-human-passes-20-million-sales"
+    },
+    {
+     "name": "Quantic Dream — пресс-релиз о 15 млн копий",
+     "url": "https://pressreleases.triplepointpr.com/2026/01/08/detroit-become-human-surpasses-15-million-units-sold-worldwide/"
+    },
+    {
+     "name": "Quantic Dream — блог о 11 млн копий",
+     "url": "https://blog.quanticdream.com/11-million-sales-for-detroit-become-human/"
+    },
+    {
+     "name": "Quantic Dream — пресс-релиз о 6 млн копий (PDF)",
+     "url": "https://quanticdream.com/img/uploads/corporate/page_49/05ff8e141cb03c57a2359e3c85fbffdc.pdf"
+    },
+    {
+     "name": "Steam — страница Detroit: Become Human",
+     "url": "https://store.steampowered.com/app/1222140/Detroit_Become_Human/"
+    },
+    {
+     "name": "ANTI/HYPE — хроника вех и разбор цифр",
+     "url": "https://antihype.com.br/c/games/detroit-become-human-20-milhoes-copias/"
+    },
+    {
+     "name": "GamesIndustry.biz — отмена Spellcasters Chronicles",
+     "url": "https://www.gamesindustry.biz/quantic-dream-cancels-first-multiplayer-title-spellcasters-chronicles"
+    },
+    {
+     "name": "Eurogamer — закрытие Spellcasters Chronicles",
+     "url": "https://www.eurogamer.net/quantic-dream-closing-spellcasters-chronicles"
+    },
+    {
+     "name": "Spellcasters Chronicles — FAQ о закрытии серверов",
+     "url": "https://www.spellcasterschronicles.com/en-US/serverclosingfaq"
+    },
+    {
+     "name": "GamesIndustry.biz — сокращения в Quantic Dream",
+     "url": "https://www.gamesindustry.biz/star-wars-eclipse-staff-reportedly-affected-by-quantic-dream-restructuring"
+    },
+    {
+     "name": "GamesIndustry.biz — де Фондомье о команде Eclipse (октябрь 2025)",
+     "url": "https://www.gamesindustry.biz/if-star-wars-eclipse-was-quantic-dreams-safe-bet-spellcasters-chronicles-is-the-wild-card"
+    },
+    {
+     "name": "Polygon — кроссовер Where Winds Meet и Detroit",
+     "url": "https://polygon.com/where-winds-meet-detroit-become-human-crossover"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-17-0800-google-1-mlrd-ftc-gemini-deti.html",
    "url": "https://geekovski.ru/2026-12-17-0800-google-1-mlrd-ftc-gemini-deti.html",
    "title": "Google заплатит $1 млрд за Gemini для детей",
