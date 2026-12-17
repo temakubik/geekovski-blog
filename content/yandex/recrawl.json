@@ -548,5 +548,55 @@
   "at": "2026-12-16 11:21",
   "task": "bebc8fc0-f929-11f1-b0ce-9d947cc03195",
   "status": 202
+ },
+ "/podborki/": {
+  "at": "2026-12-17 11:21",
+  "task": "cbe217f0-f9f2-11f1-b306-cbfe79d628e1",
+  "status": 202
+ },
+ "2026-12-17-1000-detroit-20-mln": {
+  "at": "2026-12-17 11:21",
+  "task": "ce0bd5c1-f9f2-11f1-b306-cbfe79d628e1",
+  "status": 202
+ },
+ "2026-12-17-0800-google-1-mlrd-ftc-gemini-deti": {
+  "at": "2026-12-17 11:21",
+  "task": "d0caceb1-f9f2-11f1-b0ce-9d947cc03195",
+  "status": 202
+ },
+ "2026-12-16-2100-metroid-ravenous-direct": {
+  "at": "2026-12-17 11:21",
+  "task": "d44353a0-f9f2-11f1-b306-cbfe79d628e1",
+  "status": 202
+ },
+ "2026-12-16-1800-spyro-bez-generativnogo-ii": {
+  "at": "2026-12-17 11:21",
+  "task": "ebe26280-f9f2-11f1-b0ce-9d947cc03195",
+  "status": 202
+ },
+ "2026-12-16-1500-gipoteza-bila-openai": {
+  "at": "2026-12-17 11:21",
+  "task": "ee110250-f9f2-11f1-b0ce-9d947cc03195",
+  "status": 202
+ },
+ "2026-12-16-1200-watch-dogs-legion-vozvrashchenie": {
+  "at": "2026-12-17 11:22",
+  "task": "f8599ba0-f9f2-11f1-b0ce-9d947cc03195",
+  "status": 202
+ },
+ "2026-12-06-1800-youtube-ai-muzyka-vyplaty": {
+  "at": "2026-12-17 11:22",
+  "task": "fb181f60-f9f2-11f1-b0ce-9d947cc03195",
+  "status": 202
+ },
+ "2026-12-06-1500-poincare-4d-openai": {
+  "at": "2026-12-17 11:22",
+  "task": "fd691440-f9f2-11f1-b306-cbfe79d628e1",
+  "status": 202
+ },
+ "2026-12-06-1200-vought-rising-data-premera": {
+  "at": "2026-12-17 11:22",
+  "task": "ffdecf30-f9f2-11f1-b306-cbfe79d628e1",
+  "status": 202
  }
 }

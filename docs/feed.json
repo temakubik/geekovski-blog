@@ -8,6 +8,56 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-17-1500-keenadu-preduprezhdenie-na-ekrane.html",
+   "url": "https://geekovski.ru/2026-12-17-1500-keenadu-preduprezhdenie-na-ekrane.html",
+   "title": "BSI предупредил владельцев заражённых планшетов прямо на экране",
+   "summary": "Федеральное управление информационной безопасности Германии впервые вывело предупреждение о заражении прямо на экранах Android-планшетов с бэкдором Keenadu. Баннер нельзя закрыть 15 секунд, он ничего не просит — и не лечит устройство: поможет только чистая прошивка.",
+   "date_published": "2026-12-17T15:00:00+03:00",
+   "date_modified": "2026-12-17T15:00:00+03:00",
+   "tags": [
+    "Гаджеты"
+   ],
+   "image": "https://geekovski.ru/assets/img/keenadu-tablet-bsi.jpg",
+   "_sources": [
+    {
+     "name": "BSI — пресс-релиз о прямом оповещении заражённых устройств",
+     "url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/260316_BSI_informiert_Betroffene_Keenadu.html"
+    },
+    {
+     "name": "BSI — профиль Keenadu и инструкция для владельцев",
+     "url": "https://www.bsi.bund.de/EN/Themen/Verbraucherinnen-und-Verbraucher/Cyber-Sicherheitslage/Methoden-der-Cyber-Kriminalitaet/Botnetze/Steckbriefe-aktueller-Botnetze/Steckbriefe/Keenadu/keenadu_node.html"
+    },
+    {
+     "name": "The Hacker News — Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+     "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
+    },
+    {
+     "name": "«Лаборатория Касперского» — How to protect against preinstalled Android malware",
+     "url": "https://securelist.com/how-to-protect-against-preinstalled-android-malware/122093/"
+    },
+    {
+     "name": "«Лаборатория Касперского» — Kaspersky discovers Keenadu",
+     "url": "https://www.kaspersky.com/about/press-releases/kaspersky-discovers-keenadu-a-multifaceted-android-malware-that-can-come-preinstalled-on-new-devices"
+    },
+    {
+     "name": "«Ведомости» — «Лаборатория Касперского» обнаружила Android-вирус на 13 000 новых устройств",
+     "url": "https://www.vedomosti.ru/technology/articles/2026/02/17/1176842-laboratoriya-kasperskogo-obnaruzhila-android-virus-na-13-000-novih-smartfonov"
+    },
+    {
+     "name": "ТАСС — На заражённых Android начали выводить предупреждения о вирусе Keenadu",
+     "url": "https://news.mail.ru/society/73504439"
+    },
+    {
+     "name": "heise online — BSI zeigt Hinweis auf Schadsoftware auf betroffenen Geräten",
+     "url": "https://heise.de/news/BSI-zeigt-Hinweis-auf-Schadsoftware-auf-betroffenen-Geraeten-11562778.html"
+    },
+    {
+     "name": "BSI-Bund — keenadu-notification (исходный код уведомления)",
+     "url": "https://github.com/BSI-Bund/keenadu-notification"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-17-1200-halo-novye-rukovoditeli.html",
    "url": "https://geekovski.ru/2026-12-17-1200-halo-novye-rukovoditeli.html",
    "title": "Halo сменила руководителей, к франшизе вернулся ветеран Bungie",
