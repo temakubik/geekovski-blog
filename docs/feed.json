@@ -8,6 +8,72 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-17-0800-google-1-mlrd-ftc-gemini-deti.html",
+   "url": "https://geekovski.ru/2026-12-17-0800-google-1-mlrd-ftc-gemini-deti.html",
+   "title": "Google заплатит $1 млрд за Gemini для детей",
+   "summary": "FTC 16 декабря обязала Google заплатить рекордные $1 млрд: Gemini включили детям по умолчанию без согласия родителей. Компания удалит детские данные, даст родителям выключатель Gemini и вернёт школам поиск без ИИ — тот, который в ноябре обещала не возвращать.",
+   "date_published": "2026-12-17T08:00:00+03:00",
+   "date_modified": "2026-12-17T08:00:00+03:00",
+   "tags": [
+    "AI"
+   ],
+   "image": "https://geekovski.ru/assets/img/google-ftc-google-sign.jpg",
+   "_sources": [
+    {
+     "name": "FTC — пресс-релиз о соглашении с Google",
+     "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+    },
+    {
+     "name": "FTC — жалоба (PDF)",
+     "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2423011-AlphabetInc-Complaint.pdf"
+    },
+    {
+     "name": "FTC — проект ордера (PDF)",
+     "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2423011-Alphabet-StipulatedOrder.pdf"
+    },
+    {
+     "name": "Google — блог об управлении ИИ-продуктами для школ и родителей",
+     "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/"
+    },
+    {
+     "name": "The Verge — Google отказывается от плана форсировать ИИ в школах",
+     "url": "https://theverge.com/policy/1057620/google-search-ai-schools-ftc"
+    },
+    {
+     "name": "Ars Technica — Google заплатит $1 млрд",
+     "url": "https://arstechnica.com/ai/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools"
+    },
+    {
+     "name": "Ars Technica — ноябрьская политика Google в школах",
+     "url": "https://arstechnica.com/ai/2026/11/google-schools-can-keep-search-while-skipping-gemini-but-ai-search-is-non-negotiable/"
+    },
+    {
+     "name": "Fortune — что известно о сделке",
+     "url": "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools"
+    },
+    {
+     "name": "dig.watch — сроки и условия ордера",
+     "url": "https://dig.watch/updates/google-ftc-settlement-gemini-children-privacy"
+    },
+    {
+     "name": "Deadline — детали жалобы FTC",
+     "url": "https://deadline.com/2026/12/google-record-ftc-settlement-childrens-privacy-gemini-1237252514"
+    },
+    {
+     "name": "Минюст США — $400 млн TikTok",
+     "url": "https://www.justice.gov/opa/pr/justice-department-secures-400m-settlement-tiktok-and-bytedance-resolve-childrens-privacy"
+    },
+    {
+     "name": "Settlement Insight — таблица COPPA-штрафов",
+     "url": "https://settlementinsight.com/research/coppa-penalties"
+    },
+    {
+     "name": "NPR — иск четырёх штатов к ИИ-компаниям",
+     "url": "https://npr.org/2026-12-16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-16-2100-metroid-ravenous-direct.html",
    "url": "https://geekovski.ru/2026-12-16-2100-metroid-ravenous-direct.html",
    "title": "Nintendo назначила отдельный Direct по Metroid Ravenous",
