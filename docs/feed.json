@@ -8,6 +8,72 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-18-2100-zelda-film-direct.html",
+   "url": "https://geekovski.ru/2026-12-18-2100-zelda-film-direct.html",
+   "title": "Nintendo проведёт Direct по фильму Zelda 22 декабря",
+   "summary": "18 декабря Nintendo объявила отдельный Nintendo Direct, целиком посвящённый игровому фильму The Legend of Zelda. Трансляция пройдёт 22 декабря в 17:00 по Москве — публике впервые покажут кадры из экранизации, но новостей об играх не будет.",
+   "date_published": "2026-12-18T21:00:00+03:00",
+   "date_modified": "2026-12-18T21:00:00+03:00",
+   "tags": [
+    "Кино"
+   ],
+   "image": "https://geekovski.ru/assets/img/zelda-movie-direct-cover.jpg",
+   "_sources": [
+    {
+     "name": "Nintendo — официальная страница The Legend of Zelda (Movie) Direct",
+     "url": "https://www.nintendo.com/us/nintendo-direct/12-22-2026/"
+    },
+    {
+     "name": "Nintendo of America в X — анонс Сигэру Миямото от 18 декабря",
+     "url": "https://x.com/NintendoAmerica/status/2133926001810001941"
+    },
+    {
+     "name": "Nintendo — пресс-релиз о названии и команде фильма",
+     "url": "https://www.nintendo.co.jp/corporate/release/en/2026/260908.html"
+    },
+    {
+     "name": "Nintendo — официальная страница фильма",
+     "url": "https://www.nintendo.com/us/movies/the-legend-of-zelda/"
+    },
+    {
+     "name": "VGC — подробности анонса Direct и состава",
+     "url": "https://www.videogameschronicle.com/news/a-nintendo-direct-focused-on-the-legend-of-zelda-movie-will-be-broadcast-next-week/"
+    },
+    {
+     "name": "Gematsu — расписание трансляции по регионам",
+     "url": "https://www.gematsu.com/2026/12/the-legend-of-zelda-movie-direct-set-for-december-22"
+    },
+    {
+     "name": "Nintendo Life — анонс и история промокампании",
+     "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-gets-a-nintendo-direct-next-week-22nd-december"
+    },
+    {
+     "name": "The Verge — дата эфира и ожидание первых кадров",
+     "url": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date"
+    },
+    {
+     "name": "Gematsu — заявление Миямото о названии без подзаголовка",
+     "url": "https://www.gematsu.com/2026/09/the-legend-of-zelda-live-action-film-titled-the-legend-of-zelda"
+    },
+    {
+     "name": "Deadline — перенос премьеры на 30 апреля 2027 года",
+     "url": "https://deadline.com/2026/05/the-legend-of-zelda-premiere-moves-up-week-1236902072/"
+    },
+    {
+     "name": "Deadline — информация об участии Ули Латукефу в роли Ганондорфа",
+     "url": "https://deadline.com/2026/08/legend-of-zelda-uli-latukefu-ganondorf-1237027872/"
+    },
+    {
+     "name": "Deadline — сведения о ролях Сэма Нилла и Дичен Лакмэн",
+     "url": "https://deadline.com/2026/08/legend-of-zelda-sam-neill-yvonne-strahovski-dichen-lachman-1237027957/"
+    },
+    {
+     "name": "Netflix — глобальное соглашение Pay-1 с Sony Pictures",
+     "url": "https://about.netflix.com/en/news/netflix-and-sony-pictures-entertainment-enter-new-global-pay-1-deal"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-18-1800-007-first-light-sikvel.html",
    "url": "https://geekovski.ru/2026-12-18-1800-007-first-light-sikvel.html",
    "title": "IO Interactive анонсировала сиквел 007 First Light",
