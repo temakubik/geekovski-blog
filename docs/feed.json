@@ -8,6 +8,52 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-18-1800-007-first-light-sikvel.html",
+   "url": "https://geekovski.ru/2026-12-18-1800-007-first-light-sikvel.html",
+   "title": "IO Interactive анонсировала сиквел 007 First Light",
+   "summary": "Почти через семь месяцев после релиза и пять миллионов проданных копий IO Interactive и Amazon MGM Studios официально объявили о разработке продолжения 007 First Light. Патрик Гибсон вернётся к роли Бонда, но ни названия, ни даты, ни платформ у сиквела пока нет.",
+   "date_published": "2026-12-18T18:00:00+03:00",
+   "date_modified": "2026-12-18T18:00:00+03:00",
+   "tags": [
+    "PlayStation"
+   ],
+   "image": "https://geekovski.ru/assets/img/007-first-light-sikvel-cover.jpg",
+   "_sources": [
+    {
+     "name": "IO Interactive — пресс-релиз о разработке сиквела 007 First Light",
+     "url": "https://ioi.dk/007firstlightgame/news/2026/007-first-light-sequel-announced"
+    },
+    {
+     "name": "The Guardian — We found an amazing Bond: интервью с Хаканом Абраком о сиквеле",
+     "url": "https://www.theguardian.com/games/2026/dec/18/we-found-an-amazing-bond-a-sequel-to-007-first-light-is-in-development"
+    },
+    {
+     "name": "Eurogamer — 007 First Light tops 5 million sales",
+     "url": "https://www.eurogamer.net/007-first-light-5-million-copies-sold"
+    },
+    {
+     "name": "Eurogamer — 007 First Light sold 1.5 million copies in 24 hours",
+     "url": "https://www.eurogamer.net/007-first-light-sales-estimate"
+    },
+    {
+     "name": "Eurogamer — обзор 007 First Light на четыре звезды",
+     "url": "https://www.eurogamer.net/007-first-light-review"
+    },
+    {
+     "name": "IO Interactive — пресс-релиз о миссии Crown of Aleph",
+     "url": "https://ioi.dk/007firstlightgame/news/2026/crown-of-aleph-is-launching-in-february-2027"
+    },
+    {
+     "name": "Nintendo Life — бесплатное DLC, 00-миссия и 5 млн продаж",
+     "url": "https://nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales"
+    },
+    {
+     "name": "Steam — страница 007 First Light",
+     "url": "https://store.steampowered.com/app/3768760/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-18-1500-palworld-epic-fortnite.html",
    "url": "https://geekovski.ru/2026-12-18-1500-palworld-epic-fortnite.html",
    "title": "Epic сняла Palworld с продажи перед коллаборацией с Fortnite",
