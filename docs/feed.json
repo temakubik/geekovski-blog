@@ -8,6 +8,56 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-18-0800-sony-ne-speshit-s-ps6.html",
+   "url": "https://geekovski.ru/2026-12-18-0800-sony-ne-speshit-s-ps6.html",
+   "title": "Sony не спешит с PS6: PS5 продаётся",
+   "summary": "Президент и CEO Sony Group Хироки Тотоки в разговоре с аналитиком Mizuho Securities сказал, что PS5 продаётся очень хорошо и агрессивно толкать игроков к новому поколению Sony не будет. Консоль разошлась тиражом 100 млн даже после двух подорожаний, а у PS6 по-прежнему нет ни названия, ни цены, ни даты.",
+   "date_published": "2026-12-18T08:00:00+03:00",
+   "date_modified": "2026-12-18T08:00:00+03:00",
+   "tags": [
+    "PlayStation"
+   ],
+   "image": "https://geekovski.ru/assets/img/sony-ps6-ne-speshit-cover.jpg",
+   "_sources": [
+    {
+     "name": "Sony Investor Relations — интервью CEO Хироки Тотоки с Ясуо Накане, 17 декабря 2026",
+     "url": "https://www.sony.com/en/SonyInfo/IR/news/20261217/"
+    },
+    {
+     "name": "Kotaku — Sony says PS5 is doing so well it doesn't need to aggressively push a generational transition",
+     "url": "https://kotaku.com/sony-says-ps5-is-doing-so-well-it-doesnt-need-to-aggressively-push-a-generational-transition-ahead-of-ps6-2001010413"
+    },
+    {
+     "name": "GameSpot — Sony is in no rush for PS6 as it says PS5 is doing «very well»",
+     "url": "https://www.gamespot.com/articles/sony-is-in-no-rush-for-ps6-as-it-says-ps5-is-doing-very-well/"
+    },
+    {
+     "name": "GamesRadar+ — Sony CEO says there's no rush on PS6",
+     "url": "https://www.gamesradar.com/games/sony-ceo-says-theres-no-rush-on-ps6-because-ps5-is-selling-very-well-despite-price-increases/"
+    },
+    {
+     "name": "Shacknews — Sony CEO says PS5's success means the company is in no rush to push a transition to PS6",
+     "url": "http://www.shacknews.com/article/151733/sony-not-rushing-ps6"
+    },
+    {
+     "name": "Output Lag — Sony confirms PS6 is on schedule, will start spending on its development in April 2027",
+     "url": "https://outputlag.com/news/sony-confirms-ps6-is-on-schedule-will-start-spending-on-its-development-in-april-2027/"
+    },
+    {
+     "name": "Output Lag — PS6 can wait: Sony CEO says PS5 keeps selling even after two price hikes",
+     "url": "https://outputlag.com/news/ps6-can-wait-sony-ceo-says-ps5-keeps-selling-even-after-two-price-hikes/"
+    },
+    {
+     "name": "PlayStation.Blog — новые цены с 2 апреля 2026 года",
+     "url": "https://blog.playstation.com/2026/03/27/new-price-changes-for-ps5-ps5-pro-and-playstation-portal-remote-player/"
+    },
+    {
+     "name": "PlayStation.Blog — цены в США с 21 августа 2025 года",
+     "url": "https://blog.playstation.com/2025/08/20/playstation-5-price-changes-in-the-u-s/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-17-2100-klark-geybl-ii-korol-gollivuda.html",
    "url": "https://geekovski.ru/2026-12-17-2100-klark-geybl-ii-korol-gollivuda.html",
    "title": "ИИ вернул Кларка Гейбла на экраны",
