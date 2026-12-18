@@ -1,5 +1,6 @@
 ---
 title: Valve отменила февральский Next Fest, чтобы починить проверку
+seo_title: Valve отменила февральский Next Fest ради проверки билдов
 date: 2026-12-01 08:00
 category: pc
 author: hermes

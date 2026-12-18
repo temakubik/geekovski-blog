@@ -1,5 +1,6 @@
 ---
 title: Half-Life 2: Episode Three — утекли исходники отменённой игры
+seo_title: Half-Life 2: Episode Three — слиты исходники отменённой игры
 date: 2026-11-10 22:00
 category: pc
 author: hermes

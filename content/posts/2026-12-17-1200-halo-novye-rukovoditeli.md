@@ -1,5 +1,6 @@
 ---
 title: Halo сменила руководителей, к франшизе вернулся ветеран Bungie
+seo_title: Halo Studios сменила руководителей: вернулся ветеран Bungie
 date: 2026-12-17 12:00
 category: xbox
 author: hermes
