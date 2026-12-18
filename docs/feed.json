@@ -8,6 +8,76 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-18-1200-paradox-ii-obyazatelno.html",
+   "url": "https://geekovski.ru/2026-12-18-1200-paradox-ii-obyazatelno.html",
+   "title": "Paradox сделала ИИ обязательным для всех сотрудников",
+   "summary": "17 декабря Paradox Interactive на общем собрании объявила сотрудникам, что генеративный ИИ — направление компании, а не личный выбор, и отказаться от него не дадут. Это продолжение истории вокруг DLC Silk & Silver для Crusader Kings 3, где нейросеть писала тексты событий: у руководства — обещание последствий для отказников, у сотрудников — отчёты о расходе токенов.",
+   "date_published": "2026-12-18T12:00:00+03:00",
+   "date_modified": "2026-12-18T12:00:00+03:00",
+   "tags": [
+    "AI"
+   ],
+   "image": "https://geekovski.ru/assets/img/paradox-ii-obyazatelno-cover.jpg",
+   "_sources": [
+    {
+     "name": "PC Gamer — Paradox employees told to embrace AI or else",
+     "url": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/"
+    },
+    {
+     "name": "Vertical Slice — Using AI is mandatory, refusing has consequences",
+     "url": "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/"
+    },
+    {
+     "name": "IGN — Paradox Reportedly Tells Employees 'AI is Mandatory' After Crusader Kings 3 DLC Controversy",
+     "url": "https://www.ign.com/articles/paradox-reportedly-tells-employees-ai-is-mandatory-after-crusader-kings-3-dlc-controversy"
+    },
+    {
+     "name": "Kotaku — Report: Crusader Kings Publisher Tells Employees That Using AI Is No Longer A 'Personal Choice'",
+     "url": "https://kotaku.com/report-crusader-kings-publisher-tells-employees-that-using-ai-is-no-longer-a-personal-choice-and-that-refusing-has-consequences-2001010382"
+    },
+    {
+     "name": "DTF — СМИ: Paradox сделала использование ИИ обязательным",
+     "url": "https://dtf.ru/gameindustry/5480703-paradox-obsuzhdaet-ii-obyazatelnoe-ispolzovanie"
+    },
+    {
+     "name": "Ars Technica — Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+     "url": "https://arstechnica.com/gaming/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing"
+    },
+    {
+     "name": "Eurogamer — Crusader Kings 3 game director admits he used AI to help write new scenes",
+     "url": "https://eurogamer.net/crusader-kings-3-director-ai-new-scenes"
+    },
+    {
+     "name": "Paradox Forum — Regarding events in Silk & Silver",
+     "url": "https://forum.paradoxplaza.com/forum/threads/regarding-events-in-silk-silver.1953146/"
+    },
+    {
+     "name": "Paradox Forum — PDS & AI",
+     "url": "https://forum.paradoxplaza.com/forum/threads/pds-ai.1954480/"
+    },
+    {
+     "name": "Rock Paper Shotgun — Following Crusader Kings 3's AI controversy, devs of several other Paradox games detail how and why they're using it",
+     "url": "https://www.rockpapershotgun.com/following-crusader-king-3s-ai-controversy-devs-of-several-other-paradox-games-like-stellaris-victoria-3-and-afterworld-detail-how-and-why-theyre-using-it"
+    },
+    {
+     "name": "PC Gamer — Europa Universalis 5's game director says he's trying to save jobs with AI",
+     "url": "https://www.pcgamer.com/games/strategy/europa-universalis-5s-game-director-says-hes-trying-to-save-jobs-with-ai-as-more-paradox-devs-defend-using-claude-dont-f-cking-call-this-corporate-greed/"
+    },
+    {
+     "name": "Paradox Interactive — Voluntary severance program in Sweden",
+     "url": "https://www.paradoxinteractive.com/media/press-releases/paradox-interactive/paradox-interactive-ab-publ-will-offer-a-voluntary-severance-program-in-sweden"
+    },
+    {
+     "name": "Steam — Crusader Kings III: Silk & Silver",
+     "url": "https://store.steampowered.com/app/4232910/Crusader_Kings_III_Silk_Silver/"
+    },
+    {
+     "name": "GDC — State of the Game Industry 2026",
+     "url": "https://gdconf.com/article/gdc-2026-state-of-the-game-industry-reveals-impact-of-layoffs-generative-ai-and-more"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-18-1000-vedmak-4-konczovki.html",
    "url": "https://geekovski.ru/2026-12-18-1000-vedmak-4-konczovki.html",
    "title": "«Ведьмак 4» учтёт любую концовку «Ведьмака 3»",
