@@ -1724,14 +1724,14 @@
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-08"
+   "checked": "2026-12-18"
   },
   "https://geekovski.ru/titles/avengers-doomsday.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-08"
+   "checked": "2026-12-18"
   },
   "https://geekovski.ru/titles/blade-runner-2099.html": {
    "coverage": "URL неизвестен Google",
@@ -2901,10 +2901,66 @@
    "crawled": "",
    "canonical": "",
    "checked": "2026-12-17"
+  },
+  "https://geekovski.ru/2026-12-18-0800-sony-ne-speshit-s-ps6.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-18"
+  },
+  "https://geekovski.ru/2026-12-17-1200-halo-novye-rukovoditeli.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-18"
+  },
+  "https://geekovski.ru/2026-12-17-1500-keenadu-preduprezhdenie-na-ekrane.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-18"
+  },
+  "https://geekovski.ru/2026-12-17-1800-squadron-42-data-vyhoda.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-18"
+  },
+  "https://geekovski.ru/2026-12-17-2100-klark-geybl-ii-korol-gollivuda.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-18"
+  },
+  "https://geekovski.ru/titles/halo-campaign-evolved.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-18"
+  },
+  "https://geekovski.ru/titles/korol-gollivuda.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-18"
+  },
+  "https://geekovski.ru/titles/squadron-42.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-18"
   }
  },
  "pointer": 0,
- "rounds": 38,
+ "rounds": 39,
  "history": [
   {
    "date": "2026-11-25",
@@ -3094,6 +3150,11 @@
   {
    "date": "2026-12-17",
    "total": 415,
+   "indexed": 98
+  },
+  {
+   "date": "2026-12-18",
+   "total": 423,
    "indexed": 98
   }
  ]
