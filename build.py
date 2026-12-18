@@ -1523,12 +1523,12 @@ def archive_month_name(key):
     return f"{MONTHS_NOM[int(month) - 1]} {year}"
 
 
-def archive_page(theme, heading, description, body, crumbs, items=None):
+def archive_page(theme, heading, description, body, crumbs, items=None, title_text=None):
     url = SITE["url"] + crumbs[-1][1]
     content = (f'<main class="wrap archive-page">{breadcrumbs(crumbs)}'
                f'<header class="collection-head"><h1>{heading}</h1><p>{description}</p></header>'
                f'{body}</main>')
-    return page(title_tag(heading), description, content, theme, canonical=url,
+    return page(title_tag(title_text or heading), description, content, theme, canonical=url,
                 jsonld=ldjson(ld_org(), ld_website(), ld_breadcrumb(crumbs),
                               {"@type": "CollectionPage", "@id": url + "#page", "url": url,
                                "name": heading, "description": description, "inLanguage": "ru-RU",
@@ -1578,6 +1578,7 @@ def render_archive(months, theme):
         "Архив публикаций GEEKOVSKI по месяцам: новости и разборы игровой индустрии, гаджетов, кино, сериалов и ИИ.",
         body,
         ARCHIVE_CRUMBS,
+        title_text="Архив публикаций по месяцам — новости и разборы",
     )
 
 
@@ -1589,7 +1590,8 @@ def render_archive_month(key, items, theme):
                    f'<span>{CAT_NAME[p["category"]]}</span></li>' for p in items)
     body = f'<ul class="archive-list">{rows}</ul>'
     return archive_page(theme, name, description, body,
-                        ARCHIVE_CRUMBS + [(name, archive_month_path(key))], items)
+                        ARCHIVE_CRUMBS + [(name, archive_month_path(key))], items,
+                        title_text="Архив за %s: новости и разборы" % name.lower())
 
 
 # ---------- перелинковка: тайтл ↔ статьи ----------
@@ -2146,7 +2148,7 @@ def render_categories(theme):
                f'<header class="collection-head"><h1>Категории</h1></header>'
                f'<ul class="category-index">{cards}</ul></main>')
     url = SITE["url"] + CATEGORIES_PATH
-    return page(title_tag("Категории"), description, content, theme, canonical=url,
+    return page(title_tag("Категории блога: игры, гаджеты, кино, AI"), description, content, theme, canonical=url,
                 jsonld=ldjson(ld_org(), ld_website(), ld_breadcrumb(crumbs),
                               {"@type": "CollectionPage", "@id": url + "#page", "url": url,
                                "name": "Категории", "description": description, "inLanguage": "ru-RU",
@@ -2972,7 +2974,7 @@ def render_about(theme):
                '<div class="post__body">%s</div></article></main>'
                % (html.escape(title), html.escape(desc), md(body)))
     url = SITE["url"] + "/about.html"
-    return page(title_tag(title), desc, content, theme, canonical=url, og_alt=title,
+    return page(meta.get("seo_title") or title_tag(title), desc, content, theme, canonical=url, og_alt=title,
                 jsonld=ldjson(ld_org(), ld_website(),
                               {"@type": "AboutPage", "@id": url + "#page", "url": url,
                                "name": title, "description": desc, "inLanguage": "ru-RU",
@@ -3314,6 +3316,15 @@ TITLE_KINDS = {
     "gadget": ("Гаджет", "Гаджеты"),
 }
 
+# Хвост для <title> страниц каталога: «Halo — игра» — это 23 знака вместе с брендом,
+# и сниппет в поиске выглядит пустым. Добавляем то, что читатель ищет: даты и платформы.
+TITLE_TITLE_TAIL = {
+    "game": "дата выхода и платформы",
+    "film": "дата премьеры и детали",
+    "series": "даты сезонов и детали",
+    "gadget": "дата выхода и характеристики",
+}
+
 
 def release_date(day):
     return f"{day.day} {MONTHS_GEN[day.month - 1]} {day.year}"
@@ -3519,7 +3530,7 @@ def render_calendar_page(entries, theme, today=None):
                                 intro=calendar_month_strip(ordered, today), list_class="calendar-days")
     desc = "Календарь выхода игр, фильмов, сериалов и гаджетов. Даты, платформы, регионы и ссылки на источники."
     url = SITE["url"] + "/calendar/"
-    return page(title_tag("Календарь релизов"), desc, content, theme, canonical=url,
+    return page(title_tag("Календарь релизов игр, кино и сериалов"), desc, content, theme, canonical=url,
                 head_extra=collection_assets(),
                 jsonld=ldjson(ld_org(), ld_website(),
                               {"@type": "CollectionPage", "@id": url + "#page", "url": url,
@@ -3836,7 +3847,10 @@ def title_page(slug, theme):
         ment_block)
     content = content.replace('<main class="wrap"><article class="tp">',
                               '<main class="wrap">' + back_link("К каталогу", CATALOG_PATH) + '<article class="tp">', 1)
-    return page(title_tag("%s — %s" % (t["title"], TITLE_KINDS[t["kind"]][0].lower())),
+    head_title = "%s — %s" % (t["title"], TITLE_KINDS[t["kind"]][0].lower())
+    if len(title_tag(head_title)) < 30:
+        head_title = "%s: %s" % (head_title, TITLE_TITLE_TAIL[t["kind"]])
+    return page(title_tag(head_title),
                 plain(t["body"], 180), content, theme,
                 canonical=SITE["url"] + "/titles/%s.html" % slug,
                 og_image=abs_cover,

@@ -1,6 +1,6 @@
 ---
 title: Cyberpunk 2, Edgerunners 2 и патч 2.5 — что уже вышло
-seo_title: Cyberpunk 2, Edgerunners 2 и патч 2.5: что вышло и статус игры
+seo_title: Cyberpunk 2 и Edgerunners 2: что уже вышло и патч 2.5
 date: 2026-11-24 11:36
 updated: 2026-12-09 11:30
 category: pc

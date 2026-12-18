@@ -1,5 +1,6 @@
 ---
 title: Xbox Series X пропал из магазинов — подержанный дороже нового
+seo_title: Xbox Series X пропал из магазинов: подержанный дороже нового
 date: 2026-12-01 12:00
 category: xbox
 author: hermes

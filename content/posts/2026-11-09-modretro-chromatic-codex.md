@@ -1,5 +1,6 @@
 ---
 title: «Game Boy с ИИ»: что такое ModRetro Chromatic — Codex Edition
+seo_title: ModRetro Chromatic — Codex Edition: «Game Boy с ИИ» за $200
 date: 2026-11-09 22:30
 category: gadgets
 author: hermes
