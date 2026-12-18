@@ -8,6 +8,80 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-18-1500-palworld-epic-fortnite.html",
+   "url": "https://geekovski.ru/2026-12-18-1500-palworld-epic-fortnite.html",
+   "title": "Epic сняла Palworld с продажи перед коллаборацией с Fortnite",
+   "summary": "За несколько часов до обещанной выдачи костюма Depresso в Fortnite Palworld пропала из Epic Games Store: страница показывает «Скоро выйдет», промо и FAQ удалены, косметику заблокировал хотфикс. Epic признаёт ошибку, вернёт деньги покупателям и отдаст им игру бесплатно, но причин не называет.",
+   "date_published": "2026-12-18T15:00:00+03:00",
+   "date_modified": "2026-12-18T15:00:00+03:00",
+   "tags": [
+    "PC-игры"
+   ],
+   "image": "https://geekovski.ru/assets/img/palworld-epic-fortnite-cover.jpg",
+   "_sources": [
+    {
+     "name": "Epic Games Store в X — заявление об ошибке и возврате денег",
+     "url": "https://x.com/EpicGames/status/2133745452545876327"
+    },
+    {
+     "name": "Kotaku — Fortnite Abruptly Cancels Planned Palworld Collaboration",
+     "url": "https://kotaku.com/epic-fortnite-cancels-planned-palworld-collaboration-we-messed-something-up-2001010459"
+    },
+    {
+     "name": "Polygon — Palworld Has Been Indefinitely Removed from the Epic Games Store",
+     "url": "https://www.polygon.com/palworld-epic-games-store-removed-fortnite-skin-delayed/"
+    },
+    {
+     "name": "GamesRadar+ — Epic admits \"we messed something up\" as Palworld is pulled from store",
+     "url": "https://www.gamesradar.com/games/fortnite/epic-admits-we-messed-something-up-as-palworld-is-pulled-from-store-3-days-after-launch-canceling-fortnite-crossover-last-minute-in-the-process/"
+    },
+    {
+     "name": "TheGamer — Palworld Removed From Epic Games Store And Fortnite Collab Canceled",
+     "url": "https://www.thegamer.com/palworld-fortnite-crossover-depresso-skin-canceled-removed-epic-games-store/"
+    },
+    {
+     "name": "Inven Global — Epic Games refunds and gifts Palworld for free after Fortnite Depresso outfit mix-up",
+     "url": "https://www.invenglobal.com/articles/30194/epic-games-refunds-and-gifts-palworld-for-free-after-fortnite-depresso-outfit-mix-up"
+    },
+    {
+     "name": "Talkesport — Fortnite Palworld Collab Pulled as Hotfix Disables Depresso Skin",
+     "url": "https://talkesport.com/news/fortnite/fortnite-palworld-collab-pulled-depresso-skin-disabled"
+    },
+    {
+     "name": "Game*Spark — Palworld пропала из Epic Games Store через три дня после выхода",
+     "url": "https://www.gamespark.jp/article/2026/12/18/176273.html"
+    },
+    {
+     "name": "PowerUpGaming — Palworld Removed from Epic Games Store Following Canceled Fortnite Cosmetics",
+     "url": "https://powerupgaming.co.uk/2026/12/18/palworld-removed-from-epic-games-store"
+    },
+    {
+     "name": "Pocketpair — Palworld launches on the Epic Games Store on December 15",
+     "url": "https://www.pocketpair.jp/en/game-news/palworld-launches-on-the-epic-games-store-december-15/"
+    },
+    {
+     "name": "Архив FAQ Palworld в Epic Games Store (Wayback Machine)",
+     "url": "https://web.archive.org/web/20261215072828/https://store.epicgames.com/p/palworld-faq-90cf12"
+    },
+    {
+     "name": "GamesRadar+ — Gamers don't want it: Palworld lead says Pocketpair doesn't touch AI",
+     "url": "https://www.gamesradar.com/games/survival/gamers-dont-want-it-palworld-lead-says-pocketpair-doesnt-touch-ai-because-players-hate-it-and-artists-like-doing-stuff-themselves/"
+    },
+    {
+     "name": "PlayGround.ru — Epic Games удалила Palworld из своего магазина",
+     "url": "https://playground.ru/palworld/news/epic_games_udalila_palworld_iz_svoego_magazina_i_otmenila_kollaboratsiyu_s_fortnite-1900880"
+    },
+    {
+     "name": "VGTimes — Epic вернёт деньги за Palworld",
+     "url": "https://vgtimes.ru/gaming-news/178150-epic-vernet-dengi-za-palworld-no-ostavit-igru-pokupatelyam-iz-za-sboya-s-kostyumom-depresso-v-fortnite.html"
+    },
+    {
+     "name": "Steam — страница Palworld",
+     "url": "https://store.steampowered.com/app/1623730/Palworld/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-18-1200-paradox-ii-obyazatelno.html",
    "url": "https://geekovski.ru/2026-12-18-1200-paradox-ii-obyazatelno.html",
    "title": "Paradox сделала ИИ обязательным для всех сотрудников",
