@@ -8,6 +8,40 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-19-1800-nintendo-patent-neyroszhatie.html",
+   "url": "https://geekovski.ru/2026-12-19-1800-nintendo-patent-neyroszhatie.html",
+   "title": "Nintendo патентует сжатие игр нейросетью без потерь",
+   "summary": "Бюро по патентам США опубликовало заявку Nintendo US 2026/0406103 A1 на сжатие игровых файлов без потерь с помощью крошечных нейросетей по 1–40 КБ. Идею уже связывают со Switch 2 и картриджами, но в документе нет ни конкретной консоли, ни замеров скорости против Zstd.",
+   "date_published": "2026-12-19T18:00:00+03:00",
+   "date_modified": "2026-12-19T18:00:00+03:00",
+   "tags": [
+    "Nintendo Switch"
+   ],
+   "image": "https://geekovski.ru/assets/img/nintendo-neyroszhatie-switch2-cover.jpg",
+   "_sources": [
+    {
+     "name": "Tom's Hardware — разбор патентной заявки Nintendo",
+     "url": "https://www.tomshardware.com/video-games/nintendo/nintendo-patent-filing-details-ai-trick-for-shrinking-game-files-without-losing-quality-tech-aims-to-skirt-cartridge-storage-and-cut-loading-times"
+    },
+    {
+     "name": "Patentlyze — карточка и детали US 2026/0406103 A1",
+     "url": "https://patentlyze.com/patent/nintendo-custom-ai-shrink-each-game-file/"
+    },
+    {
+     "name": "Код.ру — новость о патентной заявке",
+     "url": "https://kod.ru/nintendo-patent-szhatie-neyroset"
+    },
+    {
+     "name": "OatmealDome — разбор апскейлера NDSR",
+     "url": "https://oatmealdome.me/blog/ndsr-nintendos-in-house-upscaling-technology-for-switch-2/"
+    },
+    {
+     "name": "Google Patents — ранний патент US 12,182,966 B2",
+     "url": "https://patents.google.com/patent/US12182966B2/en"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-19-1500-duna-3-otmena-premery-kitay.html",
    "url": "https://geekovski.ru/2026-12-19-1500-duna-3-otmena-premery-kitay.html",
    "title": "В Китае отменили премьеру «Дюны 3»",
