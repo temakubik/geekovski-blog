@@ -8,6 +8,56 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-19-1500-duna-3-otmena-premery-kitay.html",
+   "url": "https://geekovski.ru/2026-12-19-1500-duna-3-otmena-premery-kitay.html",
+   "title": "В Китае отменили премьеру «Дюны 3»",
+   "summary": "Официальный аккаунт «Дюны: Части третьей» на Weibo 19 декабря объявил об отмене пекинской премьеры с Дени Вильнёвом и всех связанных показов. Днём ранее кинотеатры по всему Китаю сняли с расписания премиальные предпоказы IMAX и Cinity — по данным западных и китайских СМИ, из-за слов художника по костюмам Жаклин Уэст о Далай-ламе.",
+   "date_published": "2026-12-19T15:00:00+03:00",
+   "date_modified": "2026-12-19T15:00:00+03:00",
+   "tags": [
+    "Кино"
+   ],
+   "image": "https://geekovski.ru/assets/img/dune3-china-cover.jpg",
+   "_sources": [
+    {
+     "name": "Variety — отмена пекинской премьеры «Дюны: Части третьей» с Дени Вильнёвом от 19 декабря",
+     "url": "https://variety.com/2026/film/news/dune-part-three-china-premiere-denis-villeneuve-canceled-1236979734/"
+    },
+    {
+     "name": "Variety — срыв предпоказов в Китае 18–19 декабря и сумма предпродаж",
+     "url": "https://variety.com/2026/film/global/dune-part-three-china-previews-canceled-dalai-lama-row-1236978753/"
+    },
+    {
+     "name": "The Hollywood Reporter — эксклюзив о позиции Film Bureau и потерях китайского рынка",
+     "url": "https://www.hollywoodreporter.com/movies/movie-news/china-cancels-dune-part-three-screenings-1236780077/"
+    },
+    {
+     "name": "Variety — интервью Жаклин Уэст о костюмах «Дюны: Части третьей» от 6 декабря",
+     "url": "https://variety.com/2026/artisans/news/dune-part-3-costumes-paul-atreides-1236966324/"
+    },
+    {
+     "name": "W Magazine — интервью Жаклин Уэст о 50-фунтовой робе Пола Атрейдеса",
+     "url": "https://www.wmagazine.com/culture/dune-part-three-costumes-jacqueline-west-interview-photos"
+    },
+    {
+     "name": "CNN — реакция китайских пользователей на Weibo и контекст Тибета",
+     "url": "https://www.cnn.com/2026/12/19/style/dune-three-china-cancelations-dalai-lama-intl-hnk"
+    },
+    {
+     "name": "ABC News Australia — сообщение Global Times и позиция Китайского музея кино",
+     "url": "https://www.abc.net.au/news/2026-12-19/china-cancels-dune-screenings-dalai-lama-inspired-costume/107520502"
+    },
+    {
+     "name": "Deadline — стартовые сборы «Дюны: Части третьей» и «Мстителей: Судного дня» в США",
+     "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/"
+    },
+    {
+     "name": "Variety — сравнение сборов трилогии «Дюна» в Северной Америке",
+     "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-record-previews-1236978222/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-19-1330-luchshie-igry-na-pk-2026.html",
    "url": "https://geekovski.ru/2026-12-19-1330-luchshie-igry-na-pk-2026.html",
    "title": "Лучшие игры на ПК 2026: гид по жанрам",
