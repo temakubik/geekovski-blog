@@ -8,6 +8,52 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-19-1330-luchshie-igry-na-pk-2026.html",
+   "url": "https://geekovski.ru/2026-12-19-1330-luchshie-igry-na-pk-2026.html",
+   "title": "Лучшие игры на ПК 2026: гид по жанрам",
+   "summary": "Лучшие игры на ПК в декабре 2026 года по жанрам, отзывам игроков и требованиям к железу: главные новинки года, игры с хорошим сюжетом, бесплатные хиты, проекты с лучшей графикой и классика всех времён.",
+   "date_published": "2026-12-19T13:30:00+03:00",
+   "date_modified": "2026-12-19T13:30:00+03:00",
+   "tags": [
+    "PC-игры"
+   ],
+   "image": "https://geekovski.ru/assets/img/luchshie-igry-na-pk-2026.jpg",
+   "_sources": [
+    {
+     "name": "PC Gamer — Top 100 лучших ПК-игр 2026 года",
+     "url": "https://www.pcgamer.com/games/the-top-100-pc-games-2026/"
+    },
+    {
+     "name": "PC Gamer — лучшие бесплатные игры на ПК",
+     "url": "https://www.pcgamer.com/best-free-pc-games/"
+    },
+    {
+     "name": "PC Gamer — обзор Warhammer 40,000: Dawn of War IV",
+     "url": "https://www.pcgamer.com/games/rts/warhammer-40-000-dawn-of-war-4-review/"
+    },
+    {
+     "name": "OpenCritic — рейтинг лучших ПК-игр 2026 года",
+     "url": "https://opencritic.com/browse/pc/2026"
+    },
+    {
+     "name": "MintFlow — 15 лучших ПК-игр 2026 года и требования",
+     "url": "https://articles.mintflow.dev/articles/best-pc-games-2026"
+    },
+    {
+     "name": "FlowUP — игры с лучшей графикой 2026 года",
+     "url": "https://www.flowup.shop/en_GB/blog/jeux-9/best-looking-realistic-pc-games-2026-249"
+    },
+    {
+     "name": "The Modern Kit — лучшие сюжетные игры 2026 года",
+     "url": "https://games.themodernkit.com/best-story-driven-games-2026"
+    },
+    {
+     "name": "VK Play — лучшие бесплатные игры для ПК в 2026 году",
+     "url": "https://vkplay.ru/media/feat/luchshie-besplatnye-igry-dlya-pk-v-2026-godu/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-19-1200-halo-film-warcraft-serial-skydance.html",
    "url": "https://geekovski.ru/2026-12-19-1200-halo-film-warcraft-serial-skydance.html",
    "title": "Первый фильм по Halo и сериал по Warcraft",

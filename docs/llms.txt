@@ -8,14 +8,14 @@
 - Язык: русский (ru-RU), часовой пояс материалов — MSK (UTC+3).
 - Формат: самостоятельные разборы новостей и дайджесты; у каждого материала перечислены источники, мнение автора помечено отдельно от факта.
 - Ленты и карты: https://geekovski.ru/rss.xml (RSS), https://geekovski.ru/feed.json (JSON), https://geekovski.ru/sitemap.xml (sitemap), https://geekovski.ru/news-sitemap.xml (News sitemap).
-- Полный корпус текстов (360 материалов): https://geekovski.ru/llms-full.txt
+- Полный корпус текстов (361 материалов): https://geekovski.ru/llms-full.txt
 
 ## Рубрики
 
 - [Xbox](https://geekovski.ru/xbox/): 29 материалов
 - [Nintendo Switch](https://geekovski.ru/switch/): 25 материалов
 - [PlayStation](https://geekovski.ru/playstation/): 40 материалов
-- [PC-игры](https://geekovski.ru/pc/): 67 материалов
+- [PC-игры](https://geekovski.ru/pc/): 68 материалов
 - [VR](https://geekovski.ru/vr/): 11 материалов
 - [Гаджеты](https://geekovski.ru/gadgets/): 57 материалов
 - [Кино](https://geekovski.ru/kino/): 43 материала
@@ -29,11 +29,12 @@
 ## Авторы
 
 - [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 124 материала; лента автора — https://geekovski.ru/avtory/seva.xml
-- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 172 материала; лента автора — https://geekovski.ru/avtory/mark.xml
+- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 173 материала; лента автора — https://geekovski.ru/avtory/mark.xml
 - [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 64 материала; лента автора — https://geekovski.ru/avtory/anya.xml
 
-## Свежие материалы (последние 30 из 360)
+## Свежие материалы (последние 30 из 361)
 
+- [Лучшие игры на ПК 2026: гид по жанрам](https://geekovski.ru/2026-12-19-1330-luchshie-igry-na-pk-2026.html): Лучшие игры на ПК в декабре 2026 года по жанрам, отзывам игроков и требованиям к железу: главные новинки года, игры с хорошим сюжетом, бесплатные хиты, проекты с лучшей графикой и классика всех времён. (19.12.2026)
 - [Первый фильм по Halo и сериал по Warcraft](https://geekovski.ru/2026-12-19-1200-halo-film-warcraft-serial-skydance.html): 18 декабря Xbox и Skydance объявили сделку сразу по двум главным игровым вселенным Microsoft — первый полнометражный фильм по Halo и сериал по Warcraft от продюсеров Fallout. (19.12.2026)
 - [«Король Фриско» вышел: Джексон радует, Шеридана ругают](https://geekovski.ru/2026-12-19-1000-frisco-king-premera-otzyvy.html): 18 декабря на Paramount+ стартовал «Король Фриско» — первый спин-офф «Короля Талсы» с Сэмюэлом Л. Джексоном и спецучастием Сильвестра Сталлоне. Первые отзывы критиков разделились почти поровну: 47% на Rotten Tomatoes и 55 на Metacritic, где харизму Джексона хвалят, а сценарий Тейлора Шеридана разбирают за самоповторы и отсутствие конфликта. (19.12.2026)
 - [Apple убирает Vision Pro из 99% магазинов](https://geekovski.ru/2026-12-19-0800-apple-vision-pro-uhodit-iz-magazinov.html): По данным Bloomberg, Apple Vision Pro за $3 699 исчез из онлайн-заказа с самовывозом в 99% американских Apple Store — шлем остался только в трёх точках США, с выдачей не раньше февраля. Внутри компании фокус сдвинут на умные очки и Siri AI, а visionOS перевели в режим поддержки. (19.12.2026)
@@ -63,11 +64,10 @@
 - [DeepSeek V4.1 Flash: открытая модель почти догнала GPT-6.2](https://geekovski.ru/2026-12-15-1000-deepseek-v41-flash-1214.html): 14 декабря DeepSeek выкатила чекпоинт V4.1-Flash-1214 под прежним именем deepseek-flash — та же архитектура и та же MIT-лицензия, но агентные бенчмарки подросли на 8–35 пунктов, а учили модель совместно на ускорителях NVIDIA и Huawei Ascend 950DT. Цифры пока только собственные, и независимые тесты уже показывают, где новая сборка буксует. (15.12.2026)
 - [«Звёздный путь» уходит на HBO: конец эпохи Куртцмана](https://geekovski.ru/2026-12-15-0800-zvyozdnyj-put-hbo-kurtzman.html): 14 декабря Deadline сообщил со ссылкой на источники, что новый сериал по «Звёздному пути» готовят для HBO, а не для Paramount+, — впервые за десятилетие франшиза меняет телевизионный дом. В тот же день стало известно, что Алекс Куртцман, пятнадцать лет отвечавший за «Звёздный путь» на ТВ, уходит из CBS Studios по истечении контракта. (15.12.2026)
 - [Gemini стала агентом: звонки в магазины и покупки](https://geekovski.ru/2026-12-14-2100-gemini-agent-odin-chat.html): 14 декабря Google открыла в Gemini вкладку Agent — один непрерывный чат, который читает Gmail и календарь, сам звонит в магазины, следит за ценами и платит через Google Pay в пределах заданного бюджета. Бесплатно новинка работает в США, Канаде, Австралии и Южной Корее; Великобританию и ЕЭЗ Google в список не включила. (14.12.2026)
-- [Лучшие игры 2026 года: 10 тайтлов, которые стоит пройти](https://geekovski.ru/luchshie-igry-2026.html): Десять игр 2026 года, которые заслуживают места в списке «надо пройти»: GTA VI, DOOM: The Dark Ages, Crimson Desert, Monster Hunter Wilds, CONTROL Resonant, Marvel Cosmic Invasion и другие. Все — с платформами и коротким объяснением, почему именно они. (14.12.2026)
 
 ## Архив и служебное
 
-- [Полный текст всех 360 материалов](https://geekovski.ru/llms-full.txt)
+- [Полный текст всех 361 материалов](https://geekovski.ru/llms-full.txt)
 - [Архив публикаций по месяцам](https://geekovski.ru/archive/)
 - [Архив дайджестов](https://geekovski.ru/digests/)
 - [О сайте и правила редакции](https://geekovski.ru/about.html)
