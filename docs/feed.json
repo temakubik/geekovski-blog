@@ -8,6 +8,48 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-19-1200-halo-film-warcraft-serial-skydance.html",
+   "url": "https://geekovski.ru/2026-12-19-1200-halo-film-warcraft-serial-skydance.html",
+   "title": "Первый фильм по Halo и сериал по Warcraft",
+   "summary": "18 декабря Xbox и Skydance объявили сделку сразу по двум главным игровым вселенным Microsoft — первый полнометражный фильм по Halo и сериал по Warcraft от продюсеров Fallout.",
+   "date_published": "2026-12-19T12:00:00+03:00",
+   "date_modified": "2026-12-19T12:00:00+03:00",
+   "tags": [
+    "Xbox"
+   ],
+   "image": "https://geekovski.ru/assets/img/halo-warcraft-skydance.jpg",
+   "_sources": [
+    {
+     "name": "Xbox Wire — Expanding the Worlds of Halo and Warcraft with Skydance",
+     "url": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/"
+    },
+    {
+     "name": "Skydance — пресс-релиз о сделке",
+     "url": "https://www.skydance.com/news/press/skydance-and-xbox-expand-partnership-with-new-halo-feature-film-and-warcraft-television-series/"
+    },
+    {
+     "name": "Deadline — детали сделки и Kilter Films",
+     "url": "https://deadline.com/2026/12/halo-feature-warcraft-series-skydance-xbox-kilter-films-1237254839/"
+    },
+    {
+     "name": "Variety — контекст декабрьских контрактов Skydance",
+     "url": "https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656/"
+    },
+    {
+     "name": "Box Office Mojo — сборы фильма Warcraft (2016)",
+     "url": "https://www.boxofficemojo.com/title/tt0803096/"
+    },
+    {
+     "name": "Variety — закрытие сериала Halo на Paramount+",
+     "url": "https://variety.com/2024/tv/news/halo-canceled-paramount-plus-1236075994/"
+    },
+    {
+     "name": "Variety — остановка фильма Halo Джексона и Бломкампа",
+     "url": "https://variety.com/2006/digital/news/no-home-for-halo-pic-1117953031/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-19-1000-frisco-king-premera-otzyvy.html",
    "url": "https://geekovski.ru/2026-12-19-1000-frisco-king-premera-otzyvy.html",
    "title": "«Король Фриско» вышел: Джексон радует, Шеридана ругают",

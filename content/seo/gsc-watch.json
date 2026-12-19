@@ -1829,98 +1829,98 @@
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-10"
+   "checked": "2026-12-19"
   },
   "https://geekovski.ru/2026-12-10-1000-xiaomi-18-krizis-pamyati.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-10"
+   "checked": "2026-12-19"
   },
   "https://geekovski.ru/2026-12-09-0800-bonfire-11-dnej.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-10"
+   "checked": "2026-12-19"
   },
   "https://geekovski.ru/2026-12-09-1000-anker-qi2-patent-philips.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-10"
+   "checked": "2026-12-19"
   },
   "https://geekovski.ru/2026-12-09-1200-diski-playstation-deadline.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-10"
+   "checked": "2026-12-19"
   },
   "https://geekovski.ru/2026-12-09-1500-nothing-ear-note.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-10"
+   "checked": "2026-12-19"
   },
   "https://geekovski.ru/2026-12-09-1800-sonic-4-trejler.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-10"
+   "checked": "2026-12-19"
   },
   "https://geekovski.ru/2026-12-09-2100-ndsr-upskeyler-nintendo.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-10"
+   "checked": "2026-12-19"
   },
   "https://geekovski.ru/2026-12-08-0800-only-murders-london-sezon-6.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-10"
+   "checked": "2026-12-19"
   },
   "https://geekovski.ru/2026-12-08-1000-blizzcon-2027-propusk.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-10"
+   "checked": "2026-12-19"
   },
   "https://geekovski.ru/2026-12-08-1200-kotor-remake-tga-insayd.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-10"
+   "checked": "2026-12-19"
   },
   "https://geekovski.ru/2026-12-08-1500-iqoo-16-vyshel-v-mir.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-10"
+   "checked": "2026-12-19"
   },
   "https://geekovski.ru/2026-12-08-1800-teamviewer-cve-10-0.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-10"
+   "checked": "2026-12-19"
   },
   "https://geekovski.ru/2026-12-08-2100-ai-spidometr.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-10"
+   "checked": "2026-12-19"
   },
   "https://geekovski.ru/2026-12-07-0800-poe2-1-0-vyhod-iz-rannego-dostupa.html": {
    "coverage": "URL неизвестен Google",
@@ -1934,35 +1934,35 @@
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-10"
+   "checked": "2026-12-19"
   },
   "https://geekovski.ru/2026-12-07-1200-spider-verse-3-treyler.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-10"
+   "checked": "2026-12-19"
   },
   "https://geekovski.ru/2026-12-07-1500-ps5-chetvertaya-proshivka.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-10"
+   "checked": "2026-12-19"
   },
   "https://geekovski.ru/2026-12-07-1800-xbox-golos-chata-v-klipah.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-10"
+   "checked": "2026-12-19"
   },
   "https://geekovski.ru/2026-12-07-2100-pico-space-pro-8k.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-10"
+   "checked": "2026-12-19"
   },
   "https://geekovski.ru/2026-12-06-1200-vought-rising-data-premera.html": {
    "coverage": "URL неизвестен Google",
@@ -2072,135 +2072,135 @@
   "https://geekovski.ru/about.html": {
    "coverage": "Страница отправлена и проиндексирована",
    "verdict": "PASS",
-   "crawled": "2026-12-02",
+   "crawled": "2026-12-12",
    "canonical": "https://geekovski.ru/about.html",
-   "checked": "2026-12-10"
+   "checked": "2026-12-19"
   },
   "https://geekovski.ru/amd-pk-padenie-2027.html": {
    "coverage": "Страница отправлена и проиндексирована",
    "verdict": "PASS",
    "crawled": "2026-12-09",
    "canonical": "https://geekovski.ru/amd-pk-padenie-2027.html",
-   "checked": "2026-12-10"
+   "checked": "2026-12-19"
   },
   "https://geekovski.ru/androsnitch-apt29-android.html": {
-   "coverage": "Страница отправлена и проиндексирована",
-   "verdict": "PASS",
-   "crawled": "2026-11-30",
-   "canonical": "https://geekovski.ru/androsnitch-apt29-android.html",
-   "checked": "2026-12-10"
+   "coverage": "Страница просканирована, но пока не проиндексирована",
+   "verdict": "NEUTRAL",
+   "crawled": "2026-12-11",
+   "canonical": "",
+   "checked": "2026-12-19"
   },
   "https://geekovski.ru/apple-5-ustroystv-6-noyabrya.html": {
    "coverage": "Страница отправлена и проиндексирована",
    "verdict": "PASS",
    "crawled": "2026-11-05",
    "canonical": "https://geekovski.ru/apple-5-ustroystv-6-noyabrya.html",
-   "checked": "2026-12-10"
+   "checked": "2026-12-19"
   },
   "https://geekovski.ru/archive/": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-10"
+   "checked": "2026-12-19"
   },
   "https://geekovski.ru/2026-12-11-0800-tga-2026-itogi.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-11"
+   "checked": "2026-12-19"
   },
   "https://geekovski.ru/2026-12-10-1200-gus-ushyol-s-xbox-bds.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-11"
+   "checked": "2026-12-19"
   },
   "https://geekovski.ru/2026-12-10-1500-neuromancer-tizer-apple-tv.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-11"
+   "checked": "2026-12-19"
   },
   "https://geekovski.ru/2026-12-10-1800-godzilla-kong-supernova.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-11"
+   "checked": "2026-12-19"
   },
   "https://geekovski.ru/2026-12-10-2100-kimi-mythos-aisi.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-11"
+   "checked": "2026-12-19"
   },
   "https://geekovski.ru/archive/2026-10/": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-11"
+   "checked": "2026-12-19"
   },
   "https://geekovski.ru/archive/2026-11/": {
    "coverage": "Страница отправлена и проиндексирована",
    "verdict": "PASS",
    "crawled": "2026-12-09",
    "canonical": "https://geekovski.ru/archive/2026-11/",
-   "checked": "2026-12-11"
+   "checked": "2026-12-19"
   },
   "https://geekovski.ru/archive/2026-12/": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-11"
+   "checked": "2026-12-19"
   },
   "https://geekovski.ru/avtory/": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-11"
+   "checked": "2026-12-19"
   },
   "https://geekovski.ru/avtory/anya.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-11"
+   "checked": "2026-12-19"
   },
   "https://geekovski.ru/2026-12-11-1000-ps-plus-dekabr.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-11"
+   "checked": "2026-12-19"
   },
   "https://geekovski.ru/avtory/mark.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-11"
+   "checked": "2026-12-19"
   },
   "https://geekovski.ru/avtory/seva.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-11"
+   "checked": "2026-12-19"
   },
   "https://geekovski.ru/baidu-ernie-5-5-flash-base.html": {
    "coverage": "Страница отправлена и проиндексирована",
    "verdict": "PASS",
    "crawled": "2026-12-09",
    "canonical": "https://geekovski.ru/baidu-ernie-5-5-flash-base.html",
-   "checked": "2026-12-11"
+   "checked": "2026-12-19"
   },
   "https://geekovski.ru/bluetooth-7-0-hdt.html": {
    "coverage": "Страница отправлена и проиндексирована",
@@ -3020,10 +3020,24 @@
    "crawled": "",
    "canonical": "",
    "checked": "2026-12-19"
+  },
+  "https://geekovski.ru/2026-12-19-1000-frisco-king-premera-otzyvy.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-19"
+  },
+  "https://geekovski.ru/titles/frisco-king.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-19"
   }
  },
  "pointer": 0,
- "rounds": 41,
+ "rounds": 42,
  "history": [
   {
    "date": "2026-11-25",
@@ -3229,6 +3243,11 @@
    "date": "2026-12-19",
    "total": 432,
    "indexed": 98
+  },
+  {
+   "date": "2026-12-19",
+   "total": 434,
+   "indexed": 97
   }
  ]
 }
