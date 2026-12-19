@@ -8,6 +8,76 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-19-1000-frisco-king-premera-otzyvy.html",
+   "url": "https://geekovski.ru/2026-12-19-1000-frisco-king-premera-otzyvy.html",
+   "title": "«Король Фриско» вышел: Джексон радует, Шеридана ругают",
+   "summary": "18 декабря на Paramount+ стартовал «Король Фриско» — первый спин-офф «Короля Талсы» с Сэмюэлом Л. Джексоном и спецучастием Сильвестра Сталлоне. Первые отзывы критиков разделились почти поровну: 47% на Rotten Tomatoes и 55 на Metacritic, где харизму Джексона хвалят, а сценарий Тейлора Шеридана разбирают за самоповторы и отсутствие конфликта.",
+   "date_published": "2026-12-19T10:00:00+03:00",
+   "date_modified": "2026-12-19T10:00:00+03:00",
+   "tags": [
+    "Сериалы"
+   ],
+   "image": "https://geekovski.ru/assets/img/frisco-king-cover.jpg",
+   "_sources": [
+    {
+     "name": "Paramount Press Express — пресс-релиз о премьере Frisco King",
+     "url": "https://www.paramountpressexpress.com/paramount-plus/shows/frisco-king/releases/?view=113600-samuel-l-jackson-turns-a-texas-suburb-into-a-hustlers-playground-in-frisco-king-premiering-december-18-with-two-episodes-exclusively-on-paramount"
+    },
+    {
+     "name": "Paramount+ — страница эпизодов",
+     "url": "https://www.paramountplus.com/shows/frisco-king/episodes/"
+    },
+    {
+     "name": "Paramount+ — факты о сериале и каст",
+     "url": "https://www.paramountplus.com/sneak-peak/frisco-king-taylor-sheridan-samuel-l-jackson/"
+    },
+    {
+     "name": "Rotten Tomatoes — Frisco King Season 1",
+     "url": "https://www.rottentomatoes.com/tv/frisco_king/s01"
+    },
+    {
+     "name": "Metacritic — Frisco King",
+     "url": "https://www.metacritic.com/tv/frisco-king/"
+    },
+    {
+     "name": "The Hollywood Reporter — рецензия Дэниела Файнберга",
+     "url": "https://www.hollywoodreporter.com/tv/tv-reviews/frisco-king-review-samuel-l-jackson-paramount-1236778811/"
+    },
+    {
+     "name": "Variety — рецензия Арамиде Тинубу",
+     "url": "https://variety.com/2026/tv/reviews/frisco-king-review-samuel-l-jackson-1236972623/"
+    },
+    {
+     "name": "TheWrap — рецензия Тельмы Адамс",
+     "url": "https://www.thewrap.com/creative-content/reviews/frisco-king-review-paramount-plus-samuel-l-jackson/"
+    },
+    {
+     "name": "TheWrap — график выхода серий",
+     "url": "https://www.thewrap.com/creative-content/tv-shows/frisco-king-release-schedule-episodes-list/"
+    },
+    {
+     "name": "IndieWire — рецензия Бена Трэверса",
+     "url": "https://www.indiewire.com/criticism/shows/frisco-king-review-samuel-l-jackson-taylor-sheridan-series-1235237380/"
+    },
+    {
+     "name": "Dallas Observer — рецензия Престона Барты",
+     "url": "https://www.dallasobserver.com/arts-culture/frisco-king-review-samuel-l-jackson-is-right-at-home-in-north-texas-40744929/"
+    },
+    {
+     "name": "The Hollywood Reporter — комментарий Джексона о смене NOLA King на Frisco King",
+     "url": "https://www.hollywoodreporter.com/tv/tv-news/frisco-king-samuel-l-jackson-taylor-sheridan-crossovers-1236771157/"
+    },
+    {
+     "name": "Deadline — переименование спин-оффа и сделка Шеридана",
+     "url": "https://deadline.com/2026/02/tulsa-king-spinoff-samuel-l-jackson-title-frisco-taylor-sheridan-1236735202/"
+    },
+    {
+     "name": "CNET — тарифы Paramount+ и где смотреть",
+     "url": "https://www.cnet.com/tech/services-and-software/frisco-king-samuel-l-jackson-when-to-watch/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-19-0800-apple-vision-pro-uhodit-iz-magazinov.html",
    "url": "https://geekovski.ru/2026-12-19-0800-apple-vision-pro-uhodit-iz-magazinov.html",
    "title": "Apple убирает Vision Pro из 99% магазинов",
