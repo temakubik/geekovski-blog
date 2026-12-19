@@ -8,6 +8,48 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-19-2100-ps-blog-goty-2026.html",
+   "url": "https://geekovski.ru/2026-12-19-2100-ps-blog-goty-2026.html",
+   "title": "PlayStation Blog 2026: Rockstar взяла 11 наград",
+   "summary": "18 декабря Sony Interactive Entertainment опубликовала официальные итоги зрительского голосования PlayStation Blog Game of the Year 2026: Rockstar Games забрала 11 платиновых трофеев из 19 (девять — у Grand Theft Auto VI), тогда как собственные игры Sony взяли всего две высшие награды против восьми год назад.",
+   "date_published": "2026-12-19T21:00:00+03:00",
+   "date_modified": "2026-12-19T21:00:00+03:00",
+   "tags": [
+    "PlayStation"
+   ],
+   "image": "https://geekovski.ru/assets/img/ps-blog-goty-2026-cover.jpg",
+   "_sources": [
+    {
+     "name": "PlayStation Blog — официальные победители GOTY 2026",
+     "url": "https://blog.playstation.com/2026/12/18/ps-blog-game-of-the-year-2026-the-winners/"
+    },
+    {
+     "name": "PlayStation Blog — правила и старт голосования 1 декабря",
+     "url": "https://blog.playstation.com/2026/12/01/playstation-blog-game-of-the-year-awards-2026-nominees-announced-voting-polls-open/"
+    },
+    {
+     "name": "PlayStation Blog — итоги запуска GTA VI на PS5",
+     "url": "https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history/"
+    },
+    {
+     "name": "PPC Land — разбор распределения трофеев 2025 и 2026 годов",
+     "url": "https://ppc.land/on-sonys-own-blog-rockstar-wins-11-of-19-player-voted-categories/"
+    },
+    {
+     "name": "Eurogamer — ноябрьский отчёт Circana о продажах в США",
+     "url": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report"
+    },
+    {
+     "name": "Circana — топ-10 игр ноября 2026 года",
+     "url": "https://www.circana.com/post/top-10-video-games"
+    },
+    {
+     "name": "Rockstar Games — официальная галерея скриншотов GTA VI",
+     "url": "https://www.rockstargames.com/VI/media/screenshots"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-19-1800-nintendo-patent-neyroszhatie.html",
    "url": "https://geekovski.ru/2026-12-19-1800-nintendo-patent-neyroszhatie.html",
    "title": "Nintendo патентует сжатие игр нейросетью без потерь",
