@@ -8,13 +8,13 @@
 - Язык: русский (ru-RU), часовой пояс материалов — MSK (UTC+3).
 - Формат: самостоятельные разборы новостей и дайджесты; у каждого материала перечислены источники, мнение автора помечено отдельно от факта.
 - Ленты и карты: https://geekovski.ru/rss.xml (RSS), https://geekovski.ru/feed.json (JSON), https://geekovski.ru/sitemap.xml (sitemap), https://geekovski.ru/news-sitemap.xml (News sitemap).
-- Полный корпус текстов (366 материалов): https://geekovski.ru/llms-full.txt
+- Полный корпус текстов (367 материалов): https://geekovski.ru/llms-full.txt
 
 ## Рубрики
 
 - [Xbox](https://geekovski.ru/xbox/): 29 материалов
 - [Nintendo Switch](https://geekovski.ru/switch/): 26 материалов
-- [PlayStation](https://geekovski.ru/playstation/): 41 материал
+- [PlayStation](https://geekovski.ru/playstation/): 42 материала
 - [PC-игры](https://geekovski.ru/pc/): 68 материалов
 - [VR](https://geekovski.ru/vr/): 11 материалов
 - [Гаджеты](https://geekovski.ru/gadgets/): 58 материалов
@@ -29,11 +29,12 @@
 ## Авторы
 
 - [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 126 материалов; лента автора — https://geekovski.ru/avtory/seva.xml
-- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 175 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
+- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 176 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
 - [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 65 материалов; лента автора — https://geekovski.ru/avtory/anya.xml
 
-## Свежие материалы (последние 30 из 366)
+## Свежие материалы (последние 30 из 367)
 
+- [Sony отменяет предзаказы коллекционки God of War Laufey](https://geekovski.ru/2026-12-20-1200-sony-otmenyaet-predzakazy-god-of-war-laufey.html): Покупателям коллекционного набора God of War Laufey Collector Box и аркадного стика FlexStrike пришли письма от PlayStation Direct об отмене предзаказов. Sony ссылается на перенос сроков и запуск новой системы покупок на PlayStation.com в 2027 году, причём сама игра по-прежнему выходит на PS5 20 мая. (20.12.2026)
 - [Слух: Galaxy S27 без LPDDR6 и UFS 5.0](https://geekovski.ru/2026-12-20-1000-galaxy-s27-bez-lpddr6-i-ufs-5-0.html): По новой утечке инсайдера Ice Universe вся линейка Samsung Galaxy S27 — включая S27 Pro и Ultra — пропустит оперативную память LPDDR6 и накопители UFS 5.0, хотя три дня назад сама Samsung хвасталась наградой CES 2027 за UFS 5.0. На фоне кризиса памяти и подорожания комплектующих флагман рискует выйти дороже, но со старыми модулями. (20.12.2026)
 - [Anthropic открыла Rattle для проверки кода ИИ](https://geekovski.ru/2026-12-20-0800-anthropic-rattle-yazyk-proverki-ai-koda.html): Anthropic выложила на GitHub проект Rattle — Rust-подобный системный язык и формальную модель x86-64/Linux для математической проверки кода, который пишут нейросети. Репозиторий на 13,27 млн строк за три дня собрал 21,6 тыс. звёзд, но в тот же уикенд исследователи нашли семь багов в его формально доказанном парсере, а сама компания признаёт десятки уязвимостей во фронтенде и статус неподдерживаемого эксперимента. (20.12.2026)
 - [PlayStation Blog 2026: Rockstar взяла 11 наград](https://geekovski.ru/2026-12-19-2100-ps-blog-goty-2026.html): 18 декабря Sony Interactive Entertainment опубликовала официальные итоги зрительского голосования PlayStation Blog Game of the Year 2026: Rockstar Games забрала 11 платиновых трофеев из 19 (девять — у Grand Theft Auto VI), тогда как собственные игры Sony взяли всего две высшие награды против восьми год назад. (19.12.2026)
@@ -63,11 +64,10 @@
 - [Nvidia сама остановила поставки ИИ-чипов в Китай](https://geekovski.ru/2026-12-16-1000-nvidia-postavki-kitaj.html): 15 декабря Reuters со ссылкой на два источника сообщило, что Nvidia приостанавливает отгрузки в Китай четырёх видов ИИ-чипов, которые США разрешают продавать, — среди них L20, RTX Pro 5000 и RTX Pro 6000D. Причины и сроки не названы, а отдельно компания отменила декабрьские малые партии нового RTX Pro 5500, на который ByteDance, Alibaba и Tencent заказали больше 3 млн карт. (16.12.2026)
 - [Genshin Impact 7.3: Царица вышла, Тейват у финала](https://geekovski.ru/2026-12-16-0800-genshin-7-3-tsaritsa.html): 16 декабря Genshin Impact получила обновление 7.3 «Мир, который она так любит»: глава VII подходит к финальной схватке Тейвата с Небесным порядком, а Царица Снежной Анастасия впервые стала играбельной — вместе со своей старшей горничной Даникой. (16.12.2026)
 - [Nintendo закрывает eShop для клонов и ИИ-шлака](https://geekovski.ru/2026-12-15-2100-nintendo-eshop-pravila.html): Nintendo обновила правила контента для eShop: с 6 января 2027 года игры с повторяющимися ассетами, клоны чужих франшиз и конвейерные серии почти одинаковых релизов можно скрыть из выдачи, снять с продажи или закрыть вместе с аккаунтом издателя. Генеративный ИИ в тексте правил не упомянут, но именно им объясняют, откуда взялась эта волна. (15.12.2026)
-- [Palworld 1.1: боссы башен переходят на твою сторону](https://geekovski.ru/2026-12-15-1800-palworld-side-by-side.html): 15 декабря Pocketpair выпустила первое крупное обновление Palworld со времён полного релиза — v1.1 Side by Side. Всех боссов башен теперь можно завербовать в напарники, в игре появились 22 новых скина палов, «Экстремальная» сложность и квест на уникального пала Astralym, а сама игра в тот же день вышла в Epic Games Store. (15.12.2026)
 
 ## Архив и служебное
 
-- [Полный текст всех 366 материалов](https://geekovski.ru/llms-full.txt)
+- [Полный текст всех 367 материалов](https://geekovski.ru/llms-full.txt)
 - [Архив публикаций по месяцам](https://geekovski.ru/archive/)
 - [Архив дайджестов](https://geekovski.ru/digests/)
 - [О сайте и правила редакции](https://geekovski.ru/about.html)
