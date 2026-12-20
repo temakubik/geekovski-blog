@@ -3034,10 +3034,80 @@
    "crawled": "",
    "canonical": "",
    "checked": "2026-12-19"
+  },
+  "https://geekovski.ru/2026-12-20-0800-anthropic-rattle-yazyk-proverki-ai-koda.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-20"
+  },
+  "https://geekovski.ru/2026-12-19-1200-halo-film-warcraft-serial-skydance.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-20"
+  },
+  "https://geekovski.ru/2026-12-19-1330-luchshie-igry-na-pk-2026.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-20"
+  },
+  "https://geekovski.ru/2026-12-19-1500-duna-3-otmena-premery-kitay.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-20"
+  },
+  "https://geekovski.ru/2026-12-19-1800-nintendo-patent-neyroszhatie.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-20"
+  },
+  "https://geekovski.ru/2026-12-19-2100-ps-blog-goty-2026.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-20"
+  },
+  "https://geekovski.ru/titles/crusader-kings-3.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-20"
+  },
+  "https://geekovski.ru/titles/god-of-war-sons-of-sparta.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-20"
+  },
+  "https://geekovski.ru/titles/mario-kart-world.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-20"
+  },
+  "https://geekovski.ru/titles/warcraft.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-20"
   }
  },
  "pointer": 0,
- "rounds": 42,
+ "rounds": 43,
  "history": [
   {
    "date": "2026-11-25",
@@ -3247,6 +3317,11 @@
   {
    "date": "2026-12-19",
    "total": 434,
+   "indexed": 97
+  },
+  {
+   "date": "2026-12-20",
+   "total": 444,
    "indexed": 97
   }
  ]

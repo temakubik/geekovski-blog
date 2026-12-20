@@ -8,6 +8,72 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-20-1000-galaxy-s27-bez-lpddr6-i-ufs-5-0.html",
+   "url": "https://geekovski.ru/2026-12-20-1000-galaxy-s27-bez-lpddr6-i-ufs-5-0.html",
+   "title": "Слух: Galaxy S27 без LPDDR6 и UFS 5.0",
+   "summary": "По новой утечке инсайдера Ice Universe вся линейка Samsung Galaxy S27 — включая S27 Pro и Ultra — пропустит оперативную память LPDDR6 и накопители UFS 5.0, хотя три дня назад сама Samsung хвасталась наградой CES 2027 за UFS 5.0. На фоне кризиса памяти и подорожания комплектующих флагман рискует выйти дороже, но со старыми модулями.",
+   "date_published": "2026-12-20T10:00:00+03:00",
+   "date_modified": "2026-12-20T10:00:00+03:00",
+   "tags": [
+    "Гаджеты"
+   ],
+   "image": "https://geekovski.ru/assets/img/galaxy-s27-pamyat-cover.jpg",
+   "_sources": [
+    {
+     "name": "Android Authority — утечка Ice Universe о памяти Galaxy S27",
+     "url": "https://www.androidauthority.com/samsung-galaxy-s27-ram-storage-leak-3748135/"
+    },
+    {
+     "name": "SamMobile — конфигурации линейки Galaxy S27",
+     "url": "https://www.sammobile.com/news/galaxy-s27-series-may-not-come-with-upgraded-ram-and-storage/"
+    },
+    {
+     "name": "iXBT — характеристики LPDDR6 и UFS 5.0 на фоне слухов о S27",
+     "url": "https://www.ixbt.com/news/2026/12/18/galaxy-s27-pro-i-galaxy-s27-ultra-ostanutsia-so-staroi-pamiatiu-ne-budet-ni-lpddr6-ni-ufs-50.html"
+    },
+    {
+     "name": "NotebookCheck — ноябрьская схема памяти Galaxy S27 (Meeco)",
+     "url": "https://www.notebookcheck.net/Galaxy-S27-Ultra-buyers-reportedly-need-the-512-GB-model-or-higher-for-faster-RAM-and-storage.1457240.0.html"
+    },
+    {
+     "name": "Samsung Semiconductor — официальная страница LPDDR6",
+     "url": "https://semiconductor.samsung.com/dram/lpddr/lpddr6/"
+    },
+    {
+     "name": "Samsung Semiconductor — официальная страница UFS 5.0",
+     "url": "https://semiconductor.samsung.com/estorage/ufs/ufs-5-0/"
+    },
+    {
+     "name": "Samsung Newsroom — UFS 5.0 и награда CES Innovation Awards 2027",
+     "url": "https://news.samsung.com/global/ces-innovation-awards-2027-honoree-ufs-5-0-the-industrys-first-next-generation-storage-solution-optimized-for-on-device-ai"
+    },
+    {
+     "name": "Android Authority — отчёт Counterpoint о 50 млн смартфонов с восстановленной памятью",
+     "url": "https://www.androidauthority.com/new-phones-second-hand-recycled-ram-2027-3746647/"
+    },
+    {
+     "name": "Android Authority — прогноз IDC по рынку смартфонов на 2027 год",
+     "url": "https://www.androidauthority.com/idc-report-smartphone-pc-shipments-2027-ram-crisis-3742430/"
+    },
+    {
+     "name": "SamMobile — октябрьское повышение цен на Galaxy S26",
+     "url": "https://www.sammobile.com/news/buying-galaxy-s26-phones-got-more-expensive/"
+    },
+    {
+     "name": "Engadget — Pixel 11 Pro с урезанной памятью и повышенной ценой",
+     "url": "https://www.engadget.com/2234960/pixel-11-series-cost-more-but-less-ram/"
+    },
+    {
+     "name": "Forbes (Yahoo Tech) — детали утечек Lanzuk и Ice Universe по Galaxy S27 Ultra",
+     "url": "https://tech.yahoo.com/phones/articles/galaxy-s27-ultra-release-date-172146114.html"
+    },
+    {
+     "name": "Android Authority — Privacy Display 2.0 в Galaxy S27 Ultra",
+     "url": "https://www.androidauthority.com/galaxy-s27-ultra-privacy-display-brighter-3745599/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-20-0800-anthropic-rattle-yazyk-proverki-ai-koda.html",
    "url": "https://geekovski.ru/2026-12-20-0800-anthropic-rattle-yazyk-proverki-ai-koda.html",
    "title": "Anthropic открыла Rattle для проверки кода ИИ",
