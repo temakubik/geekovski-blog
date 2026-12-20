@@ -8,6 +8,72 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-20-2100-nxnative-igry-switch-2-na-mac.html",
+   "url": "https://geekovski.ru/2026-12-20-2100-nxnative-igry-switch-2-na-mac.html",
+   "title": "Игры Switch 2 запускаются на Mac без эмулятора",
+   "summary": "Открытый проект nxnative довёл общую базу совместимости до 684 тайтлов и уже запускает на компьютерах Mac с Apple Silicon около семи десятков игр для Nintendo Switch 2 — включая Mario Kart World, Donkey Kong Bananza, Star Wars Outlaws и Assassin's Creed Shadows. Разбираемся, как игры работают без эмуляции процессора и где здесь главные ограничения.",
+   "date_published": "2026-12-20T21:00:00+03:00",
+   "date_modified": "2026-12-20T21:00:00+03:00",
+   "tags": [
+    "Nintendo Switch"
+   ],
+   "image": "https://geekovski.ru/assets/img/nxnative-switch2-mac-cover.jpg",
+   "_sources": [
+    {
+     "name": "GitHub — репозиторий seedds/nxnative и список игр Switch 2",
+     "url": "https://github.com/seedds/nxnative"
+    },
+    {
+     "name": "NxNative — страница игр Switch 2",
+     "url": "https://nxnative.net/switch-2-games"
+    },
+    {
+     "name": "NxNative — апдейт от 20 декабря (Assassin's Creed Shadows и Mario Galaxy 2)",
+     "url": "https://nxnative.net/news/eight-games-assassins-creed-shadows-and-mario-galaxy-2"
+    },
+    {
+     "name": "NxNative — апдейт от 19 декабря (Star Wars Outlaws)",
+     "url": "https://nxnative.net/news/eight-games-star-wars-outlaws-wreckfest-and-the-room"
+    },
+    {
+     "name": "NotebookCheck — обзор расширения базы nxnative от 20 декабря",
+     "url": "https://www.notebookcheck.net/Nintendo-Switch-2-compatibility-on-Mac-expands-to-68-tested-games.1484607.0.html"
+    },
+    {
+     "name": "GitHub — техзаметка Star Wars Outlaws в nxnative",
+     "url": "https://github.com/seedds/nxnative/blob/main/dm/games/0400FED0215A4000/README.md"
+    },
+    {
+     "name": "GitHub — техзаметка Assassin's Creed Shadows в nxnative",
+     "url": "https://github.com/seedds/nxnative/blob/main/dm/games/04008150213A2000/README.md"
+    },
+    {
+     "name": "GitHub — техзаметка Donkey Kong Bananza в nxnative",
+     "url": "https://github.com/seedds/nxnative/blob/main/dm/games/040074A01BF12000/README.md"
+    },
+    {
+     "name": "GitHub — техзаметка Super Mario Galaxy 2 в nxnative",
+     "url": "https://github.com/seedds/nxnative/blob/main/dm/games/0400FD8022DAA000/README.md"
+    },
+    {
+     "name": "GitHub — техзаметка ELDEN RING Tarnished Edition в nxnative",
+     "url": "https://github.com/seedds/nxnative/blob/main/dm/games/0400F5802371E000/README.md"
+    },
+    {
+     "name": "GitHub — архитектура nxnative (development.md)",
+     "url": "https://github.com/seedds/nxnative/blob/main/docs/development.md"
+    },
+    {
+     "name": "Ubisoft — FAQ по версии Star Wars Outlaws для Switch 2",
+     "url": "https://www.ubisoft.com/en-us/game/star-wars/outlaws/news-updates/1kKhQ1Heps7YmSJdFiV87L/switch-2-release-faq"
+    },
+    {
+     "name": "Nx Game List — база совместимости сообщества",
+     "url": "https://heyflorin.github.io/nx-game-list/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-20-1500-amd-adrenalin-26-12-1-lomaet-video-radeon.html",
    "url": "https://geekovski.ru/2026-12-20-1500-amd-adrenalin-26-12-1-lomaet-video-radeon.html",
    "title": "AMD Adrenalin 26.12.1 ломает видео на Radeon",
