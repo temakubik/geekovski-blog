@@ -8,6 +8,40 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-20-1500-amd-adrenalin-26-12-1-lomaet-video-radeon.html",
+   "url": "https://geekovski.ru/2026-12-20-1500-amd-adrenalin-26-12-1-lomaet-video-radeon.html",
+   "title": "AMD Adrenalin 26.12.1 ломает видео на Radeon",
+   "summary": "Свежий WHQL-драйвер AMD Adrenalin 26.12.1 вызывает рывки и зацикливание кадров при просмотре видео на Radeon RX 6000 и RX 7000. Рассказываем, почему так происходит и как вернуть нормальную картинку до выхода хотфикса.",
+   "date_published": "2026-12-20T15:00:00+03:00",
+   "date_modified": "2026-12-20T15:00:00+03:00",
+   "tags": [
+    "PC-игры"
+   ],
+   "image": "https://geekovski.ru/assets/img/amd-adrenalin-26-12-1-radeon-cover.jpg",
+   "_sources": [
+    {
+     "name": "AMD — примечания к выпуску Adrenalin 26.12.1",
+     "url": "https://www.amd.com/en/resources/support-articles/release-notes/rn-rad-win-26-12-1.html"
+    },
+    {
+     "name": "AMD — примечания к выпуску Adrenalin 26.11.2",
+     "url": "https://www.amd.com/en/resources/support-articles/release-notes/rn-rad-win-26-11-2.html"
+    },
+    {
+     "name": "TechPowerUp — разбор сбоя видео и декодера VCN 4",
+     "url": "https://www.techpowerup.com/355971/amd-adrenalin-26-12-1-bug-makes-videos-stutter-and-loop-on-radeon-rx-7000-cards"
+    },
+    {
+     "name": "NotebookCheck — список моделей и ответ AMD_Vik",
+     "url": "https://www.notebookcheck.net/AMD-Radeon-users-report-video-stuttering-and-looping-after-Adrenalin-26-12-1-update.1483789.0.html"
+    },
+    {
+     "name": "iXBT — сводка жалоб и временных обходов от 20 декабря",
+     "url": "https://ixbt.com/news/2026/12/20/novyi-draiver-amd-lomaet-vosproizvedenie-video-na-videokartax-radeon-rx-6000-i-rx-7000.html"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-20-1330-xbox-game-pass-2026.html",
    "url": "https://geekovski.ru/2026-12-20-1330-xbox-game-pass-2026.html",
    "title": "Xbox Game Pass: что входит и сколько стоит",
