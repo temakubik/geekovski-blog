@@ -8,6 +8,52 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-20-1330-xbox-game-pass-2026.html",
+   "url": "https://geekovski.ru/2026-12-20-1330-xbox-game-pass-2026.html",
+   "title": "Xbox Game Pass: что входит и сколько стоит",
+   "summary": "Разбор подписки Xbox Game Pass в декабре 2026 года: четыре тарифа, цены в долларах и рублях, новинки каталога, отличия от PlayStation Plus и главные подвохи для игроков в России.",
+   "date_published": "2026-12-20T13:30:00+03:00",
+   "date_modified": "2026-12-20T13:30:00+03:00",
+   "tags": [
+    "Xbox"
+   ],
+   "image": "https://geekovski.ru/assets/img/xbox-game-pass-2026.jpg",
+   "_sources": [
+    {
+     "name": "Xbox — планы и цены Xbox Game Pass",
+     "url": "https://www.xbox.com/en-US/xbox-game-pass"
+    },
+    {
+     "name": "Xbox — сравнение тарифов Game Pass",
+     "url": "https://www.xbox.com/en-US/xbox-game-pass/compare"
+    },
+    {
+     "name": "Xbox Support — правила конвертации подписок Game Pass",
+     "url": "https://support.xbox.com/en-US/help/subscriptions-billing/manage-subscriptions/xbox-game-pass-conversions"
+    },
+    {
+     "name": "Xbox — условия подписок и облачного гейминга",
+     "url": "https://www.xbox.com/en-US/legal/subscription-terms"
+    },
+    {
+     "name": "PlayStation — тарифы и каталог PlayStation Plus",
+     "url": "https://www.playstation.com/en-us/ps-plus/"
+    },
+    {
+     "name": "The Verge — запуск бесплатного Xbox Cloud Gaming с рекламой",
+     "url": "https://www.theverge.com/games/1031999/microsofts-ad-supported-xbox-cloud-gaming-sessions-are-now-live"
+    },
+    {
+     "name": "Payli — цены и способы покупки Game Pass в России",
+     "url": "https://payli.ru/xbox-pass"
+    },
+    {
+     "name": "Хабр — пополнение Xbox и покупка Game Pass из России в 2026 году",
+     "url": "https://habr.com/ru/articles/1107228/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-20-1200-sony-otmenyaet-predzakazy-god-of-war-laufey.html",
    "url": "https://geekovski.ru/2026-12-20-1200-sony-otmenyaet-predzakazy-god-of-war-laufey.html",
    "title": "Sony отменяет предзаказы коллекционки God of War Laufey",
