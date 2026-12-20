@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="editorial">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anthropic открыла Rattle для проверки кода ИИ — GEEKOVSKI</title>
+<meta name="description" content="Anthropic выложила на GitHub проект Rattle — Rust-подобный системный язык и формальную модель x86-64/Linux для математической проверки кода">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<link rel="canonical" href="https://geekovski.ru/2026-12-20-0800-anthropic-rattle-yazyk-proverki-ai-koda.html">
+<meta property="og:title" content="Anthropic открыла Rattle для проверки кода ИИ — GEEKOVSKI">
+<meta property="og:description" content="Anthropic выложила на GitHub проект Rattle — Rust-подобный системный язык и формальную модель x86-64/Linux для математической проверки кода">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GEEKOVSKI">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:url" content="https://geekovski.ru/2026-12-20-0800-anthropic-rattle-yazyk-proverki-ai-koda.html">
+<meta property="og:image" content="https://geekovski.ru/assets/img/anthropic-rattle-cover.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="Anthropic открыла Rattle для проверки кода ИИ">
+<meta name="twitter:image" content="https://geekovski.ru/assets/img/anthropic-rattle-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Anthropic открыла Rattle для проверки кода ИИ — GEEKOVSKI">
+<meta name="twitter:description" content="Anthropic выложила на GitHub проект Rattle — Rust-подобный системный язык и формальную модель x86-64/Linux для математической проверки кода">
+<meta property="article:published_time" content="2026-12-20T08:00:00+03:00">
+<meta property="article:modified_time" content="2026-12-20T08:00:00+03:00">
+<meta property="article:section" content="AI">
+<meta property="article:author" content="Всеволод Гринёв">
+<!--  — бренд-набор 2026-11-13: абсолютные URL и чистый SVG в корне по рекомендациям
+     Яндекса; при следующей замене знака поднять версионированное имя .ico. -->
+<link rel="icon" href="https://geekovski.ru/favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="icon" href="https://geekovski.ru/favicon-geekovski.ico" type="image/x-icon" sizes="16x16 32x32 48x48 64x64 128x128 256x256">
+<link rel="shortcut icon" href="https://geekovski.ru/favicon-geekovski.ico" type="image/x-icon">
+<link rel="icon" type="image/png" sizes="32x32" href="https://geekovski.ru/assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="https://geekovski.ru/assets/img/favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="https://geekovski.ru/assets/img/favicon-96.png">
+<link rel="icon" type="image/png" sizes="120x120" href="https://geekovski.ru/assets/img/favicon-120.png">
+<link rel="icon" type="image/png" sizes="192x192" href="https://geekovski.ru/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="https://geekovski.ru/assets/img/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#F1F4F9">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="GEEKOVSKI">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="yandex-verification" content="acc866b9b963f469">
+<meta name="google-site-verification" content="uUeHD2KQz6pOgp63U6-2QRPlFduyGq86nMIWJnW7u10">
+<meta name="zen-verification" content="fcazccy74hGDyQJiYWhzVO7N3Kee8a2dhQQxuO7BiCeonKzNJ8udV93xNXeCPUpJ" />
+<meta name="msvalidate.01" content="33ABC2041F579485D300D1B060C62DD0" />
+<link rel="alternate" type="application/rss+xml" title="GEEKOVSKI — лента" href="/rss.xml">
+<link rel="alternate" type="application/rss+xml" title="GEEKOVSKI — дайджесты" href="/feed.xml">
+<link rel="alternate" type="application/feed+json" title="GEEKOVSKI — JSON-лента" href="/feed.json">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="preload" as="image" href="/assets/img/anthropic-rattle-cover.jpg" fetchpriority="high">
+<link rel="preload" href="/assets/fonts/GolosText-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/SofiaSansExtraCondensed-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/theme.css?v=ed510239b42f">
+<script>
+document.documentElement.dataset.js = '';
+try {
+  const mode = localStorage.getItem('gv-mode');
+  if (mode) document.documentElement.dataset.mode = mode;
+} catch (e) {}
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://geekovski.ru/#organization","name":"GEEKOVSKI","url":"https://geekovski.ru/","description":"Технологии, игры и кино без маркетингового сиропа","sameAs":["https://t.me/geekovski_ru","https://vk.ru/geekovskiread","https://dzen.ru/geekovski"],"logo":{"@type":"ImageObject","url":"https://geekovski.ru/assets/img/icon-512.png","width":512,"height":512}},{"@type":"WebSite","@id":"https://geekovski.ru/#website","url":"https://geekovski.ru/","name":"GEEKOVSKI","description":"Технологии, игры и кино без маркетингового сиропа","inLanguage":"ru-RU","publisher":{"@id":"https://geekovski.ru/#organization"}},{"@type":"NewsArticle","@id":"https://geekovski.ru/2026-12-20-0800-anthropic-rattle-yazyk-proverki-ai-koda.html#article","headline":"Anthropic открыла Rattle для проверки кода ИИ","description":"Anthropic выложила на GitHub проект Rattle — Rust-подобный системный язык и формальную модель x86-64/Linux для математической проверки кода","datePublished":"2026-12-20T08:00:00+03:00","dateModified":"2026-12-20T08:00:00+03:00","inLanguage":"ru-RU","mainEntityOfPage":{"@type":"WebPage","@id":"https://geekovski.ru/2026-12-20-0800-anthropic-rattle-yazyk-proverki-ai-koda.html"},"author":{"@type":"Person","@id":"https://geekovski.ru/avtory/seva.html#person","name":"Всеволод Гринёв","url":"https://geekovski.ru/avtory/seva.html"},"publisher":{"@id":"https://geekovski.ru/#organization"},"isAccessibleForFree":true,"articleSection":"AI","keywords":["AI","Unpacking"],"wordCount":1411,"isPartOf":{"@id":"https://geekovski.ru/#website"},"mentions":[{"@id":"https://geekovski.ru/titles/unpacking.html#entity","name":"Unpacking"}],"image":[{"@type":"ImageObject","url":"https://geekovski.ru/assets/img/anthropic-rattle-cover.jpg","width":1600,"height":900}],"citation":["https://github.com/anthropics/rattle","https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL_DETAILS.md","https://github.com/anthropics/rattle/blob/main/antt/README.md","https://github.com/anthropics/rattle/blob/main/x86-model/README.md","https://github.com/anthropics/rattle/issues/53","https://modulovalue.com/blog/bugs-in-a-verified-parser/","https://dlgt.io/blog/anthropic-rattle-verified-language-audit","https://traictory.com/news/2026-12-19-anthropic-rattle","https://news.ycombinator.com/item?id=50953345","https://news.ycombinator.com/item?id=50958822"],"abstract":"Anthropic 17 декабря открыла под Apache 2.0 язык Rattle, прувер AnTT и модель процессора x86-64/Linux — 13,27 млн строк кода, набравшие за три дня 21,6 тыс. звёзд на GitHub (GitHub, Delegate) В демо Rattle доказал корректность распаковщика zlib со вставками AVX-512 — по предварительным замерам Anthropic на AMD Zen 5 он примерно в 1,5 раза быстрее libdeflate (GitHub, Delegate) За двое суток в формально доказанном парсере нашли семь багов, прошедших все доказательства из-за ошибок в самой грамматике, а в модели угроз Anthropic прямо запрещает использовать проект в продакшене (Modestas Valauskas, GitHub, Delegate)"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Блог","item":"https://geekovski.ru/"},{"@type":"ListItem","position":2,"name":"Категории","item":"https://geekovski.ru/categories/"},{"@type":"ListItem","position":3,"name":"AI","item":"https://geekovski.ru/ai/"},{"@type":"ListItem","position":4,"name":"Anthropic открыла Rattle для проверки кода ИИ","item":"https://geekovski.ru/2026-12-20-0800-anthropic-rattle-yazyk-proverki-ai-koda.html"}]}]}</script>
+
+</head>
+<body class="t-editorial">
+<noscript><div><img src="https://mc.yandex.ru/watch/114070859" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<noscript><div><img src="https://top-fwz1.mail.ru/counter?id=3816456;js=na" style="position:absolute;left:-9999px;" alt="" /></div></noscript>
+<a class="skip-link" href="#main-content">К содержанию</a>
+<header class="top">
+  <div class="wrap top__in">
+    <a class="brand" href="/" aria-label="GEEKOVSKI — блог"><img class="brand__mark" src="/assets/img/geekovski-icon.svg" alt="" width="32" height="32"><img class="brand__logo brand__logo--dark" src="/assets/img/geekovski-logo.svg" alt="" width="418" height="80"><img class="brand__logo brand__logo--light" src="/assets/img/geekovski-logo-light.svg" alt="" width="418" height="80"></a>
+    <nav class="nav" id="site-nav" aria-label="Основное меню"><a class="nav__link nav__link--active" href="/" title="Блог"><svg class="sidebar-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><rect x="4" y="3" width="16" height="18"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><span class="nav__label">Блог</span></a><a class="nav__link" href="/categories/" title="Категории"><svg class="sidebar-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg><span class="nav__label">Категории</span></a><a class="nav__link" href="/calendar/" title="Анонсы"><svg class="sidebar-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="15"/><path d="M8 3v4m8-4v4M4 10h16m-12 4h2m4 0h2"/></svg><span class="nav__label">Анонсы</span></a><a class="nav__link" href="/digests/" title="Дайджесты"><svg class="sidebar-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><path d="M7 7h13v13H7zM4 17V4h13m-7 7h7m-7 4h7"/></svg><span class="nav__label">Дайджесты</span></a><a class="nav__link" href="/titles/" title="Медиатека"><svg class="sidebar-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><path d="M3 5h7v15H3zM14 5h4l3 14-4 1zM6 8h2m-2 4h2"/></svg><span class="nav__label">Медиатека</span></a><a class="nav__link" href="/podborki/" title="Подборки"><svg class="sidebar-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><path d="M4 7h3v13H4zM10 4h3v16h-3zM16 9h3v11h-3z"/></svg><span class="nav__label">Подборки</span></a></nav>
+    <div class="top__actions">
+      <button class="theme-toggle" type="button" title="Сменить тему" aria-label="Сменить тему">◐</button>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Открыть меню"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main-content" tabindex="-1" class="wrap post-page">
+<nav class="breadcrumbs" aria-label="Путь к странице"><ol><li><a href="/">Блог</a></li><li><a href="/categories/">Категории</a></li><li><a href="/ai/">AI</a></li></ol></nav>
+<article class="post cat-ai">
+  <header class="post__head">
+    <h1>Anthropic открыла Rattle для проверки кода ИИ</h1>
+    <p class="post__lead">Anthropic выложила на GitHub проект Rattle — Rust-подобный системный язык и формальную модель x86-64/Linux для математической проверки кода, который пишут нейросети. Репозиторий на 13,27 млн строк за три дня собрал 21,6 тыс. звёзд, но в тот же уикенд исследователи нашли семь багов в его формально доказанном парсере, а сама компания признаёт десятки уязвимостей во фронтенде и статус неподдерживаемого эксперимента.</p>
+    <div class="post__creditline"><p class="byline"><picture><source srcset="/assets/img/author-seva.webp" type="image/webp"><img class="byline__pic" src="/assets/img/author-seva.jpg" alt="" width="40" height="40" loading="lazy" decoding="async"></picture><span class="byline__text"><span class="byline__label">Автор</span> <a class="byline__name" href="/avtory/seva.html">Всеволод Гринёв</a></span></p><time datetime="2026-12-20T08:00:00+03:00">20 декабря 2026, 08:00</time></div>
+  </header>
+  <div class="reading-layout reading-layout--toc"><figure class="post__cover"><img src="/assets/img/anthropic-rattle-cover.jpg" alt="Anthropic открыла Rattle для проверки кода ИИ" width="1600" height="900" fetchpriority="high"></figure><details class="article-toc" open><summary>Содержание</summary><nav aria-label="Содержание статьи"><ul><li><a href="#section-zachem-anthropic-svoy-yazyk-programmirovaniya">Зачем Anthropic свой язык программирования</a></li><li><a href="#section-chto-lezhit-v-13-millionah-strok">Что лежит в 13 миллионах строк</a></li><li><a href="#section-sem-bagov-v-dokazannom-parsere">Семь багов в «доказанном» парсере</a></li><li><a href="#section-chto-na-samom-dele-dokazano-a-chto-na-chestnom-slove">Что на самом деле доказано, а что — на честном слове</a></li><li><a href="#section-ocenka-redakcii-zachem-eto-pokazali-seychas">Оценка редакции: зачем это показали сейчас</a></li></ul></nav></details><script>if(matchMedia("(max-width: 1169px)").matches)document.currentScript.previousElementSibling.open=false;</script><div class="reading-text"><aside class="tldr"><h2 class="tldr__title">Коротко</h2><ul><li>Anthropic 17 декабря открыла под Apache 2.0 язык Rattle, прувер AnTT и модель процессора x86-64/Linux — 13,27 млн строк кода, набравшие за три дня 21,6 тыс. звёзд на GitHub (GitHub, Delegate)</li><li>В демо Rattle доказал корректность распаковщика zlib со вставками AVX-512 — по предварительным замерам Anthropic на AMD Zen 5 он примерно в 1,5 раза быстрее libdeflate (GitHub, Delegate)</li><li>За двое суток в формально доказанном парсере нашли семь багов, прошедших все доказательства из-за ошибок в самой грамматике, а в модели угроз Anthropic прямо запрещает использовать проект в продакшене (Modestas Valauskas, GitHub, Delegate)</li></ul></aside><div class="post__body"><p>17 декабря Anthropic без отдельного пресс-релиза выложила на GitHub открытый репозиторий <code>anthropics/rattle</code> под лицензией Apache 2.0. Внутри — новый Rust-подобный системный язык программирования Rattle, собственный прувер AnTT и формальная модель процессора x86-64 с процессами Linux. К утру 20 декабря репозиторий одним коммитом набрал 21,6 тыс. звёзд и больше 1,5 тыс. форков.</p>
+<p>На бумаге заявка звучит как мечта любого разработчика, уставшего проверять пул-реквесты от ИИ-агентов: программа доказывается математически вплоть до конкретных байтов исполняемого файла. На практике первые же двое суток показали, где кончается красивая математика и начинается реальная инженерия. Уже к 19 декабря независимые специалисты нашли семь ошибок в «формально доказанном» парсере, а в собственной документации безопасности Anthropic призналась, что ключевые части системы не вычитаны людьми построчно и не предназначены для реальной работы.</p>
+<h2 id="section-zachem-anthropic-svoy-yazyk-programmirovaniya">Зачем Anthropic свой язык программирования</h2>
+<p>Главная мотивация прямо прописана в README репозитория: компания считает формальную верификацию критически важной технологией на случай, когда большую часть кода начнут писать языковые модели. Проблема понятная — ИИ-агенты генерируют тысячи строк быстрее, чем люди успевают проводить код-ревью, а юнит-тесты проверяют только те сценарии, о которых догадался автор теста.</p>
+<p>Идея Rattle — перенести проверку на плечи компилятора и прувера. Модель пишет не только саму функцию, но и её формальный контракт (<code>requires</code> и <code>ensures</code>) вместе с математическим доказательством. Поэтому в репозитории сразу лежат два файла инструкций в формате Agent Skills: их можно скормить ИИ-агенту, чтобы он писал код и доказательства в Rattle без ручных подсказок.</p>
+<p>По структуре Rattle близок к Rust: похожий синтаксис, система типов, заимствования в стиле Polonius и промежуточное представление MIR. Если компилятор математически доказывает, что индекс массива не выходит за границы, проверка границ в финальном коде просто вырезается — отсюда и ставка на скорость без потери безопасности памяти.</p>
+<h2 id="section-chto-lezhit-v-13-millionah-strok">Что лежит в 13 миллионах строк</h2>
+<p>По данным технического аудита команды Delegate (ревизия <code>3237c1496b</code>), репозиторий состоит из 59 147 файлов общим весом 684,9 МБ и содержит 13 269 937 строк текста. Почти половину объёма занимает переведённая библиотека математических теорем Lean Mathlib, остальное делят компилятор, прувер и модель железа.</p>
+<div class="table-wrap"><table><thead><tr><th style="text-align:left">Компонент</th><th style="text-align:right">Объём (строк)</th><th style="text-align:left">Что делает в проекте</th></tr></thead><tbody><tr><td style="text-align:left"><code>antt/mathlib/</code></td><td style="text-align:right">6 587 762</td><td style="text-align:left">Переводы теорем из Lean Mathlib и драйвер проверки GRH</td></tr><tr><td style="text-align:left"><code>rattle/compiler/</code></td><td style="text-align:right">3 249 941</td><td style="text-align:left">Фронтенд, верифицированный бэкенд O3 и сборщик под x86-64 Linux</td></tr><tr><td style="text-align:left"><code>antt/crates/</code> и <code>kernels/</code></td><td style="text-align:right">1 271 630</td><td style="text-align:left">Прувер AnTT на Rust на базе кубической теории типов</td></tr><tr><td style="text-align:left"><code>rattle/library/</code> и <code>logic/</code></td><td style="text-align:right">979 818</td><td style="text-align:left">Стандартная библиотека с контрактами и логика MIR</td></tr><tr><td style="text-align:left"><code>x86-model/</code></td><td style="text-align:right">233 888</td><td style="text-align:left">Исполняемая модель процессора x86 и Linux в Lean (90 тыс.) и AnTT (137 тыс.)</td></tr><tr><td style="text-align:left"><code>rattle/examples/</code></td><td style="text-align:right">80 546</td><td style="text-align:left">Пять верифицированных демонстраций без внешних FFI-заглушек</td></tr></tbody></table></div>
+<p>Прувер AnTT (читается как «ant») написан на Rust и переваривает гигантские массивы математики: по данным авторов, он перепроверил почти всю библиотеку Lean Mathlib — более 230 тыс. теорем (за вычетом 88, по подсчёту Delegate) примерно за шесть минут на 16 ядрах. Туда же загрузили перевод неопубликованного в рецензируемых журналах доказательства обобщённой гипотезы Римана объёмом 1,4 ГБ.</p>
+<figure class="post__fig"><img src="/assets/img/anthropic-rattle-compiler.jpg" alt="Механизм точной проверки кода и кристалл верификации внутри серверного модуля" width="1600" height="900" loading="lazy" decoding="async"></figure>
+<p>Ещё эффектнее выглядят демонстрации самого Rattle:</p>
+<ul><li><strong>Верифицированный <code>zlib</code> (28 326 строк):</strong> три реализации под общую 500-строчную спецификацию с шестью доказанными вставками AVX-512 на ассемблере. По предварительным замерам Anthropic на процессоре AMD Zen 5 <a class="tlink" href="/titles/unpacking.html">распаковка</a> целых файлов идёт примерно в 1,5 раза быстрее <code>libdeflate</code>, самой быстрой неверифицированной библиотеки в их тесте.</li><li><strong>Трассировщик лучей (38 131 строка):</strong> доказан от математической модели уравнения рендеринга до чисел с плавающей точкой, SIMD и многопоточности — по оценке авторов, на сценах с миллионами объектов он сравним с Intel Embree 4.4.</li><li><strong>Исполняемая модель x86-64 и Linux:</strong> написана дважды — на Lean и на AnTT. Модель на Lean способна загрузить Linux 7.0 с нуля на четырёх виртуальных ядрах (за 52 млн шагов) и запустить GCC, Python, Java с JIT-компилятором, nginx и даже сам Lean, проверяющий доказательство о модели прямо внутри этой модели.</li></ul>
+<h2 id="section-sem-bagov-v-dokazannom-parsere">Семь багов в «доказанном» парсере</h2>
+<p>Ироничный поворот случился меньше чем через шесть часов после анонса соавтора Rattle Суджая Джаякара в X. Независимый исследователь Модестас Валаускас опубликовал заметку о трёх синтаксических багах в формально верифицированном парсере, оформив в репозитории тикет <code>#53</code>. На следующий день, 19 декабря, пользователь <code>jimicze</code> добавил ещё четыре ошибки (<code>#92</code>–<code>#95</code>).</p>
+<p>Парадокс в том, что все семь багов не нарушают ни одного математического доказательства в проекте. Парсер в <code>rattle/compiler/syntax/</code> действительно доказан на отсутствие паник, гарантированное завершение и полное совпадение с формальной грамматикой <code>specs/Grammar.antt</code>. Но ошибочной оказалась сама формальная спецификация.</p>
+<p>Например, Rattle отвергает корректную конструкцию <code>match</code>, если перед символьным литералом вроде <code>'a'</code> стоит атрибут <code>#[allow(unreachable_patterns)]</code>, но спокойно компилирует точно такой же код с числом <code>1</code> вместо <code>'a'</code>. Другой сбой: трейт <code>trait Shown: spec {}</code> падает с ошибкой из-за того, что ключевое слово <code>spec</code> в конце списка ограничений парсер принимает за начало контракта, хотя <code>trait Shown: spec + Sized {}</code> работает без проблем. Третья ошибка ломает указание целевой архитектуры <code>for "x86-64-v3"</code> после <code>impl Copy</code>, потому что грамматика путает любое <code>for</code> в этой позиции со связанным временем жизни.</p>
+<p>Пользователь Hacker News под ником <code>gavinray</code> потратил больше трёх часов на локальную сборку компилятора и воспроизвёл все три первых бага. Суджай Джаякар в треде признал проблему: формальная проверка доказывает соответствие кода спецификации, но передать туда ожидания живого разработчика без сюрпризов — всё ещё открытая задача. Исправлять все семь ошибок в репозитории никто не будет: в первой же строке README указано, что это «Research preview. Not maintained and not accepting contributions».</p>
+<h2 id="section-chto-na-samom-dele-dokazano-a-chto-na-chestnom-slove">Что на самом деле доказано, а что — на честном слове</h2>
+<p>Если не ограничиваться заголовками и открыть файл <code>THREAT_MODEL_DETAILS.md</code> внутри самого репозитория, картинка становится гораздо скромнее рекламного описания. Anthropic честно перечисляет границы доверия, и список уязвимых мест там длинный.</p>
+<figure class="post__fig"><img src="/assets/img/anthropic-rattle-x86.jpg" alt="Макросъёмка кристалла x86-процессора на тёмной поверхности с медными дорожками" width="1600" height="900" loading="lazy" decoding="async"></figure>
+<p>Во-первых, формально доказан только переход от промежуточного представления MIR к исполняемому файлу ELF для x86-64 под Linux (без glibc). Начальный этап — перевод исходного кода Rattle в MIR — не имеет формальной семантики и принимается на веру. По собственному аудиту Anthropic, который провели сами ИИ-агенты, в бэкенде для чистого кода без вызовов C ошибок не нашли, а вот во фронтенде и работе с внешним кодом обнаружили десятки багов, которые могут тихо скомпилировать не ту программу, о которой думал разработчик. Аудиторы Delegate насчитали в документации около 55 таких известных дефектов тихой неверной компиляции.</p>
+<p>Во-вторых, ядро прувера AnTT — программа, от которой зависит истинность вообще всех доказательств, — собиралось в спешке: быстрое ядро <code>kernels/judge</code> и 410-тысячестрочный элаборатор в декабре писали ИИ-агенты, и в <code>THREAT_MODEL.md</code> буквально написано: «no person has read the kernel line by line» (ни один человек не читал ядро построчно). Доказательство корректности медленного ядра <code>kernels/proved</code> на базе Aeneas и Lean вовсе не опубликовано. Кроме того, в журнале надёжности AnTT с 31 августа зафиксирован 591 сбой класса «ложное да», из них 254 остаются открытыми — в том числе 31 случай принятия ложных утверждений (21 произошёл из-за кэша).</p>
+<p>В-третьих, у гарантий самого компилятора есть забавные лазейки:</p>
+<ul><li><strong>Сброс через переполнение стека.</strong> Теорема бэкенда разрешает программе упасть от переполнения стека на любом вызове функции — формально бинарник, который мгновенно вылетает при старте, удовлетворяет любому контракту, даже помеченному как <code>#[total]</code>.</li><li><strong>Модель вместо железа.</strong> Все доказательства заканчиваются на модели процессора x86 и ядра Linux. То, что настоящие чипы Intel и AMD ведут себя так же, проверялось тестами и фаззингом, а не доказывалось.</li><li><strong>Сборка за шесть часов.</strong> Цель «отладочная сборка в 10 раз быстрее Rust и инкрементальная пересборка менее чем за 100 мс» пока остаётся целью — ни одной таблицы замеров в репозитории нет. Зато указано, что полная раскрутка компилятора с нуля занимает от четырёх до шести часов на 12-ядерной машине с 32 ГБ оперативной памяти, а тесты просят 100 ГБ на диске.</li></ul>
+<h2 id="section-ocenka-redakcii-zachem-eto-pokazali-seychas">Оценка редакции: зачем это показали сейчас</h2>
+<p>По фактам Rattle — не замена Rust и не готовый инструмент для продакшена, о чём Anthropic сама предупреждает красным баннером. По сути это масштабная научная демонстрация того, как в лаборатории готовятся к миру, где 90 % системного кода пишут агенты: математика берёт на себя роль автоматического рецензента, которого не обманет красиво выглядящий код от нейросети.</p>
+<p>Но история первых 48 часов после релиза дала не менее ценный урок, чем сам <code>zlib</code> с AVX-512. Пока ядро проверяльщика пишут сами нейросети без построчного чтения людьми, а формальная спецификация пишется вручную с опечатками, «100 % доказанная программа» всё ещё может споткнуться на символе <code>'a'</code> в конструкции <code>match</code> или тихо сломаться до того, как дойдёт до доказанной части компилятора. Как исследовательский стенд — одна из самых амбициозных публикаций года в индустрии. Как рабочий инструмент — проект, к которому пока нельзя подпускать ни один реальный сервер.</p><nav class="post__more" aria-label="Другие материалы по теме"><h2>Читайте также</h2><div class="morecards"><article class="card card-- cat-ai">
+  <div class="card__cover"><img src="/assets/img/qwen4-otkrytye-vesa-rack.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fqwen4-otkrytye-vesa-rack.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fqwen4-otkrytye-vesa-rack.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fqwen4-otkrytye-vesa-rack.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fqwen4-otkrytye-vesa-rack.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fqwen4-otkrytye-vesa-rack.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1200" height="675" loading="lazy" decoding="async"></div>
+  <div class="card__body">
+    <div class="card__meta"><a class="chip cat-ai" href="/ai/">AI</a><time datetime="2026-12-04T12:00:00+03:00">04.12</time></div>
+    <h3 class="card__title"><a href="/2026-12-04-1200-qwen4-otkrytye-vesa.html">Qwen открыла веса Qwen4: 35B и миллион токенов</a></h3>
+  </div>
+</article><article class="card card-- cat-ai">
+  <div class="card__cover"><img src="/assets/img/claude-sabotazh-cover.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fclaude-sabotazh-cover.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fclaude-sabotazh-cover.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fclaude-sabotazh-cover.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fclaude-sabotazh-cover.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fclaude-sabotazh-cover.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1200" height="675" loading="lazy" decoding="async"></div>
+  <div class="card__body">
+    <div class="card__meta"><a class="chip cat-ai" href="/ai/">AI</a><time datetime="2026-11-29T10:00:00+03:00">29.11</time></div>
+    <h3 class="card__title"><a href="/2026-11-29-1000-claude-sabotazh-anthropic-otvet.html">«Claude не саботирует»: Anthropic ответила на обвинения</a></h3>
+  </div>
+</article><article class="card card-- cat-switch">
+  <div class="card__cover"><img src="/assets/img/nintendo-neyroszhatie-switch2-cover.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fnintendo-neyroszhatie-switch2-cover.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fnintendo-neyroszhatie-switch2-cover.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fnintendo-neyroszhatie-switch2-cover.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fnintendo-neyroszhatie-switch2-cover.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fnintendo-neyroszhatie-switch2-cover.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1600" height="900" loading="lazy" decoding="async"></div>
+  <div class="card__body">
+    <div class="card__meta"><a class="chip cat-switch" href="/switch/">Nintendo Switch</a><time datetime="2026-12-19T18:00:00+03:00">19.12</time></div>
+    <h3 class="card__title"><a href="/2026-12-19-1800-nintendo-patent-neyroszhatie.html">Nintendo патентует сжатие игр нейросетью без потерь</a></h3>
+  </div>
+</article></div></nav></div><section class="sources"><h2>Источники</h2><ol><li><a href="https://github.com/anthropics/rattle" rel="nofollow noopener" target="_blank">GitHub — anthropics/rattle</a></li><li><a href="https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL_DETAILS.md" rel="nofollow noopener" target="_blank">GitHub — Rattle Threat Model Details</a></li><li><a href="https://github.com/anthropics/rattle/blob/main/antt/README.md" rel="nofollow noopener" target="_blank">GitHub — AnTT README</a></li><li><a href="https://github.com/anthropics/rattle/blob/main/x86-model/README.md" rel="nofollow noopener" target="_blank">GitHub — x86-model README</a></li><li><a href="https://github.com/anthropics/rattle/issues/53" rel="nofollow noopener" target="_blank">GitHub — Issue #53 (parser spec bugs)</a></li><li><a href="https://modulovalue.com/blog/bugs-in-a-verified-parser/" rel="nofollow noopener" target="_blank">Modestas Valauskas — Three bugs in Anthropic&#x27;s verified Rattle parser</a></li><li><a href="https://dlgt.io/blog/anthropic-rattle-verified-language-audit" rel="nofollow noopener" target="_blank">Delegate — Anthropic&#x27;s Rattle language, audited</a></li><li><a href="https://traictory.com/news/2026-12-19-anthropic-rattle" rel="nofollow noopener" target="_blank">Traictory — Anthropic&#x27;s Rattle verifies code down to the bytes</a></li><li><a href="https://news.ycombinator.com/item?id=50953345" rel="nofollow noopener" target="_blank">Hacker News — обсуждение релиза Rattle</a></li><li><a href="https://news.ycombinator.com/item?id=50958822" rel="nofollow noopener" target="_blank">Hacker News — обсуждение багов парсера и ответ Суджая Джаякара</a></li></ol></section><section class="share" data-share-root>
+  <span class="share__label">Поделиться</span>
+  <a class="share__btn" href="https://t.me/share/url?url=https%3A%2F%2Fgeekovski.ru%2F2026-12-20-0800-anthropic-rattle-yazyk-proverki-ai-koda.html&text=Anthropic%20%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D0%BB%D0%B0%20Rattle%20%D0%B4%D0%BB%D1%8F%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B8%20%D0%BA%D0%BE%D0%B4%D0%B0%20%D0%98%D0%98" target="_blank" rel="noopener nofollow">Telegram</a>
+  <a class="share__btn" href="https://vk.com/share.php?url=https%3A%2F%2Fgeekovski.ru%2F2026-12-20-0800-anthropic-rattle-yazyk-proverki-ai-koda.html&title=Anthropic%20%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D0%BB%D0%B0%20Rattle%20%D0%B4%D0%BB%D1%8F%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B8%20%D0%BA%D0%BE%D0%B4%D0%B0%20%D0%98%D0%98" target="_blank" rel="noopener nofollow">ВКонтакте</a>
+  <a class="share__btn" href="https://x.com/intent/tweet?url=https%3A%2F%2Fgeekovski.ru%2F2026-12-20-0800-anthropic-rattle-yazyk-proverki-ai-koda.html&text=Anthropic%20%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D0%BB%D0%B0%20Rattle%20%D0%B4%D0%BB%D1%8F%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B8%20%D0%BA%D0%BE%D0%B4%D0%B0%20%D0%98%D0%98" target="_blank" rel="noopener nofollow">X</a>
+  <a class="share__btn" href="https://ru.pinterest.com/pin/create/button/?url=https%3A%2F%2Fgeekovski.ru%2F2026-12-20-0800-anthropic-rattle-yazyk-proverki-ai-koda.html&media=https%3A%2F%2Fgeekovski.ru%2Fassets%2Fimg%2F2026-12-20-0800-anthropic-rattle-yazyk-proverki-ai-koda-pin.jpg&description=Anthropic%20%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D0%BB%D0%B0%20Rattle%20%D0%B4%D0%BB%D1%8F%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B8%20%D0%BA%D0%BE%D0%B4%D0%B0%20%D0%98%D0%98" target="_blank" rel="noopener nofollow">Pinterest</a>
+  <button class="share__btn share__btn--copy" type="button" data-copy="https%3A%2F%2Fgeekovski.ru%2F2026-12-20-0800-anthropic-rattle-yazyk-proverki-ai-koda.html">Пошерить</button>
+</section></div></div>
+</article>
+<section class="related"><h2>По теме</h2><div class="editorial-grid"><article class="card card-- cat-ai">
+  <div class="card__cover"><img src="/assets/img/paradox-ii-obyazatelno-cover.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fparadox-ii-obyazatelno-cover.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fparadox-ii-obyazatelno-cover.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fparadox-ii-obyazatelno-cover.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fparadox-ii-obyazatelno-cover.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fparadox-ii-obyazatelno-cover.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1600" height="900" loading="lazy" decoding="async"></div>
+  <div class="card__body">
+    <div class="card__meta"><a class="chip cat-ai" href="/ai/">AI</a><time datetime="2026-12-18T12:00:00+03:00">18.12</time></div>
+    <h3 class="card__title"><a href="/2026-12-18-1200-paradox-ii-obyazatelno.html">Paradox сделала ИИ обязательным для всех сотрудников</a></h3>
+    <p class="card__sum">17 декабря Paradox Interactive на общем собрании объявила сотрудникам, что генеративный ИИ — направление компании, а не…</p>
+  </div>
+</article>
+<article class="card card-- cat-ai">
+  <div class="card__cover"><img src="/assets/img/gemini-4-argon.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-argon.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-argon.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-argon.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-argon.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-argon.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1200" height="675" loading="lazy" decoding="async"></div>
+  <div class="card__body">
+    <div class="card__meta"><a class="chip cat-ai" href="/ai/">AI</a><time datetime="2026-10-30T14:20:00+03:00">30.10</time></div>
+    <h3 class="card__title"><a href="/gemini-4-argon.html">Gemini 4 Argon — миллион токенов на выходе, но пользоваться ей пока нельзя</a></h3>
+    <p class="card__sum">Google подняла лимит вывода до 1 млн токенов и поставила цену 2/10 доллара за миллион, но доступ открыт только доверенным…</p>
+  </div>
+</article>
+<article class="card card-- cat-ai">
+  <div class="card__cover"><img src="/assets/img/metr-anthropic-uskorenie-vdvoe.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-uskorenie-vdvoe.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-uskorenie-vdvoe.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-uskorenie-vdvoe.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-uskorenie-vdvoe.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-uskorenie-vdvoe.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1200" height="675" loading="lazy" decoding="async"></div>
+  <div class="card__body">
+    <div class="card__meta"><a class="chip cat-ai" href="/ai/">AI</a><time datetime="2026-11-06T12:06:00+03:00">06.11</time></div>
+    <h3 class="card__title"><a href="/2026-11-06-1206-metr-anthropic-uskorenie-vdvoe.html">Anthropic разгоняется вдвое — на своём же Claude</a></h3>
+    <p class="card__sum">Независимая группа METR изучила внутренние данные Anthropic и оценила, что компания улучшает модели примерно вдвое быстрее…</p>
+  </div>
+</article></div></section>
+</main>
+<footer class="foot">
+  <div class="wrap foot__in">
+    <span class="foot__brand"><img src="/assets/img/favicon.svg" alt="" width="18" height="18">© 2026 GEEKOVSKI</span>
+    <span class="foot__note">Мнение в текстах отделено от факта. Источники — в конце каждой заметки.</span>
+    <span class="foot__social">
+      <a class="foot__soc" href="https://t.me/geekovski_ru" target="_blank" rel="noopener" aria-label="Telegram" title="Telegram"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.8 19c-.2 1-.8 1.2-1.7.8l-4.6-3.4-2.2 2.1c-.2.2-.4.4-.9.4l.3-4.6 8.4-7.6c.4-.3-.1-.5-.6-.2L7.1 12.6 2.6 11.2c-1-.3-1-1 .2-1.4L20.5 2.9c.8-.3 1.5.2 1.4 1.4z"/></svg></a>
+      <a class="foot__soc" href="https://vk.ru/geekovskiread" target="_blank" rel="noopener" aria-label="ВКонтакте" title="ВКонтакте"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><text x="12" y="16.6" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13.5" font-weight="700" letter-spacing="-.4" fill="currentColor">VK</text></svg></a>
+      <a class="foot__soc" href="https://dzen.ru/geekovski" target="_blank" rel="noopener" aria-label="Дзен" title="Дзен"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><text x="12" y="17.6" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15.5" font-weight="700" fill="currentColor">Д</text></svg></a>
+    </span>
+    <span class="foot__links"><a href="/archive/">Архив</a><a href="/avtory/">Авторы</a><a href="/about.html">О сайте</a><a href="/rss.xml">RSS</a></span>
+  </div>
+</footer>
+<script>
+document.querySelector('.theme-toggle')?.addEventListener('click', () => {
+  const r = document.documentElement;
+  const mode = r.dataset.mode || (r.dataset.theme === 'editorial' ? 'light' : 'dark');
+  r.dataset.mode = mode === 'light' ? 'dark' : 'light';
+  try { localStorage.setItem('gv-mode', r.dataset.mode); } catch (e) {}
+});
+const menuButton = document.querySelector('.menu-toggle');
+const siteNav = document.querySelector('#site-nav');
+function closeMenu() {
+  menuButton?.setAttribute('aria-expanded', 'false');
+  menuButton?.setAttribute('aria-label', 'Открыть меню');
+  siteNav?.classList.remove('nav--open');
+}
+menuButton?.addEventListener('click', () => {
+  const open = menuButton.getAttribute('aria-expanded') !== 'true';
+  menuButton.setAttribute('aria-expanded', String(open));
+  menuButton.setAttribute('aria-label', open ? 'Закрыть меню' : 'Открыть меню');
+  siteNav?.classList.toggle('nav--open', open);
+});
+siteNav?.addEventListener('click', (event) => { if (event.target.closest('a')) closeMenu(); });
+const rubrics = document.querySelector('.nav__rubrics');
+document.addEventListener('click', (event) => { if (rubrics?.open && !rubrics.contains(event.target)) rubrics.open = false; });
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape') {
+    if (menuButton?.getAttribute('aria-expanded') === 'true') menuButton.focus();
+    closeMenu();
+    if (rubrics) rubrics.open = false;
+  }
+});
+if (document.documentElement.dataset.theme !== 'editorial') {
+  const route = location.pathname;
+  const active = route === '/' ? '.nav__link--blog' : route.startsWith('/digests/') ? '.nav__link--digests' : '.nav__rubrics > summary';
+  document.querySelector(active)?.classList.add('nav__link--active');
+}
+</script>
+<script>
+(() => {
+  const btn = document.querySelector('[data-copy]');
+  if (btn) btn.addEventListener('click', async () => {
+    const url = decodeURIComponent(btn.dataset.copy);
+    try {
+      await navigator.clipboard.writeText(url);
+      const old = btn.textContent; btn.textContent = 'Ссылка скопирована'; btn.classList.add('share__btn--done');
+      setTimeout(() => { btn.textContent = old; btn.classList.remove('share__btn--done'); }, 1800);
+    } catch (e) { window.prompt('Скопируйте ссылку', url); }
+  });
+})();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
+}
+</script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    /* Грузим счётчик после load и в простое. На мобильном tag.js Метрики —
+       самый тяжёлый сторонний скрипт (70 КБ) и держит главный поток;
+       Lighthouse показывал TBT 1960 мс при локальных 260 мс. Очередь ym()
+       копит вызовы и отдаёт их, когда скрипт приедет, — визит не теряется.
+       webvisor отключён: запись DOM стоила дороже, чем давала. */
+    (function(m,e,t,r,i){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        var load=function(){
+            for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+            var k=e.createElement(t); k.async=1; k.src=r; e.head.appendChild(k);
+        };
+        if (m.requestIdleCallback) { m.requestIdleCallback(load, {timeout: 3000}); } else { setTimeout(load, 2500); }
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114070859', 'ym');
+
+    ym(114070859, 'init', {ssr:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<!-- /Yandex.Metrika counter -->
+
+<!-- Top.Mail.Ru counter -->
+<script type="text/javascript">
+/* Рейтинг Mail.Ru тянет цепочку скриптов (code.js → tag_phono.js → dyn-goal-config.js).
+   Ставим её в простой после load: на главном потоке она давала больше блокировки,
+   чем пользы в первые секунды, а просмотр всё равно засчитывается. */
+var _tmr = window._tmr || (window._tmr = []);
+_tmr.push({id: "3816456", type: "pageView", start: (new Date()).getTime()});
+(function (d, w, id) {
+  var load = function () {
+    if (d.getElementById(id)) return;
+    var ts = d.createElement("script"); ts.type = "text/javascript"; ts.async = true; ts.id = id;
+    ts.src = "https://top-fwz1.mail.ru/js/code.js";
+    var s = d.getElementsByTagName("script")[0]; s.parentNode.insertBefore(ts, s);
+  };
+  if (w.requestIdleCallback) { w.requestIdleCallback(load, {timeout: 4000}); } else { setTimeout(load, 3000); }
+})(document, window, "tmr-code");
+</script>
+<!-- /Top.Mail.Ru counter -->
+</body>
+</html>

@@ -8,6 +8,60 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-20-0800-anthropic-rattle-yazyk-proverki-ai-koda.html",
+   "url": "https://geekovski.ru/2026-12-20-0800-anthropic-rattle-yazyk-proverki-ai-koda.html",
+   "title": "Anthropic открыла Rattle для проверки кода ИИ",
+   "summary": "Anthropic выложила на GitHub проект Rattle — Rust-подобный системный язык и формальную модель x86-64/Linux для математической проверки кода, который пишут нейросети. Репозиторий на 13,27 млн строк за три дня собрал 21,6 тыс. звёзд, но в тот же уикенд исследователи нашли семь багов в его формально доказанном парсере, а сама компания признаёт десятки уязвимостей во фронтенде и статус неподдерживаемого эксперимента.",
+   "date_published": "2026-12-20T08:00:00+03:00",
+   "date_modified": "2026-12-20T08:00:00+03:00",
+   "tags": [
+    "AI"
+   ],
+   "image": "https://geekovski.ru/assets/img/anthropic-rattle-cover.jpg",
+   "_sources": [
+    {
+     "name": "GitHub — anthropics/rattle",
+     "url": "https://github.com/anthropics/rattle"
+    },
+    {
+     "name": "GitHub — Rattle Threat Model Details",
+     "url": "https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL_DETAILS.md"
+    },
+    {
+     "name": "GitHub — AnTT README",
+     "url": "https://github.com/anthropics/rattle/blob/main/antt/README.md"
+    },
+    {
+     "name": "GitHub — x86-model README",
+     "url": "https://github.com/anthropics/rattle/blob/main/x86-model/README.md"
+    },
+    {
+     "name": "GitHub — Issue #53 (parser spec bugs)",
+     "url": "https://github.com/anthropics/rattle/issues/53"
+    },
+    {
+     "name": "Modestas Valauskas — Three bugs in Anthropic's verified Rattle parser",
+     "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
+    },
+    {
+     "name": "Delegate — Anthropic's Rattle language, audited",
+     "url": "https://dlgt.io/blog/anthropic-rattle-verified-language-audit"
+    },
+    {
+     "name": "Traictory — Anthropic's Rattle verifies code down to the bytes",
+     "url": "https://traictory.com/news/2026-12-19-anthropic-rattle"
+    },
+    {
+     "name": "Hacker News — обсуждение релиза Rattle",
+     "url": "https://news.ycombinator.com/item?id=50953345"
+    },
+    {
+     "name": "Hacker News — обсуждение багов парсера и ответ Суджая Джаякара",
+     "url": "https://news.ycombinator.com/item?id=50958822"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-19-2100-ps-blog-goty-2026.html",
    "url": "https://geekovski.ru/2026-12-19-2100-ps-blog-goty-2026.html",
    "title": "PlayStation Blog 2026: Rockstar взяла 11 наград",
