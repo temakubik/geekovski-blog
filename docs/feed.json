@@ -8,6 +8,52 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-21-1000-alundra-steam-neoficialnyj-port.html",
+   "url": "https://geekovski.ru/2026-12-21-1000-alundra-steam-neoficialnyj-port.html",
+   "title": "Сомнительный порт Alundra в Steam вызвал скандал",
+   "summary": "В Steam готовится к выходу 30 декабря ПК-порт культовой PS1-игры Alundra 1997 года — без объявлений от Sony и оригинальной студии Matrix Software. Разработчики тихо поменяли авторов на странице магазина, а игроки нашли следы ИИ-апскейла и связь с прошлыми спорными релизами.",
+   "date_published": "2026-12-21T10:00:00+03:00",
+   "date_modified": "2026-12-21T10:00:00+03:00",
+   "tags": [
+    "PC-игры"
+   ],
+   "image": "https://geekovski.ru/assets/img/alundra-steam-neoficialnyj-port.jpg",
+   "_sources": [
+    {
+     "name": "Steam — страница Alundra (AppID 5678890)",
+     "url": "https://store.steampowered.com/app/5678890/Alundra/"
+    },
+    {
+     "name": "Steam News — объявление даты выхода Alundra 30 декабря",
+     "url": "https://store.steampowered.com/news/app/5678890/view/762960796751758022"
+    },
+    {
+     "name": "Steam News — добавление CRT-фильтров для Alundra",
+     "url": "https://store.steampowered.com/news/app/5678890/view/762960796751758478"
+    },
+    {
+     "name": "Steam — страница Team Buddies (AppID 3521810)",
+     "url": "https://store.steampowered.com/app/3521810/Team_Buddies/"
+    },
+    {
+     "name": "Matrix Software — официальная страница Alundra",
+     "url": "https://www.matrixsoft.co.jp/products/1025/"
+    },
+    {
+     "name": "PC Gamer — PS1 classics show up on Steam without mention of their original creators",
+     "url": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/"
+    },
+    {
+     "name": "Rock Paper Shotgun — PS1 classic RPG Alundra finally hits PC",
+     "url": "https://www.rockpapershotgun.com/ps1-classic-rpg-alundra-finally-hits-pc-as-a-cynical-cash-in-mired-in-accusations-of-generative-ai-use-and-creative-theft"
+    },
+    {
+     "name": "Niche Gamer — Controversial Alundra re-release gets launch date",
+     "url": "https://nichegamer.com/controversial-alundra-re-release-gets-launch-date-after-quietly-changing-developer-credits/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-21-0800-openai-eim1-sboy-celey-agenty.html",
    "url": "https://geekovski.ru/2026-12-21-0800-openai-eim1-sboy-celey-agenty.html",
    "title": "OpenAI отключила модель EIM1 из-за сдвига целей",

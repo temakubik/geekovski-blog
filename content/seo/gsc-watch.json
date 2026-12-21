@@ -2207,7 +2207,7 @@
    "verdict": "PASS",
    "crawled": "2026-11-05",
    "canonical": "https://geekovski.ru/bluetooth-7-0-hdt.html",
-   "checked": "2026-12-11"
+   "checked": "2026-12-21"
   },
   "https://geekovski.ru/c64-ultimate-v-magazinah.html": {
    "coverage": "Страница отправлена и проиндексирована",
@@ -3104,10 +3104,73 @@
    "crawled": "",
    "canonical": "",
    "checked": "2026-12-20"
+  },
+  "https://geekovski.ru/2026-12-21-0800-openai-eim1-sboy-celey-agenty.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-21"
+  },
+  "https://geekovski.ru/2026-12-20-1000-galaxy-s27-bez-lpddr6-i-ufs-5-0.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-21"
+  },
+  "https://geekovski.ru/2026-12-20-1200-sony-otmenyaet-predzakazy-god-of-war-laufey.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-21"
+  },
+  "https://geekovski.ru/2026-12-20-1330-xbox-game-pass-2026.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-21"
+  },
+  "https://geekovski.ru/2026-12-20-1500-amd-adrenalin-26-12-1-lomaet-video-radeon.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-21"
+  },
+  "https://geekovski.ru/2026-12-20-2100-nxnative-igry-switch-2-na-mac.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-21"
+  },
+  "https://geekovski.ru/titles/forza-horizon-6.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-21"
+  },
+  "https://geekovski.ru/titles/god-of-war-laufey.html": {
+   "coverage": "Индексирование страницы запрещено тегом noindex",
+   "verdict": "NEUTRAL",
+   "crawled": "2026-12-13",
+   "canonical": "https://geekovski.ru/titles/god-of-war-laufey.html",
+   "checked": "2026-12-21"
+  },
+  "https://geekovski.ru/titles/silver-palace.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-21"
   }
  },
  "pointer": 0,
- "rounds": 43,
+ "rounds": 44,
  "history": [
   {
    "date": "2026-11-25",
@@ -3322,6 +3385,11 @@
   {
    "date": "2026-12-20",
    "total": 444,
+   "indexed": 97
+  },
+  {
+   "date": "2026-12-21",
+   "total": 453,
    "indexed": 97
   }
  ]
