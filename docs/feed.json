@@ -8,6 +8,44 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-21-2100-stalker-2-mody-na-ps5.html",
+   "url": "https://geekovski.ru/2026-12-21-2100-stalker-2-mody-na-ps5.html",
+   "title": "S.T.A.L.K.E.R. 2 получила официальные моды на PS5",
+   "summary": "Студия GSC Game World выпустила обновление 2.1.5, которое добавляет официальный браузер модов в S.T.A.L.K.E.R. 2 на PlayStation 5. На консоли зарезервировали до 20 ГБ под модификации, но установка модов отключает трофеи.",
+   "date_published": "2026-12-21T21:00:00+03:00",
+   "date_modified": "2026-12-21T21:00:00+03:00",
+   "tags": [
+    "PlayStation"
+   ],
+   "image": "https://geekovski.ru/assets/img/stalker-2-mody-na-ps5.jpg",
+   "_sources": [
+    {
+     "name": "PlayStation.Blog — запуск модов S.T.A.L.K.E.R. 2 на PS5",
+     "url": "https://blog.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-arrive-on-ps5-ready-to-install-today/"
+    },
+    {
+     "name": "GSC Game World — обновление 2.1.5 и планы Zone Kit",
+     "url": "https://www.stalker2.com/news/mods-on-ps5-and-more-modding-news"
+    },
+    {
+     "name": "Steam — список изменений патча 2.1.5",
+     "url": "https://store.steampowered.com/news/app/1643320/view/475856316619818236"
+    },
+    {
+     "name": "GSC Game World — инструменты Zone Kit Phase 2",
+     "url": "https://www.stalker2.com/news/zone-kit-phase-2-new-features"
+    },
+    {
+     "name": "GSC Game World — релиз S.T.A.L.K.E.R. 2 на PS5",
+     "url": "https://www.stalker2.com/news/explore-the-zone-on-playstation5"
+    },
+    {
+     "name": "GamingBolt — разбор старта моддинга на PS5 и на Xbox",
+     "url": "https://gamingbolt.com/s-t-a-l-k-e-r-2-heart-of-chornobyl-finally-gets-mod-support-on-ps5"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-21-1800-detektiv-hole-netflix-vtoroj-sezon.html",
    "url": "https://geekovski.ru/2026-12-21-1800-detektiv-hole-netflix-vtoroj-sezon.html",
    "title": "«Детектив Холе» продлён на 2 сезон на Netflix",
