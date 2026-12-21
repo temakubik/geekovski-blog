@@ -8,6 +8,40 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-21-1800-detektiv-hole-netflix-vtoroj-sezon.html",
+   "url": "https://geekovski.ru/2026-12-21-1800-detektiv-hole-netflix-vtoroj-sezon.html",
+   "title": "«Детектив Холе» продлён на 2 сезон на Netflix",
+   "summary": "Netflix официально продлил норвежский криминальный сериал «Детектив Холе» с Тобиасом Сантельманном на второй сезон — экранизацию романа Ю Несбё «Спаситель». Съёмки семи серий стартуют летом 2027 года в Осло, а в сюжете происхождение убийцы из книги перепривязали к современному конфликту.",
+   "date_published": "2026-12-21T18:00:00+03:00",
+   "date_modified": "2026-12-21T18:00:00+03:00",
+   "tags": [
+    "Сериалы"
+   ],
+   "image": "https://geekovski.ru/assets/img/detektiv-hole-netflix-vtoroj-sezon.jpg",
+   "_sources": [
+    {
+     "name": "Variety — эксклюзив о продлении «Детектива Холе»",
+     "url": "https://variety.com/2026/tv/global/jo-nesbo-detective-hole-season-2-netflix-1236981231/"
+    },
+    {
+     "name": "VG — интервью Ю Несбё о втором сезоне",
+     "url": "https://www.vg.no/rampelys/i/ezPX39/ny-sesong-av-harry-hole-paa-netflix-naa-er-jeg-bare-tent"
+    },
+    {
+     "name": "Netflix Tudum — детали первого сезона и актёрский состав",
+     "url": "https://www.netflix.com/tudum/articles/jo-nesbo-detective-hole-release-date-cast-news"
+    },
+    {
+     "name": "What's on Netflix — статистика просмотров в Top 10",
+     "url": "https://www.whats-on-netflix.com/top-10-title-search?title=Detective%20Hole"
+    },
+    {
+     "name": "Netflix — официальная страница сериала",
+     "url": "https://www.netflix.com/title/81610327"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-21-1500-yaponiya-apple-otkryvaet-iphone-chasam.html",
    "url": "https://geekovski.ru/2026-12-21-1500-yaponiya-apple-otkryvaet-iphone-chasam.html",
    "title": "Apple откроет iPhone сторонним часам в Японии",
