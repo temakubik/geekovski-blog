@@ -8,6 +8,60 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-21-1330-meta-quest-3-obzor-igry.html",
+   "url": "https://geekovski.ru/2026-12-21-1330-meta-quest-3-obzor-igry.html",
+   "title": "Meta Quest 3: обзор и во что играть",
+   "summary": "Подробный обзор Meta Quest 3 (Oculus Quest 3) в декабре 2026 года: характеристики, сравнение с Quest 3S, цены в мире и в России, лучшие игры и ограничения.",
+   "date_published": "2026-12-21T13:30:00+03:00",
+   "date_modified": "2026-12-21T13:30:00+03:00",
+   "tags": [
+    "VR"
+   ],
+   "image": "https://geekovski.ru/assets/img/meta-quest-3-obzor-igry.jpg",
+   "_sources": [
+    {
+     "name": "Meta — сравнение характеристик Quest 3 и Quest 3S",
+     "url": "https://www.meta.com/quest/compare/"
+    },
+    {
+     "name": "Meta — обновление цен на гарнитуры Quest в апреле 2026 года",
+     "url": "https://www.meta.com/blog/update-meta-quest-pricing/"
+    },
+    {
+     "name": "Meta Help — примечания к обновлению Horizon OS v2.10",
+     "url": "https://www.meta.com/help/quest/172903867975450/"
+    },
+    {
+     "name": "Meta — подписка Meta Horizon+",
+     "url": "https://www.meta.com/experiences/meta-horizon-plus/"
+    },
+    {
+     "name": "VR.org — детальное сравнение Meta Quest 3 и Quest 3S",
+     "url": "https://vr.org/quest-3-vs-quest-3s"
+    },
+    {
+     "name": "VR.org — лучшие игры для Quest 3 по оценкам игроков",
+     "url": "https://vr.org/best-quest-3-games"
+    },
+    {
+     "name": "UploadVR — 25 лучших игр для Meta Quest 3 и 3S",
+     "url": "https://www.uploadvr.com/top-25-best-meta-quest-3-games/"
+    },
+    {
+     "name": "Steam Support — требования Steam Link для Meta Quest",
+     "url": "https://help.steampowered.com/en/faqs/view/0E2C-406B-9135-38A4"
+    },
+    {
+     "name": "БЕРИ VR — работа и активация Quest 3 в России",
+     "url": "https://beri-vr.ru/blog/kak-polzovatsya/quest-3-v-rossii/"
+    },
+    {
+     "name": "Ateria — цены на Meta Quest 3S в России",
+     "url": "https://ateria.ru/vr/meta/meta-quest-3s"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-21-1200-mstiteli-sudnyj-den-rekord-kassy.html",
    "url": "https://geekovski.ru/2026-12-21-1200-mstiteli-sudnyj-den-rekord-kassy.html",
    "title": "«Мстители: Судный день»: $975 млн и оценка B",
