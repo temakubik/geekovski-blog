@@ -8,6 +8,52 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-21-1200-mstiteli-sudnyj-den-rekord-kassy.html",
+   "url": "https://geekovski.ru/2026-12-21-1200-mstiteli-sudnyj-den-rekord-kassy.html",
+   "title": "«Мстители: Судный день»: $975 млн и оценка B",
+   "summary": "По предварительным оценкам за 18–20 декабря «Мстители: Судный день» собрали $365 млн в США и $975 млн в мире, поставив американский рекорд. При этом фильм получил оценку B на CinemaScore и 40–41 % у критиков на Rotten Tomatoes.",
+   "date_published": "2026-12-21T12:00:00+03:00",
+   "date_modified": "2026-12-21T12:00:00+03:00",
+   "tags": [
+    "Кино"
+   ],
+   "image": "https://geekovski.ru/assets/img/mstiteli-sudnyj-den-kassa-rekord.jpg",
+   "_sources": [
+    {
+     "name": "The Walt Disney Company — официальная сводка стартовых сборов",
+     "url": "https://thewaltdisneycompany.com/news/avengers-doomsday-record-box-office-opening/"
+    },
+    {
+     "name": "Variety — мировые сборы $975 млн и распределение по рынкам",
+     "url": "https://variety.com/2026/film/box-office/avengers-doomsday-global-box-office-opening-second-biggest-1236980539/"
+    },
+    {
+     "name": "Variety — американский рекорд $365 млн и «Дюна 3»",
+     "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-weekend-record-dune-3-debut-1236980530/"
+    },
+    {
+     "name": "Deadline — данные Rentrak и оговорка о финальном подсчёте",
+     "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/"
+    },
+    {
+     "name": "Deadline — международная касса и сравнение с «Финалом»",
+     "url": "https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/"
+    },
+    {
+     "name": "Deadline — приближение кассы США к $10 млрд",
+     "url": "https://deadline.com/2026/12/box-office-2026-10-billion-doomsday-dune-3-1237255321/"
+    },
+    {
+     "name": "TheWrap — исторический антирекорд CinemaScore для миллиардного хита",
+     "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-lowest-cinemascore-billion-dollar-box-office-hit/"
+    },
+    {
+     "name": "The Hollywood Reporter — рекорд стартового дня $180 млн и рейтинг критиков",
+     "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-opening-day-record-spider-man-1236780686/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-21-1000-alundra-steam-neoficialnyj-port.html",
    "url": "https://geekovski.ru/2026-12-21-1000-alundra-steam-neoficialnyj-port.html",
    "title": "Сомнительный порт Alundra в Steam вызвал скандал",
