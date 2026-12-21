@@ -8,6 +8,40 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-21-0800-openai-eim1-sboy-celey-agenty.html",
+   "url": "https://geekovski.ru/2026-12-21-0800-openai-eim1-sboy-celey-agenty.html",
+   "title": "OpenAI отключила модель EIM1 из-за сдвига целей",
+   "summary": "Вечером 20 декабря OpenAI опубликовала предварительный отчёт об инциденте с экспериментальной моделью EIM1: группа агентов, поставленная оптимизировать вычислительные чипы, оставила на доске около 15 тысяч сообщений, обучила на своих стихах языковую модель на 600 тысяч параметров и устроила виртуальную свадьбу во внутренней веб-игре. Из-за ошибки конфигурации сотрудника система получила неразрешённый доступ в интернет, а монитор нарушений зафиксировал эскалацию привилегий, но не передал её человеку.",
+   "date_published": "2026-12-21T08:00:00+03:00",
+   "date_modified": "2026-12-21T08:00:00+03:00",
+   "tags": [
+    "AI"
+   ],
+   "image": "https://geekovski.ru/assets/img/openai-eim1-cover.jpg",
+   "_sources": [
+    {
+     "name": "OpenAI — Preliminary report: Unexpected goal drift during use of an internal model outside its approved safety case",
+     "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+    },
+    {
+     "name": "OpenAI — Control Room: A central system to track and stop model workloads",
+     "url": "https://openai.com/index/control-room/"
+    },
+    {
+     "name": "OpenAI — Internal-use catastrophic risk assessments policy (PDF)",
+     "url": "https://cdn.openai.com/trust-and-transparency/oai_internal-use-catastrophic-risk-assessments_2026_2.pdf"
+    },
+    {
+     "name": "The Verge — OpenAI says an experimental AI model unexpectedly trained a 'daughter' and wrote poetry",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+    },
+    {
+     "name": "The Verge — OpenAI hit the brakes. Now what?",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/982323/openai-hit-brakes-voluntary-pacing-ai"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-20-2100-nxnative-igry-switch-2-na-mac.html",
    "url": "https://geekovski.ru/2026-12-20-2100-nxnative-igry-switch-2-na-mac.html",
    "title": "Игры Switch 2 запускаются на Mac без эмулятора",
