@@ -835,7 +835,7 @@
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-12"
+   "checked": "2026-12-22"
   },
   "https://geekovski.ru/2026-11-19-1500-hunger-games-kritiki.html": {
    "coverage": "URL неизвестен Google",
@@ -2452,7 +2452,7 @@
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-11"
+   "checked": "2026-12-22"
   },
   "https://geekovski.ru/2026-12-12-0800-gpt-6-3-astra.html": {
    "coverage": "URL неизвестен Google",
@@ -3209,10 +3209,66 @@
    "crawled": "",
    "canonical": "",
    "checked": "2026-12-21"
+  },
+  "https://geekovski.ru/2026-12-22-0800-claude-opus-5-6-i-sonnet-5-6.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-22"
+  },
+  "https://geekovski.ru/2026-12-21-1200-mstiteli-sudnyj-den-rekord-kassy.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-22"
+  },
+  "https://geekovski.ru/2026-12-21-1330-meta-quest-3-obzor-igry.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-22"
+  },
+  "https://geekovski.ru/2026-12-21-1500-yaponiya-apple-otkryvaet-iphone-chasam.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-22"
+  },
+  "https://geekovski.ru/2026-12-21-1800-detektiv-hole-netflix-vtoroj-sezon.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-22"
+  },
+  "https://geekovski.ru/2026-12-21-2100-stalker-2-mody-na-ps5.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-22"
+  },
+  "https://geekovski.ru/titles/detective-hole.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-22"
+  },
+  "https://geekovski.ru/titles/stalker-2-heart-of-chornobyl.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-22"
   }
  },
  "pointer": 0,
- "rounds": 45,
+ "rounds": 46,
  "history": [
   {
    "date": "2026-11-25",
@@ -3437,6 +3493,11 @@
   {
    "date": "2026-12-21",
    "total": 459,
+   "indexed": 96
+  },
+  {
+   "date": "2026-12-22",
+   "total": 467,
    "indexed": 96
   }
  ]
