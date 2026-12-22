@@ -8,6 +8,52 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-22-0800-claude-opus-5-6-i-sonnet-5-6.html",
+   "url": "https://geekovski.ru/2026-12-22-0800-claude-opus-5-6-i-sonnet-5-6.html",
+   "title": "Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6",
+   "summary": "Anthropic обновила обе основные модели до версии 5.6 без повышения цен за миллион токенов. Sonnet 5.6 стала моделью по умолчанию на бесплатном тарифе, получила генератор 3D-моделей и обошла сентябрьскую Opus 5.5 в ключевом тесте кодинга, а релиз Opus 5.6 задержали ради жёстких фильтров на биологию, криптографию и обучение нейросетей.",
+   "date_published": "2026-12-22T08:00:00+03:00",
+   "date_modified": "2026-12-22T08:00:00+03:00",
+   "tags": [
+    "AI"
+   ],
+   "image": "https://geekovski.ru/assets/img/claude-opus-sonnet-56-cover.jpg",
+   "_sources": [
+    {
+     "name": "Anthropic — Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+     "name": "Anthropic — Claude Opus 5.6 and Sonnet 5.6 System Card",
+     "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card"
+    },
+    {
+     "name": "Anthropic — Expanding safeguards on AI research",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+     "name": "Claude Help Center — Holiday 2026 usage promotion",
+     "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion"
+    },
+    {
+     "name": "Claude Docs — What's new in Claude Opus 5.6",
+     "url": "https://platform.claude.com/docs/en/models/opus-5-6/whats-new-opus-5-6"
+    },
+    {
+     "name": "The Verge — Anthropic debuts new models with controversial restrictions on AI research",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+    },
+    {
+     "name": "9to5Mac — Claude Opus 5.6 and Sonnet 5.6 bring coding upgrades",
+     "url": "https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6/"
+    },
+    {
+     "name": "AI Catchup — Benchmarks, Pricing, Breaking Changes",
+     "url": "https://aicatchup.com/news/claude-opus-5-6"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-21-2100-stalker-2-mody-na-ps5.html",
    "url": "https://geekovski.ru/2026-12-21-2100-stalker-2-mody-na-ps5.html",
    "title": "S.T.A.L.K.E.R. 2 получила официальные моды на PS5",
