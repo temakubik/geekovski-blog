@@ -8,6 +8,44 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-22-1200-nintendo-play-the-hits-eshop-2026.html",
+   "url": "https://geekovski.ru/2026-12-22-1200-nintendo-play-the-hits-eshop-2026.html",
+   "title": "В eShop стартовала распродажа Play the Hits",
+   "summary": "В американском Nintendo eShop началась праздничная распродажа Play the Hits со скидками до 90 % на игры для Switch 2 и Switch — она продлится с 21 декабря по 3 января. Разбираем самые выгодные предложения, отличия европейской акции Holiday Deals и подвохи с версиями и регионами аккаунта.",
+   "date_published": "2026-12-22T12:00:00+03:00",
+   "date_modified": "2026-12-22T12:00:00+03:00",
+   "tags": [
+    "Nintendo Switch"
+   ],
+   "image": "https://geekovski.ru/assets/img/nintendo-play-the-hits-cover.jpg",
+   "_sources": [
+    {
+     "name": "Nintendo — официальный анонс распродажи Play the Hits",
+     "url": "https://www.nintendo.com/us/whatsnew/play-the-hits-save-on-a-variety-of-must-play-digital-games/"
+    },
+    {
+     "name": "Nintendo — каталог акционных игр Play the Hits",
+     "url": "https://www.nintendo.com/us/store/sales-and-deals/play-the-hits/"
+    },
+    {
+     "name": "Nintendo Everything — полный список скидок для Switch 2 и Switch",
+     "url": "https://nintendoeverything.com/nintendo-kicks-off-new-play-the-hits-sale-for-switch-2-and-switch/"
+    },
+    {
+     "name": "Notebookcheck — сроки акции и правила смены региона eShop",
+     "url": "https://www.notebookcheck.net/Nintendo-kicks-off-14-day-Play-the-Hits-eShop-sale.1485105.0.html"
+    },
+    {
+     "name": "9to5Toys — подборка предложений Play the Hits для Switch 2",
+     "url": "https://9to5toys.com/2026/12/21/official-nintendo-switch-2-eshop-holiday-sale-now/"
+    },
+    {
+     "name": "Nintendo Life — европейская распродажа Holiday Deals",
+     "url": "https://nintendolife.com/guides/70plus-of-the-best-discounted-switch-1-and-2-games-in-nintendos-holiday-deals-sale-europe"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-22-1000-apple-ios-27-3-1-ekstrennyy-patch.html",
    "url": "https://geekovski.ru/2026-12-22-1000-apple-ios-27-3-1-ekstrennyy-patch.html",
    "title": "Apple выпустила iOS 27.3.1 с экстренным патчем",
