@@ -8,6 +8,52 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-22-1330-luchshie-igry-na-ps5-2026.html",
+   "url": "https://geekovski.ru/2026-12-22-1330-luchshie-igry-na-ps5-2026.html",
+   "title": "Лучшие игры на PS5 в 2026: полный гид",
+   "summary": "Лучшие игры на PS5 в декабре 2026 года по жанрам, оценкам критиков и сценариям: главные новинки, игры на двоих на одном экране, подборки для детей и цены в PS Store.",
+   "date_published": "2026-12-22T13:30:00+03:00",
+   "date_modified": "2026-12-22T13:30:00+03:00",
+   "tags": [
+    "PlayStation"
+   ],
+   "image": "https://geekovski.ru/assets/img/luchshie-igry-na-ps5-2026.jpg",
+   "_sources": [
+    {
+     "name": "PlayStation Blog — официальные победители GOTY 2026",
+     "url": "https://blog.playstation.com/2026/12/18/ps-blog-game-of-the-year-2026-the-winners/"
+    },
+    {
+     "name": "PlayStation Blog — каталог PS Plus Extra за декабрь 2026",
+     "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/"
+    },
+    {
+     "name": "Push Square — рейтинг лучших игр для PS5 2026 года",
+     "url": "https://www.pushsquare.com/guides/the-best-ps5-games-2026"
+    },
+    {
+     "name": "MintFlow — 15 лучших игр для PS5 в 2026 году по Metacritic",
+     "url": "https://articles.mintflow.dev/articles/best-ps5-games-2026/"
+    },
+    {
+     "name": "HowToVideoGame — 25 лучших кооперативных игр на двоих для PS5",
+     "url": "https://howtovideogame.com/best-2-player-co-op-games-ps5/"
+    },
+    {
+     "name": "Duuro — лучшие игры для детей на PS5",
+     "url": "https://duuro.net/blog/best-ps5-games-for-kids"
+    },
+    {
+     "name": "InYourEyes — новогодняя распродажа PS Store 2026–2027",
+     "url": "https://inyoureyes.ru/news/novogodnyaya-rasprodazha-playstation-store-2026-2027"
+    },
+    {
+     "name": "vc.ru — цены на GTA VI и PS5 в России",
+     "url": "https://vc.ru/retail/3260753-gde-kupit-gta-6-v-rossii-na-ps5-i-xbox"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-22-1200-nintendo-play-the-hits-eshop-2026.html",
    "url": "https://geekovski.ru/2026-12-22-1200-nintendo-play-the-hits-eshop-2026.html",
    "title": "В eShop стартовала распродажа Play the Hits",
