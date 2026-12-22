@@ -8,7 +8,7 @@
 - Язык: русский (ru-RU), часовой пояс материалов — MSK (UTC+3).
 - Формат: самостоятельные разборы новостей и дайджесты; у каждого материала перечислены источники, мнение автора помечено отдельно от факта.
 - Ленты и карты: https://geekovski.ru/rss.xml (RSS), https://geekovski.ru/feed.json (JSON), https://geekovski.ru/sitemap.xml (sitemap), https://geekovski.ru/news-sitemap.xml (News sitemap).
-- Полный корпус текстов (382 материалов): https://geekovski.ru/llms-full.txt
+- Полный корпус текстов (383 материалов): https://geekovski.ru/llms-full.txt
 
 ## Рубрики
 
@@ -18,7 +18,7 @@
 - [PC-игры](https://geekovski.ru/pc/): 71 материал
 - [VR](https://geekovski.ru/vr/): 12 материалов
 - [Гаджеты](https://geekovski.ru/gadgets/): 60 материалов
-- [Кино](https://geekovski.ru/kino/): 45 материалов
+- [Кино](https://geekovski.ru/kino/): 46 материалов
 - [Сериалы](https://geekovski.ru/serialy/): 22 материала
 - [AI](https://geekovski.ru/ai/): 70 материалов
 - [Дайджесты](https://geekovski.ru/digests/): короткие выпуски новостей
@@ -30,10 +30,11 @@
 
 - [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 130 материалов; лента автора — https://geekovski.ru/avtory/seva.xml
 - [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 185 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
-- [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 67 материалов; лента автора — https://geekovski.ru/avtory/anya.xml
+- [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 68 материалов; лента автора — https://geekovski.ru/avtory/anya.xml
 
-## Свежие материалы (последние 30 из 382)
+## Свежие материалы (последние 30 из 383)
 
+- [Вышел первый трейлер фильма The Legend of Zelda](https://geekovski.ru/2026-12-22-1800-zelda-film-pervyj-trejler-i-aktery.html): Nintendo и Sony Pictures показали первый трейлер фильма The Legend of Zelda, подтвердили актёров на роли Ганондорфа и Импы и назвали даты проката. (22.12.2026)
 - [Браузер Arc отключают 22 декабря: куда переезжать](https://geekovski.ru/2026-12-22-1500-arc-browser-zakrytie-22-dekabrya.html): Сегодня, 22 декабря 2026 года, The Browser Company прекращает работу браузера Arc на macOS и Windows, отключает синхронизацию и удаляет страницу приложения из Google Play. Разбираем, что именно перестанет открываться, как успеть вытащить вкладки и чем заменить Arc — от фирменного Dia до открытого Zen Browser. (22.12.2026)
 - [Лучшие игры на PS5 в 2026: полный гид](https://geekovski.ru/2026-12-22-1330-luchshie-igry-na-ps5-2026.html): Лучшие игры на PS5 в декабре 2026 года по жанрам, оценкам критиков и сценариям: главные новинки, игры на двоих на одном экране, подборки для детей и цены в PS Store. (22.12.2026)
 - [В eShop стартовала распродажа Play the Hits](https://geekovski.ru/2026-12-22-1200-nintendo-play-the-hits-eshop-2026.html): В американском Nintendo eShop началась праздничная распродажа Play the Hits со скидками до 90 % на игры для Switch 2 и Switch — она продлится с 21 декабря по 3 января. Разбираем самые выгодные предложения, отличия европейской акции Holiday Deals и подвохи с версиями и регионами аккаунта. (22.12.2026)
@@ -63,11 +64,10 @@
 - [Nintendo проведёт Direct по фильму Zelda 22 декабря](https://geekovski.ru/2026-12-18-2100-zelda-film-direct.html): 18 декабря Nintendo объявила отдельный Nintendo Direct, целиком посвящённый игровому фильму The Legend of Zelda. Трансляция пройдёт 22 декабря в 17:00 по Москве — публике впервые покажут кадры из экранизации, но новостей об играх не будет. (18.12.2026)
 - [IO Interactive анонсировала сиквел 007 First Light](https://geekovski.ru/2026-12-18-1800-007-first-light-sikvel.html): Почти через семь месяцев после релиза и пять миллионов проданных копий IO Interactive и Amazon MGM Studios официально объявили о разработке продолжения 007 First Light. Патрик Гибсон вернётся к роли Бонда, но ни названия, ни даты, ни платформ у сиквела пока нет. (18.12.2026)
 - [Epic сняла Palworld с продажи перед коллаборацией с Fortnite](https://geekovski.ru/2026-12-18-1500-palworld-epic-fortnite.html): За несколько часов до обещанной выдачи костюма Depresso в Fortnite Palworld пропала из Epic Games Store: страница показывает «Скоро выйдет», промо и FAQ удалены, косметику заблокировал хотфикс. Epic признаёт ошибку, вернёт деньги покупателям и отдаст им игру бесплатно, но причин не называет. (18.12.2026)
-- [Paradox сделала ИИ обязательным для всех сотрудников](https://geekovski.ru/2026-12-18-1200-paradox-ii-obyazatelno.html): 17 декабря Paradox Interactive на общем собрании объявила сотрудникам, что генеративный ИИ — направление компании, а не личный выбор, и отказаться от него не дадут. Это продолжение истории вокруг DLC Silk & Silver для Crusader Kings 3, где нейросеть писала тексты событий: у руководства — обещание последствий для отказников, у сотрудников — отчёты о расходе токенов. (18.12.2026)
 
 ## Архив и служебное
 
-- [Полный текст всех 382 материалов](https://geekovski.ru/llms-full.txt)
+- [Полный текст всех 383 материалов](https://geekovski.ru/llms-full.txt)
 - [Архив публикаций по месяцам](https://geekovski.ru/archive/)
 - [Архив дайджестов](https://geekovski.ru/digests/)
 - [О сайте и правила редакции](https://geekovski.ru/about.html)

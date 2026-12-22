@@ -8,6 +8,52 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-22-1800-zelda-film-pervyj-trejler-i-aktery.html",
+   "url": "https://geekovski.ru/2026-12-22-1800-zelda-film-pervyj-trejler-i-aktery.html",
+   "title": "Вышел первый трейлер фильма The Legend of Zelda",
+   "summary": "Nintendo и Sony Pictures показали первый трейлер фильма The Legend of Zelda, подтвердили актёров на роли Ганондорфа и Импы и назвали даты проката.",
+   "date_published": "2026-12-22T18:00:00+03:00",
+   "date_modified": "2026-12-22T18:00:00+03:00",
+   "tags": [
+    "Кино"
+   ],
+   "image": "https://geekovski.ru/assets/img/zelda-film-trejler-2026.jpg",
+   "_sources": [
+    {
+     "name": "Nintendo — пресс-релиз о трейлере, актёрах и датах проката",
+     "url": "https://www.nintendo.co.jp/corporate/release/en/2026/261222.html"
+    },
+    {
+     "name": "Nintendo — официальный сайт фильма The Legend of Zelda",
+     "url": "https://www.nintendo.com/us/movies/the-legend-of-zelda/"
+    },
+    {
+     "name": "Nintendo — страница The Legend of Zelda (Movie) Direct от 22 декабря",
+     "url": "https://www.nintendo.com/us/nintendo-direct/12-22-2026/"
+    },
+    {
+     "name": "YouTube (Nintendo of America) — официальный трейлер фильма",
+     "url": "https://www.youtube.com/watch?v=nij2SeF120M"
+    },
+    {
+     "name": "The Verge — разбор первого трейлера и состава",
+     "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer"
+    },
+    {
+     "name": "Engadget — детали презентации и слова Миямото о Трифорсе",
+     "url": "https://www.engadget.com/2353906/the-legend-of-zelda-first-movie-trailer/"
+    },
+    {
+     "name": "Variety — локации и существа в дебютном ролике",
+     "url": "https://variety.com/2026/film/news/legend-of-zelda-movie-trailer-link-nintendo-game-live-action-1236582690/"
+    },
+    {
+     "name": "Game Informer — подтверждённый актёрский состав и трибьют Сэму Ниллу",
+     "url": "https://gameinformer.com/nintendo-direct/2026/12/22/check-out-the-first-trailer-for-the-legend-of-zelda-movie"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-22-1500-arc-browser-zakrytie-22-dekabrya.html",
    "url": "https://geekovski.ru/2026-12-22-1500-arc-browser-zakrytie-22-dekabrya.html",
    "title": "Браузер Arc отключают 22 декабря: куда переезжать",
