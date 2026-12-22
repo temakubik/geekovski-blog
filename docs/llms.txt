@@ -8,11 +8,11 @@
 - Язык: русский (ru-RU), часовой пояс материалов — MSK (UTC+3).
 - Формат: самостоятельные разборы новостей и дайджесты; у каждого материала перечислены источники, мнение автора помечено отдельно от факта.
 - Ленты и карты: https://geekovski.ru/rss.xml (RSS), https://geekovski.ru/feed.json (JSON), https://geekovski.ru/sitemap.xml (sitemap), https://geekovski.ru/news-sitemap.xml (News sitemap).
-- Полный корпус текстов (383 материалов): https://geekovski.ru/llms-full.txt
+- Полный корпус текстов (384 материалов): https://geekovski.ru/llms-full.txt
 
 ## Рубрики
 
-- [Xbox](https://geekovski.ru/xbox/): 30 материалов
+- [Xbox](https://geekovski.ru/xbox/): 31 материал
 - [Nintendo Switch](https://geekovski.ru/switch/): 28 материалов
 - [PlayStation](https://geekovski.ru/playstation/): 44 материала
 - [PC-игры](https://geekovski.ru/pc/): 71 материал
@@ -29,11 +29,12 @@
 ## Авторы
 
 - [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 130 материалов; лента автора — https://geekovski.ru/avtory/seva.xml
-- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 185 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
+- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 186 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
 - [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 68 материалов; лента автора — https://geekovski.ru/avtory/anya.xml
 
-## Свежие материалы (последние 30 из 383)
+## Свежие материалы (последние 30 из 384)
 
+- [Сбой Xbox Live заблокировал даже одиночную GTA VI](https://geekovski.ru/2026-12-22-2100-xbox-live-sboj-22-dekabrya.html): Шестичасовой сбой синхронизации серверов Xbox Live 22 декабря закрыл игрокам вход в профиль и запуск цифровых игр, включая одиночную кампанию GTA VI. Разбираем хронологию аварии, слова технического директора Xbox и то, как настроить домашнюю консоль на случай следующих отказов. (22.12.2026)
 - [Вышел первый трейлер фильма The Legend of Zelda](https://geekovski.ru/2026-12-22-1800-zelda-film-pervyj-trejler-i-aktery.html): Nintendo и Sony Pictures показали первый трейлер фильма The Legend of Zelda, подтвердили актёров на роли Ганондорфа и Импы и назвали даты проката. (22.12.2026)
 - [Браузер Arc отключают 22 декабря: куда переезжать](https://geekovski.ru/2026-12-22-1500-arc-browser-zakrytie-22-dekabrya.html): Сегодня, 22 декабря 2026 года, The Browser Company прекращает работу браузера Arc на macOS и Windows, отключает синхронизацию и удаляет страницу приложения из Google Play. Разбираем, что именно перестанет открываться, как успеть вытащить вкладки и чем заменить Arc — от фирменного Dia до открытого Zen Browser. (22.12.2026)
 - [Лучшие игры на PS5 в 2026: полный гид](https://geekovski.ru/2026-12-22-1330-luchshie-igry-na-ps5-2026.html): Лучшие игры на PS5 в декабре 2026 года по жанрам, оценкам критиков и сценариям: главные новинки, игры на двоих на одном экране, подборки для детей и цены в PS Store. (22.12.2026)
@@ -63,11 +64,10 @@
 - [Какой телефон купить в 2026: гид по бюджетам](https://geekovski.ru/2026-12-18-2136-kakoy-telefon-kupit-2026.html): Какой телефон купить в декабре 2026 года под свой бюджет и задачи: от выносливых бюджетников до 25 тысяч рублей и среднего класса до флагманов, камерофонов и складных моделей. (18.12.2026)
 - [Nintendo проведёт Direct по фильму Zelda 22 декабря](https://geekovski.ru/2026-12-18-2100-zelda-film-direct.html): 18 декабря Nintendo объявила отдельный Nintendo Direct, целиком посвящённый игровому фильму The Legend of Zelda. Трансляция пройдёт 22 декабря в 17:00 по Москве — публике впервые покажут кадры из экранизации, но новостей об играх не будет. (18.12.2026)
 - [IO Interactive анонсировала сиквел 007 First Light](https://geekovski.ru/2026-12-18-1800-007-first-light-sikvel.html): Почти через семь месяцев после релиза и пять миллионов проданных копий IO Interactive и Amazon MGM Studios официально объявили о разработке продолжения 007 First Light. Патрик Гибсон вернётся к роли Бонда, но ни названия, ни даты, ни платформ у сиквела пока нет. (18.12.2026)
-- [Epic сняла Palworld с продажи перед коллаборацией с Fortnite](https://geekovski.ru/2026-12-18-1500-palworld-epic-fortnite.html): За несколько часов до обещанной выдачи костюма Depresso в Fortnite Palworld пропала из Epic Games Store: страница показывает «Скоро выйдет», промо и FAQ удалены, косметику заблокировал хотфикс. Epic признаёт ошибку, вернёт деньги покупателям и отдаст им игру бесплатно, но причин не называет. (18.12.2026)
 
 ## Архив и служебное
 
-- [Полный текст всех 383 материалов](https://geekovski.ru/llms-full.txt)
+- [Полный текст всех 384 материалов](https://geekovski.ru/llms-full.txt)
 - [Архив публикаций по месяцам](https://geekovski.ru/archive/)
 - [Архив дайджестов](https://geekovski.ru/digests/)
 - [О сайте и правила редакции](https://geekovski.ru/about.html)

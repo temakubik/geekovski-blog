@@ -8,6 +8,56 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-22-2100-xbox-live-sboj-22-dekabrya.html",
+   "url": "https://geekovski.ru/2026-12-22-2100-xbox-live-sboj-22-dekabrya.html",
+   "title": "Сбой Xbox Live заблокировал даже одиночную GTA VI",
+   "summary": "Шестичасовой сбой синхронизации серверов Xbox Live 22 декабря закрыл игрокам вход в профиль и запуск цифровых игр, включая одиночную кампанию GTA VI. Разбираем хронологию аварии, слова технического директора Xbox и то, как настроить домашнюю консоль на случай следующих отказов.",
+   "date_published": "2026-12-22T21:00:00+03:00",
+   "date_modified": "2026-12-22T21:00:00+03:00",
+   "tags": [
+    "Xbox"
+   ],
+   "image": "https://geekovski.ru/assets/img/xbox-live-sboj-22-dekabrya.jpg",
+   "_sources": [
+    {
+     "name": "BBC News — восстановление Xbox Live и блокировка цифровых игр",
+     "url": "https://www.bbc.com/news/articles/cqvggl7ee3j3o"
+    },
+    {
+     "name": "Windows Central — сбой Xbox Live и ошибка синхронизации",
+     "url": "https://www.windowscentral.com/gaming/xbox/players-are-having-issues-logging-into-xbox-live-and-being-cut-off-from-digital-games-like-gta6-but-microsoft-is-aware-and-on-the-case-to-fix-the-issue"
+    },
+    {
+     "name": "Tom's Guide — хроника сбоя и комментарий Скотта Ван Влита",
+     "url": "https://www.tomsguide.com/gaming/live/xbox-live-is-down-latest-updates-as-thousands-unable-to-connect"
+    },
+    {
+     "name": "The Verge — сбой входа в Xbox Live 22 декабря",
+     "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues"
+    },
+    {
+     "name": "Kotaku — хроника сбоя и отключение от одиночных игр",
+     "url": "https://kotaku.com/xbox-live-is-down-along-with-most-of-microsoft-services-360-2001012157"
+    },
+    {
+     "name": "Xbox Support — домашняя консоль и общий доступ к играм",
+     "url": "https://support.xbox.com/en-US/help/hardware-network/console/my-home-xbox"
+    },
+    {
+     "name": "Xbox Support — использование Xbox в автономном режиме",
+     "url": "https://support.xbox.com/en-US/help/hardware-network/connect-network/using-xbox-one-offline"
+    },
+    {
+     "name": "BBC News — комментарий Аши Шармы о цифровых правах и дисках",
+     "url": "https://www.bbc.co.uk/news/articles/c17jlngexy9o"
+    },
+    {
+     "name": "BBC News — июльский сбой Xbox и позиция Скотта Ван Влита",
+     "url": "https://www.bbc.com/news/articles/cq5637p7qpno"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-22-1800-zelda-film-pervyj-trejler-i-aktery.html",
    "url": "https://geekovski.ru/2026-12-22-1800-zelda-film-pervyj-trejler-i-aktery.html",
    "title": "Вышел первый трейлер фильма The Legend of Zelda",
