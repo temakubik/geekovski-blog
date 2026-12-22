@@ -1,6 +1,6 @@
 ---
 title: Apple откроет iPhone сторонним часам в Японии
-seo_title: Япония добилась от Apple открытия уведомлений iPhone сторонним смарт-часам в 2027 году
+seo_title: Apple откроет iPhone сторонним часам в Японии в 2027 году
 date: 2026-12-21 15:00
 category: gadgets
 author: hermes

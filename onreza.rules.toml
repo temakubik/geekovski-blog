@@ -42,7 +42,7 @@ cache = { ttl_seconds = 31536000, swr_seconds = 86400 }
 id = "cache-image-transforms"
 
 [rules.when]
-methods = ["GET", "HEAD"]
+methods = ["GET"]
 path = { prefix = "/_onreza/image" }
 
 [rules.action]

@@ -20,7 +20,14 @@ Valve выкатила в бета-каналы SteamVR 2.19.1 и SteamOS 0.5.7 
 
 ![Крупный план: шлем виртуальной реальности и контроллер в неоновом свете](/assets/img/steam-frame-steamvr-2-19-1-headset.jpg)
 
-Касается это не только Frame: Steam Link — приложение SteamVR для стрима по Wi-Fi на Meta Quest, HTC Vive Focus и PICO; в списке также интерфейс SteamVR, стрим десктопа, оверлеи и театральный экран.
+Касается это не только Frame: Steam Link — приложение SteamVR для стрима по Wi-Fi на [Meta Quest](/2026-12-21-1330-meta-quest-3-obzor-igry.html), HTC Vive Focus и PICO; в списке также интерфейс SteamVR, стрим десктопа, оверлеи и театральный экран.
+
+| Параметр обновления | Значение в бетах от 4 ноября |
+|---|---|
+| SteamVR 2.19.1 beta | Целевой рендер 1,4× от разрешения панели (`render scale 1,5` по умолчанию) |
+| Кодируемый кадр на Steam Frame | Увеличен с 1152 до 1216 |
+| SteamOS 0.5.7 beta для Steam Frame | Убрана настройка Advanced Supersampling, включён WebXR в Chromium 157 |
+| Цены и доля Steam Frame | $1 059 (256 ГБ) и $1 299 (1 ТБ); 5,61 % в октябрьском опросе Steam (топ-5) |
 
 Сравнить «было/стало» можно вручную: Steam Link → Advanced → Stream Quality, Default или Legacy. Если раньше крутили разрешение или размер видео руками, для новых дефолтов верните Auto.
 

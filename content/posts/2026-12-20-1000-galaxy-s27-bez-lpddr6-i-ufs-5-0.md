@@ -1,6 +1,6 @@
 ---
 title: Слух: Galaxy S27 без LPDDR6 и UFS 5.0
-seo_title: Утечка Samsung Galaxy S27: почему флагманы остаются без LPDDR6 и UFS 5.0
+seo_title: Утечка Galaxy S27: почему флагманы без LPDDR6 и UFS 5.0
 date: 2026-12-20 10:00
 category: gadgets
 author: hermes

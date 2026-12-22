@@ -36,7 +36,7 @@ class _NoRedirect(urllib.request.HTTPRedirectHandler):
         return None
 
 
-def fetch(url: str, timeout: int = 30, full: bool = False, follow_redirects: bool = True, retries: int = 1):
+def fetch(url: str, timeout: int = 30, full: bool = False, follow_redirects: bool = True, retries: int = 2):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     opener = urllib.request.build_opener() if follow_redirects else urllib.request.build_opener(_NoRedirect)
     for attempt in range(retries + 1):
@@ -48,7 +48,7 @@ def fetch(url: str, timeout: int = 30, full: bool = False, follow_redirects: boo
             return e.code, e.headers.get("Content-Type", ""), "", b""
         except Exception as e:
             if attempt < retries:
-                time.sleep(0.5)
+                time.sleep(1.0)
                 continue
             return 0, str(e)[:80], "", b""
 
@@ -112,7 +112,18 @@ def main() -> int:
                 print("   %-38s %s %s cache=%s" % (name[:38], st, ct.split("/")[-1], cc or "—"))
             bad += [(host + "/assets/img/" + n, st, ct) for n, st, ct, _ in slow_bad]
 
+    # Проверка GET-запроса трансформации изображений на ONREZA (без HEAD, который зависает на edge)
     if host.startswith("https://") and "127.0.0.1" not in host:
+        import html as _html
+        import re as _re
+        st_home, _, _, home_body = fetch(host + "/", full=True)
+        m_img = _re.search(rb'/_onreza/image\?[^"\s>]+', home_body) if st_home == 200 else None
+        if m_img:
+            img_path = _html.unescape(m_img.group(0).decode("utf-8", "replace"))
+            st_opt, ct_opt, cc_opt, body_opt = fetch(host + img_path, timeout=20, full=True)
+            print("onreza image: %s %s (%s, %d bytes)" % (st_opt, ct_opt, cc_opt or "-", len(body_opt)))
+            if st_opt != 200 or not body_opt:
+                bad.append((host + img_path, st_opt, ct_opt))
         st, _, _, _ = fetch("https://www.geekovski.ru/", follow_redirects=False)
         print("www: %s %s" % (st, "(редирект настроен)" if st in (301, 302, 308) else "(проверь Redirect from WWW)"))
 

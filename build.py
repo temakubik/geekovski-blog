@@ -50,15 +50,15 @@ CATS = [
 ]
 CAT_NAME = dict(CATS)
 CAT_DESCRIPTION = {
-    "xbox": "Новости Xbox, Game Pass и студий Microsoft. Релизы, обновления консолей и изменения в подписке.",
-    "switch": "Игры для Nintendo Switch и Switch 2, обновления консолей и новости Nintendo.",
-    "playstation": "Игры для PlayStation, обновления PS5 и PS5 Pro, новости студий Sony и подписки PS Plus.",
-    "pc": "Новости PC-игр, Steam и игровых студий. Релизы, обновления и системные требования.",
-    "vr": "Игры в виртуальной реальности, шлемы VR и устройства для смешанной реальности.",
-    "gadgets": "Смартфоны, портативные консоли и другая техника. Характеристики, цены и даты выхода.",
-    "kino": "Трейлеры, даты премьер, кассовые сборы, студийные сделки и разборы главных новостей киноиндустрии.",
-    "serialy": "Премьеры сериалов, даты выхода новых сезонов, трейлеры и главные новости стриминговых сервисов.",
-    "ai": "Новости об искусственном интеллекте, языковых моделях и том, как ИИ меняет игры и технику.",
+    "xbox": "Новости Xbox, Game Pass и студий Microsoft: анонсы и даты релизов игр, обновления консолей Series X/S, смена тарифов и подборка хитов подписки.",
+    "switch": "Игры для Nintendo Switch и Switch 2: обзоры и даты релизов, обновления прошивок, цены консолей, слухи об играх и главные новости Nintendo.",
+    "playstation": "Новости PlayStation, PS5 и PS5 Pro: даты выхода эксклюзивов, раздачи и обновления каталога PS Plus, патчи консолей и анонсы студий Sony.",
+    "pc": "Новости ПК-игр, Steam и индустрии: системные требования, патчи и моды, рекорды онлайна, скидки, разборы железа и ключевые релизы на Windows.",
+    "vr": "Новости VR и смешанной реальности: обзоры шлемов Quest 3 и Steam Frame, релизы VR-игр, обновления SteamVR и аксессуары для виртуальной реальности.",
+    "gadgets": "Смартфоны, портативные консоли, ноутбуки и другие гаджеты: характеристики, тесты производительности, утечки, цены и реальные даты выхода.",
+    "kino": "Новости киноиндустрии: даты премьер в прокате, трейлеры, разборы кассовых сборов, кастинги, студийные сделки и ключевые франшизы года.",
+    "serialy": "Новости сериалов и стримингов: даты выхода новых сезонов, трейлеры, продления и закрытия шоу на Netflix, HBO, Apple TV+ и Prime Video.",
+    "ai": "Новости искусственного интеллекта: релизы нейросетей и LLM, сравнение моделей OpenAI, Anthropic и Google, регулирование и влияние ИИ на индустрию.",
 }
 # старые слаги заметок → новые рубрики
 CAT_ALIAS = {"igry": "switch", "techno": "ai"}
@@ -1099,8 +1099,14 @@ def ld_article(p, url, image_url=None, headline=None):
         if any(x["slug"] == p["slug"] for x in plist)
     )
     keywords = [cat_label] + [TITLES[s]["title"] for s in matched_slugs[:5] if s in TITLES]
+    # Для дайджестов, подборок и вечнозелёных гайдов используем Article вместо NewsArticle
+    is_article = (
+        p["kind"] == "digest"
+        or bool(p.get("podbor_items"))
+        or (p["meta"].get("schema", "").strip().lower() == "article")
+    )
     obj = {
-        "@type": "Article" if p["kind"] == "digest" else "NewsArticle",
+        "@type": "Article" if is_article else "NewsArticle",
         "@id": url + "#article",
         "headline": headline or p["title"],
         "description": seo_description(p["summary"] or plain(body_text, 160)),
@@ -3528,7 +3534,7 @@ def render_calendar_page(entries, theme, today=None):
     content = collection_layout("Календарь релизов", "Расписание", controls, "".join(days),
                                 mode="calendar", empty="В этом периоде пока нет релизов выбранной категории.",
                                 intro=calendar_month_strip(ordered, today), list_class="calendar-days")
-    desc = "Календарь выхода игр, фильмов, сериалов и гаджетов. Даты, платформы, регионы и ссылки на источники."
+    desc = "Календарь выхода ожидаемых игр, фильмов, сериалов и гаджетов по месяцам: точные даты релизов, платформы, регионы и ссылки на первоисточники."
     url = SITE["url"] + "/calendar/"
     return page(title_tag("Календарь релизов игр, кино и сериалов"), desc, content, theme, canonical=url,
                 head_extra=collection_assets(),

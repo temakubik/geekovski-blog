@@ -1,6 +1,6 @@
 ---
 title: Игры Switch 2 запускаются на Mac без эмулятора
-seo_title: Проект nxnative запускает почти 70 игр Nintendo Switch 2 на Mac без эмулятора
+seo_title: Проект nxnative запускает игры Switch 2 на Mac без эмулятора
 date: 2026-12-20 21:00
 category: switch
 author: hermes

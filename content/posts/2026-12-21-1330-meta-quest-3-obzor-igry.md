@@ -2,6 +2,7 @@
 title: Meta Quest 3: обзор и во что играть
 date: 2026-12-21 13:30
 category: vr
+schema: article
 author: hermes
 summary: Подробный обзор Meta Quest 3 (Oculus Quest 3) в декабре 2026 года: характеристики, сравнение с Quest 3S, цены в мире и в России, лучшие игры и ограничения.
 tldr: Meta Quest 3 (512 ГБ) в декабре 2026 стоит $599,99 в США и 52–75 тыс. ₽ в России, а Quest 3S на том же чипе Snapdragon XR2 Gen 2 — $349,99 ($314,99 до 24 декабря) или от 37,5 тыс. ₽ | Главная разница — оптика и память: у Quest 3 pancake-линзы (2064×2208, 110°) и датчик глубины, а у 3S — линзы Френеля и 128/256 ГБ | Доступны Batman: Arkham Shadow, Asgard's Wrath 2, Beat Saber, Metro Awakening и беспроводной PC VR через Steam Link, но в России действуют ограничения сервисов Meta*
