@@ -8,6 +8,56 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-22-1500-arc-browser-zakrytie-22-dekabrya.html",
+   "url": "https://geekovski.ru/2026-12-22-1500-arc-browser-zakrytie-22-dekabrya.html",
+   "title": "Браузер Arc отключают 22 декабря: куда переезжать",
+   "summary": "Сегодня, 22 декабря 2026 года, The Browser Company прекращает работу браузера Arc на macOS и Windows, отключает синхронизацию и удаляет страницу приложения из Google Play. Разбираем, что именно перестанет открываться, как успеть вытащить вкладки и чем заменить Arc — от фирменного Dia до открытого Zen Browser.",
+   "date_published": "2026-12-22T15:00:00+03:00",
+   "date_modified": "2026-12-22T15:00:00+03:00",
+   "tags": [
+    "PC-игры"
+   ],
+   "image": "https://geekovski.ru/assets/img/arc-browser-zakrytie-22-dekabrya.jpg",
+   "_sources": [
+    {
+     "name": "Arc — официальная страница закрытия и инструкция по экспорту",
+     "url": "https://arc.net/"
+    },
+    {
+     "name": "Dia — тарифы и возможности бесплатного плана",
+     "url": "https://www.diabrowser.com/plans"
+    },
+    {
+     "name": "Dia — официальный сайт браузера",
+     "url": "https://www.diabrowser.com/"
+    },
+    {
+     "name": "TechCrunch — отключение Arc 22 декабря и причина отказа от open source",
+     "url": "https://techcrunch.com/2026/10/22/arc-browser-sunsets-december-22-as-the-browser-company-doubles-down-on-dia/"
+    },
+    {
+     "name": "TechCrunch — покупка The Browser Company компанией Atlassian за $610 млн",
+     "url": "https://techcrunch.com/2025/09/04/atlassian-to-buy-arc-developer-the-browser-company-for-610m/"
+    },
+    {
+     "name": "The Verge — официальное прекращение поддержки Arc",
+     "url": "https://www.theverge.com/tech/1016832/arc-browser-shutting-down"
+    },
+    {
+     "name": "The Verge — опыт перехода с Arc на Zen Browser",
+     "url": "https://www.theverge.com/tech/1018275/zen-browser-arc-replacement"
+    },
+    {
+     "name": "Zen Browser — релиз 1.24b на GitHub с импортом из Arc и Dia",
+     "url": "https://github.com/zen-browser/desktop/releases/tag/1.24b"
+    },
+    {
+     "name": "Vivaldi — поддерживаемые платформы и описание",
+     "url": "https://vivaldi.com/download/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-22-1330-luchshie-igry-na-ps5-2026.html",
    "url": "https://geekovski.ru/2026-12-22-1330-luchshie-igry-na-ps5-2026.html",
    "title": "Лучшие игры на PS5 в 2026: полный гид",
