@@ -8,6 +8,44 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-23-1800-violet-phone-smartfon-na-violetos.html",
+   "url": "https://geekovski.ru/2026-12-23-1800-violet-phone-smartfon-na-violetos.html",
+   "title": "Violet Phone: смартфон за $99 на VioletOS",
+   "summary": "Стартап Immortal Protocols выпустил за $99 смартфон Violet Phone на базе бюджетного Motorola Moto G Play (2024) с открытой ОС VioletOS на микроядре seL4 — без Android, iOS и Linux, но с вайб-кодингом приложений через Mac. Разбираем архитектуру, характеристики и суровые ограничения первой версии.",
+   "date_published": "2026-12-23T18:00:00+03:00",
+   "date_modified": "2026-12-23T18:00:00+03:00",
+   "tags": [
+    "Гаджеты"
+   ],
+   "image": "https://geekovski.ru/assets/img/violet-phone-violetos.jpg",
+   "_sources": [
+    {
+     "name": "Violet — официальный сайт и веб-демо",
+     "url": "https://tellviolet.com/"
+    },
+    {
+     "name": "GitHub — репозиторий и таблица совместимости VioletOS",
+     "url": "https://github.com/Immortal-Protocols/VioletOS"
+    },
+    {
+     "name": "The Verge — обзор запуска Violet Phone за $99",
+     "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os"
+    },
+    {
+     "name": "Android Authority — детали вайб-кодинга и тарифных ограничений Violet Phone",
+     "url": "https://www.androidauthority.com/violet-phone-vibe-coding-3749192/"
+    },
+    {
+     "name": "Notebookcheck — технический разбор VioletOS, Inkling 2 Mini и порта Moto G Play",
+     "url": "https://www.notebookcheck.net/Violet-Phone-announced-for-99-with-open-source-VioletOS-no-Android-or-Linux.1485431.0.html"
+    },
+    {
+     "name": "PCMag — о цене и отсутствии сторонних магазинов приложений",
+     "url": "https://au.pcmag.com/mobile-phones/121469/violet-phone-costs-99-lets-you-vibe-code-the-os"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-23-1500-venture-emulyator-quest-steam-frame.html",
    "url": "https://geekovski.ru/2026-12-23-1500-venture-emulyator-quest-steam-frame.html",
    "title": "Venture запускает игры Quest на Steam Frame",
