@@ -8,6 +8,60 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-23-0800-google-antigravity-android-ios.html",
+   "url": "https://geekovski.ru/2026-12-23-0800-google-antigravity-android-ios.html",
+   "title": "Google Antigravity вышла на Android и iOS",
+   "summary": "21 декабря Google выпустила нативные мобильные приложения Antigravity для Android, iOS и iPadOS. Разбираем два режима работы с агентами — облачный Remote Agents и зашифрованный Remote Control, ограничения по регионам и то, какие функции остались только на десктопе.",
+   "date_published": "2026-12-23T08:00:00+03:00",
+   "date_modified": "2026-12-23T08:00:00+03:00",
+   "tags": [
+    "AI"
+   ],
+   "image": "https://geekovski.ru/assets/img/google-antigravity-mobile-cover.jpg",
+   "_sources": [
+    {
+     "name": "Google Antigravity Blog — официальный анонс приложений для Android и iOS",
+     "url": "https://antigravity.google/blog/antigravity-mobile/"
+    },
+    {
+     "name": "Google Antigravity Docs — обзор Antigravity Mobile и сравнение с десктопом",
+     "url": "https://antigravity.google/docs/mobile/overview/"
+    },
+    {
+     "name": "Google Antigravity Docs — мобильные сценарии и требования",
+     "url": "https://antigravity.google/docs/mobile/workflows/"
+    },
+    {
+     "name": "Google Antigravity Docs — облачные агенты Remote Agents",
+     "url": "https://antigravity.google/docs/remote-agents/"
+    },
+    {
+     "name": "Google Antigravity Docs — региональная доступность и FAQ",
+     "url": "https://antigravity.google/docs/faq/"
+    },
+    {
+     "name": "Google Antigravity — продуктовая страница Antigravity Mobile",
+     "url": "https://antigravity.google/product/antigravity-mobile/"
+    },
+    {
+     "name": "Apple App Store — карточка Google Antigravity для iOS и iPadOS",
+     "url": "https://apps.apple.com/us/app/google-antigravity/id6825611661"
+    },
+    {
+     "name": "Google Play — страница Google Antigravity",
+     "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.antigravity"
+    },
+    {
+     "name": "The Verge — выход Google Antigravity на Android и iOS",
+     "url": "https://www.theverge.com/tech/1060859/google-brings-antigravity-to-android-and-ios"
+    },
+    {
+     "name": "Android Authority — разбор запуска на смартфонах",
+     "url": "https://www.androidauthority.com/google-antigravity-mobile-app-3748845/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-22-2100-xbox-live-sboj-22-dekabrya.html",
    "url": "https://geekovski.ru/2026-12-22-2100-xbox-live-sboj-22-dekabrya.html",
    "title": "Сбой Xbox Live заблокировал даже одиночную GTA VI",
