@@ -8,6 +8,56 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-23-2100-samye-krasivye-igry-2026-digital-foundry.html",
+   "url": "https://geekovski.ru/2026-12-23-2100-samye-krasivye-igry-2026-digital-foundry.html",
+   "title": "Лучшая графика 2026 года по версии Digital Foundry",
+   "summary": "Технические эксперты Digital Foundry опубликовали ежегодную премию Graphics of the Year Awards 2026. Первое место забрала GTA VI, за ней идут Gears of War: E-Day и Crimson Desert, а большинство игр десятки отказались от Unreal Engine 5 в пользу собственных движков.",
+   "date_published": "2026-12-23T21:00:00+03:00",
+   "date_modified": "2026-12-23T21:00:00+03:00",
+   "tags": [
+    "PC-игры"
+   ],
+   "image": "https://geekovski.ru/assets/img/df-graphics-2026.jpg",
+   "_sources": [
+    {
+     "name": "Digital Foundry — 2026 Graphics of the Year Awards",
+     "url": "https://www.digitalfoundry.net/features/digital-foundrys-2026-graphics-of-the-year-awards"
+    },
+    {
+     "name": "Digital Foundry (YouTube) — Best Game Graphics of 2026",
+     "url": "https://www.youtube.com/watch?v=kXroXrxKtLY"
+    },
+    {
+     "name": "Steam — Gears of War: E-Day",
+     "url": "https://store.steampowered.com/app/3010850/Gears_of_War_EDay/"
+    },
+    {
+     "name": "Steam — Crimson Desert",
+     "url": "https://store.steampowered.com/app/3321460/Crimson_Desert_Enhanced/"
+    },
+    {
+     "name": "Steam — Assassin's Creed Black Flag Resynced",
+     "url": "https://store.steampowered.com/app/3751950/Assassins_Creed_Black_Flag_Resynced/"
+    },
+    {
+     "name": "Steam — Resident Evil Requiem",
+     "url": "https://store.steampowered.com/app/3764200/Resident_Evil_Requiem/"
+    },
+    {
+     "name": "Steam — PRAGMATA",
+     "url": "https://store.steampowered.com/app/3357650/PRAGMATA/"
+    },
+    {
+     "name": "PlayStation — страница Saros",
+     "url": "https://www.playstation.com/en-gb/games/saros/"
+    },
+    {
+     "name": "Onlíner — обзор рейтинга Digital Foundry",
+     "url": "https://tech.onliner.by/2026/12/23/eksperty-nazvali-samye-krasivye-igry-2026-goda"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-23-1800-violet-phone-smartfon-na-violetos.html",
    "url": "https://geekovski.ru/2026-12-23-1800-violet-phone-smartfon-na-violetos.html",
    "title": "Violet Phone: смартфон за $99 на VioletOS",
