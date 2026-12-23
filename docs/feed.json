@@ -8,6 +8,60 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-23-1500-venture-emulyator-quest-steam-frame.html",
+   "url": "https://geekovski.ru/2026-12-23-1500-venture-emulyator-quest-steam-frame.html",
+   "title": "Venture запускает игры Quest на Steam Frame",
+   "summary": "Открытый эмулятор Venture получил крупное обновление 0.3.0 и серию декабрьских патчей вплоть до 0.3.1.1 — теперь купленные игры для Meta Quest можно экспериментально запускать прямо на Steam Frame, Pico, Pimax и даже Quest 2 без компьютера. Разбираем, как это устроено, что реально работает и какие риски остаются для аккаунта.",
+   "date_published": "2026-12-23T15:00:00+03:00",
+   "date_modified": "2026-12-23T15:00:00+03:00",
+   "tags": [
+    "VR"
+   ],
+   "image": "https://geekovski.ru/assets/img/venture-quest-steam-frame.jpg",
+   "_sources": [
+    {
+     "name": "Venture — описание обновления 0.3.0",
+     "url": "https://venture-emu.org/blog/0-3-0/"
+    },
+    {
+     "name": "Venture — официальный сайт проекта",
+     "url": "https://venture-emu.org/"
+    },
+    {
+     "name": "Venture — политика подписи кода и приватности",
+     "url": "https://venture-emu.org/code-signing/"
+    },
+    {
+     "name": "GitHub — репозиторий Villagers654/Venture",
+     "url": "https://github.com/Villagers654/Venture"
+    },
+    {
+     "name": "GitHub — заметки к релизу Venture 0.3.0",
+     "url": "https://github.com/Villagers654/Venture/releases/tag/v0.3.0"
+    },
+    {
+     "name": "GitHub — заметки к релизу Venture 0.3.1",
+     "url": "https://github.com/Villagers654/Venture/releases/tag/v0.3.1"
+    },
+    {
+     "name": "GitHub — заметки к релизу Venture 0.3.1.1",
+     "url": "https://github.com/Villagers654/Venture/releases/tag/v0.3.1.1"
+    },
+    {
+     "name": "GitHub — таблица совместимости игр Venture",
+     "url": "https://github.com/Villagers654/Venture/wiki/Compatibility"
+    },
+    {
+     "name": "DeviceCritique — обзор Venture 0.3.1.1 и автономного режима",
+     "url": "https://devicecritique.com/2026/12/venture-0311-quest-emulator-steam-frame-standalone-experimental"
+    },
+    {
+     "name": "Road to VR — первый разбор Venture и предупреждение о рисках аккаунта",
+     "url": "https://roadtovr.com/quest-emulator-exclusive-vr-games-pc-vr/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-23-1330-igry-na-dvoih-na-odnom-pk.html",
    "url": "https://geekovski.ru/2026-12-23-1330-igry-na-dvoih-na-odnom-pk.html",
    "title": "Игры на двоих на одном ПК: гид 2026",
