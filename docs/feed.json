@@ -8,6 +8,60 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-23-1000-psn-vzlomy-podderzhka-sony.html",
+   "url": "https://geekovski.ru/2026-12-23-1000-psn-vzlomy-podderzhka-sony.html",
+   "title": "Sony просит включить passkey на PS5 из-за взломов",
+   "summary": "Владельцам PlayStation 5 пришло массовое уведомление с советом включить passkey и беречься фишинга. Разбираем, почему рассылка напугала игроков на фоне истории блогера SpawnPoiint и как уводят PSN-аккаунты через живой чат поддержки.",
+   "date_published": "2026-12-23T10:00:00+03:00",
+   "date_modified": "2026-12-23T10:00:00+03:00",
+   "tags": [
+    "PlayStation"
+   ],
+   "image": "https://geekovski.ru/assets/img/psn-vzlomy-podderzhka-sony.jpg",
+   "_sources": [
+    {
+     "name": "Push Square — рассылка советов безопасности владельцам PS5",
+     "url": "https://www.pushsquare.com/news/2026/12/sony-sends-security-tips-to-all-ps5-players-amid-ongoing-social-engineering-scandal"
+    },
+    {
+     "name": "Push Square — разбор дела SpawnPoiint и хроники взломов",
+     "url": "https://www.pushsquare.com/news/2026/12/this-is-an-inside-job-ps5s-social-engineering-scandal-gets-bleaker-by-the-day"
+    },
+    {
+     "name": "YouTube (SpawnPoiint) — видеоотчёт о взломе и восстановлении аккаунта",
+     "url": "https://www.youtube.com/watch?v=OA6N2rmYF5U"
+    },
+    {
+     "name": "PlayStation Support — официальные рекомендации по безопасности аккаунта",
+     "url": "https://www.playstation.com/en-us/support/account/security-best-practice/"
+    },
+    {
+     "name": "PlayStation Support — настройка параметров безопасности",
+     "url": "https://www.playstation.com/en-us/support/account/security-settings/"
+    },
+    {
+     "name": "Martin Cid Magazine — разбор ограничений версии об инсайде и советы по защите",
+     "url": "https://martincid.com/technology-sv/sony-playstation-support-psn-account-takeover-order-id-leak/"
+    },
+    {
+     "name": "Push Square — дело инфлюенсера RealRadec в октябре 2026 года",
+     "url": "https://www.pushsquare.com/news/2026/10/this-needs-to-change-ps5-influencer-regains-access-to-account-but-admits-not-many-have-my-reach"
+    },
+    {
+     "name": "Push Square — взлом аккаунта Колина Мориарти в мае 2026 года",
+     "url": "https://www.pushsquare.com/news/2026/05/its-nuts-major-ps5-security-vulnerability-exposed-and-were-all-at-risk"
+    },
+    {
+     "name": "Numerama — материал Николя Леллуша о двойном взломе PSN",
+     "url": "https://www.numerama.com/cyberguerre/2147695-je-me-suis-fait-pirater-mon-compte-playstation-et-jai-decouvert-un-enorme-probleme-de-securite-chez-sony.html"
+    },
+    {
+     "name": "Numerama — публикация о заявлениях анонимного аккаунта PSNINSIDE",
+     "url": "https://www.numerama.com/cyberguerre/2375419-des-employes-du-support-playstation-revendraient-vos-comptes-a-des-hackers-des-accusations-graves-a-quelques-jours-de-la-sortie-de-gta-6.html"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-23-0800-google-antigravity-android-ios.html",
    "url": "https://geekovski.ru/2026-12-23-0800-google-antigravity-android-ios.html",
    "title": "Google Antigravity вышла на Android и iOS",

@@ -3279,10 +3279,71 @@
    "crawled": "",
    "canonical": "",
    "checked": "2026-12-22"
+  },
+  "https://geekovski.ru/2026-12-23-0800-google-antigravity-android-ios.html": {
+   "coverage": "ошибка запроса",
+   "checked": "2026-12-23"
+  },
+  "https://geekovski.ru/2026-12-22-1200-nintendo-play-the-hits-eshop-2026.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-23"
+  },
+  "https://geekovski.ru/2026-12-22-1330-luchshie-igry-na-ps5-2026.html": {
+   "coverage": "ошибка запроса",
+   "checked": "2026-12-23"
+  },
+  "https://geekovski.ru/2026-12-22-1500-arc-browser-zakrytie-22-dekabrya.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-23"
+  },
+  "https://geekovski.ru/2026-12-22-1800-zelda-film-pervyj-trejler-i-aktery.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-23"
+  },
+  "https://geekovski.ru/2026-12-22-2100-xbox-live-sboj-22-dekabrya.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-23"
+  },
+  "https://geekovski.ru/titles/cyberpunk-2077.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-23"
+  },
+  "https://geekovski.ru/titles/final-fantasy-vii-rebirth.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-23"
+  },
+  "https://geekovski.ru/titles/indiana-jones-and-the-great-circle.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-23"
+  },
+  "https://geekovski.ru/titles/the-legend-of-zelda-film.html": {
+   "coverage": "ошибка запроса",
+   "checked": "2026-12-23"
   }
  },
  "pointer": 0,
- "rounds": 47,
+ "rounds": 48,
  "history": [
   {
    "date": "2026-11-25",
@@ -3517,6 +3578,11 @@
   {
    "date": "2026-12-22",
    "total": 469,
+   "indexed": 95
+  },
+  {
+   "date": "2026-12-23",
+   "total": 479,
    "indexed": 95
   }
  ]
