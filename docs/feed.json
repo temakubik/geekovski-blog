@@ -8,6 +8,52 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-23-1330-igry-na-dvoih-na-odnom-pk.html",
+   "url": "https://geekovski.ru/2026-12-23-1330-igry-na-dvoih-na-odnom-pk.html",
+   "title": "Игры на двоих на одном ПК: гид 2026",
+   "summary": "Лучшие игры на двоих на одном ПК и на одном экране в декабре 2026 года: сюжетные хиты, бесплатные кооперативы, онлайн-варианты с одной копией, системные требования и настройка двух геймпадов.",
+   "date_published": "2026-12-23T13:30:00+03:00",
+   "date_modified": "2026-12-23T13:30:00+03:00",
+   "tags": [
+    "PC-игры"
+   ],
+   "image": "https://geekovski.ru/assets/img/igry-na-dvoih-na-odnom-pk.jpg",
+   "_sources": [
+    {
+     "name": "MintFlow — лучшие кооперативные игры 2026 года",
+     "url": "https://articles.mintflow.dev/articles/best-co-op-games-2026"
+    },
+    {
+     "name": "InYourEyes — игры на двоих на одном ПК",
+     "url": "https://inyoureyes.ru/guide/igry-vdvoem-na-odnom-pk"
+    },
+    {
+     "name": "Delivery Wars — кооперативы в духе Split Fiction в 2026 году",
+     "url": "https://deliverywarsgame.com/blog/co-op-games-like-split-fiction"
+    },
+    {
+     "name": "HowToVideoGame — 25 лучших игр на двоих для ПК",
+     "url": "https://howtovideogame.com/best-2-player-co-op-games-pc"
+    },
+    {
+     "name": "PC Gamer — как настроить локальный кооп в Path of Exile 2",
+     "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-multiplayer-couch-co-op/"
+    },
+    {
+     "name": "Gamedrom — руководство по Steam Remote Play Together",
+     "url": "https://gamedrom.ru/articles/steam-remote-play-together-kak-igrat"
+    },
+    {
+     "name": "Valve — страница Steam Remote Play Together",
+     "url": "https://store.steampowered.com/remoteplay?l=russian"
+    },
+    {
+     "name": "Steam — страница REANIMAL",
+     "url": "https://store.steampowered.com/app/2129530/REANIMAL/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-23-1200-umer-klint-istvud.html",
    "url": "https://geekovski.ru/2026-12-23-1200-umer-klint-istvud.html",
    "title": "Клинт Иствуд умер в возрасте 96 лет",

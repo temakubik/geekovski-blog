@@ -8,14 +8,14 @@
 - Язык: русский (ru-RU), часовой пояс материалов — MSK (UTC+3).
 - Формат: самостоятельные разборы новостей и дайджесты; у каждого материала перечислены источники, мнение автора помечено отдельно от факта.
 - Ленты и карты: https://geekovski.ru/rss.xml (RSS), https://geekovski.ru/feed.json (JSON), https://geekovski.ru/sitemap.xml (sitemap), https://geekovski.ru/news-sitemap.xml (News sitemap).
-- Полный корпус текстов (387 материалов): https://geekovski.ru/llms-full.txt
+- Полный корпус текстов (388 материалов): https://geekovski.ru/llms-full.txt
 
 ## Рубрики
 
 - [Xbox](https://geekovski.ru/xbox/): 31 материал
 - [Nintendo Switch](https://geekovski.ru/switch/): 28 материалов
 - [PlayStation](https://geekovski.ru/playstation/): 45 материалов
-- [PC-игры](https://geekovski.ru/pc/): 71 материал
+- [PC-игры](https://geekovski.ru/pc/): 72 материала
 - [VR](https://geekovski.ru/vr/): 12 материалов
 - [Гаджеты](https://geekovski.ru/gadgets/): 60 материалов
 - [Кино](https://geekovski.ru/kino/): 47 материалов
@@ -29,11 +29,12 @@
 ## Авторы
 
 - [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 131 материал; лента автора — https://geekovski.ru/avtory/seva.xml
-- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 187 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
+- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 188 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
 - [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 69 материалов; лента автора — https://geekovski.ru/avtory/anya.xml
 
-## Свежие материалы (последние 30 из 387)
+## Свежие материалы (последние 30 из 388)
 
+- [Игры на двоих на одном ПК: гид 2026](https://geekovski.ru/2026-12-23-1330-igry-na-dvoih-na-odnom-pk.html): Лучшие игры на двоих на одном ПК и на одном экране в декабре 2026 года: сюжетные хиты, бесплатные кооперативы, онлайн-варианты с одной копией, системные требования и настройка двух геймпадов. (23.12.2026)
 - [Клинт Иствуд умер в возрасте 96 лет](https://geekovski.ru/2026-12-23-1200-umer-klint-istvud.html): 22 декабря в возрасте 96 лет умер американский актёр и четырёхкратный лауреат «Оскара» Клинт Иствуд. Вспоминаем путь от проходных ролей и спагетти-вестернов Серджо Леоне до «Непрощённого», «Малышки на миллион» и последнего фильма «Присяжный номер два». (23.12.2026)
 - [Sony просит включить passkey на PS5 из-за взломов](https://geekovski.ru/2026-12-23-1000-psn-vzlomy-podderzhka-sony.html): Владельцам PlayStation 5 пришло массовое уведомление с советом включить passkey и беречься фишинга. Разбираем, почему рассылка напугала игроков на фоне истории блогера SpawnPoiint и как уводят PSN-аккаунты через живой чат поддержки. (23.12.2026)
 - [Google Antigravity вышла на Android и iOS](https://geekovski.ru/2026-12-23-0800-google-antigravity-android-ios.html): 21 декабря Google выпустила нативные мобильные приложения Antigravity для Android, iOS и iPadOS. Разбираем два режима работы с агентами — облачный Remote Agents и зашифрованный Remote Control, ограничения по регионам и то, какие функции остались только на десктопе. (23.12.2026)
@@ -63,11 +64,10 @@
 - [Лучшие игры на ПК 2026: гид по жанрам](https://geekovski.ru/2026-12-19-1330-luchshie-igry-na-pk-2026.html): Лучшие игры на ПК в декабре 2026 года по жанрам, отзывам игроков и требованиям к железу: главные новинки года, игры с хорошим сюжетом, бесплатные хиты, проекты с лучшей графикой и классика всех времён. (19.12.2026)
 - [Первый фильм по Halo и сериал по Warcraft](https://geekovski.ru/2026-12-19-1200-halo-film-warcraft-serial-skydance.html): 18 декабря Xbox и Skydance объявили сделку сразу по двум главным игровым вселенным Microsoft — первый полнометражный фильм по Halo и сериал по Warcraft от продюсеров Fallout. (19.12.2026)
 - [«Король Фриско» вышел: Джексон радует, Шеридана ругают](https://geekovski.ru/2026-12-19-1000-frisco-king-premera-otzyvy.html): 18 декабря на Paramount+ стартовал «Король Фриско» — первый спин-офф «Короля Талсы» с Сэмюэлом Л. Джексоном и спецучастием Сильвестра Сталлоне. Первые отзывы критиков разделились почти поровну: 47% на Rotten Tomatoes и 55 на Metacritic, где харизму Джексона хвалят, а сценарий Тейлора Шеридана разбирают за самоповторы и отсутствие конфликта. (19.12.2026)
-- [Apple убирает Vision Pro из 99% магазинов](https://geekovski.ru/2026-12-19-0800-apple-vision-pro-uhodit-iz-magazinov.html): По данным Bloomberg, Apple Vision Pro за $3 699 исчез из онлайн-заказа с самовывозом в 99% американских Apple Store — шлем остался только в трёх точках США, с выдачей не раньше февраля. Внутри компании фокус сдвинут на умные очки и Siri AI, а visionOS перевели в режим поддержки. (19.12.2026)
 
 ## Архив и служебное
 
-- [Полный текст всех 387 материалов](https://geekovski.ru/llms-full.txt)
+- [Полный текст всех 388 материалов](https://geekovski.ru/llms-full.txt)
 - [Архив публикаций по месяцам](https://geekovski.ru/archive/)
 - [Архив дайджестов](https://geekovski.ru/digests/)
 - [О сайте и правила редакции](https://geekovski.ru/about.html)
