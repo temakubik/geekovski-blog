@@ -8,6 +8,36 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-24-0800-sony-patent-kontroller-predskazanie-nazhatij.html",
+   "url": "https://geekovski.ru/2026-12-24-0800-sony-patent-kontroller-predskazanie-nazhatij.html",
+   "title": "Sony патентует контроллер с предсказанием нажатий",
+   "summary": "Ведомство по патентам США опубликовало заявку Sony Interactive Entertainment US 2026/0402569 A1 на систему кнопок с магнитными и ёмкостными датчиками, которая с помощью локальной нейросети распознаёт нажатие до полного хода переключателя. Разбираем, как устроена технология, чем она полезна для PlayStation Portal и где здесь главные риски.",
+   "date_published": "2026-12-24T08:00:00+03:00",
+   "date_modified": "2026-12-24T08:00:00+03:00",
+   "tags": [
+    "PlayStation"
+   ],
+   "image": "https://geekovski.ru/assets/img/sony-patent-kontroller-predskazanie-nazhatij.jpg",
+   "_sources": [
+    {
+     "name": "Patentlyze — разбор патентной заявки US 2026/0402569 A1",
+     "url": "https://patentlyze.com/patent/sony-controller-button-predicts-your-press/"
+    },
+    {
+     "name": "Gizmodo — о применении технологии в стриминге и PlayStation Portal",
+     "url": "https://gizmodo.com/playstation-controller-input-prediction-2000856210"
+    },
+    {
+     "name": "The FPS Review — детали мультисенсорной системы Sony",
+     "url": "https://www.thefpsreview.com/2026/12/23/sony-wants-to-further-reduce-latency-by-using-controller-technology-that-anticipates-your-next-move/"
+    },
+    {
+     "name": "Beebom — разбор конструкции и ограничений патента",
+     "url": "https://beebom.com/sonys-ps6-controller-patent-predict-button-presses-reduce-latency"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-23-2100-samye-krasivye-igry-2026-digital-foundry.html",
    "url": "https://geekovski.ru/2026-12-23-2100-samye-krasivye-igry-2026-digital-foundry.html",
    "title": "Лучшая графика 2026 года по версии Digital Foundry",

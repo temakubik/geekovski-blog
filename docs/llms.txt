@@ -8,13 +8,13 @@
 - Язык: русский (ru-RU), часовой пояс материалов — MSK (UTC+3).
 - Формат: самостоятельные разборы новостей и дайджесты; у каждого материала перечислены источники, мнение автора помечено отдельно от факта.
 - Ленты и карты: https://geekovski.ru/rss.xml (RSS), https://geekovski.ru/feed.json (JSON), https://geekovski.ru/sitemap.xml (sitemap), https://geekovski.ru/news-sitemap.xml (News sitemap).
-- Полный корпус текстов (391 материалов): https://geekovski.ru/llms-full.txt
+- Полный корпус текстов (392 материалов): https://geekovski.ru/llms-full.txt
 
 ## Рубрики
 
 - [Xbox](https://geekovski.ru/xbox/): 31 материал
 - [Nintendo Switch](https://geekovski.ru/switch/): 28 материалов
-- [PlayStation](https://geekovski.ru/playstation/): 45 материалов
+- [PlayStation](https://geekovski.ru/playstation/): 46 материалов
 - [PC-игры](https://geekovski.ru/pc/): 73 материала
 - [VR](https://geekovski.ru/vr/): 13 материалов
 - [Гаджеты](https://geekovski.ru/gadgets/): 61 материал
@@ -29,11 +29,12 @@
 ## Авторы
 
 - [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 132 материала; лента автора — https://geekovski.ru/avtory/seva.xml
-- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 190 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
+- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 191 материал; лента автора — https://geekovski.ru/avtory/mark.xml
 - [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 69 материалов; лента автора — https://geekovski.ru/avtory/anya.xml
 
-## Свежие материалы (последние 30 из 391)
+## Свежие материалы (последние 30 из 392)
 
+- [Sony патентует контроллер с предсказанием нажатий](https://geekovski.ru/2026-12-24-0800-sony-patent-kontroller-predskazanie-nazhatij.html): Ведомство по патентам США опубликовало заявку Sony Interactive Entertainment US 2026/0402569 A1 на систему кнопок с магнитными и ёмкостными датчиками, которая с помощью локальной нейросети распознаёт нажатие до полного хода переключателя. Разбираем, как устроена технология, чем она полезна для PlayStation Portal и где здесь главные риски. (24.12.2026)
 - [Лучшая графика 2026 года по версии Digital Foundry](https://geekovski.ru/2026-12-23-2100-samye-krasivye-igry-2026-digital-foundry.html): Технические эксперты Digital Foundry опубликовали ежегодную премию Graphics of the Year Awards 2026. Первое место забрала GTA VI, за ней идут Gears of War: E-Day и Crimson Desert, а большинство игр десятки отказались от Unreal Engine 5 в пользу собственных движков. (23.12.2026)
 - [Violet Phone: смартфон за $99 на VioletOS](https://geekovski.ru/2026-12-23-1800-violet-phone-smartfon-na-violetos.html): Стартап Immortal Protocols выпустил за $99 смартфон Violet Phone на базе бюджетного Motorola Moto G Play (2024) с открытой ОС VioletOS на микроядре seL4 — без Android, iOS и Linux, но с вайб-кодингом приложений через Mac. Разбираем архитектуру, характеристики и суровые ограничения первой версии. (23.12.2026)
 - [Venture запускает игры Quest на Steam Frame](https://geekovski.ru/2026-12-23-1500-venture-emulyator-quest-steam-frame.html): Открытый эмулятор Venture получил крупное обновление 0.3.0 и серию декабрьских патчей вплоть до 0.3.1.1 — теперь купленные игры для Meta Quest можно экспериментально запускать прямо на Steam Frame, Pico, Pimax и даже Quest 2 без компьютера. Разбираем, как это устроено, что реально работает и какие риски остаются для аккаунта. (23.12.2026)
@@ -63,11 +64,10 @@
 - [Anthropic открыла Rattle для проверки кода ИИ](https://geekovski.ru/2026-12-20-0800-anthropic-rattle-yazyk-proverki-ai-koda.html): Anthropic выложила на GitHub проект Rattle — Rust-подобный системный язык и формальную модель x86-64/Linux для математической проверки кода, который пишут нейросети. Репозиторий на 13,27 млн строк за три дня собрал 21,6 тыс. звёзд, но в тот же уикенд исследователи нашли семь багов в его формально доказанном парсере, а сама компания признаёт десятки уязвимостей во фронтенде и статус неподдерживаемого эксперимента. (20.12.2026)
 - [PlayStation Blog 2026: Rockstar взяла 11 наград](https://geekovski.ru/2026-12-19-2100-ps-blog-goty-2026.html): 18 декабря Sony Interactive Entertainment опубликовала официальные итоги зрительского голосования PlayStation Blog Game of the Year 2026: Rockstar Games забрала 11 платиновых трофеев из 19 (девять — у Grand Theft Auto VI), тогда как собственные игры Sony взяли всего две высшие награды против восьми год назад. (19.12.2026)
 - [Nintendo патентует сжатие игр нейросетью без потерь](https://geekovski.ru/2026-12-19-1800-nintendo-patent-neyroszhatie.html): Бюро по патентам США опубликовало заявку Nintendo US 2026/0406103 A1 на сжатие игровых файлов без потерь с помощью крошечных нейросетей по 1–40 КБ. Идею уже связывают со Switch 2 и картриджами, но в документе нет ни конкретной консоли, ни замеров скорости против Zstd. (19.12.2026)
-- [В Китае отменили премьеру «Дюны 3»](https://geekovski.ru/2026-12-19-1500-duna-3-otmena-premery-kitay.html): Официальный аккаунт «Дюны: Части третьей» на Weibo 19 декабря объявил об отмене пекинской премьеры с Дени Вильнёвом и всех связанных показов. Днём ранее кинотеатры по всему Китаю сняли с расписания премиальные предпоказы IMAX и Cinity — по данным западных и китайских СМИ, из-за слов художника по костюмам Жаклин Уэст о Далай-ламе. (19.12.2026)
 
 ## Архив и служебное
 
-- [Полный текст всех 391 материалов](https://geekovski.ru/llms-full.txt)
+- [Полный текст всех 392 материалов](https://geekovski.ru/llms-full.txt)
 - [Архив публикаций по месяцам](https://geekovski.ru/archive/)
 - [Архив дайджестов](https://geekovski.ru/digests/)
 - [О сайте и правила редакции](https://geekovski.ru/about.html)
