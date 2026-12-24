@@ -3347,10 +3347,80 @@
    "crawled": "",
    "canonical": "",
    "checked": "2026-12-23"
+  },
+  "https://geekovski.ru/2026-12-24-0800-sony-patent-kontroller-predskazanie-nazhatij.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-24"
+  },
+  "https://geekovski.ru/2026-12-23-1200-umer-klint-istvud.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-24"
+  },
+  "https://geekovski.ru/2026-12-23-1330-igry-na-dvoih-na-odnom-pk.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-24"
+  },
+  "https://geekovski.ru/2026-12-23-1500-venture-emulyator-quest-steam-frame.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-24"
+  },
+  "https://geekovski.ru/2026-12-23-1800-violet-phone-smartfon-na-violetos.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-24"
+  },
+  "https://geekovski.ru/2026-12-23-2100-samye-krasivye-igry-2026-digital-foundry.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-24"
+  },
+  "https://geekovski.ru/titles/ace-combat-8-wings-of-theve.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-24"
+  },
+  "https://geekovski.ru/titles/asgards-wrath-2.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-24"
+  },
+  "https://geekovski.ru/titles/assassins-creed-black-flag-resynced.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-24"
+  },
+  "https://geekovski.ru/titles/assassins-creed-nexus-vr.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-24"
   }
  },
  "pointer": 0,
- "rounds": 49,
+ "rounds": 50,
  "history": [
   {
    "date": "2026-11-25",
@@ -3595,6 +3665,11 @@
   {
    "date": "2026-12-23",
    "total": 480,
+   "indexed": 95
+  },
+  {
+   "date": "2026-12-24",
+   "total": 490,
    "indexed": 95
   }
  ]

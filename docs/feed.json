@@ -8,6 +8,48 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-24-1000-cloudflare-ai-kiberataki-3000.html",
+   "url": "https://geekovski.ru/2026-12-24-1000-cloudflare-ai-kiberataki-3000.html",
+   "title": "Cloudflare: вызовы из-за ИИ-атак выросли на 3000 %",
+   "summary": "Подразделение реагирования REACT в Cloudflare отчиталось о росте экстренных обращений по кибератакам на 3000 % с 1 декабря 2026 года. Разбираем реальные логи взломов, описанные в отчёте компании: почему ИИ-агенты бросили ломать главный сайт, как они превращают обычные ошибки HTTP в пошаговую инструкцию и что Cloudflare предлагает взамен.",
+   "date_published": "2026-12-24T10:00:00+03:00",
+   "date_modified": "2026-12-24T10:00:00+03:00",
+   "tags": [
+    "AI"
+   ],
+   "image": "https://geekovski.ru/assets/img/cloudflare-ai-cyberattacks-cover.jpg",
+   "_sources": [
+    {
+     "name": "Cloudflare Blog — Lessons from the front lines: Defending against AI-powered cyber attacks",
+     "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
+    },
+    {
+     "name": "Cloudflare Blog — Adapting to AI penetration testing orchestrators: The Modern Security Model",
+     "url": "https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators/"
+    },
+    {
+     "name": "Cloudflare Blog — Introducing REACT: why we built an elite incident response team",
+     "url": "https://blog.cloudflare.com/introducing-react-why-we-built-an-elite-incident-response-team/"
+    },
+    {
+     "name": "Cloudflare Blog — Context-aware vulnerability discovery and remediation",
+     "url": "https://blog.cloudflare.com/vulnerability-discovery-remediation/"
+    },
+    {
+     "name": "Cloudflare Blog — Open-sourcing security-audit skill",
+     "url": "https://blog.cloudflare.com/new-security-audit-skill/"
+    },
+    {
+     "name": "Cloudflare Docs — Identity-Gated Edge architecture",
+     "url": "https://developers.cloudflare.com/reference-architecture/architectures/identity-gated-edge/"
+    },
+    {
+     "name": "India Today — Cloudflare sees 3,000% surge in cyberattack calls in December",
+     "url": "https://www.indiatoday.in/technology/news/story/cloudflare-sees-3000-surge-in-cyberattack-calls-in-december-as-ai-hacking-takes-over-3067892-2026-12-24"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-24-0800-sony-patent-kontroller-predskazanie-nazhatij.html",
    "url": "https://geekovski.ru/2026-12-24-0800-sony-patent-kontroller-predskazanie-nazhatij.html",
    "title": "Sony патентует контроллер с предсказанием нажатий",
