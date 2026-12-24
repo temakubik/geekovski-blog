@@ -8,6 +8,56 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-24-1500-fable-razvod-polovina-zolota.html",
+   "url": "https://geekovski.ru/2026-12-24-1500-fable-razvod-polovina-zolota.html",
+   "title": "Развод в Fable обойдётся в половину золота",
+   "summary": "Руководитель разработки Fable Ральф Фултон и нарративный директор Крейг Оуэнс рассказали Game Informer, что в игре нет потолка по числу романов и супругов, но измена приводит к шантажу и разводу с потерей половины золота. Единственный жёсткий лимит коснулся детей — ради производительности.",
+   "date_published": "2026-12-24T15:00:00+03:00",
+   "date_modified": "2026-12-24T15:00:00+03:00",
+   "tags": [
+    "Xbox"
+   ],
+   "image": "https://geekovski.ru/assets/img/fable-razvod-polovina-zolota.jpg",
+   "_sources": [
+    {
+     "name": "Game Informer — интервью о романах, браке и разводах в Fable",
+     "url": "https://gameinformer.com/exclusive/2026/12/22/you-probably-cant-marry-everyone-in-fable-but-you-can-try"
+    },
+    {
+     "name": "GamesRadar+ — разбор механики разводов и шантажа от Ральфа Фултона",
+     "url": "https://www.gamesradar.com/games/rpg/fable-doesnt-restrict-how-many-npcs-you-can-romance-but-the-punishingly-expensive-divorce-and-blackmail-will-probably-stop-you-from-marrying-them-all/"
+    },
+    {
+     "name": "80.lv — детали системы отношений и длины кампании Fable",
+     "url": "https://80.lv/articles/fable-lets-you-marry-multiple-people-but-divorce-costs-your-gold"
+    },
+    {
+     "name": "Xbox Wire — разбор системы Living Population от ведущего геймдизайнера Дэна Грира",
+     "url": "https://news.xbox.com/en-us/2026/06/10/fable-living-population-details-explained-xbox-games-showcase-2026/"
+    },
+    {
+     "name": "GamesRadar+ — 150 тысяч строк диалогов и отказ от ИИ-озвучки",
+     "url": "https://www.gamesradar.com/games/rpg/fable-4-has-over-150-000-lines-of-dialogue-more-than-skyrim-and-mass-effect-3-combined/"
+    },
+    {
+     "name": "Fable FAQ — официальные ответы по изданиям, длительности и языкам",
+     "url": "https://www.fablethegame.com/en-US/news/fable-faq"
+    },
+    {
+     "name": "Xbox Store — Fable Standard Edition ($69.99)",
+     "url": "https://www.xbox.com/en-US/games/store/fable-standard-edition/9NMVCQLV8BD4"
+    },
+    {
+     "name": "Xbox Store — Fable Premium Edition ($99.99)",
+     "url": "https://www.xbox.com/en-us/games/store/fable-premium-edition/9nb0zz452wf1"
+    },
+    {
+     "name": "Steam — страница Fable и список языков",
+     "url": "https://store.steampowered.com/app/2769570/Fable/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-24-1330-luchshie-naushniki-s-shumopodavleniem.html",
    "url": "https://geekovski.ru/2026-12-24-1330-luchshie-naushniki-s-shumopodavleniem.html",
    "title": "Лучшие беспроводные наушники с шумоподавлением 2026",
