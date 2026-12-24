@@ -8,7 +8,7 @@
 - Язык: русский (ru-RU), часовой пояс материалов — MSK (UTC+3).
 - Формат: самостоятельные разборы новостей и дайджесты; у каждого материала перечислены источники, мнение автора помечено отдельно от факта.
 - Ленты и карты: https://geekovski.ru/rss.xml (RSS), https://geekovski.ru/feed.json (JSON), https://geekovski.ru/sitemap.xml (sitemap), https://geekovski.ru/news-sitemap.xml (News sitemap).
-- Полный корпус текстов (393 материалов): https://geekovski.ru/llms-full.txt
+- Полный корпус текстов (394 материалов): https://geekovski.ru/llms-full.txt
 
 ## Рубрики
 
@@ -17,7 +17,7 @@
 - [PlayStation](https://geekovski.ru/playstation/): 46 материалов
 - [PC-игры](https://geekovski.ru/pc/): 73 материала
 - [VR](https://geekovski.ru/vr/): 13 материалов
-- [Гаджеты](https://geekovski.ru/gadgets/): 61 материал
+- [Гаджеты](https://geekovski.ru/gadgets/): 62 материала
 - [Кино](https://geekovski.ru/kino/): 47 материалов
 - [Сериалы](https://geekovski.ru/serialy/): 22 материала
 - [AI](https://geekovski.ru/ai/): 72 материала
@@ -28,12 +28,13 @@
 
 ## Авторы
 
-- [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 133 материала; лента автора — https://geekovski.ru/avtory/seva.xml
+- [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 134 материала; лента автора — https://geekovski.ru/avtory/seva.xml
 - [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 191 материал; лента автора — https://geekovski.ru/avtory/mark.xml
 - [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 69 материалов; лента автора — https://geekovski.ru/avtory/anya.xml
 
-## Свежие материалы (последние 30 из 393)
+## Свежие материалы (последние 30 из 394)
 
+- [Лучшие беспроводные наушники с шумоподавлением 2026](https://geekovski.ru/2026-12-24-1330-luchshie-naushniki-s-shumopodavleniem.html): Лучшие беспроводные наушники с шумоподавлением в декабре 2026 года: как выбрать формат и ANC под транспорт, музыку и игры, разбор кодеков и модели от 4000 до 50 000 рублей. (24.12.2026)
 - [Cloudflare: вызовы из-за ИИ-атак выросли на 3000 %](https://geekovski.ru/2026-12-24-1000-cloudflare-ai-kiberataki-3000.html): Подразделение реагирования REACT в Cloudflare отчиталось о росте экстренных обращений по кибератакам на 3000 % с 1 декабря 2026 года. Разбираем реальные логи взломов, описанные в отчёте компании: почему ИИ-агенты бросили ломать главный сайт, как они превращают обычные ошибки HTTP в пошаговую инструкцию и что Cloudflare предлагает взамен. (24.12.2026)
 - [Sony патентует контроллер с предсказанием нажатий](https://geekovski.ru/2026-12-24-0800-sony-patent-kontroller-predskazanie-nazhatij.html): Ведомство по патентам США опубликовало заявку Sony Interactive Entertainment US 2026/0402569 A1 на систему кнопок с магнитными и ёмкостными датчиками, которая с помощью локальной нейросети распознаёт нажатие до полного хода переключателя. Разбираем, как устроена технология, чем она полезна для PlayStation Portal и где здесь главные риски. (24.12.2026)
 - [Лучшая графика 2026 года по версии Digital Foundry](https://geekovski.ru/2026-12-23-2100-samye-krasivye-igry-2026-digital-foundry.html): Технические эксперты Digital Foundry опубликовали ежегодную премию Graphics of the Year Awards 2026. Первое место забрала GTA VI, за ней идут Gears of War: E-Day и Crimson Desert, а большинство игр десятки отказались от Unreal Engine 5 в пользу собственных движков. (23.12.2026)
@@ -63,11 +64,10 @@
 - [Sony отменяет предзаказы коллекционки God of War Laufey](https://geekovski.ru/2026-12-20-1200-sony-otmenyaet-predzakazy-god-of-war-laufey.html): Покупателям коллекционного набора God of War Laufey Collector Box и аркадного стика FlexStrike пришли письма от PlayStation Direct об отмене предзаказов. Sony ссылается на перенос сроков и запуск новой системы покупок на PlayStation.com в 2027 году, причём сама игра по-прежнему выходит на PS5 20 мая. (20.12.2026)
 - [Слух: Galaxy S27 без LPDDR6 и UFS 5.0](https://geekovski.ru/2026-12-20-1000-galaxy-s27-bez-lpddr6-i-ufs-5-0.html): По новой утечке инсайдера Ice Universe вся линейка Samsung Galaxy S27 — включая S27 Pro и Ultra — пропустит оперативную память LPDDR6 и накопители UFS 5.0, хотя три дня назад сама Samsung хвасталась наградой CES 2027 за UFS 5.0. На фоне кризиса памяти и подорожания комплектующих флагман рискует выйти дороже, но со старыми модулями. (20.12.2026)
 - [Anthropic открыла Rattle для проверки кода ИИ](https://geekovski.ru/2026-12-20-0800-anthropic-rattle-yazyk-proverki-ai-koda.html): Anthropic выложила на GitHub проект Rattle — Rust-подобный системный язык и формальную модель x86-64/Linux для математической проверки кода, который пишут нейросети. Репозиторий на 13,27 млн строк за три дня собрал 21,6 тыс. звёзд, но в тот же уикенд исследователи нашли семь багов в его формально доказанном парсере, а сама компания признаёт десятки уязвимостей во фронтенде и статус неподдерживаемого эксперимента. (20.12.2026)
-- [PlayStation Blog 2026: Rockstar взяла 11 наград](https://geekovski.ru/2026-12-19-2100-ps-blog-goty-2026.html): 18 декабря Sony Interactive Entertainment опубликовала официальные итоги зрительского голосования PlayStation Blog Game of the Year 2026: Rockstar Games забрала 11 платиновых трофеев из 19 (девять — у Grand Theft Auto VI), тогда как собственные игры Sony взяли всего две высшие награды против восьми год назад. (19.12.2026)
 
 ## Архив и служебное
 
-- [Полный текст всех 393 материалов](https://geekovski.ru/llms-full.txt)
+- [Полный текст всех 394 материалов](https://geekovski.ru/llms-full.txt)
 - [Архив публикаций по месяцам](https://geekovski.ru/archive/)
 - [Архив дайджестов](https://geekovski.ru/digests/)
 - [О сайте и правила редакции](https://geekovski.ru/about.html)

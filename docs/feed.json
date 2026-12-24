@@ -8,6 +8,52 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-24-1330-luchshie-naushniki-s-shumopodavleniem.html",
+   "url": "https://geekovski.ru/2026-12-24-1330-luchshie-naushniki-s-shumopodavleniem.html",
+   "title": "Лучшие беспроводные наушники с шумоподавлением 2026",
+   "summary": "Лучшие беспроводные наушники с шумоподавлением в декабре 2026 года: как выбрать формат и ANC под транспорт, музыку и игры, разбор кодеков и модели от 4000 до 50 000 рублей.",
+   "date_published": "2026-12-24T13:30:00+03:00",
+   "date_modified": "2026-12-24T13:30:00+03:00",
+   "tags": [
+    "Гаджеты"
+   ],
+   "image": "https://geekovski.ru/assets/img/luchshie-naushniki-s-shumopodavleniem.jpg",
+   "_sources": [
+    {
+     "name": "SoundGuys — лучшие полноразмерные наушники с ANC 2026",
+     "url": "https://www.soundguys.com/best-noise-cancelling-headphones-5220/"
+    },
+    {
+     "name": "SoundGuys — лучшие TWS с шумоподавлением 2026",
+     "url": "https://www.soundguys.com/best-noise-cancelling-wireless-earbuds-27207/"
+    },
+    {
+     "name": "SoundGuys — как работает активное шумоподавление",
+     "url": "https://www.soundguys.com/noise-canceling-anc-explained-28344/"
+    },
+    {
+     "name": "SoundGuys — лучшие игровые гарнитуры 2026",
+     "url": "https://www.soundguys.com/best-gaming-headsets-12877/"
+    },
+    {
+     "name": "RTINGS — лучшие наушники-затычки с ANC 2026",
+     "url": "https://www.rtings.com/headphones/reviews/best/noise-cancelling-earbuds"
+    },
+    {
+     "name": "Т—Ж — лучшие полноразмерные наушники 2026",
+     "url": "https://t-j.ru/best-big-headphones/"
+    },
+    {
+     "name": "Hi-Tech Mail — обзор и цены Sony WF-1000XM6 в РФ",
+     "url": "https://hi-tech.mail.ru/review/149067-obzor-sony-wf-1000xm6-otlichno-zvuchat-no-kakoj-cenoj/"
+    },
+    {
+     "name": "DGL.RU — обзор и цены Apple AirPods Pro 3 в РФ",
+     "url": "https://dgl.ru/reviews/apple-airpods-pro-3-obzor-naushnikov.html"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-24-1000-cloudflare-ai-kiberataki-3000.html",
    "url": "https://geekovski.ru/2026-12-24-1000-cloudflare-ai-kiberataki-3000.html",
    "title": "Cloudflare: вызовы из-за ИИ-атак выросли на 3000 %",

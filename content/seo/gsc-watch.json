@@ -299,21 +299,21 @@
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-14"
+   "checked": "2026-12-24"
   },
   "https://geekovski.ru/2026-11-10-gemini-4-carbon.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-14"
+   "checked": "2026-12-24"
   },
   "https://geekovski.ru/2026-11-10-half-life-ep3-leak.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-14"
+   "checked": "2026-12-24"
   },
   "https://geekovski.ru/2026-11-10-ocharovannye-kinopoisk.html": {
    "coverage": "URL неизвестен Google",
@@ -327,35 +327,35 @@
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-14"
+   "checked": "2026-12-24"
   },
   "https://geekovski.ru/2026-11-11-1000-ps-plus-noyabr-katalog.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-14"
+   "checked": "2026-12-24"
   },
   "https://geekovski.ru/2026-11-11-1200-xbox-take-two-10-let.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-14"
+   "checked": "2026-12-24"
   },
   "https://geekovski.ru/2026-11-11-1520-tsmc-doli-openai-anthropic.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-14"
+   "checked": "2026-12-24"
   },
   "https://geekovski.ru/2026-11-11-1800-kolca-vlasti-3-sezon.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-14"
+   "checked": "2026-12-24"
   },
   "https://geekovski.ru/2026-11-11-2100-pixel-tag.html": {
    "coverage": "URL неизвестен Google",
@@ -740,49 +740,49 @@
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-13"
+   "checked": "2026-12-24"
   },
   "https://geekovski.ru/2026-11-18-0800-tga-2026-nominacii.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-13"
+   "checked": "2026-12-24"
   },
   "https://geekovski.ru/2026-11-18-1000-gpt-62-astra-cenovaya-voyna.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-13"
+   "checked": "2026-12-24"
   },
   "https://geekovski.ru/2026-11-18-1200-game-pass-volna-premium.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-13"
+   "checked": "2026-12-24"
   },
   "https://geekovski.ru/2026-11-18-1500-gta6-recenziya-99-metacritic.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-13"
+   "checked": "2026-12-24"
   },
   "https://geekovski.ru/2026-11-18-1800-steam-tonet-v-igrah.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-13"
+   "checked": "2026-12-24"
   },
   "https://geekovski.ru/2026-11-18-2100-meta-muse-signal.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-13"
+   "checked": "2026-12-24"
   },
   "https://geekovski.ru/2026-11-18-3bp-season2.html": {
    "coverage": "ошибка запроса",
@@ -1052,35 +1052,35 @@
    "verdict": "PASS",
    "crawled": "2026-12-09",
    "canonical": "https://geekovski.ru/2026-11-24-1800-ii-slishkom-opasno-vypuskat.html",
-   "checked": "2026-12-13"
+   "checked": "2026-12-24"
   },
   "https://geekovski.ru/2026-11-24-2100-tarkov-unity-6.html": {
    "coverage": "Страница отправлена и проиндексирована",
    "verdict": "PASS",
    "crawled": "2026-12-08",
    "canonical": "https://geekovski.ru/2026-11-24-2100-tarkov-unity-6.html",
-   "checked": "2026-12-13"
+   "checked": "2026-12-24"
   },
   "https://geekovski.ru/2026-11-25-0800-tidal-ai-music.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-13"
+   "checked": "2026-12-24"
   },
   "https://geekovski.ru/2026-11-25-1000-insayder-intergalactic-konec-2027.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-13"
+   "checked": "2026-12-24"
   },
   "https://geekovski.ru/2026-11-25-1200-terraria-krossplay.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-13"
+   "checked": "2026-12-24"
   },
   "https://geekovski.ru/2026-12-06-1000-switch-2-batareya-remont.html": {
    "coverage": "URL неизвестен Google",
@@ -2592,70 +2592,70 @@
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-13"
+   "checked": "2026-12-24"
   },
   "https://geekovski.ru/2026-12-12-1200-duskbloods-data-i-switch-2.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-13"
+   "checked": "2026-12-24"
   },
   "https://geekovski.ru/2026-12-12-1500-garri-potter-hbo-serial.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-13"
+   "checked": "2026-12-24"
   },
   "https://geekovski.ru/2026-12-12-1800-pura-x-max-global.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-13"
+   "checked": "2026-12-24"
   },
   "https://geekovski.ru/2026-12-12-2100-cs2-c-945000-fps.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-13"
+   "checked": "2026-12-24"
   },
   "https://geekovski.ru/titles/counter-strike-2.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-13"
+   "checked": "2026-12-24"
   },
   "https://geekovski.ru/titles/harry-potter-serial.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-13"
+   "checked": "2026-12-24"
   },
   "https://geekovski.ru/titles/metroid-ravenous.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-13"
+   "checked": "2026-12-24"
   },
   "https://geekovski.ru/titles/the-duskbloods.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-13"
+   "checked": "2026-12-24"
   },
   "https://geekovski.ru/2026-12-13-1000-meta-vr-start-million.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-13"
+   "checked": "2026-12-24"
   },
   "https://geekovski.ru/2026-12-14-0800-silver-palace-zapusk.html": {
    "coverage": "URL неизвестен Google",
@@ -3417,10 +3417,80 @@
    "crawled": "",
    "canonical": "",
    "checked": "2026-12-24"
+  },
+  "https://geekovski.ru/2026-12-24-1000-cloudflare-ai-kiberataki-3000.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-24"
+  },
+  "https://geekovski.ru/titles/batman-arkham-shadow.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-24"
+  },
+  "https://geekovski.ru/titles/beat-saber.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-24"
+  },
+  "https://geekovski.ru/titles/broken-sword-the-smoking-mirror-reforged.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-24"
+  },
+  "https://geekovski.ru/titles/gears-of-war-e-day.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-24"
+  },
+  "https://geekovski.ru/titles/marathon.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-24"
+  },
+  "https://geekovski.ru/titles/persona-4-revival.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-24"
+  },
+  "https://geekovski.ru/titles/remain-2027.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-24"
+  },
+  "https://geekovski.ru/titles/saros.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-24"
+  },
+  "https://geekovski.ru/titles/star-wars-galactic-racer.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-24"
   }
  },
  "pointer": 0,
- "rounds": 50,
+ "rounds": 51,
  "history": [
   {
    "date": "2026-11-25",
@@ -3670,6 +3740,11 @@
   {
    "date": "2026-12-24",
    "total": 490,
+   "indexed": 95
+  },
+  {
+   "date": "2026-12-24",
+   "total": 500,
    "indexed": 95
   }
  ]
