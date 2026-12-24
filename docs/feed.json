@@ -8,6 +8,56 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-24-2100-meta-ochki-zapret-niderlandy.html",
+   "url": "https://geekovski.ru/2026-12-24-2100-meta-ochki-zapret-niderlandy.html",
+   "title": "Суд Нидерландов запретил продажи умных очков Meta",
+   "summary": "Окружной суд Амстердама 24 декабря 2026 года запретил Meta продавать в Нидерландах умные очки с камерой и использовать записи жителей страны для обучения ИИ. Разбираем два судебных решения, аргументы о незаметном светодиоде и причины, по которым судья не принял отговорку про ответственность пользователей.",
+   "date_published": "2026-12-24T21:00:00+03:00",
+   "date_modified": "2026-12-24T21:00:00+03:00",
+   "tags": [
+    "Гаджеты"
+   ],
+   "image": "https://geekovski.ru/assets/img/meta-ochki-zapret-niderlandy.jpg",
+   "_sources": [
+    {
+     "name": "Rechtspraak.nl — решение ECLI:NL:RBAMS:2026:12601 (Offlimits и The Firewall)",
+     "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12601"
+    },
+    {
+     "name": "Rechtspraak.nl — решение ECLI:NL:RBAMS:2026:12602 (Consumentenbond)",
+     "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602"
+    },
+    {
+     "name": "The Firewall — разбор судебной победы",
+     "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct"
+    },
+    {
+     "name": "BBC News — запрет продаж умных очков Meta в Нидерландах",
+     "url": "https://www.bbc.com/news/articles/cqdrrd642v36o"
+    },
+    {
+     "name": "The Verge — решение суда Амстердама по очкам Meta",
+     "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+    },
+    {
+     "name": "TechCrunch — претензии к приватности и расследования в США",
+     "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+    },
+    {
+     "name": "CNBC — финансовые санкции и позиция Meta",
+     "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html"
+    },
+    {
+     "name": "Meta Newsroom — линейка Ray-Ban Meta и новые модели 2026 года",
+     "url": "https://about.fb.com/news/2026/09/introducing-ray-ban-meta-audio-glasses-new-styles-plus-muse/"
+    },
+    {
+     "name": "Meta Newsroom — запуск Meta Glasses с EssilorLuxottica",
+     "url": "https://about.fb.com/news/2026/06/meta-essilorluxottica-partner-launch-meta-glasses/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-24-1800-emili-v-parizhe-6-sezon-otzyvy-final.html",
    "url": "https://geekovski.ru/2026-12-24-1800-emili-v-parizhe-6-sezon-otzyvy-final.html",
    "title": "Финал «Эмили в Париже» на Netflix разделил критиков",
