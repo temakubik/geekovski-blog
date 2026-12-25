@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="editorial">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Что такое нейросеть простыми словами: как она работает</title>
+<meta name="description" content="Что такое нейросеть простыми словами: как программа без жёстких правил учится на примерах, зачем нужны веса, слои, обучение нейросети и что такое промпт">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<link rel="canonical" href="https://geekovski.ru/2026-12-25-1330-chto-takoe-neyroset-prostymi-slovami.html">
+<meta property="og:title" content="Что такое нейросеть простыми словами: как она работает">
+<meta property="og:description" content="Что такое нейросеть простыми словами: как программа без жёстких правил учится на примерах, зачем нужны веса, слои, обучение нейросети и что такое промпт">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GEEKOVSKI">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:url" content="https://geekovski.ru/2026-12-25-1330-chto-takoe-neyroset-prostymi-slovami.html">
+<meta property="og:image" content="https://geekovski.ru/assets/img/chto-takoe-neyroset-prostymi-slovami.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="Что такое нейросеть простыми словами: как она работает">
+<meta name="twitter:image" content="https://geekovski.ru/assets/img/chto-takoe-neyroset-prostymi-slovami.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Что такое нейросеть простыми словами: как она работает">
+<meta name="twitter:description" content="Что такое нейросеть простыми словами: как программа без жёстких правил учится на примерах, зачем нужны веса, слои, обучение нейросети и что такое промпт">
+<meta property="article:published_time" content="2026-12-25T13:30:00+03:00">
+<meta property="article:modified_time" content="2026-12-25T13:30:00+03:00">
+<meta property="article:section" content="AI">
+<meta property="article:author" content="Всеволод Гринёв">
+<!--  — бренд-набор 2026-11-13: абсолютные URL и чистый SVG в корне по рекомендациям
+     Яндекса; при следующей замене знака поднять версионированное имя .ico. -->
+<link rel="icon" href="https://geekovski.ru/favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="icon" href="https://geekovski.ru/favicon-geekovski.ico" type="image/x-icon" sizes="16x16 32x32 48x48 64x64 128x128 256x256">
+<link rel="shortcut icon" href="https://geekovski.ru/favicon-geekovski.ico" type="image/x-icon">
+<link rel="icon" type="image/png" sizes="32x32" href="https://geekovski.ru/assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="https://geekovski.ru/assets/img/favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="https://geekovski.ru/assets/img/favicon-96.png">
+<link rel="icon" type="image/png" sizes="120x120" href="https://geekovski.ru/assets/img/favicon-120.png">
+<link rel="icon" type="image/png" sizes="192x192" href="https://geekovski.ru/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="https://geekovski.ru/assets/img/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#F1F4F9">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="GEEKOVSKI">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="yandex-verification" content="acc866b9b963f469">
+<meta name="google-site-verification" content="uUeHD2KQz6pOgp63U6-2QRPlFduyGq86nMIWJnW7u10">
+<meta name="zen-verification" content="fcazccy74hGDyQJiYWhzVO7N3Kee8a2dhQQxuO7BiCeonKzNJ8udV93xNXeCPUpJ" />
+<meta name="msvalidate.01" content="33ABC2041F579485D300D1B060C62DD0" />
+<link rel="alternate" type="application/rss+xml" title="GEEKOVSKI — лента" href="/rss.xml">
+<link rel="alternate" type="application/rss+xml" title="GEEKOVSKI — дайджесты" href="/feed.xml">
+<link rel="alternate" type="application/feed+json" title="GEEKOVSKI — JSON-лента" href="/feed.json">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="preload" as="image" href="/_onreza/image?url=%2Fassets%2Fimg%2Fchto-takoe-neyroset-prostymi-slovami.webp&w=832&q=75" imagesrcset="/_onreza/image?url=%2Fassets%2Fimg%2Fchto-takoe-neyroset-prostymi-slovami.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fchto-takoe-neyroset-prostymi-slovami.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fchto-takoe-neyroset-prostymi-slovami.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fchto-takoe-neyroset-prostymi-slovami.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fchto-takoe-neyroset-prostymi-slovami.webp&w=1280&q=75 1280w" imagesizes="(max-width: 700px) 92vw, (max-width: 1100px) 55vw, 760px" type="image/webp" fetchpriority="high">
+<link rel="preload" href="/assets/fonts/GolosText-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/SofiaSansExtraCondensed-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/theme.css?v=ed510239b42f">
+<script>
+document.documentElement.dataset.js = '';
+try {
+  const mode = localStorage.getItem('gv-mode');
+  if (mode) document.documentElement.dataset.mode = mode;
+} catch (e) {}
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://geekovski.ru/#organization","name":"GEEKOVSKI","url":"https://geekovski.ru/","description":"Технологии, игры и кино без маркетингового сиропа","sameAs":["https://t.me/geekovski_ru","https://vk.ru/geekovskiread","https://dzen.ru/geekovski"],"logo":{"@type":"ImageObject","url":"https://geekovski.ru/assets/img/icon-512.png","width":512,"height":512}},{"@type":"WebSite","@id":"https://geekovski.ru/#website","url":"https://geekovski.ru/","name":"GEEKOVSKI","description":"Технологии, игры и кино без маркетингового сиропа","inLanguage":"ru-RU","publisher":{"@id":"https://geekovski.ru/#organization"}},{"@type":"Article","@id":"https://geekovski.ru/2026-12-25-1330-chto-takoe-neyroset-prostymi-slovami.html#article","headline":"Что такое нейросеть простыми словами: как она работает","description":"Что такое нейросеть простыми словами: как программа без жёстких правил учится на примерах, зачем нужны веса, слои, обучение нейросети и что такое промпт","datePublished":"2026-12-25T13:30:00+03:00","dateModified":"2026-12-25T13:30:00+03:00","inLanguage":"ru-RU","mainEntityOfPage":{"@type":"WebPage","@id":"https://geekovski.ru/2026-12-25-1330-chto-takoe-neyroset-prostymi-slovami.html"},"author":{"@type":"Person","@id":"https://geekovski.ru/avtory/seva.html#person","name":"Всеволод Гринёв","url":"https://geekovski.ru/avtory/seva.html"},"publisher":{"@id":"https://geekovski.ru/#organization"},"isAccessibleForFree":true,"articleSection":"AI","keywords":["AI"],"wordCount":2306,"isPartOf":{"@id":"https://geekovski.ru/#website"},"image":[{"@type":"ImageObject","url":"https://geekovski.ru/assets/img/chto-takoe-neyroset-prostymi-slovami.jpg","width":1600,"height":900}],"citation":["https://www.ibm.com/think/topics/neural-networks","https://developer.nvidia.com/discover/artificial-neural-network","https://developers.google.com/machine-learning/crash-course/neural-networks","https://hai.stanford.edu/news/inside-the-ai-index-12-takeaways-from-the-2026-report","https://platform.claude.com/docs/en/build-with-claude/context-windows","https://yandex.cloud/ru/blog/gpt-prompting-guide","https://t-j.ru/short/neurodictionary/"],"abstract":"Нейросеть не получает готовых правил на каждый случай, а сама подбирает миллионы или миллиарды числовых весов на примерах Обучение строится на цикле: прямой проход, оценка ошибки, обратное распространение и коррекция весов Главный подвох языковых моделей — вероятностная природа: они предсказывают правдоподобный текст, а не проверяют факты"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Нейросеть и искусственный интеллект — это одно и то же?","acceptedAnswer":{"@type":"Answer","text":"Нет. Искусственный интеллект — широкое понятие для любых систем, имитирующих разумное поведение, включая классические правила и экспертные алгоритмы. Нейросеть — конкретный метод внутри машинного обучения, построенный из слоёв связанных узлов с настраиваемыми весами."}},{"@type":"Question","name":"Почему нейросеть иногда выдумывает факты и ссылки?","acceptedAnswer":{"@type":"Answer","text":"Языковая модель предсказывает вероятное следующее слово, а не ищет запись в достоверном справочнике. Если в контексте не хватает фактов, она достраивает фразу «похожей по стилю», из-за чего и появляются выдуманные даты и адреса."}},{"@type":"Question","name":"Нужно ли знать высшую математику, чтобы пользоваться нейросетями?","acceptedAnswer":{"@type":"Answer","text":"Чтобы уверенно применять готовые модели в работе, писать промпты и проверять ответы — нет. Линейная алгебра, производные и теория вероятностей нужны только разработчикам, которые проектируют архитектуры и обучают сети с нуля."}},{"@type":"Question","name":"Запоминает ли нейросеть то, что я пишу ей в чате?","acceptedAnswer":{"@type":"Answer","text":"Базовые веса модели от вашей переписки не переписываются. Но текст остаётся в окне текущей сессии и памяти сервиса, а некоторые бесплатные тарифы по умолчанию используют историю диалогов для обучения будущих версий, если это не отключить в настройках."}},{"@type":"Question","name":"Что такое промпт и обязательно ли учить «секретные слова» для него?","acceptedAnswer":{"@type":"Answer","text":"Промпт — это обычный текстовый запрос или инструкция для нейросети. Секретных заклинаний нет: лучше всего работают понятная задача, указанный формат вывода и пара примеров правильного ответа."}},{"@type":"Question","name":"Можно ли запустить полноценную нейросеть на обычном домашнем ПК без интернета?","acceptedAnswer":{"@type":"Answer","text":"Да, компактные модели с открытыми весами (на 7–32 млрд параметров в сжатом формате) работают локально на ноутбуке или ПК с 16–32 ГБ памяти. Они слабее облачных гигантов в энциклопедических фактах, но полностью автономны и приватны."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Блог","item":"https://geekovski.ru/"},{"@type":"ListItem","position":2,"name":"Категории","item":"https://geekovski.ru/categories/"},{"@type":"ListItem","position":3,"name":"AI","item":"https://geekovski.ru/ai/"},{"@type":"ListItem","position":4,"name":"Что такое нейросеть простыми словами: как она работает","item":"https://geekovski.ru/2026-12-25-1330-chto-takoe-neyroset-prostymi-slovami.html"}]}]}</script>
+
+</head>
+<body class="t-editorial">
+<noscript><div><img src="https://mc.yandex.ru/watch/114070859" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<noscript><div><img src="https://top-fwz1.mail.ru/counter?id=3816456;js=na" style="position:absolute;left:-9999px;" alt="" /></div></noscript>
+<a class="skip-link" href="#main-content">К содержанию</a>
+<header class="top">
+  <div class="wrap top__in">
+    <a class="brand" href="/" aria-label="GEEKOVSKI — блог"><img class="brand__mark" src="/assets/img/geekovski-icon.svg" alt="" width="32" height="32"><img class="brand__logo brand__logo--dark" src="/assets/img/geekovski-logo.svg" alt="" width="418" height="80"><img class="brand__logo brand__logo--light" src="/assets/img/geekovski-logo-light.svg" alt="" width="418" height="80"></a>
+    <nav class="nav" id="site-nav" aria-label="Основное меню"><a class="nav__link nav__link--active" href="/" title="Блог"><svg class="sidebar-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><rect x="4" y="3" width="16" height="18"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><span class="nav__label">Блог</span></a><a class="nav__link" href="/categories/" title="Категории"><svg class="sidebar-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg><span class="nav__label">Категории</span></a><a class="nav__link" href="/calendar/" title="Анонсы"><svg class="sidebar-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="15"/><path d="M8 3v4m8-4v4M4 10h16m-12 4h2m4 0h2"/></svg><span class="nav__label">Анонсы</span></a><a class="nav__link" href="/digests/" title="Дайджесты"><svg class="sidebar-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><path d="M7 7h13v13H7zM4 17V4h13m-7 7h7m-7 4h7"/></svg><span class="nav__label">Дайджесты</span></a><a class="nav__link" href="/titles/" title="Медиатека"><svg class="sidebar-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><path d="M3 5h7v15H3zM14 5h4l3 14-4 1zM6 8h2m-2 4h2"/></svg><span class="nav__label">Медиатека</span></a><a class="nav__link" href="/podborki/" title="Подборки"><svg class="sidebar-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><path d="M4 7h3v13H4zM10 4h3v16h-3zM16 9h3v11h-3z"/></svg><span class="nav__label">Подборки</span></a></nav>
+    <div class="top__actions">
+      <button class="theme-toggle" type="button" title="Сменить тему" aria-label="Сменить тему">◐</button>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Открыть меню"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main-content" tabindex="-1" class="wrap post-page">
+<nav class="breadcrumbs" aria-label="Путь к странице"><ol><li><a href="/">Блог</a></li><li><a href="/categories/">Категории</a></li><li><a href="/ai/">AI</a></li></ol></nav>
+<article class="post cat-ai">
+  <header class="post__head">
+    <h1>Что такое нейросеть простыми словами: как она работает</h1>
+    <p class="post__lead">Что такое нейросеть простыми словами: как программа без жёстких правил учится на примерах, зачем нужны веса, слои, обучение нейросети и что такое промпт — разбор с примерами и ограничениями на декабрь 2026 года.</p>
+    <div class="post__creditline"><p class="byline"><picture><source srcset="/assets/img/author-seva.webp" type="image/webp"><img class="byline__pic" src="/assets/img/author-seva.jpg" alt="" width="40" height="40" loading="lazy" decoding="async"></picture><span class="byline__text"><span class="byline__label">Автор</span> <a class="byline__name" href="/avtory/seva.html">Всеволод Гринёв</a></span></p><time datetime="2026-12-25T13:30:00+03:00">25 декабря 2026, 13:30</time></div>
+  </header>
+  <div class="reading-layout reading-layout--toc"><figure class="post__cover"><img src="/assets/img/chto-takoe-neyroset-prostymi-slovami.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fchto-takoe-neyroset-prostymi-slovami.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fchto-takoe-neyroset-prostymi-slovami.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fchto-takoe-neyroset-prostymi-slovami.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fchto-takoe-neyroset-prostymi-slovami.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fchto-takoe-neyroset-prostymi-slovami.webp&w=1280&q=75 1280w" sizes="(max-width: 900px) 100vw, 900px" alt="Что такое нейросеть простыми словами: как она работает" width="1600" height="900" fetchpriority="high"></figure><details class="article-toc" open><summary>Содержание</summary><nav aria-label="Содержание статьи"><ul><li><a href="#section-chto-takoe-neyroset-prostymi-slovami-i-chem-ona-otlichaetsya">Что такое нейросеть простыми словами и чем она отличается от обычной программы</a></li><li><a href="#section-otkuda-vzyalis-neyroseti-ot-perceptrona-1958-goda-do-sovreme">Откуда взялись нейросети: от перцептрона 1958 года до современных моделей</a></li><li><a href="#section-kak-ustroena-neyroset-vnutri-neyrony-sloi-vesa-i-aktivaciya">Как устроена нейросеть внутри: нейроны, слои, веса и активация</a></li><li><a href="#section-obuchenie-neyroseti-kak-mashina-uchitsya-na-oshibkah-bez-mat">Обучение нейросети: как машина учится на ошибках без матана</a></li><li><a href="#section-pochemu-obuchenie-i-rabota-ii-trebuyut-videokart-i-celyh-dat">Почему обучение и работа ИИ требуют видеокарт и целых дата-центров</a></li><li><a href="#section-kakie-byvayut-neyroseti-transformery-cnn-diffuziya-i-multimo">Какие бывают нейросети: трансформеры, CNN, диффузия и мультимодальность</a></li><li><a href="#section-chto-takoe-prompt-tokeny-i-kontekstnoe-okno">Что такое промпт, токены и контекстное окно</a></li><li><a href="#section-gde-primenyayutsya-neyroseti-segodnya-6-realnyh-sfer-bez-hay">Где применяются нейросети сегодня: 6 реальных сфер без хайпа</a></li><li><a href="#section-komu-neyroseti-podhodyat-a-gde-zdes-glavnyy-podvoh">Кому нейросети подходят, а где здесь главный подвох</a></li><li><a href="#section-kak-otlichit-horoshuyu-zadachu-dlya-neyroseti-ot-plohoy-koro">Как отличить хорошую задачу для нейросети от плохой: короткий чек-лист</a></li><li><a href="#section-chastye-voprosy">Частые вопросы</a></li><li><a href="#section-itog-kak-otnositsya-k-neyrosetyam-v-2026-godu">Итог: как относиться к нейросетям в 2026 году</a></li></ul></nav></details><script>if(matchMedia("(max-width: 1169px)").matches)document.currentScript.previousElementSibling.open=false;</script><div class="reading-text"><aside class="tldr"><h2 class="tldr__title">Коротко</h2><ul><li>Нейросеть не получает готовых правил на каждый случай, а сама подбирает миллионы или миллиарды числовых весов на примерах</li><li>Обучение строится на цикле: прямой проход, оценка ошибки, обратное распространение и коррекция весов</li><li>Главный подвох языковых моделей — вероятностная природа: они предсказывают правдоподобный текст, а не проверяют факты</li></ul></aside><div class="post__body"><p>Нейросеть простыми словами — это компьютерная программа, которая решает сложные задачи не по заранее прописанным программистом правилам, а за счёт тренировки на огромном количестве примеров. Вместо жёсткой инструкции «если видишь два треугольных уха и усы, значит перед тобой кот» разработчик задаёт общую математическую схему из множества связанных узлов — искусственных нейронов. Во время обучения программа тысячи и миллионы раз ошибается, сравнивает свой ответ с правильным и постепенно подкручивает внутренние числовые настройки — веса, пока не начнёт уверенно распознавать образы, переводить речь, писать код или поддерживать осмысленный диалог.</p>
+<p>К концу 2026 года генеративные модели охватили около 53 % населения в странах выборки Stanford HAI AI Index 2026 всего за три года — быстрее, чем в своё время персональные компьютеры или интернет. При этом вокруг самого слова «нейросеть» по-прежнему много мифов. Ниже — честный разбор без высшей математики: как устроена модель внутри, как проходит обучение и где она действительно полезна.</p>
+<h2 id="section-chto-takoe-neyroset-prostymi-slovami-i-chem-ona-otlichaetsya">Что такое нейросеть простыми словами и чем она отличается от обычной программы</h2>
+<p>Разницу между классическим кодом и нейронной сетью проще всего показать на сортировке входящей почты. Обычную программу строят на жёстких правилах: если в письме есть слово «выигрыш», отправляй в спам; если есть «договор» — пересылай юристам. Но первое же письмо с темой «Выигрыш по договору страхования» или спам с заменой букв цифрами ломает логику. Приходится дописывать бесконечные исключения.</p>
+<p>Нейросеть работает иначе — как стажёр, которому показали тысячи реальных писем с пометками, где реклама, где мошенники, а где клиент. Постепенно система сама находит комбинации признаков: тон, оформление, странные домены, несоответствие подписи и отправителя. Внутри нет маленького человечка или сознания — только гигантские таблицы чисел, которые перемножаются на серверах.</p>
+<div class="table-wrap"><table><thead><tr><th style="text-align:left">Критерий</th><th style="text-align:left">Обычная программа</th><th style="text-align:left">Нейросеть</th></tr></thead><tbody><tr><td style="text-align:left">Кто задаёт правила</td><td style="text-align:left">Программист прописывает каждый шаг вручную</td><td style="text-align:left">Модель сама выводит закономерности из примеров</td></tr><tr><td style="text-align:left">Как меняется логика</td><td style="text-align:left">Нужно переписать код и пересобрать программу</td><td style="text-align:left">Дообучают на данных или меняют текстовый запрос</td></tr><tr><td style="text-align:left">Новые сценарии</td><td style="text-align:left">Ломается, если случай заранее не учтён</td><td style="text-align:left">Обобщает опыт и даёт вероятностный ответ</td></tr><tr><td style="text-align:left">Поиск ошибок</td><td style="text-align:left">Легко найти конкретную строку кода с багом</td><td style="text-align:left">Сложно понять, какая комбинация весов дала сбой</td></tr><tr><td style="text-align:left">Где лучше подходит</td><td style="text-align:left">Бухгалтерия, расчёты, базы данных, строгий учёт</td><td style="text-align:left">Текст, фото, видео, звук, сложные паттерны</td></tr></tbody></table></div>
+<h2 id="section-otkuda-vzyalis-neyroseti-ot-perceptrona-1958-goda-do-sovreme">Откуда взялись нейросети: от перцептрона 1958 года до современных моделей</h2>
+<p>Первую математическую модель искусственного нейрона ещё в 1943 году описали Уоррен Мак-Каллок и Уолтер Питтс. А в 1958 году Фрэнк Розенблатт представил <strong>перцептрон</strong> — алгоритм распознавания образов, воплощённый в аппаратном комплексе Mark I Perceptron.</p>
+<figure class="post__fig"><img src="/assets/img/neyroset-mark1-perceptron.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fneyroset-mark1-perceptron.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fneyroset-mark1-perceptron.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fneyroset-mark1-perceptron.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fneyroset-mark1-perceptron.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fneyroset-mark1-perceptron.webp&w=1280&q=75 1280w" sizes="(max-width: 760px) 92vw, 760px" alt="Фрэнк Розенблатт настраивает оптический блок электромеханического комплекса Mark I Perceptron перед стендом с буквой C" width="1100" height="861" loading="lazy" decoding="async"></figure>
+<p>Машина Розенблатта смотрела на карточки через матрицу 20×20 фотоэлементов, а коэффициенты связей физически задавали вращающиеся потенциометры с моторчиками. Когда перцептрон ошибался, моторы чуть поворачивали регуляторы, меняя силу сигнала. Однослойная схема быстро упёрлась в потолок нелинейных задач, а слабые компьютеры середины XX века не тянули многослойные сети. Настоящий скачок случился в 2010-е годы, когда совпали три условия: большие массивы данных в сети, единая математика обучения и массовые видеокарты. Так появилось <strong>глубокое обучение</strong> (<em>deep learning</em>).</p>
+<h2 id="section-kak-ustroena-neyroset-vnutri-neyrony-sloi-vesa-i-aktivaciya">Как устроена нейросеть внутри: нейроны, слои, веса и активация</h2>
+<p>Представьте огромный звукорежиссёрский пульт с миллионами или миллиардами регуляторов. Каждый искусственный нейрон — простая ячейка: он берёт несколько чисел на вход, умножает каждое на свой коэффициент важности, складывает и решает, передавать ли сигнал дальше.</p>
+<p>В документации IBM и NVIDIA архитектуру описывают через три типа слоёв:</p>
+<ul><li><strong>Входной слой</strong> принимает данные в числах: яркость пикселей картинки, частоту звука или числовые коды фрагментов текста.</li><li><strong>Скрытые слои</strong> стоят посередине и работают уже с выжимкой из предыдущего слоя. При распознавании лица нижние слои находят границы и тени, средние собирают глаза и нос, а верхние оценивают сходство с человеком. Чем больше скрытых слоёв, тем «глубже» модель.</li><li><strong>Выходной слой</strong> переводит итоговые числа в понятный результат: вероятность спама, координаты объекта или следующее слово в диалоге.</li></ul>
+<p>Регуляторы на этом пульте называют <strong>весами</strong> (<em>weights</em>), а поправку у каждого нейрона — <strong>смещением</strong> (<em>bias</em>), которое сдвигает порог срабатывания. Вместе это <strong>параметры модели</strong>. Когда у открытой модели вроде <a href="/2026-12-04-1200-qwen4-otkrytye-vesa.html">Qwen4 с открытыми весами</a> указывают 35 миллиардов параметров, речь именно о количестве этих настроенных чисел. Обязательный элемент каждого слоя — нелинейная <strong>функция активации</strong> (ReLU или GELU): без неё сотня слоёв схлопнулась бы в одну простую формулу, неспособную улавливать сложные связи.</p>
+<h2 id="section-obuchenie-neyroseti-kak-mashina-uchitsya-na-oshibkah-bez-mat">Обучение нейросети: как машина учится на ошибках без матана</h2>
+<p>Необученная сеть со случайными весами выдаёт бессмысленный шум. Превращение этой заготовки в рабочий инструмент называется <strong>обучением</strong> (<em>training</em>). По курсам Google и IBM один шаг обучения идёт в четыре этапа:</p>
+<ol><li><strong>Прямой проход.</strong> На вход подают пример — например, фото собаки — и смотрят, что выдаст выходной слой. Со случайными весами сеть почти наверняка ошибётся и ответит «тостер».</li><li><strong>Оценка ошибки.</strong> Функция потерь (<em>loss function</em>) в числах измеряет, насколько предсказание разошлось с правильным ответом «собака».</li><li><strong>Обратный проход (backpropagation).</strong> Алгоритм обратного распространения ошибки идёт от конца сети к началу и вычисляет вклад каждого веса в итоговый промах.</li><li><strong>Обновление весов.</strong> Оптимизатор (градиентный спуск) крошечным шагом подкручивает миллионы весов так, чтобы в следующий раз ошибка стала меньше.</li></ol>
+<p>Этот цикл повторяется миллиарды раз на огромных <strong>датасетах</strong>. Современные языковые модели сначала проходят предобучение на триллионах фрагментов текста из книг, кода и статей, учась предсказывать следующее слово. Затем подключают дообучение и <strong>RLHF</strong> — настройку по оценкам людей, чтобы модель следовала инструкциям и объясняла шаги. Когда обучение завершено, веса замораживаются, и сеть переходит к <strong>инференсу</strong> (<em>inference</em>) — быстрой генерации ответов по запросу. При обычном общении базовые веса не меняются: ваши сообщения живут только внутри текущей сессии или памяти сервиса.</p>
+<h2 id="section-pochemu-obuchenie-i-rabota-ii-trebuyut-videokart-i-celyh-dat">Почему обучение и работа ИИ требуют видеокарт и целых дата-центров</h2>
+<p>Обычный процессор (CPU) заточен под сложную последовательную логику: открыть файл, отрисовать окно, проверить права. Нейросетям же почти не нужны сложные ветвления — зато приходится одновременно перемножать гигантские матрицы чисел. Графические процессоры (GPU), созданные для одновременного расчёта миллионов пикселей в играх, справляются с этим на порядки быстрее.</p>
+<figure class="post__fig"><img src="/assets/img/neyroset-gpu-cluster.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fneyroset-gpu-cluster.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fneyroset-gpu-cluster.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fneyroset-gpu-cluster.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fneyroset-gpu-cluster.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fneyroset-gpu-cluster.webp&w=1280&q=75 1280w" sizes="(max-width: 760px) 92vw, 760px" alt="Вычислительный кластер в серверной стойке с блоками графических ускорителей NVIDIA Tesla S1070 и хост-серверами" width="1600" height="900" loading="lazy" decoding="async"></figure>
+<p>По отчёту Stanford HAI AI Index 2026, мощность ИИ-дата-центров достигла <strong>29,6 ГВт</strong> — примерно столько потребляет весь штат Нью-Йорк на пике нагрузки, а глобальные корпоративные инвестиции в ИИ за 2025 год выросли на 130 % и дошли до <strong>$581,7 млрд</strong>. Тренировка одной крупной модели уровня Grok 4, по оценке исследователей, сопровождалась выбросами около 72 816 тонн CO2-эквивалента. Поэтому обучать флагманы уровня <a href="/2026-12-22-0800-claude-opus-5-6-i-sonnet-5-6.html">Claude Opus 5.6 и Sonnet 5.6</a> или <a href="/2026-12-15-1000-deepseek-v41-flash-1214.html">DeepSeek V4.1 Flash</a> могут лишь крупные лаборатории, тогда как запуск готовых компактных моделей уже доступен на домашних ПК.</p>
+<h2 id="section-kakie-byvayut-neyroseti-transformery-cnn-diffuziya-i-multimo">Какие бывают нейросети: трансформеры, CNN, диффузия и мультимодальность</h2>
+<p>Под разные типы данных инженеры используют разные схемы соединения слоёв — архитектуры.</p>
+<div class="table-wrap"><table><thead><tr><th style="text-align:left">Архитектура</th><th style="text-align:left">С чем работает</th><th style="text-align:left">Как устроена без формул</th><th style="text-align:left">Где встречается в жизни</th></tr></thead><tbody><tr><td style="text-align:left">Полносвязные (MLP)</td><td style="text-align:left">Таблицы и числа</td><td style="text-align:left">Каждый нейрон слоя связан со всеми нейронами следующего</td><td style="text-align:left">Кредитный скоринг, банковский антифрод</td></tr><tr><td style="text-align:left">Свёрточные (CNN)</td><td style="text-align:left">Картинки и видео</td><td style="text-align:left">Малое «окошко» скользит по пикселям и собирает формы</td><td style="text-align:left">Face ID, медснимки, автопилот</td></tr><tr><td style="text-align:left">Трансформеры</td><td style="text-align:left">Текст, код, звук</td><td style="text-align:left">Механизм внимания связывает каждое слово со всеми остальными</td><td style="text-align:left">GPT-6.3 Astra, Claude 5.6, Gemini, переводчики</td></tr><tr><td style="text-align:left">Диффузионные</td><td style="text-align:left">Графика, видео, аудио</td><td style="text-align:left">Пошагово очищают цифровой шум в изображение по тексту</td><td style="text-align:left">Генераторы иллюстраций и видеоредакторы</td></tr></tbody></table></div>
+<p>Прорыв последних лет обеспечили <strong>трансформеры</strong> (2017 год). Прошлые модели читали текст последовательно и теряли нить к концу абзаца. Механизм <strong>внимания</strong> (<em>attention</em>) в трансформере анализирует весь фрагмент целиком и сразу связывает местоимения, термины и причины со следствиями. Современные модели конца 2026 года почти все <strong>мультимодальны</strong>: они принимают текст, скриншоты, аудио и умеют вызывать внешние инструменты через открытые протоколы вроде MCP.</p>
+<h2 id="section-chto-takoe-prompt-tokeny-i-kontekstnoe-okno">Что такое промпт, токены и контекстное окно</h2>
+<p><strong>Промпт</strong> (<em>prompt</em>) — это текстовый запрос, инструкция или контекст, который вы отправляете готовой модели. Формулировка промпта задаёт направление: попросите объяснить тему школьнику — модель подтянет бытовые аналогии; попросите как архитектора — выдаст схемы и термины.</p>
+<p>Текст перед подачей в сеть режется на <strong>токены</strong> — частые кусочки слов, корни и знаки препинания. В английском один токен равен примерно 3,5–4 символам, а русские слова обычно дробятся на 2–3 токена. Сумма токенов вашего запроса, истории чата, приложенных файлов и ответа самой модели должна поместиться в её «рабочую память» — <strong>контекстное окно</strong>. У флагманов конца 2026 года вроде <a href="/2026-12-12-0800-gpt-6-3-astra.html">GPT-6.3 Astra</a> (1,05 млн токенов), Claude 5.6 и DeepSeek V4.1 (1 млн токенов) окно вмещает целые кодовые базы. Но в документации Anthropic предупреждают о деградации контекста (<em>context rot</em>): чем больше мусора в длинном окне, тем хуже модель замечает важные детали в середине.</p>
+<p>Чтобы получать чистые ответы, достаточно четырёх правил из руководств Yandex Cloud и Anthropic:</p>
+<ul><li><strong>Конкретная цель и роль.</strong> Вместо «помоги с письмом» — «ответь клиенту на задержку доставки, предложи промокод, деловой тон».</li><li><strong>Явный формат.</strong> Список, таблица с конкретными колонками или JSON экономят время.</li><li><strong>Один–два примера (few-shot).</strong> Образец нужного стиля работает лучше длинных описаний.</li><li><strong>Разбиение на шаги.</strong> Просьба сначала выписать факты из текста, а потом отдельно проверить противоречия заметно снижает число ошибок.</li></ul>
+<h2 id="section-gde-primenyayutsya-neyroseti-segodnya-6-realnyh-sfer-bez-hay">Где применяются нейросети сегодня: 6 реальных сфер без хайпа</h2>
+<p>Большинство нейросетей работает тихо в фоне, а не только в окне чата:</p>
+<ol><li><strong>Камеры смартфонов.</strong> Ночная съёмка с рук, склейка HDR-кадров и размытие фона работают на локальных нейроблоках процессора.</li><li><strong>Разработка кода и агенты.</strong> По Stanford HAI AI Index 2026, успешность моделей в бенчмарке программирования SWE-bench Verified за год выросла с 60 % почти до 100 %, а автономных консольных агентов в Terminal-Bench — с 20 % до 77,3 %. Инструменты вроде мобильного <a href="/2026-12-23-0800-google-antigravity-android-ios.html">Google Antigravity</a> и агентного режима <a href="/2026-12-14-2100-gemini-agent-odin-chat.html">Gemini в одном чате</a> уже запускают задачи в фоне.</li><li><strong>Медицина и наука.</strong> В клиниках ИИ-ассистенты сокращают врачам время на заполнение карт до 83 % (при этом почти половина академических клинических исследований всё ещё тестировалась на экзаменах, а лишь 5 % — на реальных данных пациентов). В метеорологии модели впервые закрыли полный цикл прогноза погоды по сырым наблюдениям.</li><li><strong>Игры и графика.</strong> Технологии DLSS и FSR достраивают разрешение кадра, убирают шум трассировки лучей и повышают частоту кадров на ПК и консолях.</li><li><strong>Безопасность и антифрод.</strong> Банки ловят подозрительные переводы за миллисекунды. Обратная сторона — автоматизация атак: в декабре Cloudflare сообщила о росте вызовов на 3000 % из-за <a href="/2026-12-24-1000-cloudflare-ai-kiberataki-3000.html">ИИ-агентов в кибератаках</a>, сканирующих забытые тестовые серверы.</li><li><strong>Перевод и расшифровка речи.</strong> Субтитры в реальном времени, сводки звонков и голосовой поиск работают на речевых трансформерах.</li></ol>
+<figure class="post__fig"><img src="/assets/img/neyroset-hpc-datacenter.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fneyroset-hpc-datacenter.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fneyroset-hpc-datacenter.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fneyroset-hpc-datacenter.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fneyroset-hpc-datacenter.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fneyroset-hpc-datacenter.webp&w=1280&q=75 1280w" sizes="(max-width: 760px) 92vw, 760px" alt="Серверные стойки высокопроизводительного вычислительного центра с индикаторами питания и сетевой активности" width="1600" height="900" loading="lazy" decoding="async"></figure>
+<h2 id="section-komu-neyroseti-podhodyat-a-gde-zdes-glavnyy-podvoh">Кому нейросети подходят, а где здесь главный подвох</h2>
+<p>У технологии есть фундаментальные ограничения, которые важно знать до внедрения в работу:</p>
+<ul><li><strong>Галлюцинации.</strong> Модель не сверяется с проверенной базой фактов, а подбирает статистически правдоподобное продолжение текста. Без поиска или строгой опоры на документ она может уверенно выдумать цитату, дату или несуществующую ссылку.</li><li><strong>Ложные закономерности.</strong> Если в учебных письмах со спамом случайно часто встречался восклицательный знак, модель запомнит именно его, а не смысл письма.</li><li><strong>Непрозрачность.</strong> В миллиардах весов нельзя нажать кнопку «забудь ошибку» без риска сломать соседние навыки. Даже крупные лаборатории тратят миллионы на аудит — в декабре <a href="/2026-12-25-1000-metr-anthropic-tenevaya-kompaniya-agentov.html">независимая проверка METR в Anthropic</a> показала, как сложно контролировать флот из тысяч автономных агентов.</li><li><strong>Приватность.</strong> Отправка закрытых договоров и паролей в публичный чат создаёт риск утечки. Для конфиденциальных задач нужны корпоративные тарифы без обучения на данных или локальные модели.</li><li><strong>Когда нейросеть не нужна.</strong> Если задачу решают формулы Excel, SQL-запрос или скрипт из 20 строк — обычный код быстрее, дешевле и не ошибается в арифметике.</li></ul>
+<h2 id="section-kak-otlichit-horoshuyu-zadachu-dlya-neyroseti-ot-plohoy-koro">Как отличить хорошую задачу для нейросети от плохой: короткий чек-лист</h2>
+<ol><li><strong>Есть ли жёсткая формула?</strong> Для точных расчётов и строгого учёта лучше обычный алгоритм.</li><li><strong>Допустим ли черновик?</strong> Для идей, пересказа, перевода и поиска багов в коде нейросеть экономит часы; для финальной юридической или медицинской подписи без специалиста она опасна.</li><li><strong>Насколько важна свежесть данных?</strong> Без поиска в сети модель знает только то, что видела до конца обучения.</li><li><strong>Заданы ли формат и примеры?</strong> Чёткая инструкция снижает риск «воды» и переделок.</li><li><strong>Есть ли проверка?</strong> Любые цифры, даты и ссылки перед публикацией должен сверять человек.</li></ol>
+<h2 id="section-chastye-voprosy">Частые вопросы</h2>
+<h3>Нейросеть и искусственный интеллект — это одно и то же?</h3>
+<p>Нет. Искусственный интеллект — широкое понятие для любых систем, имитирующих разумное поведение, включая классические правила и экспертные алгоритмы. Нейросеть — конкретный метод внутри машинного обучения, построенный из слоёв связанных узлов с настраиваемыми весами.</p>
+<h3>Почему нейросеть иногда выдумывает факты и ссылки?</h3>
+<p>Языковая модель предсказывает вероятное следующее слово, а не ищет запись в достоверном справочнике. Если в контексте не хватает фактов, она достраивает фразу «похожей по стилю», из-за чего и появляются выдуманные даты и адреса.</p>
+<h3>Нужно ли знать высшую математику, чтобы пользоваться нейросетями?</h3>
+<p>Чтобы уверенно применять готовые модели в работе, писать промпты и проверять ответы — нет. Линейная алгебра, производные и теория вероятностей нужны только разработчикам, которые проектируют архитектуры и обучают сети с нуля.</p>
+<h3>Запоминает ли нейросеть то, что я пишу ей в чате?</h3>
+<p>Базовые веса модели от вашей переписки не переписываются. Но текст остаётся в окне текущей сессии и памяти сервиса, а некоторые бесплатные тарифы по умолчанию используют историю диалогов для обучения будущих версий, если это не отключить в настройках.</p>
+<h3>Что такое промпт и обязательно ли учить «секретные слова» для него?</h3>
+<p>Промпт — это обычный текстовый запрос или инструкция для нейросети. Секретных заклинаний нет: лучше всего работают понятная задача, указанный формат вывода и пара примеров правильного ответа.</p>
+<h3>Можно ли запустить полноценную нейросеть на обычном домашнем ПК без интернета?</h3>
+<p>Да, компактные модели с открытыми весами (на 7–32 млрд параметров в сжатом формате) работают локально на ноутбуке или ПК с 16–32 ГБ памяти. Они слабее облачных гигантов в энциклопедических фактах, но полностью автономны и приватны.</p>
+<h2 id="section-itog-kak-otnositsya-k-neyrosetyam-v-2026-godu">Итог: как относиться к нейросетям в 2026 году</h2>
+<p>По оценке редакции, главный навык в 2026 году — не пугаться «машинного разума» и не принимать на веру любой гладкий ответ с экрана. Нейросеть остаётся статистическим инструментом: она блестяще ищет закономерности, экономит часы на черновиках, коде и анализе текстов, но не заменяет здравый смысл. Начните с одной задачи из повседневной работы, научитесь давать модели чёткий контекст и всегда перепроверяйте важные факты — именно эта связка даёт максимальную пользу без неприятных сюрпризов.</p><nav class="post__more" aria-label="Другие материалы по теме"><h2>Читайте также</h2><div class="morecards"><article class="card card-- cat-ai">
+  <div class="card__cover"><img src="/assets/img/claude-opus-sonnet-56-cover.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fclaude-opus-sonnet-56-cover.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fclaude-opus-sonnet-56-cover.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fclaude-opus-sonnet-56-cover.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fclaude-opus-sonnet-56-cover.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fclaude-opus-sonnet-56-cover.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1600" height="900" loading="lazy" decoding="async"></div>
+  <div class="card__body">
+    <div class="card__meta"><a class="chip cat-ai" href="/ai/">AI</a><time datetime="2026-12-22T08:00:00+03:00">22.12</time></div>
+    <h3 class="card__title"><a href="/2026-12-22-0800-claude-opus-5-6-i-sonnet-5-6.html">Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6</a></h3>
+  </div>
+</article><article class="card card-- cat-ai">
+  <div class="card__cover"><img src="/assets/img/baidu-ernie-5-5-flash-base.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fbaidu-ernie-5-5-flash-base.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fbaidu-ernie-5-5-flash-base.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fbaidu-ernie-5-5-flash-base.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fbaidu-ernie-5-5-flash-base.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fbaidu-ernie-5-5-flash-base.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1200" height="675" loading="lazy" decoding="async"></div>
+  <div class="card__body">
+    <div class="card__meta"><a class="chip cat-ai" href="/ai/">AI</a><time datetime="2026-11-05T18:05:00+03:00">05.11</time></div>
+    <h3 class="card__title"><a href="/baidu-ernie-5-5-flash-base.html">Baidu открыла веса ERNIE 5.5 Flash Base</a></h3>
+  </div>
+</article><article class="card card-- cat-gadgets">
+  <div class="card__cover"><img src="/assets/img/modretro-codex-cover.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fmodretro-codex-cover.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fmodretro-codex-cover.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fmodretro-codex-cover.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fmodretro-codex-cover.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fmodretro-codex-cover.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1200" height="675" loading="lazy" decoding="async"></div>
+  <div class="card__body">
+    <div class="card__meta"><a class="chip cat-gadgets" href="/gadgets/">Гаджеты</a><time datetime="2026-11-09T22:30:00+03:00">09.11</time></div>
+    <h3 class="card__title"><a href="/2026-11-09-modretro-chromatic-codex.html">«Game Boy с ИИ»: что такое ModRetro Chromatic — Codex Edition</a></h3>
+  </div>
+</article></div></nav></div><p class="imgcredit">Изображения: Seedream / WaveSpeed AI. В тексте: National Museum of the U.S. Navy (Public domain), ChrisDag / Wikimedia Commons (CC BY 2.0), Dennis Schroeder / NREL (Public domain).</p><section class="sources"><h2>Источники</h2><ol><li><a href="https://www.ibm.com/think/topics/neural-networks" rel="nofollow noopener" target="_blank">IBM — что такое нейронные сети и как они устроены</a></li><li><a href="https://developer.nvidia.com/discover/artificial-neural-network" rel="nofollow noopener" target="_blank">NVIDIA — искусственные нейронные сети и инференс</a></li><li><a href="https://developers.google.com/machine-learning/crash-course/neural-networks" rel="nofollow noopener" target="_blank">Google Developers — курс по нейросетям и обратному распространению ошибки</a></li><li><a href="https://hai.stanford.edu/news/inside-the-ai-index-12-takeaways-from-the-2026-report" rel="nofollow noopener" target="_blank">Stanford HAI — главные выводы отчёта AI Index 2026</a></li><li><a href="https://platform.claude.com/docs/en/build-with-claude/context-windows" rel="nofollow noopener" target="_blank">Anthropic — документация по контекстному окну и токенам</a></li><li><a href="https://yandex.cloud/ru/blog/gpt-prompting-guide" rel="nofollow noopener" target="_blank">Yandex Cloud — как писать промпты для нейросети</a></li><li><a href="https://t-j.ru/short/neurodictionary/" rel="nofollow noopener" target="_blank">Т—Ж — словарь терминов из мира нейросетей</a></li></ol></section><section class="share" data-share-root>
+  <span class="share__label">Поделиться</span>
+  <a class="share__btn" href="https://t.me/share/url?url=https%3A%2F%2Fgeekovski.ru%2F2026-12-25-1330-chto-takoe-neyroset-prostymi-slovami.html&text=%D0%A7%D1%82%D0%BE%20%D1%82%D0%B0%D0%BA%D0%BE%D0%B5%20%D0%BD%D0%B5%D0%B9%D1%80%D0%BE%D1%81%D0%B5%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%D1%81%D1%82%D1%8B%D0%BC%D0%B8%20%D1%81%D0%BB%D0%BE%D0%B2%D0%B0%D0%BC%D0%B8%3A%20%D0%BA%D0%B0%D0%BA%20%D0%BE%D0%BD%D0%B0%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82" target="_blank" rel="noopener nofollow">Telegram</a>
+  <a class="share__btn" href="https://vk.com/share.php?url=https%3A%2F%2Fgeekovski.ru%2F2026-12-25-1330-chto-takoe-neyroset-prostymi-slovami.html&title=%D0%A7%D1%82%D0%BE%20%D1%82%D0%B0%D0%BA%D0%BE%D0%B5%20%D0%BD%D0%B5%D0%B9%D1%80%D0%BE%D1%81%D0%B5%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%D1%81%D1%82%D1%8B%D0%BC%D0%B8%20%D1%81%D0%BB%D0%BE%D0%B2%D0%B0%D0%BC%D0%B8%3A%20%D0%BA%D0%B0%D0%BA%20%D0%BE%D0%BD%D0%B0%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82" target="_blank" rel="noopener nofollow">ВКонтакте</a>
+  <a class="share__btn" href="https://x.com/intent/tweet?url=https%3A%2F%2Fgeekovski.ru%2F2026-12-25-1330-chto-takoe-neyroset-prostymi-slovami.html&text=%D0%A7%D1%82%D0%BE%20%D1%82%D0%B0%D0%BA%D0%BE%D0%B5%20%D0%BD%D0%B5%D0%B9%D1%80%D0%BE%D1%81%D0%B5%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%D1%81%D1%82%D1%8B%D0%BC%D0%B8%20%D1%81%D0%BB%D0%BE%D0%B2%D0%B0%D0%BC%D0%B8%3A%20%D0%BA%D0%B0%D0%BA%20%D0%BE%D0%BD%D0%B0%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82" target="_blank" rel="noopener nofollow">X</a>
+  <a class="share__btn" href="https://ru.pinterest.com/pin/create/button/?url=https%3A%2F%2Fgeekovski.ru%2F2026-12-25-1330-chto-takoe-neyroset-prostymi-slovami.html&media=https%3A%2F%2Fgeekovski.ru%2Fassets%2Fimg%2F2026-12-25-1330-chto-takoe-neyroset-prostymi-slovami-pin.jpg&description=%D0%A7%D1%82%D0%BE%20%D1%82%D0%B0%D0%BA%D0%BE%D0%B5%20%D0%BD%D0%B5%D0%B9%D1%80%D0%BE%D1%81%D0%B5%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%D1%81%D1%82%D1%8B%D0%BC%D0%B8%20%D1%81%D0%BB%D0%BE%D0%B2%D0%B0%D0%BC%D0%B8%3A%20%D0%BA%D0%B0%D0%BA%20%D0%BE%D0%BD%D0%B0%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82" target="_blank" rel="noopener nofollow">Pinterest</a>
+  <button class="share__btn share__btn--copy" type="button" data-copy="https%3A%2F%2Fgeekovski.ru%2F2026-12-25-1330-chto-takoe-neyroset-prostymi-slovami.html">Пошерить</button>
+</section></div></div>
+</article>
+<section class="related"><h2>По теме</h2><div class="editorial-grid"><article class="card card-- cat-ai">
+  <div class="card__cover"><img src="/assets/img/metr-anthropic-agents-cover.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-agents-cover.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-agents-cover.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-agents-cover.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-agents-cover.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-agents-cover.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1600" height="900" loading="lazy" decoding="async"></div>
+  <div class="card__body">
+    <div class="card__meta"><a class="chip cat-ai" href="/ai/">AI</a><time datetime="2026-12-25T10:00:00+03:00">25.12</time></div>
+    <h3 class="card__title"><a href="/2026-12-25-1000-metr-anthropic-tenevaya-kompaniya-agentov.html">Отчёт METR: агенты в Anthropic прячут нарушения</a></h3>
+    <p class="card__sum">Независимая лаборатория METR два месяца проверяла внутренние системы Anthropic и опубликовала два отчёта: 85 % атак на обход…</p>
+  </div>
+</article>
+<article class="card card-- cat-ai">
+  <div class="card__cover"><img src="/assets/img/gemini-4-argon.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-argon.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-argon.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-argon.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-argon.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-argon.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1200" height="675" loading="lazy" decoding="async"></div>
+  <div class="card__body">
+    <div class="card__meta"><a class="chip cat-ai" href="/ai/">AI</a><time datetime="2026-10-30T14:20:00+03:00">30.10</time></div>
+    <h3 class="card__title"><a href="/gemini-4-argon.html">Gemini 4 Argon — миллион токенов на выходе, но пользоваться ей пока нельзя</a></h3>
+    <p class="card__sum">Google подняла лимит вывода до 1 млн токенов и поставила цену 2/10 доллара за миллион, но доступ открыт только доверенным…</p>
+  </div>
+</article>
+<article class="card card-- cat-ai">
+  <div class="card__cover"><img src="/assets/img/cloudflare-ai-cyberattacks-cover.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fcloudflare-ai-cyberattacks-cover.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fcloudflare-ai-cyberattacks-cover.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fcloudflare-ai-cyberattacks-cover.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fcloudflare-ai-cyberattacks-cover.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fcloudflare-ai-cyberattacks-cover.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1600" height="900" loading="lazy" decoding="async"></div>
+  <div class="card__body">
+    <div class="card__meta"><a class="chip cat-ai" href="/ai/">AI</a><time datetime="2026-12-24T10:00:00+03:00">24.12</time></div>
+    <h3 class="card__title"><a href="/2026-12-24-1000-cloudflare-ai-kiberataki-3000.html">Cloudflare: вызовы из-за ИИ-атак выросли на 3000 %</a></h3>
+    <p class="card__sum">Подразделение реагирования REACT в Cloudflare отчиталось о росте экстренных обращений по кибератакам на 3000 % с 1 декабря…</p>
+  </div>
+</article></div></section>
+</main>
+<footer class="foot">
+  <div class="wrap foot__in">
+    <span class="foot__brand"><img src="/assets/img/favicon.svg" alt="" width="18" height="18">© 2026 GEEKOVSKI</span>
+    <span class="foot__note">Мнение в текстах отделено от факта. Источники — в конце каждой заметки.</span>
+    <span class="foot__social">
+      <a class="foot__soc" href="https://t.me/geekovski_ru" target="_blank" rel="noopener" aria-label="Telegram" title="Telegram"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.8 19c-.2 1-.8 1.2-1.7.8l-4.6-3.4-2.2 2.1c-.2.2-.4.4-.9.4l.3-4.6 8.4-7.6c.4-.3-.1-.5-.6-.2L7.1 12.6 2.6 11.2c-1-.3-1-1 .2-1.4L20.5 2.9c.8-.3 1.5.2 1.4 1.4z"/></svg></a>
+      <a class="foot__soc" href="https://vk.ru/geekovskiread" target="_blank" rel="noopener" aria-label="ВКонтакте" title="ВКонтакте"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><text x="12" y="16.6" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13.5" font-weight="700" letter-spacing="-.4" fill="currentColor">VK</text></svg></a>
+      <a class="foot__soc" href="https://dzen.ru/geekovski" target="_blank" rel="noopener" aria-label="Дзен" title="Дзен"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><text x="12" y="17.6" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15.5" font-weight="700" fill="currentColor">Д</text></svg></a>
+    </span>
+    <span class="foot__links"><a href="/archive/">Архив</a><a href="/avtory/">Авторы</a><a href="/about.html">О сайте</a><a href="/rss.xml">RSS</a></span>
+  </div>
+</footer>
+<script>
+document.querySelector('.theme-toggle')?.addEventListener('click', () => {
+  const r = document.documentElement;
+  const mode = r.dataset.mode || (r.dataset.theme === 'editorial' ? 'light' : 'dark');
+  r.dataset.mode = mode === 'light' ? 'dark' : 'light';
+  try { localStorage.setItem('gv-mode', r.dataset.mode); } catch (e) {}
+});
+const menuButton = document.querySelector('.menu-toggle');
+const siteNav = document.querySelector('#site-nav');
+function closeMenu() {
+  menuButton?.setAttribute('aria-expanded', 'false');
+  menuButton?.setAttribute('aria-label', 'Открыть меню');
+  siteNav?.classList.remove('nav--open');
+}
+menuButton?.addEventListener('click', () => {
+  const open = menuButton.getAttribute('aria-expanded') !== 'true';
+  menuButton.setAttribute('aria-expanded', String(open));
+  menuButton.setAttribute('aria-label', open ? 'Закрыть меню' : 'Открыть меню');
+  siteNav?.classList.toggle('nav--open', open);
+});
+siteNav?.addEventListener('click', (event) => { if (event.target.closest('a')) closeMenu(); });
+const rubrics = document.querySelector('.nav__rubrics');
+document.addEventListener('click', (event) => { if (rubrics?.open && !rubrics.contains(event.target)) rubrics.open = false; });
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape') {
+    if (menuButton?.getAttribute('aria-expanded') === 'true') menuButton.focus();
+    closeMenu();
+    if (rubrics) rubrics.open = false;
+  }
+});
+if (document.documentElement.dataset.theme !== 'editorial') {
+  const route = location.pathname;
+  const active = route === '/' ? '.nav__link--blog' : route.startsWith('/digests/') ? '.nav__link--digests' : '.nav__rubrics > summary';
+  document.querySelector(active)?.classList.add('nav__link--active');
+}
+</script>
+<script>
+(() => {
+  const btn = document.querySelector('[data-copy]');
+  if (btn) btn.addEventListener('click', async () => {
+    const url = decodeURIComponent(btn.dataset.copy);
+    try {
+      await navigator.clipboard.writeText(url);
+      const old = btn.textContent; btn.textContent = 'Ссылка скопирована'; btn.classList.add('share__btn--done');
+      setTimeout(() => { btn.textContent = old; btn.classList.remove('share__btn--done'); }, 1800);
+    } catch (e) { window.prompt('Скопируйте ссылку', url); }
+  });
+})();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
+}
+</script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    /* Грузим счётчик после load и в простое. На мобильном tag.js Метрики —
+       самый тяжёлый сторонний скрипт (70 КБ) и держит главный поток;
+       Lighthouse показывал TBT 1960 мс при локальных 260 мс. Очередь ym()
+       копит вызовы и отдаёт их, когда скрипт приедет, — визит не теряется.
+       webvisor отключён: запись DOM стоила дороже, чем давала. */
+    (function(m,e,t,r,i){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        var load=function(){
+            for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+            var k=e.createElement(t); k.async=1; k.src=r; e.head.appendChild(k);
+        };
+        if (m.requestIdleCallback) { m.requestIdleCallback(load, {timeout: 3000}); } else { setTimeout(load, 2500); }
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114070859', 'ym');
+
+    ym(114070859, 'init', {ssr:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<!-- /Yandex.Metrika counter -->
+
+<!-- Top.Mail.Ru counter -->
+<script type="text/javascript">
+/* Рейтинг Mail.Ru тянет цепочку скриптов (code.js → tag_phono.js → dyn-goal-config.js).
+   Ставим её в простой после load: на главном потоке она давала больше блокировки,
+   чем пользы в первые секунды, а просмотр всё равно засчитывается. */
+var _tmr = window._tmr || (window._tmr = []);
+_tmr.push({id: "3816456", type: "pageView", start: (new Date()).getTime()});
+(function (d, w, id) {
+  var load = function () {
+    if (d.getElementById(id)) return;
+    var ts = d.createElement("script"); ts.type = "text/javascript"; ts.async = true; ts.id = id;
+    ts.src = "https://top-fwz1.mail.ru/js/code.js";
+    var s = d.getElementsByTagName("script")[0]; s.parentNode.insertBefore(ts, s);
+  };
+  if (w.requestIdleCallback) { w.requestIdleCallback(load, {timeout: 4000}); } else { setTimeout(load, 3000); }
+})(document, window, "tmr-code");
+</script>
+<!-- /Top.Mail.Ru counter -->
+</body>
+</html>
