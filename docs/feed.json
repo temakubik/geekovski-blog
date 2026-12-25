@@ -8,6 +8,44 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-25-1800-ii-malvar-brotato-steam-workshop-vimms-lair.html",
+   "url": "https://geekovski.ru/2026-12-25-1800-ii-malvar-brotato-steam-workshop-vimms-lair.html",
+   "title": "ИИ-малварь закрыла мастерскую Brotato и Vimm’s Lair",
+   "summary": "Мастерскую Brotato в Steam временно закрыли из-за потока вредоносных модов с .dll, а 29-летний архив ретро-ROM Vimm’s Lair отключил загрузки после атаки ИИ-агента PentestCode. Разбираем заявление Evil Empire и технический отчёт Censys.",
+   "date_published": "2026-12-25T18:00:00+03:00",
+   "date_modified": "2026-12-25T18:00:00+03:00",
+   "tags": [
+    "PC-игры"
+   ],
+   "image": "https://geekovski.ru/assets/img/ii-malvar-brotato-steam-workshop-vimms-lair.jpg",
+   "_sources": [
+    {
+     "name": "Steam News (Evil Empire) — обращение о приостановке Steam Workshop для Brotato",
+     "url": "https://store.steampowered.com/news/app/1942280/view/759583093144160597"
+    },
+    {
+     "name": "Censys — технический отчёт Agentic Offensive Framework: Game Download Malware",
+     "url": "https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/"
+    },
+    {
+     "name": "Vimm's Lair — сообщение модератора sks316 об атаке",
+     "url": "https://vimm.net/bbs?Post=40784"
+    },
+    {
+     "name": "Vimm's Lair — предупреждение о типе вредоносной программы",
+     "url": "https://vimm.net/bbs?Post=39773"
+    },
+    {
+     "name": "PC Gamer (via Yahoo Tech) — разбор блокировки мастерской Brotato",
+     "url": "https://tech.yahoo.com/gaming/articles/brotato-suspends-steam-workshop-support-194839088.html"
+    },
+    {
+     "name": "Steam — страница Brotato",
+     "url": "https://store.steampowered.com/app/1942280/Brotato/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-25-1500-nintendo-pokupaet-pux-corporation.html",
    "url": "https://geekovski.ru/2026-12-25-1500-nintendo-pokupaet-pux-corporation.html",
    "title": "Nintendo берёт под контроль разработчика PUX",
