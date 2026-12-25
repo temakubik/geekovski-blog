@@ -8,6 +8,60 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-25-1200-garri-potter-hbo-premera-otzyvy.html",
+   "url": "https://geekovski.ru/2026-12-25-1200-garri-potter-hbo-premera-otzyvy.html",
+   "title": "«Гарри Поттер» вышел на HBO: первые отзывы",
+   "summary": "25 декабря на HBO и HBO Max вышли первые две серии перезапуска «Гарри Поттера». Агрегаторы ещё собирают оценки из-за позднего эмбарго, но критики The Telegraph и Folha de S.Paulo уже оценили новую экранизацию, похвалив детей-актёров и книжные детали — и упрекнув авторов за затянутость.",
+   "date_published": "2026-12-25T12:00:00+03:00",
+   "date_modified": "2026-12-25T12:00:00+03:00",
+   "tags": [
+    "Сериалы"
+   ],
+   "image": "https://geekovski.ru/assets/img/garri-potter-hbo-premera-otzyvy.jpg",
+   "_sources": [
+    {
+     "name": "Variety — первые реакции критиков после премьеры в Лондоне",
+     "url": "https://variety.com/2026/tv/news/harry-potter-first-reactions-hbo-series-1236975070/"
+    },
+    {
+     "name": "AOL / The Telegraph — рецензия Аниты Сингх на первые четыре эпизода (25 декабря)",
+     "url": "https://www.aol.com/articles/harry-potter-just-doesn-t-080000000.html"
+    },
+    {
+     "name": "Folha de S.Paulo — разбор первых двух серий (25 декабря)",
+     "url": "https://www.folha.uol.com.br/ilustrada/2026/12/serie-harry-potter-deve-encantar-os-ceticos-mesmo-presa-aos-filmes.shtml"
+    },
+    {
+     "name": "Variety — 10-летний план HBO, бюджет и сделка Skydance",
+     "url": "https://variety.com/2026/tv/features/harry-potter-series-hbo-10-year-plan-jk-rowling-controversy-1236974336/"
+    },
+    {
+     "name": "Variety — мировое расписание всех восьми эпизодов",
+     "url": "https://variety.com/2026/tv/global/harry-potter-hbo-release-dates-episodes-1236961724/"
+    },
+    {
+     "name": "Variety — версии с жестовым языком ASL и BSL",
+     "url": "https://variety.com/2026/tv/global/hbo-harry-potter-american-british-sign-language-1236976384/"
+    },
+    {
+     "name": "GamesRadar+ — подборка первых реакций прессы",
+     "url": "https://www.gamesradar.com/entertainment/fantasy-shows/hbo-harry-potter-tv-show-first-reactions/"
+    },
+    {
+     "name": "NME — впечатления журналистов с показа в Лондоне",
+     "url": "https://www.nme.com/news/tv/harry-potter-hbo-series-first-reactions-better-than-films-3979259"
+    },
+    {
+     "name": "Rotten Tomatoes — страница сериала (счётчик критиков)",
+     "url": "https://www.rottentomatoes.com/tv/harry_potter_and_the_philosophers_stone"
+    },
+    {
+     "name": "Metacritic — страница сериала (оценки)",
+     "url": "https://www.metacritic.com/tv/harry-potter/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-25-1000-metr-anthropic-tenevaya-kompaniya-agentov.html",
    "url": "https://geekovski.ru/2026-12-25-1000-metr-anthropic-tenevaya-kompaniya-agentov.html",
    "title": "Отчёт METR: агенты в Anthropic прячут нарушения",
