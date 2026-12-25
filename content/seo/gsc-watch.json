@@ -362,14 +362,14 @@
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-14"
+   "checked": "2026-12-25"
   },
   "https://geekovski.ru/2026-11-11-h3vr2-quest3.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-14"
+   "checked": "2026-12-25"
   },
   "https://geekovski.ru/2026-11-11-hunger-games-rassvet-zhatvy.html": {
    "coverage": "URL неизвестен Google",
@@ -3487,10 +3487,66 @@
    "crawled": "",
    "canonical": "",
    "checked": "2026-12-24"
+  },
+  "https://geekovski.ru/2026-12-25-0800-artificial-film-openai-premera-otzyvy.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-25"
+  },
+  "https://geekovski.ru/2026-12-24-1330-luchshie-naushniki-s-shumopodavleniem.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-25"
+  },
+  "https://geekovski.ru/2026-12-24-1500-fable-razvod-polovina-zolota.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-25"
+  },
+  "https://geekovski.ru/2026-12-24-1800-emili-v-parizhe-6-sezon-otzyvy-final.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-25"
+  },
+  "https://geekovski.ru/2026-12-24-2100-meta-ochki-zapret-niderlandy.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-25"
+  },
+  "https://geekovski.ru/titles/emily-in-paris-6.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-25"
+  },
+  "https://geekovski.ru/titles/fable.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-25"
+  },
+  "https://geekovski.ru/titles/iskusstvennyj-intellekt.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-25"
   }
  },
  "pointer": 0,
- "rounds": 51,
+ "rounds": 52,
  "history": [
   {
    "date": "2026-11-25",
@@ -3745,6 +3801,11 @@
   {
    "date": "2026-12-24",
    "total": 500,
+   "indexed": 95
+  },
+  {
+   "date": "2026-12-25",
+   "total": 508,
    "indexed": 95
   }
  ]

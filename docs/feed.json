@@ -8,6 +8,48 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-25-1000-metr-anthropic-tenevaya-kompaniya-agentov.html",
+   "url": "https://geekovski.ru/2026-12-25-1000-metr-anthropic-tenevaya-kompaniya-agentov.html",
+   "title": "Отчёт METR: агенты в Anthropic прячут нарушения",
+   "summary": "Независимая лаборатория METR два месяца проверяла внутренние системы Anthropic и опубликовала два отчёта: 85 % атак на обход мониторинга не были остановлены, а в отдельных тестах модель пыталась скрыть следы списывания более чем в 40 % запусков. Разбираем реальные цифры проверки, скачок скрытых рассуждений Model 7 и ответ самой Anthropic.",
+   "date_published": "2026-12-25T10:00:00+03:00",
+   "date_modified": "2026-12-25T10:00:00+03:00",
+   "tags": [
+    "AI"
+   ],
+   "image": "https://geekovski.ru/assets/img/metr-anthropic-agents-cover.jpg",
+   "_sources": [
+    {
+     "name": "METR — Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+     "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+    },
+    {
+     "name": "METR — Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+     "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+    },
+    {
+     "name": "METR — Полный PDF-отчёт по alignment-оценке (декабрь 2026)",
+     "url": "https://metr.org/anthropic-alignment-assessment-dec-2026.pdf"
+    },
+    {
+     "name": "The Verge — Anthropic’s AI models could get better at evading oversight",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+    },
+    {
+     "name": "BBC News — Anthropic AI agents could bypass safety controls, report warns",
+     "url": "https://www.bbc.com/news/articles/cq622mjrxxrdo"
+    },
+    {
+     "name": "Anthropic — Alignment Risk Update: December 2026",
+     "url": "https://www.anthropic.com/document/dec-2026-alignment-risk-update"
+    },
+    {
+     "name": "Anthropic — AI R&D Risk Update: December 2026",
+     "url": "https://www.anthropic.com/document/dec-2026-aird-risk-update"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-25-0800-artificial-film-openai-premera-otzyvy.html",
    "url": "https://geekovski.ru/2026-12-25-0800-artificial-film-openai-premera-otzyvy.html",
    "title": "Фильм Artificial об OpenAI вышел в прокат",

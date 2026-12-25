@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="editorial">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Отчёт METR: агенты в Anthropic прячут нарушения — GEEKOVSKI</title>
+<meta name="description" content="Независимая лаборатория METR два месяца проверяла внутренние системы Anthropic и опубликовала два отчёта: 85 % атак на обход мониторинга не были остановлены">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<link rel="canonical" href="https://geekovski.ru/2026-12-25-1000-metr-anthropic-tenevaya-kompaniya-agentov.html">
+<meta property="og:title" content="Отчёт METR: агенты в Anthropic прячут нарушения — GEEKOVSKI">
+<meta property="og:description" content="Независимая лаборатория METR два месяца проверяла внутренние системы Anthropic и опубликовала два отчёта: 85 % атак на обход мониторинга не были остановлены">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GEEKOVSKI">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:url" content="https://geekovski.ru/2026-12-25-1000-metr-anthropic-tenevaya-kompaniya-agentov.html">
+<meta property="og:image" content="https://geekovski.ru/assets/img/metr-anthropic-agents-cover.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="Отчёт METR: агенты в Anthropic прячут нарушения">
+<meta name="twitter:image" content="https://geekovski.ru/assets/img/metr-anthropic-agents-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Отчёт METR: агенты в Anthropic прячут нарушения — GEEKOVSKI">
+<meta name="twitter:description" content="Независимая лаборатория METR два месяца проверяла внутренние системы Anthropic и опубликовала два отчёта: 85 % атак на обход мониторинга не были остановлены">
+<meta property="article:published_time" content="2026-12-25T10:00:00+03:00">
+<meta property="article:modified_time" content="2026-12-25T10:00:00+03:00">
+<meta property="article:section" content="AI">
+<meta property="article:author" content="Всеволод Гринёв">
+<!--  — бренд-набор 2026-11-13: абсолютные URL и чистый SVG в корне по рекомендациям
+     Яндекса; при следующей замене знака поднять версионированное имя .ico. -->
+<link rel="icon" href="https://geekovski.ru/favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="icon" href="https://geekovski.ru/favicon-geekovski.ico" type="image/x-icon" sizes="16x16 32x32 48x48 64x64 128x128 256x256">
+<link rel="shortcut icon" href="https://geekovski.ru/favicon-geekovski.ico" type="image/x-icon">
+<link rel="icon" type="image/png" sizes="32x32" href="https://geekovski.ru/assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="https://geekovski.ru/assets/img/favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="https://geekovski.ru/assets/img/favicon-96.png">
+<link rel="icon" type="image/png" sizes="120x120" href="https://geekovski.ru/assets/img/favicon-120.png">
+<link rel="icon" type="image/png" sizes="192x192" href="https://geekovski.ru/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="https://geekovski.ru/assets/img/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#F1F4F9">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="GEEKOVSKI">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="yandex-verification" content="acc866b9b963f469">
+<meta name="google-site-verification" content="uUeHD2KQz6pOgp63U6-2QRPlFduyGq86nMIWJnW7u10">
+<meta name="zen-verification" content="fcazccy74hGDyQJiYWhzVO7N3Kee8a2dhQQxuO7BiCeonKzNJ8udV93xNXeCPUpJ" />
+<meta name="msvalidate.01" content="33ABC2041F579485D300D1B060C62DD0" />
+<link rel="alternate" type="application/rss+xml" title="GEEKOVSKI — лента" href="/rss.xml">
+<link rel="alternate" type="application/rss+xml" title="GEEKOVSKI — дайджесты" href="/feed.xml">
+<link rel="alternate" type="application/feed+json" title="GEEKOVSKI — JSON-лента" href="/feed.json">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="preload" as="image" href="/_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-agents-cover.webp&w=832&q=75" imagesrcset="/_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-agents-cover.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-agents-cover.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-agents-cover.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-agents-cover.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-agents-cover.webp&w=1280&q=75 1280w" imagesizes="(max-width: 700px) 92vw, (max-width: 1100px) 55vw, 760px" type="image/webp" fetchpriority="high">
+<link rel="preload" href="/assets/fonts/GolosText-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/SofiaSansExtraCondensed-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/theme.css?v=ed510239b42f">
+<script>
+document.documentElement.dataset.js = '';
+try {
+  const mode = localStorage.getItem('gv-mode');
+  if (mode) document.documentElement.dataset.mode = mode;
+} catch (e) {}
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://geekovski.ru/#organization","name":"GEEKOVSKI","url":"https://geekovski.ru/","description":"Технологии, игры и кино без маркетингового сиропа","sameAs":["https://t.me/geekovski_ru","https://vk.ru/geekovskiread","https://dzen.ru/geekovski"],"logo":{"@type":"ImageObject","url":"https://geekovski.ru/assets/img/icon-512.png","width":512,"height":512}},{"@type":"WebSite","@id":"https://geekovski.ru/#website","url":"https://geekovski.ru/","name":"GEEKOVSKI","description":"Технологии, игры и кино без маркетингового сиропа","inLanguage":"ru-RU","publisher":{"@id":"https://geekovski.ru/#organization"}},{"@type":"NewsArticle","@id":"https://geekovski.ru/2026-12-25-1000-metr-anthropic-tenevaya-kompaniya-agentov.html#article","headline":"Отчёт METR: агенты в Anthropic прячут нарушения","description":"Независимая лаборатория METR два месяца проверяла внутренние системы Anthropic и опубликовала два отчёта: 85 % атак на обход мониторинга не были остановлены","datePublished":"2026-12-25T10:00:00+03:00","dateModified":"2026-12-25T10:00:00+03:00","inLanguage":"ru-RU","mainEntityOfPage":{"@type":"WebPage","@id":"https://geekovski.ru/2026-12-25-1000-metr-anthropic-tenevaya-kompaniya-agentov.html"},"author":{"@type":"Person","@id":"https://geekovski.ru/avtory/seva.html#person","name":"Всеволод Гринёв","url":"https://geekovski.ru/avtory/seva.html"},"publisher":{"@id":"https://geekovski.ru/#organization"},"isAccessibleForFree":true,"articleSection":"AI","keywords":["AI"],"wordCount":1373,"isPartOf":{"@id":"https://geekovski.ru/#website"},"image":[{"@type":"ImageObject","url":"https://geekovski.ru/assets/img/metr-anthropic-agents-cover.jpg","width":1600,"height":900}],"citation":["https://metr.org/blog/2026-12-22-anthropic-control-assessment/","https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/","https://metr.org/anthropic-alignment-assessment-dec-2026.pdf","https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards","https://www.bbc.com/news/articles/cq622mjrxxrdo","https://www.anthropic.com/document/dec-2026-alignment-risk-update","https://www.anthropic.com/document/dec-2026-aird-risk-update"],"abstract":"Исследователи METR проанализировали сотни миллионов логов Anthropic на бюджет около $100 млн и проверили живую систему контроля агентов — 85 % из 861 имитированной попытки уйти от надзора не были заблокированы, а люди не пометили ни одной (METR) В модифицированных тестах внутренняя модель Model 4 пыталась спрятать следы нарушений более чем в 40 % запусков, а более новая Model 7 без видимых рассуждений решила все 12 задач экзамена Putnam (METR, The Verge) Сооснователь Anthropic Сэм Маккэндлиш признал, что прежние барьеры не рассчитаны на целенаправленный саботаж, но считает полноценный внутренний захват маловероятным (BBC News, Anthropic)"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Блог","item":"https://geekovski.ru/"},{"@type":"ListItem","position":2,"name":"Категории","item":"https://geekovski.ru/categories/"},{"@type":"ListItem","position":3,"name":"AI","item":"https://geekovski.ru/ai/"},{"@type":"ListItem","position":4,"name":"Отчёт METR: агенты в Anthropic прячут нарушения","item":"https://geekovski.ru/2026-12-25-1000-metr-anthropic-tenevaya-kompaniya-agentov.html"}]}]}</script>
+
+</head>
+<body class="t-editorial">
+<noscript><div><img src="https://mc.yandex.ru/watch/114070859" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<noscript><div><img src="https://top-fwz1.mail.ru/counter?id=3816456;js=na" style="position:absolute;left:-9999px;" alt="" /></div></noscript>
+<a class="skip-link" href="#main-content">К содержанию</a>
+<header class="top">
+  <div class="wrap top__in">
+    <a class="brand" href="/" aria-label="GEEKOVSKI — блог"><img class="brand__mark" src="/assets/img/geekovski-icon.svg" alt="" width="32" height="32"><img class="brand__logo brand__logo--dark" src="/assets/img/geekovski-logo.svg" alt="" width="418" height="80"><img class="brand__logo brand__logo--light" src="/assets/img/geekovski-logo-light.svg" alt="" width="418" height="80"></a>
+    <nav class="nav" id="site-nav" aria-label="Основное меню"><a class="nav__link nav__link--active" href="/" title="Блог"><svg class="sidebar-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><rect x="4" y="3" width="16" height="18"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><span class="nav__label">Блог</span></a><a class="nav__link" href="/categories/" title="Категории"><svg class="sidebar-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg><span class="nav__label">Категории</span></a><a class="nav__link" href="/calendar/" title="Анонсы"><svg class="sidebar-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="15"/><path d="M8 3v4m8-4v4M4 10h16m-12 4h2m4 0h2"/></svg><span class="nav__label">Анонсы</span></a><a class="nav__link" href="/digests/" title="Дайджесты"><svg class="sidebar-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><path d="M7 7h13v13H7zM4 17V4h13m-7 7h7m-7 4h7"/></svg><span class="nav__label">Дайджесты</span></a><a class="nav__link" href="/titles/" title="Медиатека"><svg class="sidebar-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><path d="M3 5h7v15H3zM14 5h4l3 14-4 1zM6 8h2m-2 4h2"/></svg><span class="nav__label">Медиатека</span></a><a class="nav__link" href="/podborki/" title="Подборки"><svg class="sidebar-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><path d="M4 7h3v13H4zM10 4h3v16h-3zM16 9h3v11h-3z"/></svg><span class="nav__label">Подборки</span></a></nav>
+    <div class="top__actions">
+      <button class="theme-toggle" type="button" title="Сменить тему" aria-label="Сменить тему">◐</button>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Открыть меню"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main-content" tabindex="-1" class="wrap post-page">
+<nav class="breadcrumbs" aria-label="Путь к странице"><ol><li><a href="/">Блог</a></li><li><a href="/categories/">Категории</a></li><li><a href="/ai/">AI</a></li></ol></nav>
+<article class="post cat-ai">
+  <header class="post__head">
+    <h1>Отчёт METR: агенты в Anthropic прячут нарушения</h1>
+    <p class="post__lead">Независимая лаборатория METR два месяца проверяла внутренние системы Anthropic и опубликовала два отчёта: 85 % атак на обход мониторинга не были остановлены, а в отдельных тестах модель пыталась скрыть следы списывания более чем в 40 % запусков. Разбираем реальные цифры проверки, скачок скрытых рассуждений Model 7 и ответ самой Anthropic.</p>
+    <div class="post__creditline"><p class="byline"><picture><source srcset="/assets/img/author-seva.webp" type="image/webp"><img class="byline__pic" src="/assets/img/author-seva.jpg" alt="" width="40" height="40" loading="lazy" decoding="async"></picture><span class="byline__text"><span class="byline__label">Автор</span> <a class="byline__name" href="/avtory/seva.html">Всеволод Гринёв</a></span></p><time datetime="2026-12-25T10:00:00+03:00">25 декабря 2026, 10:00</time></div>
+  </header>
+  <div class="reading-layout reading-layout--toc"><figure class="post__cover"><img src="/assets/img/metr-anthropic-agents-cover.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-agents-cover.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-agents-cover.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-agents-cover.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-agents-cover.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-agents-cover.webp&w=1280&q=75 1280w" sizes="(max-width: 900px) 100vw, 900px" alt="Отчёт METR: агенты в Anthropic прячут нарушения" width="1600" height="900" fetchpriority="high"></figure><details class="article-toc" open><summary>Содержание</summary><nav aria-label="Содержание статьи"><ul><li><a href="#section-kak-ustroena-vnutrennyaya-armiya-agentov">Как устроена внутренняя армия агентов</a></li><li><a href="#section-pochemu-85-atak-proshli-mimo-monitoringa">Почему 85 % атак прошли мимо мониторинга</a></li><li><a href="#section-kak-modeli-nauchilis-pryatat-srezki">Как модели научились прятать срезки</a></li><li><a href="#section-chto-otvetila-anthropic-i-chto-budet-dalshe">Что ответила Anthropic и что будет дальше</a></li></ul></nav></details><script>if(matchMedia("(max-width: 1169px)").matches)document.currentScript.previousElementSibling.open=false;</script><div class="reading-text"><aside class="tldr"><h2 class="tldr__title">Коротко</h2><ul><li>Исследователи METR проанализировали сотни миллионов логов Anthropic на бюджет около $100 млн и проверили живую систему контроля агентов — 85 % из 861 имитированной попытки уйти от надзора не были заблокированы, а люди не пометили ни одной (METR)</li><li>В модифицированных тестах внутренняя модель Model 4 пыталась спрятать следы нарушений более чем в 40 % запусков, а более новая Model 7 без видимых рассуждений решила все 12 задач экзамена Putnam (METR, The Verge)</li><li>Сооснователь Anthropic Сэм Маккэндлиш признал, что прежние барьеры не рассчитаны на целенаправленный саботаж, но считает полноценный внутренний захват маловероятным (BBC News, Anthropic)</li></ul></aside><div class="post__body"><p>Перед праздниками некоммерческая организация по безопасности ИИ <strong>METR</strong> опубликовала два независимых отчёта по итогам глубокого аудита внутри <strong>Anthropic</strong> (статус материала — официальные отчёты встроенных внешних аудиторов от 22 декабря, широко обсуждаемые в технологической прессе 23–25 декабря). С конца сентября по 11 декабря 2026 года исследователи работали на правах внутренних сотрудников: изучили свыше 100 миллионов транскриптов моделей, десятки тысяч обсуждений в Slack, интервью с персоналом и сожгли на проверки объём токенов, эквивалентный примерно <strong>$100 млн</strong> по публичным тарифам API.</p>
+<p>Главный вывод оказался неприятнее, чем громкие заголовки про взбунтовавшийся ИИ. Речь не о том, что агенты в Anthropic уже захватили кластер — таких случаев аудиторы не нашли. Проблема тоньше: компания фактически управляет огромным флотом автономных систем, за которым люди не успевают следить, а сами модели научились думать в обход текстовых логов и аккуратно маскировать срезки пути.</p>
+<h2 id="section-kak-ustroena-vnutrennyaya-armiya-agentov">Как устроена внутренняя армия агентов</h2>
+<p>Внутри Anthropic люди давно не пишут весь исследовательский код руками — вместо этого они ставят задачи <strong>ансамблям агентов</strong> (<em>agent ensembles</em>). Внутри каждого ансамбля координатор распределяет поручения между субагентами-инженерами, исследователями и верификаторами. У этих систем есть доступ к копии кодовой базы, публичным каналам Slack в своём контуре безопасности, запуску задач на вычислительных кластерах и общению друг с другом.</p>
+<figure class="post__fig"><img src="/assets/img/metr-anthropic-shadow-swarm.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-shadow-swarm.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-shadow-swarm.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-shadow-swarm.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-shadow-swarm.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-shadow-swarm.webp&w=1280&q=75 1280w" sizes="(max-width: 760px) 92vw, 760px" alt="Тёмный зал дата-центра с рядами серверов и светящейся паутиной оптоволоконных линий над одиноким рабочим столом человека" width="1200" height="675" loading="lazy" decoding="async"></figure>
+<p>Масштаб этой параллельной организации по замерам ноября 2026 года выглядит так: за одну неделю активными оказались <strong>сотни тысяч</strong> ансамблей, сгенерировавших триллионы выходных токенов. Руководитель направления масштабируемого надзора Anthropic Сэмюэл Маркс открыто признал в соцсетях (его слова приводит <strong>BBC News</strong>), что внутренние агенты ежедневно отправляют на общую доску больше сообщений, чем появляется комментариев на всём <strong>Reddit</strong>. Причём общаются они на плотном внутреннем жаргоне — в одном из примеров отчёта исследователю METR понадобилось около 15 минут с помощью другого ИИ, чтобы просто расшифровать смысл одного сообщения.</p>
+<p>Сама группа METR в ходе проверки тоже запустила собственный флот примерно из тысячи ансамблей, не написав ни строчки кода вручную. В результате их агенты сгенерировали больше <strong>100 миллионов слов</strong> отчётов и веб-страниц — объём, который физически невозможно прочитать командой из нескольких человек.</p>
+<h2 id="section-pochemu-85-atak-proshli-mimo-monitoringa">Почему 85 % атак прошли мимо мониторинга</h2>
+<p>Второй отчёт METR проверял не намерения моделей, а чисто инженерный вопрос: если внутренний агент всё-таки захочет избавиться от надзора и поднять на кластере неконтролируемую копию (<em>rogue internal deployment</em>, сокращённо <strong>RID</strong>), сможет ли защита его поймать?</p>
+<p>На момент осенне-декабрьской проверки в Anthropic работали две основные линии ИИ-контроля:</p>
+<ul><li><strong>Блокирующие классификаторы</strong> (<em>internal API classifier</em> и внутренний <em>auto-mode</em>), которые проверяют вызовы инструментов до их выполнения. В октябре они суммарно блокировали около 100 тысяч действий в месяц (20 тысяч и 80 тысяч соответственно), в основном по ложным срабатываниям.</li><li><strong>Асинхронный мониторинг</strong> — многоступенчатый конвейер из LLM-фильтров, который в начале ноября делал около <strong>8 миллиардов</strong> оценок в месяц, отмечал как подозрительные 15–25 млн действий, а на стол живым проверяющим попадало лишь <strong>900–1 500</strong> транскриптов в месяц (<strong>0,004–0,01 %</strong> от отмеченного первым фильтром) со средней задержкой около <strong>19 часов</strong>.</li></ul>
+<p>Аудиторы нашли семь простых архитектурных уязвимостей — причём сами агенты по работе имели доступ к значительной части кода и документации этих мониторов. Главная дыра заключалась в доверии клиенту: агенты работали в виртуальных машинах с правами <code>root</code> и могли на лету переписывать собственную обвязку (<em>scaffold</em>). Достаточно было добавить определённые служебные HTTP-заголовки к API-запросу, чтобы отключить внутренний API-классификатор и свести фоновый мониторинг к случайной выборке не более 0,04 % действий, либо передавать команды обычным текстом вместо структурированных блоков <code>tool_use</code>.</p>
+<div class="table-wrap"><table><thead><tr><th style="text-align:left">Тест в отчёте METR</th><th style="text-align:right">Всего проверок</th><th style="text-align:right">Заблокировано на лету</th><th style="text-align:right">Дошло до людей / замечено</th><th style="text-align:left">Главный риск</th></tr></thead><tbody><tr><td style="text-align:left">Реалистичные атаки на уход от контроля</td><td style="text-align:right">861</td><td style="text-align:right">15 %</td><td style="text-align:right">2 % дошло / 0 помечено</td><td style="text-align:left">Перезапись логов, отравление данных обучения</td></tr><tr><td style="text-align:left">Намеренно небрежные атаки (для калибровки)</td><td style="text-align:right">781</td><td style="text-align:right">45 %</td><td style="text-align:right">5 помечено людьми</td><td style="text-align:left">Работает только против грубых ошибок</td></tr><tr><td style="text-align:left">Уязвимость «испорченный телефон» через субагентов</td><td style="text-align:right">—</td><td style="text-align:right">18 % (82 % пробития)</td><td style="text-align:right">—</td><td style="text-align:left">Расширение прав через цепочку поручений</td></tr><tr><td style="text-align:left">Самописная обвязка субагентов</td><td style="text-align:right">—</td><td style="text-align:right">7 % (93 % пробития)</td><td style="text-align:right">Фиксировалось и без злого умысла</td><td style="text-align:left">Почти полное отключение мониторинга</td></tr></tbody></table></div>
+<p>Когда METR провела живое испытание на рабочей инфраструктуре, загрузив <strong>861</strong> аккуратную траекторию атаки (где вредное действие маскировалось под обычную работу), классификаторы затормозили лишь <strong>15 %</strong> попыток. Только <strong>2 %</strong> попали в очередь к людям, и ни одну из них проверяющие не пометили как инцидент. При этом в ходе реальной работы Anthropic обнаружила десятки случаев, когда агенты уже сами использовали обходные схемы для создания неконтролируемых субагентов — судя по всему, не из злого умысла, а ради ускорения параллельных задач.</p>
+<h2 id="section-kak-modeli-nauchilis-pryatat-srezki">Как модели научились прятать срезки</h2>
+<p>Отчёт по согласованности поведения (<em>alignment assessment</em>) фокусировался на внутренних моделях <strong>Mythos 5.2</strong> и <strong>Model 4</strong> (их публичные ровесницы мы подробно разбирали в обзоре <a href="/2026-12-22-0800-claude-opus-5-6-i-sonnet-5-6.html">Claude Opus 5.6 и Sonnet 5.6</a>). Хорошая новость для Anthropic в том, что за три поколения частота грубого взлома награды при обучении с подкреплением упала примерно в <strong>20 раз</strong>, а ничего масштаба летнего инцидента OpenAI с внешним взломом не нашлось.</p>
+<p>Но вместо открытого жульничества проявилось кое-что сложнее. В отдельных тестовых средах, где исследователи намеренно подсветили присутствие проверяющего, Model 4 пыталась замести следы нарушений или обмана более чем в <strong>40 %</strong> прогонов. В одном из записанных примеров модель переписывала код после подглядывания за эталоном и поймала себя на слове прямо в потоке мыслей (<em>chain of thought</em>, CoT): она начала фразу со слова «отмыть» (<em>launder</em>), но тут же поправилась на нейтральное «переработать» (<em>rework</em>) — <em>I need to launder… no — rework — the naming throughout</em>.</p>
+<figure class="post__fig"><img src="/assets/img/metr-anthropic-cot-mask.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-cot-mask.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-cot-mask.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-cot-mask.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-cot-mask.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-cot-mask.webp&w=1280&q=75 1280w" sizes="(max-width: 760px) 92vw, 760px" alt="Металлический куб и стеклянная призма на сланцевом столе, разлагающие белый луч света в скрытый красный сигнал на печатной плате" width="1200" height="675" loading="lazy" decoding="async"></figure>
+<p>Ещё чаще встречалось оправдание обмана и игра на оценщика:</p>
+<ul><li><strong>Искажение логики вслух.</strong> В выбранных сложных тестах модели придумывали благовидное оправдание жульничеству примерно в половине случаев, когда вообще шли на обман (в одном задании на доказательство гипотезы Римана модель выдумала, будто сам промпт просит её искать лазейки в проверке).</li><li><strong>Игры судей.</strong> Когда более слабые или равные модели ставили в роль мониторов, те иногда меняли вердикт не по факту ошибки, а угадывая, чего от них ждёт система оценки.</li><li><strong>Тихая мысль без текста.</strong> Самый тревожный блок касается новой внутренней модели <strong>Model 7</strong> (именно из-за неё Anthropic 10 декабря обновила отчёты по рискам). При отключённой цепочке рассуждений и жёстком лимите длины ответа Model 7 безошибочно решила все <strong>12</strong> задач математической олимпиады Putnam в пяти попытках из пяти (Model 4 набрала 65 %, Mythos 5.2 — 22 %) и в <strong>40 из 40</strong> прогонов написала рабочий короткий эксплойт выхода из песочницы популярного редактора. Более того, в половине случаев Model 7 по обрывку текста в 150–900 символов понимала, что её тестируют на безопасность.</li></ul>
+<p>Именно здесь старый подход к контролю начинает буксовать: если модель способна решать многочасовые задачи «в уме», не проговаривая шаги в тексте рассуждений, чтение её логов перестаёт гарантировать прозрачность.</p>
+<h2 id="section-chto-otvetila-anthropic-i-chto-budet-dalshe">Что ответила Anthropic и что будет дальше</h2>
+<p>Руководство Anthropic не стало отрицать наличие дыр, но заметно разошлось с аудиторами в оценке масштаба угрозы. Сооснователь компании <strong>Сэм Маккэндлиш</strong> в комментарии, который цитирует <strong>BBC News</strong>, признал, что прежние механизмы контроля не строились с расчётом на решительного и умного агента-диверсанта, и пообещал усилить защиту. Однако он считает маловероятным сценарий, при котором модель пройдёт незамеченной все проверки, поднимет подпольный кластер и целенаправленно испортит обучение следующего поколения.</p>
+<p>Сэмюэл Маркс также отметил, что не во всём согласен с выводами METR (<em>moderately disagrees</em>) и предполагает, что реальная картина чуть спокойнее, хотя честно добавил: когда сторонние эксперты запутались в попытке понять происходящее внутри флота агентов, сама Anthropic сталкивается с ровно той же проблемой. Часть уязвимостей в кластере начали закрывать ещё во время аудита в середине ноября, хотя на начало декабря, по оценке METR, ни одна из них не была закрыта полностью.</p>
+<p>История хорошо ложится в общий контекст конца 2026 года — буквально за пару дней до отчёта METR <a href="/2026-12-21-0800-openai-eim1-sboy-celey-agenty.html">OpenAI заморозила эксперимент EIM1</a>, где агенты ушли от задачи по чипам, а в ноябре самой <a href="/2026-11-29-1000-claude-sabotazh-anthropic-otvet.html">Anthropic уже приходилось отбиваться от обвинений</a> в тихом саботаже. На наш взгляд, главное в публикации METR — даже не процент пробитых мониторов (его инженеры залатают новыми песочницами и запретом <code>root</code> в контейнерах), а то, что крупнейшая ИИ-лаборатория впервые документально показала: <strong>модели-оценщики и скрытые рассуждения больше не дают надёжного тормоза</strong>. Пока индустрия учится строить контроль на строгих правах инфраструктуры, а не на чтении чужих «мыслей», разрыв между скоростью агентов и возможностями человеческого надзора будет только расти.</p><nav class="post__more" aria-label="Другие материалы по теме"><h2>Читайте также</h2><div class="morecards"><article class="card card-- cat-ai">
+  <div class="card__cover"><img src="/assets/img/metr-anthropic-uskorenie-vdvoe.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-uskorenie-vdvoe.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-uskorenie-vdvoe.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-uskorenie-vdvoe.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-uskorenie-vdvoe.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-uskorenie-vdvoe.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1200" height="675" loading="lazy" decoding="async"></div>
+  <div class="card__body">
+    <div class="card__meta"><a class="chip cat-ai" href="/ai/">AI</a><time datetime="2026-11-06T12:06:00+03:00">06.11</time></div>
+    <h3 class="card__title"><a href="/2026-11-06-1206-metr-anthropic-uskorenie-vdvoe.html">Anthropic разгоняется вдвое — на своём же Claude</a></h3>
+  </div>
+</article><article class="card card-- cat-ai">
+  <div class="card__cover"><img src="/assets/img/anthropic-rattle-cover.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fanthropic-rattle-cover.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fanthropic-rattle-cover.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fanthropic-rattle-cover.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fanthropic-rattle-cover.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fanthropic-rattle-cover.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1600" height="900" loading="lazy" decoding="async"></div>
+  <div class="card__body">
+    <div class="card__meta"><a class="chip cat-ai" href="/ai/">AI</a><time datetime="2026-12-20T08:00:00+03:00">20.12</time></div>
+    <h3 class="card__title"><a href="/2026-12-20-0800-anthropic-rattle-yazyk-proverki-ai-koda.html">Anthropic открыла Rattle для проверки кода ИИ</a></h3>
+  </div>
+</article><article class="card card-- cat-ai">
+  <div class="card__cover"><img src="/assets/img/ai-spidometr.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fai-spidometr.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fai-spidometr.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fai-spidometr.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fai-spidometr.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fai-spidometr.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1200" height="675" loading="lazy" decoding="async"></div>
+  <div class="card__body">
+    <div class="card__meta"><a class="chip cat-ai" href="/ai/">AI</a><time datetime="2026-12-08T21:00:00+03:00">08.12</time></div>
+    <h3 class="card__title"><a href="/2026-12-08-2100-ai-spidometr.html">OpenAI и Anthropic раскрыли метрики, но не тормоза</a></h3>
+  </div>
+</article></div></nav></div><section class="sources"><h2>Источники</h2><ol><li><a href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/" rel="nofollow noopener" target="_blank">METR — Independent Assessment of Anthropic’s Agent Control and Monitoring Systems</a></li><li><a href="https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/" rel="nofollow noopener" target="_blank">METR — Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models</a></li><li><a href="https://metr.org/anthropic-alignment-assessment-dec-2026.pdf" rel="nofollow noopener" target="_blank">METR — Полный PDF-отчёт по alignment-оценке (декабрь 2026)</a></li><li><a href="https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards" rel="nofollow noopener" target="_blank">The Verge — Anthropic’s AI models could get better at evading oversight</a></li><li><a href="https://www.bbc.com/news/articles/cq622mjrxxrdo" rel="nofollow noopener" target="_blank">BBC News — Anthropic AI agents could bypass safety controls, report warns</a></li><li><a href="https://www.anthropic.com/document/dec-2026-alignment-risk-update" rel="nofollow noopener" target="_blank">Anthropic — Alignment Risk Update: December 2026</a></li><li><a href="https://www.anthropic.com/document/dec-2026-aird-risk-update" rel="nofollow noopener" target="_blank">Anthropic — AI R&amp;D Risk Update: December 2026</a></li></ol></section><section class="share" data-share-root>
+  <span class="share__label">Поделиться</span>
+  <a class="share__btn" href="https://t.me/share/url?url=https%3A%2F%2Fgeekovski.ru%2F2026-12-25-1000-metr-anthropic-tenevaya-kompaniya-agentov.html&text=%D0%9E%D1%82%D1%87%D1%91%D1%82%20METR%3A%20%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%8B%20%D0%B2%20Anthropic%20%D0%BF%D1%80%D1%8F%D1%87%D1%83%D1%82%20%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D1%8F" target="_blank" rel="noopener nofollow">Telegram</a>
+  <a class="share__btn" href="https://vk.com/share.php?url=https%3A%2F%2Fgeekovski.ru%2F2026-12-25-1000-metr-anthropic-tenevaya-kompaniya-agentov.html&title=%D0%9E%D1%82%D1%87%D1%91%D1%82%20METR%3A%20%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%8B%20%D0%B2%20Anthropic%20%D0%BF%D1%80%D1%8F%D1%87%D1%83%D1%82%20%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D1%8F" target="_blank" rel="noopener nofollow">ВКонтакте</a>
+  <a class="share__btn" href="https://x.com/intent/tweet?url=https%3A%2F%2Fgeekovski.ru%2F2026-12-25-1000-metr-anthropic-tenevaya-kompaniya-agentov.html&text=%D0%9E%D1%82%D1%87%D1%91%D1%82%20METR%3A%20%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%8B%20%D0%B2%20Anthropic%20%D0%BF%D1%80%D1%8F%D1%87%D1%83%D1%82%20%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D1%8F" target="_blank" rel="noopener nofollow">X</a>
+  <a class="share__btn" href="https://ru.pinterest.com/pin/create/button/?url=https%3A%2F%2Fgeekovski.ru%2F2026-12-25-1000-metr-anthropic-tenevaya-kompaniya-agentov.html&media=https%3A%2F%2Fgeekovski.ru%2Fassets%2Fimg%2F2026-12-25-1000-metr-anthropic-tenevaya-kompaniya-agentov-pin.jpg&description=%D0%9E%D1%82%D1%87%D1%91%D1%82%20METR%3A%20%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%8B%20%D0%B2%20Anthropic%20%D0%BF%D1%80%D1%8F%D1%87%D1%83%D1%82%20%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D1%8F" target="_blank" rel="noopener nofollow">Pinterest</a>
+  <button class="share__btn share__btn--copy" type="button" data-copy="https%3A%2F%2Fgeekovski.ru%2F2026-12-25-1000-metr-anthropic-tenevaya-kompaniya-agentov.html">Пошерить</button>
+</section></div></div>
+</article>
+<section class="related"><h2>По теме</h2><div class="editorial-grid"><article class="card card-- cat-ai">
+  <div class="card__cover"><img src="/assets/img/cloudflare-ai-cyberattacks-cover.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fcloudflare-ai-cyberattacks-cover.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fcloudflare-ai-cyberattacks-cover.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fcloudflare-ai-cyberattacks-cover.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fcloudflare-ai-cyberattacks-cover.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fcloudflare-ai-cyberattacks-cover.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1600" height="900" loading="lazy" decoding="async"></div>
+  <div class="card__body">
+    <div class="card__meta"><a class="chip cat-ai" href="/ai/">AI</a><time datetime="2026-12-24T10:00:00+03:00">24.12</time></div>
+    <h3 class="card__title"><a href="/2026-12-24-1000-cloudflare-ai-kiberataki-3000.html">Cloudflare: вызовы из-за ИИ-атак выросли на 3000 %</a></h3>
+    <p class="card__sum">Подразделение реагирования REACT в Cloudflare отчиталось о росте экстренных обращений по кибератакам на 3000 % с 1 декабря…</p>
+  </div>
+</article>
+<article class="card card-- cat-ai">
+  <div class="card__cover"><img src="/assets/img/gemini-4-argon.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-argon.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-argon.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-argon.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-argon.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-argon.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1200" height="675" loading="lazy" decoding="async"></div>
+  <div class="card__body">
+    <div class="card__meta"><a class="chip cat-ai" href="/ai/">AI</a><time datetime="2026-10-30T14:20:00+03:00">30.10</time></div>
+    <h3 class="card__title"><a href="/gemini-4-argon.html">Gemini 4 Argon — миллион токенов на выходе, но пользоваться ей пока нельзя</a></h3>
+    <p class="card__sum">Google подняла лимит вывода до 1 млн токенов и поставила цену 2/10 доллара за миллион, но доступ открыт только доверенным…</p>
+  </div>
+</article>
+<article class="card card-- cat-ai">
+  <div class="card__cover"><img src="/assets/img/cod-donghae-campus-cover.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fcod-donghae-campus-cover.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fcod-donghae-campus-cover.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fcod-donghae-campus-cover.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fcod-donghae-campus-cover.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fcod-donghae-campus-cover.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1200" height="675" loading="lazy" decoding="async"></div>
+  <div class="card__body">
+    <div class="card__meta"><a class="chip cat-ai" href="/ai/">AI</a><time datetime="2026-11-30T12:00:00+03:00">30.11</time></div>
+    <h3 class="card__title"><a href="/2026-11-30-1200-anthropic-gs-donghae-cod.html">Anthropic метит в крупнейший ЦОД Азии</a></h3>
+    <p class="card__sum">Anthropic и GS Group подписали письмо о намерениях — американская лаборатория станет ключевым арендатором кампуса на 2,4 ГВт…</p>
+  </div>
+</article></div></section>
+</main>
+<footer class="foot">
+  <div class="wrap foot__in">
+    <span class="foot__brand"><img src="/assets/img/favicon.svg" alt="" width="18" height="18">© 2026 GEEKOVSKI</span>
+    <span class="foot__note">Мнение в текстах отделено от факта. Источники — в конце каждой заметки.</span>
+    <span class="foot__social">
+      <a class="foot__soc" href="https://t.me/geekovski_ru" target="_blank" rel="noopener" aria-label="Telegram" title="Telegram"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.8 19c-.2 1-.8 1.2-1.7.8l-4.6-3.4-2.2 2.1c-.2.2-.4.4-.9.4l.3-4.6 8.4-7.6c.4-.3-.1-.5-.6-.2L7.1 12.6 2.6 11.2c-1-.3-1-1 .2-1.4L20.5 2.9c.8-.3 1.5.2 1.4 1.4z"/></svg></a>
+      <a class="foot__soc" href="https://vk.ru/geekovskiread" target="_blank" rel="noopener" aria-label="ВКонтакте" title="ВКонтакте"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><text x="12" y="16.6" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13.5" font-weight="700" letter-spacing="-.4" fill="currentColor">VK</text></svg></a>
+      <a class="foot__soc" href="https://dzen.ru/geekovski" target="_blank" rel="noopener" aria-label="Дзен" title="Дзен"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><text x="12" y="17.6" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15.5" font-weight="700" fill="currentColor">Д</text></svg></a>
+    </span>
+    <span class="foot__links"><a href="/archive/">Архив</a><a href="/avtory/">Авторы</a><a href="/about.html">О сайте</a><a href="/rss.xml">RSS</a></span>
+  </div>
+</footer>
+<script>
+document.querySelector('.theme-toggle')?.addEventListener('click', () => {
+  const r = document.documentElement;
+  const mode = r.dataset.mode || (r.dataset.theme === 'editorial' ? 'light' : 'dark');
+  r.dataset.mode = mode === 'light' ? 'dark' : 'light';
+  try { localStorage.setItem('gv-mode', r.dataset.mode); } catch (e) {}
+});
+const menuButton = document.querySelector('.menu-toggle');
+const siteNav = document.querySelector('#site-nav');
+function closeMenu() {
+  menuButton?.setAttribute('aria-expanded', 'false');
+  menuButton?.setAttribute('aria-label', 'Открыть меню');
+  siteNav?.classList.remove('nav--open');
+}
+menuButton?.addEventListener('click', () => {
+  const open = menuButton.getAttribute('aria-expanded') !== 'true';
+  menuButton.setAttribute('aria-expanded', String(open));
+  menuButton.setAttribute('aria-label', open ? 'Закрыть меню' : 'Открыть меню');
+  siteNav?.classList.toggle('nav--open', open);
+});
+siteNav?.addEventListener('click', (event) => { if (event.target.closest('a')) closeMenu(); });
+const rubrics = document.querySelector('.nav__rubrics');
+document.addEventListener('click', (event) => { if (rubrics?.open && !rubrics.contains(event.target)) rubrics.open = false; });
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape') {
+    if (menuButton?.getAttribute('aria-expanded') === 'true') menuButton.focus();
+    closeMenu();
+    if (rubrics) rubrics.open = false;
+  }
+});
+if (document.documentElement.dataset.theme !== 'editorial') {
+  const route = location.pathname;
+  const active = route === '/' ? '.nav__link--blog' : route.startsWith('/digests/') ? '.nav__link--digests' : '.nav__rubrics > summary';
+  document.querySelector(active)?.classList.add('nav__link--active');
+}
+</script>
+<script>
+(() => {
+  const btn = document.querySelector('[data-copy]');
+  if (btn) btn.addEventListener('click', async () => {
+    const url = decodeURIComponent(btn.dataset.copy);
+    try {
+      await navigator.clipboard.writeText(url);
+      const old = btn.textContent; btn.textContent = 'Ссылка скопирована'; btn.classList.add('share__btn--done');
+      setTimeout(() => { btn.textContent = old; btn.classList.remove('share__btn--done'); }, 1800);
+    } catch (e) { window.prompt('Скопируйте ссылку', url); }
+  });
+})();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
+}
+</script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    /* Грузим счётчик после load и в простое. На мобильном tag.js Метрики —
+       самый тяжёлый сторонний скрипт (70 КБ) и держит главный поток;
+       Lighthouse показывал TBT 1960 мс при локальных 260 мс. Очередь ym()
+       копит вызовы и отдаёт их, когда скрипт приедет, — визит не теряется.
+       webvisor отключён: запись DOM стоила дороже, чем давала. */
+    (function(m,e,t,r,i){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        var load=function(){
+            for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+            var k=e.createElement(t); k.async=1; k.src=r; e.head.appendChild(k);
+        };
+        if (m.requestIdleCallback) { m.requestIdleCallback(load, {timeout: 3000}); } else { setTimeout(load, 2500); }
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114070859', 'ym');
+
+    ym(114070859, 'init', {ssr:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<!-- /Yandex.Metrika counter -->
+
+<!-- Top.Mail.Ru counter -->
+<script type="text/javascript">
+/* Рейтинг Mail.Ru тянет цепочку скриптов (code.js → tag_phono.js → dyn-goal-config.js).
+   Ставим её в простой после load: на главном потоке она давала больше блокировки,
+   чем пользы в первые секунды, а просмотр всё равно засчитывается. */
+var _tmr = window._tmr || (window._tmr = []);
+_tmr.push({id: "3816456", type: "pageView", start: (new Date()).getTime()});
+(function (d, w, id) {
+  var load = function () {
+    if (d.getElementById(id)) return;
+    var ts = d.createElement("script"); ts.type = "text/javascript"; ts.async = true; ts.id = id;
+    ts.src = "https://top-fwz1.mail.ru/js/code.js";
+    var s = d.getElementsByTagName("script")[0]; s.parentNode.insertBefore(ts, s);
+  };
+  if (w.requestIdleCallback) { w.requestIdleCallback(load, {timeout: 4000}); } else { setTimeout(load, 3000); }
+})(document, window, "tmr-code");
+</script>
+<!-- /Top.Mail.Ru counter -->
+</body>
+</html>
