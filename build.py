@@ -1143,6 +1143,30 @@ def ld_article(p, url, image_url=None, headline=None):
     return obj
 
 
+def _clean_faq_text(text):
+    """Очищает markdown-разметку в ответе FAQ для чистого JSON-LD текста."""
+    text = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", text)
+    text = re.sub(r"\*\*([^*]+)\*\*|\*([^*]+)\*|`([^`]+)`", lambda m: m.group(1) or m.group(2) or m.group(3), text)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def ld_faq(body_text):
+    """Формирует FAQPage из раздела '## Частые вопросы' и подзаголовков '###'."""
+    m = re.search(r"^##\s+Частые вопросы\s*\n(.*?)(?=\n##\s+|\Z)", body_text, re.M | re.S)
+    if not m:
+        return None
+    items = []
+    for q, a in re.findall(r"^###\s+([^\n]+)\n+([^\n#][^\n]*(?:\n(?!###)[^\n#][^\n]*)*)", m.group(1), re.M):
+        ans = _clean_faq_text(a)
+        if q.strip() and ans:
+            items.append({
+                "@type": "Question",
+                "name": q.strip(),
+                "acceptedAnswer": {"@type": "Answer", "text": ans},
+            })
+    return {"@type": "FAQPage", "mainEntity": items} if items else None
+
+
 def verify_meta():
     tags = []
     if YANDEX_VERIFICATION:
@@ -1590,7 +1614,9 @@ def render_archive(months, theme):
 
 def render_archive_month(key, items, theme):
     name = archive_month_name(key)
-    description = f"{name}. Новости и разборы об играх, технологиях и кино в архиве GEEKOVSKI."
+    description = (f"Архив блога GEEKOVSKI за {name.lower()}: {len(items)} "
+                   f"{plural(len(items), 'материал', 'материала', 'материалов')} о компьютерных и консольных играх, "
+                   "гаджетах, кино, сериалах и AI.")
     rows = "".join(f'<li><time datetime="{iso(p["date"])}">{p["date"]:%d.%m}</time>'
                    f'<a href="{publication_path(p)}">{html.escape(p["title"])}</a>'
                    f'<span>{CAT_NAME[p["category"]]}</span></li>' for p in items)
@@ -2015,7 +2041,7 @@ def render_podbor(p, posts, theme):
                 og_type="article", article=p, og_alt=p["title"],
                 head_extra=preload_cover_tag(p["cover"]) + podbor_css(),
                 robots=ROBOTS_NOINDEX if is_service(p) else ROBOTS_INDEX,
-                jsonld=ldjson(ld_org(), ld_website(), ld_article(p, url),
+                jsonld=ldjson(ld_org(), ld_website(), ld_article(p, url), ld_faq(p["body"]),
                               ld_breadcrumb([("Блог", "/"), (catname, f'/{cat}/'), (p["title"], path)])))
 
 
@@ -2129,7 +2155,7 @@ def render_post(p, posts, theme):
                 article=p, og_alt=p["title"],
                 head_extra=preload_cover_tag(p["cover"]),
                 robots=ROBOTS_NOINDEX if is_service(p) else ROBOTS_INDEX,
-                jsonld=ldjson(ld_org(), ld_website(), ld_article(p, url),
+                jsonld=ldjson(ld_org(), ld_website(), ld_article(p, url), ld_faq(p["body"]),
                               ld_breadcrumb(crumbs)))
 
 
@@ -2146,7 +2172,7 @@ def title_tag(text, brand=SITE["title"], limit=60):
 
 
 def render_categories(theme):
-    description = "Все категории блога GEEKOVSKI: игры, гаджеты, кино, сериалы и искусственный интеллект."
+    description = "Все рубрики блога GEEKOVSKI: новости и подробные разборы по Xbox, PlayStation, Nintendo Switch, ПК-играм, VR, гаджетам, кино, сериалам и AI."
     crumbs = [("Блог", "/"), ("Категории", CATEGORIES_PATH)]
     cards = "".join(f'<li><h2><a href="/{slug}/">{name} <span aria-hidden="true">↗</span></a></h2>'
                     f'<p>{CAT_DESCRIPTION[slug]}</p></li>' for slug, name in CATS)
@@ -2301,7 +2327,7 @@ def render_authors_index(authors, theme):
                   if authors else "",
                   own_studio_strip()))
     url = SITE["url"] + "/avtory/"
-    desc = "Редакция GEEKOVSKI: кто пишет про железо, игры и кино — и за что отвечает."
+    desc = "Редакция GEEKOVSKI: авторы материалов о железе, играх, кино и ИИ, специализация каждого редактора, правила фактчекинга и персональные RSS-ленты."
     return page("Редакция — кто пишет GEEKOVSKI", desc, content, theme, canonical=url,
                 og_alt="Редакция GEEKOVSKI",
                 jsonld=ldjson(ld_org(), ld_website(),
