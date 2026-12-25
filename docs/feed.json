@@ -8,6 +8,56 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-25-1500-nintendo-pokupaet-pux-corporation.html",
+   "url": "https://geekovski.ru/2026-12-25-1500-nintendo-pokupaet-pux-corporation.html",
+   "title": "Nintendo берёт под контроль разработчика PUX",
+   "summary": "Nintendo подписала соглашение о выкупе доли Morpho в компании PUX Corporation за 210 млн иен и доведёт свой пакет с 49,22 % до 70,00 % с 1 апреля 2027 года. Разбираем, чем занимается бывший спин-офф Panasonic — от систем распознавания лиц FaceU до разработки и тестирования софта для игр Nintendo.",
+   "date_published": "2026-12-25T15:00:00+03:00",
+   "date_modified": "2026-12-25T15:00:00+03:00",
+   "tags": [
+    "Nintendo Switch"
+   ],
+   "image": "https://geekovski.ru/assets/img/nintendo-pokupaet-pux-corporation.jpg",
+   "_sources": [
+    {
+     "name": "Nintendo — пресс-релиз о покупке акций PUX Corporation (24 декабря 2026)",
+     "url": "https://www.nintendo.co.jp/corporate/release/en/2026/261224.html"
+    },
+    {
+     "name": "PUX Corporation — профиль компании и история",
+     "url": "https://www.pux.co.jp/en/company/"
+    },
+    {
+     "name": "PUX Corporation — технологии распознавания лиц и взгляда",
+     "url": "https://www.pux.co.jp/en/technology/product/facial-sensing/"
+    },
+    {
+     "name": "Morpho — пресс-релиз о входе в капитал PUX (ноябрь 2019)",
+     "url": "https://morphoinc.com/news/20191118-jpr-pux_panasonic_morpho_ca"
+    },
+    {
+     "name": "Nintendo — пресс-релиз о покупке Bandai Namco Studios Singapore (ноябрь 2025)",
+     "url": "https://www.nintendo.co.jp/corporate/release/en/2025/251127.html"
+    },
+    {
+     "name": "Nintendo — характеристики USB-C камеры и GameChat на Switch 2",
+     "url": "https://www.nintendo.com/us/gaming-systems/switch-2/accessories/camera/"
+    },
+    {
+     "name": "Beebom — разбор сделки Nintendo и PUX Corporation",
+     "url": "https://beebom.com/nintendo-to-acquire-pux-corporation-as-subsidiary"
+    },
+    {
+     "name": "Gamizm — детали распределения акций и раскрытия Morpho",
+     "url": "https://gamizm.com/en/nintendo-to-take-control-of-pux-in-210m-deal"
+    },
+    {
+     "name": "Coragrid News — цена входа Morpho в 2019 году и расчёт прибыли от продажи",
+     "url": "https://news.coragrid.com/articles/nintendo-to-make-pux-subsidiary-buys-morpho-stake"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-25-1330-chto-takoe-neyroset-prostymi-slovami.html",
    "url": "https://geekovski.ru/2026-12-25-1330-chto-takoe-neyroset-prostymi-slovami.html",
    "title": "Что такое нейросеть простыми словами: как она работает",

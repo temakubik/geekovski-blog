@@ -8,12 +8,12 @@
 - Язык: русский (ru-RU), часовой пояс материалов — MSK (UTC+3).
 - Формат: самостоятельные разборы новостей и дайджесты; у каждого материала перечислены источники, мнение автора помечено отдельно от факта.
 - Ленты и карты: https://geekovski.ru/rss.xml (RSS), https://geekovski.ru/feed.json (JSON), https://geekovski.ru/sitemap.xml (sitemap), https://geekovski.ru/news-sitemap.xml (News sitemap).
-- Полный корпус текстов (401 материалов): https://geekovski.ru/llms-full.txt
+- Полный корпус текстов (402 материалов): https://geekovski.ru/llms-full.txt
 
 ## Рубрики
 
 - [Xbox](https://geekovski.ru/xbox/): 32 материала
-- [Nintendo Switch](https://geekovski.ru/switch/): 28 материалов
+- [Nintendo Switch](https://geekovski.ru/switch/): 29 материалов
 - [PlayStation](https://geekovski.ru/playstation/): 46 материалов
 - [PC-игры](https://geekovski.ru/pc/): 73 материала
 - [VR](https://geekovski.ru/vr/): 13 материалов
@@ -29,11 +29,12 @@
 ## Авторы
 
 - [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 137 материалов; лента автора — https://geekovski.ru/avtory/seva.xml
-- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 192 материала; лента автора — https://geekovski.ru/avtory/mark.xml
+- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 193 материала; лента автора — https://geekovski.ru/avtory/mark.xml
 - [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 72 материала; лента автора — https://geekovski.ru/avtory/anya.xml
 
-## Свежие материалы (последние 30 из 401)
+## Свежие материалы (последние 30 из 402)
 
+- [Nintendo берёт под контроль разработчика PUX](https://geekovski.ru/2026-12-25-1500-nintendo-pokupaet-pux-corporation.html): Nintendo подписала соглашение о выкупе доли Morpho в компании PUX Corporation за 210 млн иен и доведёт свой пакет с 49,22 % до 70,00 % с 1 апреля 2027 года. Разбираем, чем занимается бывший спин-офф Panasonic — от систем распознавания лиц FaceU до разработки и тестирования софта для игр Nintendo. (25.12.2026)
 - [Что такое нейросеть простыми словами: как она работает](https://geekovski.ru/2026-12-25-1330-chto-takoe-neyroset-prostymi-slovami.html): Что такое нейросеть простыми словами: как программа без жёстких правил учится на примерах, зачем нужны веса, слои, обучение нейросети и что такое промпт — разбор с примерами и ограничениями на декабрь 2026 года. (25.12.2026)
 - [«Гарри Поттер» вышел на HBO: первые отзывы](https://geekovski.ru/2026-12-25-1200-garri-potter-hbo-premera-otzyvy.html): 25 декабря на HBO и HBO Max вышли первые две серии перезапуска «Гарри Поттера». Агрегаторы ещё собирают оценки из-за позднего эмбарго, но критики The Telegraph и Folha de S.Paulo уже оценили новую экранизацию, похвалив детей-актёров и книжные детали — и упрекнув авторов за затянутость. (25.12.2026)
 - [Отчёт METR: агенты в Anthropic прячут нарушения](https://geekovski.ru/2026-12-25-1000-metr-anthropic-tenevaya-kompaniya-agentov.html): Независимая лаборатория METR два месяца проверяла внутренние системы Anthropic и опубликовала два отчёта: 85 % атак на обход мониторинга не были остановлены, а в отдельных тестах модель пыталась скрыть следы списывания более чем в 40 % запусков. Разбираем реальные цифры проверки, скачок скрытых рассуждений Model 7 и ответ самой Anthropic. (25.12.2026)
@@ -63,11 +64,10 @@
 - [Apple откроет iPhone сторонним часам в Японии](https://geekovski.ru/2026-12-21-1500-yaponiya-apple-otkryvaet-iphone-chasam.html): Комиссия по справедливой торговле Японии (JFTC) сообщила, что в 2027 году Apple откроет сторонним смарт-часам ответы на уведомления iPhone, быстрое сопряжение в стиле AirPods и передачу настроек Wi-Fi. Речь идёт о выполнении японского закона MSCA — по сценарию, который уже работает в Евросоюзе с iOS 26.5. (21.12.2026)
 - [Meta Quest 3: обзор и во что играть](https://geekovski.ru/2026-12-21-1330-meta-quest-3-obzor-igry.html): Подробный обзор Meta Quest 3 (Oculus Quest 3) в декабре 2026 года: характеристики, сравнение с Quest 3S, цены в мире и в России, лучшие игры и ограничения. (21.12.2026)
 - [«Мстители: Судный день»: $975 млн и оценка B](https://geekovski.ru/2026-12-21-1200-mstiteli-sudnyj-den-rekord-kassy.html): По предварительным оценкам за 18–20 декабря «Мстители: Судный день» собрали $365 млн в США и $975 млн в мире, поставив американский рекорд. При этом фильм получил оценку B на CinemaScore и 40–41 % у критиков на Rotten Tomatoes. (21.12.2026)
-- [Сомнительный порт Alundra в Steam вызвал скандал](https://geekovski.ru/2026-12-21-1000-alundra-steam-neoficialnyj-port.html): В Steam готовится к выходу 30 декабря ПК-порт культовой PS1-игры Alundra 1997 года — без объявлений от Sony и оригинальной студии Matrix Software. Разработчики тихо поменяли авторов на странице магазина, а игроки нашли следы ИИ-апскейла и связь с прошлыми спорными релизами. (21.12.2026)
 
 ## Архив и служебное
 
-- [Полный текст всех 401 материалов](https://geekovski.ru/llms-full.txt)
+- [Полный текст всех 402 материалов](https://geekovski.ru/llms-full.txt)
 - [Архив публикаций по месяцам](https://geekovski.ru/archive/)
 - [Архив дайджестов](https://geekovski.ru/digests/)
 - [О сайте и правила редакции](https://geekovski.ru/about.html)

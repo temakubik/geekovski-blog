@@ -2,8 +2,8 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/"><channel><title>GEEKOVSKI — Nintendo Switch: игры и новости</title><link>https://geekovski.ru/</link>
 <description>Игры для Nintendo Switch и Switch 2: обзоры и даты релизов, обновления прошивок, цены консолей, слухи об играх и главные новости Nintendo.</description><language>ru</language>
 <copyright>© GEEKOVSKI — Nintendo Switch: игры и новости</copyright>
-<lastBuildDate>Fri, 25 Dec 2026 13:37:35 +0300</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 15:00:00 +0300</lastBuildDate>
 <generator>GEEKOVSKI build.py</generator>
 <atom:link href="https://geekovski.ru/pinterest/switch.xml" rel="self" type="application/rss+xml"/>
 <image><url>https://geekovski.ru/assets/img/icon-512.png</url><title>GEEKOVSKI — Nintendo Switch: игры и новости</title><link>https://geekovski.ru/</link></image>
-</channel></rss>
+<item><title>Nintendo берёт под контроль разработчика PUX</title><link>https://geekovski.ru/2026-12-25-1500-nintendo-pokupaet-pux-corporation.html</link><guid isPermaLink="true">https://geekovski.ru/2026-12-25-1500-nintendo-pokupaet-pux-corporation.html</guid><pubDate>Fri, 25 Dec 2026 15:00:00 +0300</pubDate><dc:creator>Марк Стрельцов</dc:creator><category>Nintendo Switch</category><description>Nintendo подписала соглашение о выкупе доли Morpho в компании PUX Corporation за 210 млн иен и доведёт свой пакет с 49,22 % до 70,00 % с 1 апреля 2027 года. Разбираем, чем занимается бывший спин-офф Panasonic — от систем распознавания лиц FaceU до разработки и тестирования софта для игр Nintendo.</description><enclosure url="https://geekovski.ru/assets/img/2026-12-25-1500-nintendo-pokupaet-pux-corporation-pin.jpg" length="386118" type="image/jpeg"/></item></channel></rss>
