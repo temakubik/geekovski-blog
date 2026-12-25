@@ -8,6 +8,84 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-25-0800-artificial-film-openai-premera-otzyvy.html",
+   "url": "https://geekovski.ru/2026-12-25-0800-artificial-film-openai-premera-otzyvy.html",
+   "title": "Фильм Artificial об OpenAI вышел в прокат",
+   "summary": "25 декабря 2026 года в ограниченный прокат США вышла сатирическая драма Луки Гуаданьино Artificial («Искусственный интеллект») с Эндрю Гарфилдом в роли Сэма Альтмана и Юрой Борисовым в роли Ильи Суцкевера. Разбираем сюжет, скандальный отказ Amazon MGM и первые оценки критиков перед российским релизом 21 января.",
+   "date_published": "2026-12-25T08:00:00+03:00",
+   "date_modified": "2026-12-25T08:00:00+03:00",
+   "tags": [
+    "Кино"
+   ],
+   "image": "https://geekovski.ru/assets/img/artificial-film-openai-premera-otzyvy.jpg",
+   "_sources": [
+    {
+     "name": "Deadline — старт проката Artificial 25 декабря",
+     "url": "https://deadline.com/2026/12/indie-films-opening-artificial-werwulf-coward-1237258246/"
+    },
+    {
+     "name": "Rotten Tomatoes — рейтинг и рецензии Artificial",
+     "url": "https://www.rottentomatoes.com/m/artificial_2026"
+    },
+    {
+     "name": "Metacritic — оценки критиков Artificial",
+     "url": "https://www.metacritic.com/movie/artificial/"
+    },
+    {
+     "name": "The Hollywood Reporter — рецензия на Artificial",
+     "url": "https://www.hollywoodreporter.com/movies/movie-reviews/artificial-review-andrew-garfield-luca-guadagnino-open-ai-1236723005/"
+    },
+    {
+     "name": "Variety — разбор Artificial и сравнение с «Социальной сетью»",
+     "url": "https://variety.com/2026/film/reviews/artificial-review-andrew-garfield-luca-gaudagnino-1236898663/"
+    },
+    {
+     "name": "Variety — оскаровская кампания Neon для Борисова и Гарфилда",
+     "url": "https://variety.com/2026/film/awards/artificial-oscars-campaign-andrew-garfield-supporting-actor-1236899378/"
+    },
+    {
+     "name": "IGN — рецензия Artificial (8/10)",
+     "url": "https://www.ign.com/articles/artificial-movie-review"
+    },
+    {
+     "name": "NPR — обзор Artificial",
+     "url": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt"
+    },
+    {
+     "name": "IndieWire — рецензия Artificial",
+     "url": "https://www.indiewire.com/criticism/movies/artificial-movie-review-andrew-garfield-1235220348/"
+    },
+    {
+     "name": "/Film — рецензия Artificial (6/10)",
+     "url": "https://www.slashfilm.com/2352780/artificial-review-andrew-garfield-luca-guadagnino-movie/"
+    },
+    {
+     "name": "TheWrap — обзор с Нью-Йоркского кинофестиваля",
+     "url": "https://www.thewrap.com/creative-content/movies/artificial-review-new-york-film-festival/"
+    },
+    {
+     "name": "Los Angeles Times — рецензия Эми Николсон",
+     "url": "https://www.latimes.com/entertainment-arts/movies/story/2026-12-22/artificial-review-yura-borisov-andrew-garfield-monica-barbaro-luca-guadagnino"
+    },
+    {
+     "name": "The Guardian — лучшие фильмы 2026 года в США (№ 2)",
+     "url": "https://www.theguardian.com/film/2026/dec/17/best-movies-2026-us-no-2-artificial-garfield-luca-guadagnino"
+    },
+    {
+     "name": "ПрофиСинема — дата релиза в России (21 января 2027)",
+     "url": "https://proficinema.com/news/detail.php?ID=462166"
+    },
+    {
+     "name": "Film.ru — персонажный трейлер с Юрой Борисовым",
+     "url": "https://www.film.ru/news/yura-borisov-v-novom-treylere-iskusstvennogo-intellekta"
+    },
+    {
+     "name": "Wikipedia — справка по фильму Artificial (2026)",
+     "url": "https://en.wikipedia.org/wiki/Artificial_(2026_film)"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-24-2100-meta-ochki-zapret-niderlandy.html",
    "url": "https://geekovski.ru/2026-12-24-2100-meta-ochki-zapret-niderlandy.html",
    "title": "Суд Нидерландов запретил продажи умных очков Meta",
