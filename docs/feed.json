@@ -8,6 +8,56 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-27-1500-striming-tikhie-zakrytiya-2026.html",
+   "url": "https://geekovski.ru/2026-12-27-1500-striming-tikhie-zakrytiya-2026.html",
+   "title": "Apple TV и конкуренты тихо закрыли десять сериалов",
+   "summary": "Deadline раскрыл список из десяти сериалов 2026 года, которые стриминги закрыли без официальных объявлений. В него вошли четыре проекта Apple TV («Шугар», «Тёмная материя», «Звёздный городок» и «Братья»), «Цитадель» от Prime Video и боевик «Гнев» на Netflix, набравший 40,4 млн просмотров.",
+   "date_published": "2026-12-27T15:00:00+03:00",
+   "date_modified": "2026-12-27T15:00:00+03:00",
+   "tags": [
+    "Сериалы"
+   ],
+   "image": "https://geekovski.ru/assets/img/striming-tikhie-zakrytiya-2026.jpg",
+   "_sources": [
+    {
+     "name": "Deadline — сводка тихих отмен сериалов в 2026 году",
+     "url": "https://deadline.com/lists/streaming-series-quiet-cancelations-trend-explained-2026/"
+    },
+    {
+     "name": "TVLine — подтверждение закрытия «Звёздного городка» и других шоу Apple TV",
+     "url": "https://www.tvline.com/2356337/star-city-sugar-canceled-apple-tv-brothers-dark-matter/"
+    },
+    {
+     "name": "MacRumors — список закрытых проектов Apple TV",
+     "url": "https://www.macrumors.com/2026/12/24/apple-tv-cancels-8-shows/"
+    },
+    {
+     "name": "DTF — перечень отмен Apple TV и Amazon",
+     "url": "https://dtf.ru/cinema/5494705-deadline-apple-zakryla-serialy-shugar-temnaya-materiya-zvezdnyi-gorodok-i-bratya"
+    },
+    {
+     "name": "Apple TV Press — релиз и даты второго сезона «Шугара»",
+     "url": "https://www.apple.com/tv-pr/originals/sugar/"
+    },
+    {
+     "name": "Apple TV Press — релиз и даты второго сезона «Тёмной материи»",
+     "url": "https://www.apple.com/tv-pr/originals/dark-matter/"
+    },
+    {
+     "name": "Apple TV Press — страница сериала «Звёздный городок»",
+     "url": "https://www.apple.com/tv-pr/originals/star-city/"
+    },
+    {
+     "name": "Apple TV Press — страница комедии «Братья»",
+     "url": "https://www.apple.com/tv-pr/originals/brothers/"
+    },
+    {
+     "name": "Netflix — отчёт What We Watched за январь—июнь 2026 года",
+     "url": "https://about.netflix.com/en/news/what-we-watched-the-first-half-of-2026"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-27-1330-sborka-igrovogo-pk-2026.html",
    "url": "https://geekovski.ru/2026-12-27-1330-sborka-igrovogo-pk-2026.html",
    "title": "Сборка игрового ПК 2026: конфигурации и бюджеты",
