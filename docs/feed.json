@@ -8,6 +8,56 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-27-0800-sony-politika-playstation-obuchenie-ii.html",
+   "url": "https://geekovski.ru/2026-12-27-0800-sony-politika-playstation-obuchenie-ii.html",
+   "title": "Sony разрешила обучать ИИ на данных PlayStation",
+   "summary": "Sony обновила глобальную политику приватности PlayStation и разрешила использовать персональные данные игроков для обучения моделей ИИ и машинного обучения. Правки вступили в силу ещё 29 сентября 2026 года, письма пользователям пришли перед Рождеством, а отдельного переключателя для отказа в настройках PS5 нет.",
+   "date_published": "2026-12-27T08:00:00+03:00",
+   "date_modified": "2026-12-27T08:00:00+03:00",
+   "tags": [
+    "PlayStation"
+   ],
+   "image": "https://geekovski.ru/assets/img/sony-politika-playstation-obuchenie-ii.jpg",
+   "_sources": [
+    {
+     "name": "PlayStation — актуальная политика приватности США (Version 10)",
+     "url": "https://www.playstation.com/en-us/legal/privacy-policy/"
+    },
+    {
+     "name": "PlayStation — политика приватности Великобритании (Version 10)",
+     "url": "https://www.playstation.com/en-gb/legal/privacy-policy/"
+    },
+    {
+     "name": "PlayStation — архивная редакция политики на странице Казахстана",
+     "url": "https://www.playstation.com/content/global_pdc/emea/locales/kz/en-kz/legal/privacy-policy/"
+    },
+    {
+     "name": "PlayStation Support — управление настройками приватности на PS5 и PS4",
+     "url": "https://www.playstation.com/support/account/privacy-settings/"
+    },
+    {
+     "name": "PlayStation — отказ от передачи данных сторонним рекламодателям (США)",
+     "url": "https://www.playstation.com/en-us/legal/third-party-ads/"
+    },
+    {
+     "name": "PlayStation — форма запроса субъекта данных",
+     "url": "https://www.playstation.com/data-subject-request"
+    },
+    {
+     "name": "PlayStation.Blog — правила PlayStation Wrap-Up 2026 и требование Full Data",
+     "url": "https://blog.playstation.com/2026/12/08/relive-your-year-of-gaming-with-playstation-wrap-up-2026-available-starting-this-week/"
+    },
+    {
+     "name": "Inven Global — разбор декабрьской рассылки и изменений политики PlayStation",
+     "url": "https://www.invenglobal.com/articles/30477/ai-powered-tools-and-capabilities-playstation-privacy-policy-says-personal-data-may-train-ai"
+    },
+    {
+     "name": "MakeUseOf — разбор ограничений настроек приватности PS5",
+     "url": "https://www.makeuseof.com/playstations-new-privacy-policy-lets-sony-train-ai-on-your-data-with-no-way-to-opt-out/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-25-1800-ii-malvar-brotato-steam-workshop-vimms-lair.html",
    "url": "https://geekovski.ru/2026-12-25-1800-ii-malvar-brotato-steam-workshop-vimms-lair.html",
    "title": "ИИ-малварь закрыла мастерскую Brotato и Vimm’s Lair",

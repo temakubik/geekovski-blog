@@ -8,13 +8,13 @@
 - Язык: русский (ru-RU), часовой пояс материалов — MSK (UTC+3).
 - Формат: самостоятельные разборы новостей и дайджесты; у каждого материала перечислены источники, мнение автора помечено отдельно от факта.
 - Ленты и карты: https://geekovski.ru/rss.xml (RSS), https://geekovski.ru/feed.json (JSON), https://geekovski.ru/sitemap.xml (sitemap), https://geekovski.ru/news-sitemap.xml (News sitemap).
-- Полный корпус текстов (403 материалов): https://geekovski.ru/llms-full.txt
+- Полный корпус текстов (404 материалов): https://geekovski.ru/llms-full.txt
 
 ## Рубрики
 
 - [Xbox](https://geekovski.ru/xbox/): 32 материала
 - [Nintendo Switch](https://geekovski.ru/switch/): 29 материалов
-- [PlayStation](https://geekovski.ru/playstation/): 46 материалов
+- [PlayStation](https://geekovski.ru/playstation/): 47 материалов
 - [PC-игры](https://geekovski.ru/pc/): 74 материала
 - [VR](https://geekovski.ru/vr/): 13 материалов
 - [Гаджеты](https://geekovski.ru/gadgets/): 63 материала
@@ -29,11 +29,12 @@
 ## Авторы
 
 - [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 137 материалов; лента автора — https://geekovski.ru/avtory/seva.xml
-- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 194 материала; лента автора — https://geekovski.ru/avtory/mark.xml
+- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 195 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
 - [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 72 материала; лента автора — https://geekovski.ru/avtory/anya.xml
 
-## Свежие материалы (последние 30 из 403)
+## Свежие материалы (последние 30 из 404)
 
+- [Sony разрешила обучать ИИ на данных PlayStation](https://geekovski.ru/2026-12-27-0800-sony-politika-playstation-obuchenie-ii.html): Sony обновила глобальную политику приватности PlayStation и разрешила использовать персональные данные игроков для обучения моделей ИИ и машинного обучения. Правки вступили в силу ещё 29 сентября 2026 года, письма пользователям пришли перед Рождеством, а отдельного переключателя для отказа в настройках PS5 нет. (27.12.2026)
 - [ИИ-малварь закрыла мастерскую Brotato и Vimm’s Lair](https://geekovski.ru/2026-12-25-1800-ii-malvar-brotato-steam-workshop-vimms-lair.html): Мастерскую Brotato в Steam временно закрыли из-за потока вредоносных модов с .dll, а 29-летний архив ретро-ROM Vimm’s Lair отключил загрузки после атаки ИИ-агента PentestCode. Разбираем заявление Evil Empire и технический отчёт Censys. (25.12.2026)
 - [Nintendo берёт под контроль разработчика PUX](https://geekovski.ru/2026-12-25-1500-nintendo-pokupaet-pux-corporation.html): Nintendo подписала соглашение о выкупе доли Morpho в компании PUX Corporation за 210 млн иен и доведёт свой пакет с 49,22 % до 70,00 % с 1 апреля 2027 года. Разбираем, чем занимается бывший спин-офф Panasonic — от систем распознавания лиц FaceU до разработки и тестирования софта для игр Nintendo. (25.12.2026)
 - [Что такое нейросеть простыми словами: как она работает](https://geekovski.ru/2026-12-25-1330-chto-takoe-neyroset-prostymi-slovami.html): Что такое нейросеть простыми словами: как программа без жёстких правил учится на примерах, зачем нужны веса, слои, обучение нейросети и что такое промпт — разбор с примерами и ограничениями на декабрь 2026 года. (25.12.2026)
@@ -63,11 +64,10 @@
 - [S.T.A.L.K.E.R. 2 получила официальные моды на PS5](https://geekovski.ru/2026-12-21-2100-stalker-2-mody-na-ps5.html): Студия GSC Game World выпустила обновление 2.1.5, которое добавляет официальный браузер модов в S.T.A.L.K.E.R. 2 на PlayStation 5. На консоли зарезервировали до 20 ГБ под модификации, но установка модов отключает трофеи. (21.12.2026)
 - [«Детектив Холе» продлён на 2 сезон на Netflix](https://geekovski.ru/2026-12-21-1800-detektiv-hole-netflix-vtoroj-sezon.html): Netflix официально продлил норвежский криминальный сериал «Детектив Холе» с Тобиасом Сантельманном на второй сезон — экранизацию романа Ю Несбё «Спаситель». Съёмки семи серий стартуют летом 2027 года в Осло, а в сюжете происхождение убийцы из книги перепривязали к современному конфликту. (21.12.2026)
 - [Apple откроет iPhone сторонним часам в Японии](https://geekovski.ru/2026-12-21-1500-yaponiya-apple-otkryvaet-iphone-chasam.html): Комиссия по справедливой торговле Японии (JFTC) сообщила, что в 2027 году Apple откроет сторонним смарт-часам ответы на уведомления iPhone, быстрое сопряжение в стиле AirPods и передачу настроек Wi-Fi. Речь идёт о выполнении японского закона MSCA — по сценарию, который уже работает в Евросоюзе с iOS 26.5. (21.12.2026)
-- [Meta Quest 3: обзор и во что играть](https://geekovski.ru/2026-12-21-1330-meta-quest-3-obzor-igry.html): Подробный обзор Meta Quest 3 (Oculus Quest 3) в декабре 2026 года: характеристики, сравнение с Quest 3S, цены в мире и в России, лучшие игры и ограничения. (21.12.2026)
 
 ## Архив и служебное
 
-- [Полный текст всех 403 материалов](https://geekovski.ru/llms-full.txt)
+- [Полный текст всех 404 материалов](https://geekovski.ru/llms-full.txt)
 - [Архив публикаций по месяцам](https://geekovski.ru/archive/)
 - [Архив дайджестов](https://geekovski.ru/digests/)
 - [О сайте и правила редакции](https://geekovski.ru/about.html)
