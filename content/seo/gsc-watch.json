@@ -278,21 +278,21 @@
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-16"
+   "checked": "2026-12-27"
   },
   "https://geekovski.ru/2026-11-10-1800-gta6-xbox-30fps.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-16"
+   "checked": "2026-12-27"
   },
   "https://geekovski.ru/2026-11-10-2100-ring-drone-cam.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-16"
+   "checked": "2026-12-27"
   },
   "https://geekovski.ru/2026-11-10-cliff-booth-trailer.html": {
    "coverage": "URL неизвестен Google",
@@ -2767,42 +2767,42 @@
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-15"
+   "checked": "2026-12-27"
   },
   "https://geekovski.ru/luchshie-igry-2026.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-15"
+   "checked": "2026-12-27"
   },
   "https://geekovski.ru/luchshie-serialy-novyj-god.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-15"
+   "checked": "2026-12-27"
   },
   "https://geekovski.ru/podborki/": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-15"
+   "checked": "2026-12-27"
   },
   "https://geekovski.ru/titles/marvel-cosmic-invasion.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-15"
+   "checked": "2026-12-27"
   },
   "https://geekovski.ru/2026-12-15-1000-deepseek-v41-flash-1214.html": {
    "coverage": "URL неизвестен Google",
    "verdict": "NEUTRAL",
    "crawled": "",
    "canonical": "",
-   "checked": "2026-12-15"
+   "checked": "2026-12-27"
   },
   "https://geekovski.ru/2026-12-16-0800-genshin-7-3-tsaritsa.html": {
    "coverage": "URL неизвестен Google",
@@ -3585,10 +3585,17 @@
    "crawled": "",
    "canonical": "",
    "checked": "2026-12-26"
+  },
+  "https://geekovski.ru/2026-12-27-0800-sony-politika-playstation-obuchenie-ii.html": {
+   "coverage": "URL неизвестен Google",
+   "verdict": "NEUTRAL",
+   "crawled": "",
+   "canonical": "",
+   "checked": "2026-12-27"
   }
  },
  "pointer": 0,
- "rounds": 55,
+ "rounds": 56,
  "history": [
   {
    "date": "2026-11-25",
@@ -3863,6 +3870,11 @@
   {
    "date": "2026-12-26",
    "total": 514,
+   "indexed": 95
+  },
+  {
+   "date": "2026-12-27",
+   "total": 515,
    "indexed": 95
   }
  ]

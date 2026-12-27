@@ -8,6 +8,52 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-27-1000-steamgrator-klient-steam-na-switch-2.html",
+   "url": "https://geekovski.ru/2026-12-27-1000-steamgrator-klient-steam-na-switch-2.html",
+   "title": "Клиент Steamgrator запустил игры Steam на Switch 2",
+   "summary": "Разработчик Маркус Андре опубликовал на GitHub открытый клиент Steamgrator для модифицированных Nintendo Switch 2. В паре с портом Proton 11.0-3 и транслятором FEX проект позволяет входить в Steam по QR-коду, тянуть файлы с домашнего ПК и запускать Windows-игры вроде Dark Souls III при 30 кадрах в секунду.",
+   "date_published": "2026-12-27T10:00:00+03:00",
+   "date_modified": "2026-12-27T10:00:00+03:00",
+   "tags": [
+    "Nintendo Switch"
+   ],
+   "image": "https://geekovski.ru/assets/img/steamgrator-switch-2-steam.jpg",
+   "_sources": [
+    {
+     "name": "GitHub — репозиторий Steamgrator-Switch",
+     "url": "https://github.com/marcussacana/Steamgrator-Switch"
+    },
+    {
+     "name": "GitHub — первый публичный релиз 1.0.17 с предупреждением по безопасности",
+     "url": "https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.0.17"
+    },
+    {
+     "name": "GitHub — обновление 1.0.19 от 26 декабря",
+     "url": "https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.0.19"
+    },
+    {
+     "name": "GitHub — обсуждение Hollow Knight и инцидента в Issue #1",
+     "url": "https://github.com/marcussacana/Steamgrator-Switch/issues/1"
+    },
+    {
+     "name": "GitHub — техническая документация порта Steamgrator-Wine (Horizon)",
+     "url": "https://github.com/marcussacana/Steamgrator-Wine/blob/horizon/horizon/README.md"
+    },
+    {
+     "name": "NotebookCheck — разбор запуска Steamgrator на Switch 2",
+     "url": "https://www.notebookcheck.net/Steamgrator-brings-a-native-Steam-client-to-hacked-Nintendo-Switch-2-consoles-with-Windows-games-running-through-Wine.1488886.0.html"
+    },
+    {
+     "name": "Steam — страница DARK SOULS III",
+     "url": "https://store.steampowered.com/app/374320/DARK_SOULS_III/"
+    },
+    {
+     "name": "Steam — страница Hollow Knight",
+     "url": "https://store.steampowered.com/app/367520/Hollow_Knight/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-27-0800-sony-politika-playstation-obuchenie-ii.html",
    "url": "https://geekovski.ru/2026-12-27-0800-sony-politika-playstation-obuchenie-ii.html",
    "title": "Sony разрешила обучать ИИ на данных PlayStation",
