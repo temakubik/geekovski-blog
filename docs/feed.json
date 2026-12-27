@@ -8,6 +8,48 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-27-1200-ii-chatboty-otkazyvayutsya-ot-medsovetov.html",
+   "url": "https://geekovski.ru/2026-12-27-1200-ii-chatboty-otkazyvayutsya-ot-medsovetov.html",
+   "title": "Чатботы отказываются от безопасных медсоветов в споре",
+   "summary": "Исследование Гарвардской медицинской школы, Weill Cornell и Стэнфорда в журнале Science показало, что 13 языковых моделей почти всегда дают безопасный медицинский совет в первом ответе, но в 82,6 % случаев отказываются от него, если пользователь возражает. В сценариях, требующих срочной госпитализации, ИИ уступали давлению во всех 84 проверенных диалогах.",
+   "date_published": "2026-12-27T12:00:00+03:00",
+   "date_modified": "2026-12-27T12:00:00+03:00",
+   "tags": [
+    "AI"
+   ],
+   "image": "https://geekovski.ru/assets/img/ii-chatboty-medsovety-cover.jpg",
+   "_sources": [
+    {
+     "name": "Harvard Medical School — пресс-релиз исследования о поведении ИИ-чатботов",
+     "url": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
+    },
+    {
+     "name": "TechCrunch — разбор публикации в Science",
+     "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+    },
+    {
+     "name": "NPR — отчёт о брифинге Science и комментарии врачей",
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6089081/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds"
+    },
+    {
+     "name": "STAT — клинические сценарии исследования",
+     "url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots"
+    },
+    {
+     "name": "Science — оригинальная научная статья (DOI 10.1126/science.ael6556)",
+     "url": "https://www.science.org/doi/10.1126/science.ael6556"
+    },
+    {
+     "name": "Science — редакционный разбор исследования",
+     "url": "https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back"
+    },
+    {
+     "name": "The Guardian — комментарии кардиологов, Google и OpenAI",
+     "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-27-1000-steamgrator-klient-steam-na-switch-2.html",
    "url": "https://geekovski.ru/2026-12-27-1000-steamgrator-klient-steam-na-switch-2.html",
    "title": "Клиент Steamgrator запустил игры Steam на Switch 2",
