@@ -8,6 +8,48 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-27-1330-sborka-igrovogo-pk-2026.html",
+   "url": "https://geekovski.ru/2026-12-27-1330-sborka-igrovogo-pk-2026.html",
+   "title": "Сборка игрового ПК 2026: конфигурации и бюджеты",
+   "summary": "Сборка игрового ПК в конце 2026 года: три реальных бюджета под Full HD, 1440p и 4K, вариант для слабых ПК, сравнение комплектующих, готовых сборок и узлов, на которых нельзя экономить.",
+   "date_published": "2026-12-27T13:30:00+03:00",
+   "date_modified": "2026-12-27T13:30:00+03:00",
+   "tags": [
+    "PC-игры"
+   ],
+   "image": "https://geekovski.ru/assets/img/sborka-igrovogo-pk-2026.jpg",
+   "_sources": [
+    {
+     "name": "CyberMeta — сборки игрового ПК на 2027 год с ценами декабря 2026",
+     "url": "https://cybersport.metaratings.ru/articles/luchshiy-igrovoy-pk-2027-sborki-s-cenami/"
+    },
+    {
+     "name": "CyberMeta — почему дорожают видеокарты в России в декабре 2026",
+     "url": "https://cybersport.metaratings.ru/articles/pochemu-dorozhayut-videokarty-v-rossii-dekabr-2026/"
+    },
+    {
+     "name": "VK Play Media — конфигурации игровых ПК в декабре 2026 года",
+     "url": "https://vkplay.ru/media/feat/sobiraem-igrovoi-pk-v-dekabre-2026-goda"
+    },
+    {
+     "name": "ReadyPC — бюджетная сборка ПК до 60 000 рублей в декабре 2026",
+     "url": "https://readypc.ru/sborka-pk-do-60000-rublej-2026"
+    },
+    {
+     "name": "SecurityLab — динамика цен на DDR4, DDR5 и SSD в декабре 2026",
+     "url": "https://securitylab.ru/blog/personal/Bitbox/363924.php"
+    },
+    {
+     "name": "PCWorld — почему оперативная память не дешевеет и прогноз по SSD",
+     "url": "https://www.pcworld.com/article/3310676/pc-makers-are-turning-away-memory-shipments-why-is-ram-still-so-expensive.html"
+    },
+    {
+     "name": "DigitalRazor — самостоятельная сборка против готового ПК в 2026 году",
+     "url": "https://digital-razor.ru/media/articles/gaming-pc/build-vs-buy-pc-2026/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-27-1200-ii-chatboty-otkazyvayutsya-ot-medsovetov.html",
    "url": "https://geekovski.ru/2026-12-27-1200-ii-chatboty-otkazyvayutsya-ot-medsovetov.html",
    "title": "Чатботы отказываются от безопасных медсоветов в споре",
