@@ -8,6 +8,32 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-28-1500-papercut-atakuyut-do-patcha.html",
+   "url": "https://geekovski.ru/2026-12-28-1500-papercut-atakuyut-do-patcha.html",
+   "title": "PaperCut атакуют до патча: план для админов",
+   "summary": "PaperCut NG/MF остаётся под целевыми атаками, а патч 26.0.8 и 25.0.15 компания планирует выпустить в ночь на 29 декабря по московскому времени. Что изолировать сейчас, какие следы проверить и почему простой апдейт может быть недостаточен.",
+   "date_published": "2026-12-28T15:00:00+03:00",
+   "date_modified": "2026-12-28T15:00:00+03:00",
+   "tags": [
+    "AI"
+   ],
+   "image": "https://geekovski.ru/assets/img/papercut-ng-mf-ai-exploit.jpg",
+   "_sources": [
+    {
+     "name": "PaperCut — предупреждение и список признаков компрометации",
+     "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
+    },
+    {
+     "name": "eSentire — рекомендации по уязвимостям PaperCut",
+     "url": "https://www.esentire.com/security-advisories/papercut-ng-mf-zero-day-vulnerabilities-exploited-in-ai-assisted-attacks"
+    },
+    {
+     "name": "Cloud Security Alliance — анализ кампании и ограничения публичных данных",
+     "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-papercut-second-ai-exploit-wave-20261226-c/"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-27-1500-striming-tikhie-zakrytiya-2026.html",
    "url": "https://geekovski.ru/2026-12-27-1500-striming-tikhie-zakrytiya-2026.html",
    "title": "Apple TV и конкуренты тихо закрыли десять сериалов",
