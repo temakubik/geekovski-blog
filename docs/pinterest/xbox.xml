@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/"><channel><title>GEEKOVSKI — Xbox: игры и новости</title><link>https://geekovski.ru/</link>
 <description>Новости Xbox, Game Pass и студий Microsoft: анонсы и даты релизов игр, обновления консолей Series X/S, смена тарифов и подборка хитов подписки.</description><language>ru</language>
 <copyright>© GEEKOVSKI — Xbox: игры и новости</copyright>
-<lastBuildDate>Mon, 28 Dec 2026 16:32:02 +0300</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 18:35:15 +0300</lastBuildDate>
 <generator>GEEKOVSKI build.py</generator>
 <atom:link href="https://geekovski.ru/pinterest/xbox.xml" rel="self" type="application/rss+xml"/>
 <image><url>https://geekovski.ru/assets/img/icon-512.png</url><title>GEEKOVSKI — Xbox: игры и новости</title><link>https://geekovski.ru/</link></image>

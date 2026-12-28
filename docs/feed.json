@@ -8,6 +8,40 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-28-1800-vzlom-mistral-vibe-chto-proverit.html",
+   "url": "https://geekovski.ru/2026-12-28-1800-vzlom-mistral-vibe-chto-proverit.html",
+   "title": "Взлом Mistral Vibe: что проверить командам",
+   "summary": "Mistral сообщила об инциденте в облачных песочницах Vibe, где могли оказаться код, загруженные файлы и история сессий. Разбираем, что известно, почему чистый GitHub-аудит не закрывает вопрос и какие ключи стоит заменить.",
+   "date_published": "2026-12-28T18:00:00+03:00",
+   "date_modified": "2026-12-28T18:00:00+03:00",
+   "tags": [
+    "AI"
+   ],
+   "image": "https://geekovski.ru/assets/img/mistral-vibe-sandbox-incident.jpg",
+   "_sources": [
+    {
+     "name": "The Hacker News — детали инцидента и рекомендации затронутым клиентам, 28 декабря 2026",
+     "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html?m=1"
+    },
+    {
+     "name": "TV5MONDE / AFP — подтверждение Mistral и сведения об уведомлении клиентов, 27 декабря 2026",
+     "url": "https://information.tv5monde.com/economie/incident-de-securite-en-novembre-chez-mistral-qui-depuis-renforce-sa-plateforme-2850529"
+    },
+    {
+     "name": "Bloomberg / Business Standard — заявление Mistral об инциденте, 28 декабря 2026",
+     "url": "https://www.business-standard.com/world-news/france-s-mistral-ai-says-it-was-hit-by-security-incident-in-november-126122800106_1.html"
+    },
+    {
+     "name": "Mistral Docs — модель доступа Vibe Code Web к GitHub",
+     "url": "https://docs.mistral.ai/vibe/code/web/github-repositories-permissions"
+    },
+    {
+     "name": "GitHub Docs — сроки хранения событий аудита",
+     "url": "https://docs.github.com/en/enterprise-cloud@latest/organizations/keeping-your-organization-secure/managing-security-settings-for-your-organization/reviewing-the-audit-log-for-your-organization"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-28-1500-papercut-atakuyut-do-patcha.html",
    "url": "https://geekovski.ru/2026-12-28-1500-papercut-atakuyut-do-patcha.html",
    "title": "PaperCut атакуют до патча: план для админов",
