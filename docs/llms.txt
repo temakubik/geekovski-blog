@@ -8,7 +8,7 @@
 - Язык: русский (ru-RU), часовой пояс материалов — MSK (UTC+3).
 - Формат: самостоятельные разборы новостей и дайджесты; у каждого материала перечислены источники, мнение автора помечено отдельно от факта.
 - Ленты и карты: https://geekovski.ru/rss.xml (RSS), https://geekovski.ru/feed.json (JSON), https://geekovski.ru/sitemap.xml (sitemap), https://geekovski.ru/news-sitemap.xml (News sitemap).
-- Полный корпус текстов (412 материалов): https://geekovski.ru/llms-full.txt
+- Полный корпус текстов (413 материалов): https://geekovski.ru/llms-full.txt
 
 ## Рубрики
 
@@ -20,7 +20,7 @@
 - [Гаджеты](https://geekovski.ru/gadgets/): 63 материала
 - [Кино](https://geekovski.ru/kino/): 48 материалов
 - [Сериалы](https://geekovski.ru/serialy/): 25 материалов
-- [AI](https://geekovski.ru/ai/): 77 материалов
+- [AI](https://geekovski.ru/ai/): 78 материалов
 - [Дайджесты](https://geekovski.ru/digests/): короткие выпуски новостей
 - [Подборки](https://geekovski.ru/podborki/): списки «что смотреть, во что играть, что купить» с датами и ценами
 - [Календарь анонсов](https://geekovski.ru/calendar/): подтверждённые даты релизов игр, фильмов и сериалов
@@ -28,12 +28,13 @@
 
 ## Авторы
 
-- [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 140 материалов; лента автора — https://geekovski.ru/avtory/seva.xml
+- [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 141 материал; лента автора — https://geekovski.ru/avtory/seva.xml
 - [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 199 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
 - [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 73 материала; лента автора — https://geekovski.ru/avtory/anya.xml
 
-## Свежие материалы (последние 30 из 412)
+## Свежие материалы (последние 30 из 413)
 
+- [Passkeys без пароля: что важно проверить](https://geekovski.ru/2026-12-29-1800-passkeys-guide.html): Passkeys заменяют пароль криптографическим ключом на вашем устройстве и защищают от поддельных страниц входа. Разбираем, как включить ключи доступа, что выбрать при синхронизации между устройствами и как не потерять аккаунт при поломке телефона. (29.12.2026)
 - [Ghost Keeper выходит на Xbox](https://geekovski.ru/2026-12-29-1000-ghost-keeper-xbox.html): Стратегия про призраков и управление нечистью добралась до Xbox Series X|S. Разбираем, что подтверждает магазин, сколько игра стоит в американском регионе и почему с ценой Steam сейчас лучше не сравнивать вслепую. (29.12.2026)
 - [Mutants Rising: новое приключение в Fallout 2](https://geekovski.ru/2026-12-29-0800-mutants-rising-fallout-2-mod.html): Фанатская Mutants Rising получила версию 1.0.1: это самостоятельная сюжетная кампания для Fallout 2, для которой нужна оригинальная игра. Разбираем завязку, установку и ограничения, о которых лучше знать до запуска. (29.12.2026)
 - [Взлом Mistral Vibe: что проверить командам](https://geekovski.ru/2026-12-28-1800-vzlom-mistral-vibe-chto-proverit.html): Mistral сообщила об инциденте в облачных песочницах Vibe, где могли оказаться код, загруженные файлы и история сессий. Разбираем, что известно, почему чистый GitHub-аудит не закрывает вопрос и какие ключи стоит заменить. (28.12.2026)
@@ -63,11 +64,10 @@
 - [Sony просит включить passkey на PS5 из-за взломов](https://geekovski.ru/2026-12-23-1000-psn-vzlomy-podderzhka-sony.html): Владельцам PlayStation 5 пришло массовое уведомление с советом включить passkey и беречься фишинга. Разбираем, почему рассылка напугала игроков на фоне истории блогера SpawnPoiint и как уводят PSN-аккаунты через живой чат поддержки. (23.12.2026)
 - [Google Antigravity вышла на Android и iOS](https://geekovski.ru/2026-12-23-0800-google-antigravity-android-ios.html): 21 декабря Google выпустила нативные мобильные приложения Antigravity для Android, iOS и iPadOS. Разбираем два режима работы с агентами — облачный Remote Agents и зашифрованный Remote Control, ограничения по регионам и то, какие функции остались только на десктопе. (23.12.2026)
 - [Сбой Xbox Live заблокировал даже одиночную GTA VI](https://geekovski.ru/2026-12-22-2100-xbox-live-sboj-22-dekabrya.html): Шестичасовой сбой синхронизации серверов Xbox Live 22 декабря закрыл игрокам вход в профиль и запуск цифровых игр, включая одиночную кампанию GTA VI. Разбираем хронологию аварии, слова технического директора Xbox и то, как настроить домашнюю консоль на случай следующих отказов. (22.12.2026)
-- [Вышел первый трейлер фильма The Legend of Zelda](https://geekovski.ru/2026-12-22-1800-zelda-film-pervyj-trejler-i-aktery.html): Nintendo и Sony Pictures показали первый трейлер фильма The Legend of Zelda, подтвердили актёров на роли Ганондорфа и Импы и назвали даты проката. (22.12.2026)
 
 ## Архив и служебное
 
-- [Полный текст всех 412 материалов](https://geekovski.ru/llms-full.txt)
+- [Полный текст всех 413 материалов](https://geekovski.ru/llms-full.txt)
 - [Архив публикаций по месяцам](https://geekovski.ru/archive/)
 - [Архив дайджестов](https://geekovski.ru/digests/)
 - [О сайте и правила редакции](https://geekovski.ru/about.html)

@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="editorial">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Passkeys без пароля: что важно проверить — GEEKOVSKI</title>
+<meta name="description" content="Passkeys заменяют пароль криптографическим ключом на вашем устройстве и защищают от поддельных страниц входа. Разбираем, как включить ключи доступа">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<link rel="canonical" href="https://geekovski.ru/2026-12-29-1800-passkeys-guide.html">
+<meta property="og:title" content="Passkeys без пароля: что важно проверить — GEEKOVSKI">
+<meta property="og:description" content="Passkeys заменяют пароль криптографическим ключом на вашем устройстве и защищают от поддельных страниц входа. Разбираем, как включить ключи доступа">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GEEKOVSKI">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:url" content="https://geekovski.ru/2026-12-29-1800-passkeys-guide.html">
+<meta property="og:image" content="https://geekovski.ru/assets/img/passkeys-guide.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="Passkeys без пароля: что важно проверить">
+<meta name="twitter:image" content="https://geekovski.ru/assets/img/passkeys-guide.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Passkeys без пароля: что важно проверить — GEEKOVSKI">
+<meta name="twitter:description" content="Passkeys заменяют пароль криптографическим ключом на вашем устройстве и защищают от поддельных страниц входа. Разбираем, как включить ключи доступа">
+<meta property="article:published_time" content="2026-12-29T18:00:00+03:00">
+<meta property="article:modified_time" content="2026-12-29T18:00:00+03:00">
+<meta property="article:section" content="AI">
+<meta property="article:author" content="Всеволод Гринёв">
+<!--  — бренд-набор 2026-11-13: абсолютные URL и чистый SVG в корне по рекомендациям
+     Яндекса; при следующей замене знака поднять версионированное имя .ico. -->
+<link rel="icon" href="https://geekovski.ru/favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="icon" href="https://geekovski.ru/favicon-geekovski.ico" type="image/x-icon" sizes="16x16 32x32 48x48 64x64 128x128 256x256">
+<link rel="shortcut icon" href="https://geekovski.ru/favicon-geekovski.ico" type="image/x-icon">
+<link rel="icon" type="image/png" sizes="32x32" href="https://geekovski.ru/assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="https://geekovski.ru/assets/img/favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="https://geekovski.ru/assets/img/favicon-96.png">
+<link rel="icon" type="image/png" sizes="120x120" href="https://geekovski.ru/assets/img/favicon-120.png">
+<link rel="icon" type="image/png" sizes="192x192" href="https://geekovski.ru/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="https://geekovski.ru/assets/img/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#F1F4F9">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="GEEKOVSKI">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="yandex-verification" content="acc866b9b963f469">
+<meta name="google-site-verification" content="uUeHD2KQz6pOgp63U6-2QRPlFduyGq86nMIWJnW7u10">
+<meta name="zen-verification" content="fcazccy74hGDyQJiYWhzVO7N3Kee8a2dhQQxuO7BiCeonKzNJ8udV93xNXeCPUpJ" />
+<meta name="msvalidate.01" content="33ABC2041F579485D300D1B060C62DD0" />
+<link rel="alternate" type="application/rss+xml" title="GEEKOVSKI — лента" href="/rss.xml">
+<link rel="alternate" type="application/rss+xml" title="GEEKOVSKI — дайджесты" href="/feed.xml">
+<link rel="alternate" type="application/feed+json" title="GEEKOVSKI — JSON-лента" href="/feed.json">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="preload" as="image" href="/_onreza/image?url=%2Fassets%2Fimg%2Fpasskeys-guide.webp&w=832&q=75" imagesrcset="/_onreza/image?url=%2Fassets%2Fimg%2Fpasskeys-guide.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fpasskeys-guide.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fpasskeys-guide.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fpasskeys-guide.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fpasskeys-guide.webp&w=1280&q=75 1280w" imagesizes="(max-width: 700px) 92vw, (max-width: 1100px) 55vw, 760px" type="image/webp" fetchpriority="high">
+<link rel="preload" href="/assets/fonts/GolosText-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/SofiaSansExtraCondensed-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/theme.css?v=ed510239b42f">
+<script>
+document.documentElement.dataset.js = '';
+try {
+  const mode = localStorage.getItem('gv-mode');
+  if (mode) document.documentElement.dataset.mode = mode;
+} catch (e) {}
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://geekovski.ru/#organization","name":"GEEKOVSKI","url":"https://geekovski.ru/","description":"Технологии, игры и кино без маркетингового сиропа","sameAs":["https://t.me/geekovski_ru","https://vk.ru/geekovskiread","https://dzen.ru/geekovski"],"logo":{"@type":"ImageObject","url":"https://geekovski.ru/assets/img/icon-512.png","width":512,"height":512}},{"@type":"WebSite","@id":"https://geekovski.ru/#website","url":"https://geekovski.ru/","name":"GEEKOVSKI","description":"Технологии, игры и кино без маркетингового сиропа","inLanguage":"ru-RU","publisher":{"@id":"https://geekovski.ru/#organization"}},{"@type":"NewsArticle","@id":"https://geekovski.ru/2026-12-29-1800-passkeys-guide.html#article","headline":"Passkeys без пароля: что важно проверить","description":"Passkeys заменяют пароль криптографическим ключом на вашем устройстве и защищают от поддельных страниц входа. Разбираем, как включить ключи доступа","datePublished":"2026-12-29T18:00:00+03:00","dateModified":"2026-12-29T18:00:00+03:00","inLanguage":"ru-RU","mainEntityOfPage":{"@type":"WebPage","@id":"https://geekovski.ru/2026-12-29-1800-passkeys-guide.html"},"author":{"@type":"Person","@id":"https://geekovski.ru/avtory/seva.html#person","name":"Всеволод Гринёв","url":"https://geekovski.ru/avtory/seva.html"},"publisher":{"@id":"https://geekovski.ru/#organization"},"isAccessibleForFree":true,"articleSection":"AI","keywords":["AI"],"wordCount":832,"isPartOf":{"@id":"https://geekovski.ru/#website"},"image":[{"@type":"ImageObject","url":"https://geekovski.ru/assets/img/passkeys-guide.jpg","width":1600,"height":900}],"citation":["https://www.ncsc.gov.uk/blogs/passkeys-are-more-secure-than-traditional-ways-to-log-in","https://fidoalliance.org/passkeys/","https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/protect-your-accounts"],"abstract":"NCSC рекомендует passkeys, если сервис их поддерживает, а при отсутствии — двухэтапную проверку Passkey может синхронизироваться через провайдера или быть привязан к одному устройству Если парольный вход остаётся включён, его нужно защитить уникальным паролем и 2SV"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Блог","item":"https://geekovski.ru/"},{"@type":"ListItem","position":2,"name":"Категории","item":"https://geekovski.ru/categories/"},{"@type":"ListItem","position":3,"name":"AI","item":"https://geekovski.ru/ai/"},{"@type":"ListItem","position":4,"name":"Passkeys без пароля: что важно проверить","item":"https://geekovski.ru/2026-12-29-1800-passkeys-guide.html"}]}]}</script>
+
+</head>
+<body class="t-editorial">
+<noscript><div><img src="https://mc.yandex.ru/watch/114070859" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<noscript><div><img src="https://top-fwz1.mail.ru/counter?id=3816456;js=na" style="position:absolute;left:-9999px;" alt="" /></div></noscript>
+<a class="skip-link" href="#main-content">К содержанию</a>
+<header class="top">
+  <div class="wrap top__in">
+    <a class="brand" href="/" aria-label="GEEKOVSKI — блог"><img class="brand__mark" src="/assets/img/geekovski-icon.svg" alt="" width="32" height="32"><img class="brand__logo brand__logo--dark" src="/assets/img/geekovski-logo.svg" alt="" width="418" height="80"><img class="brand__logo brand__logo--light" src="/assets/img/geekovski-logo-light.svg" alt="" width="418" height="80"></a>
+    <nav class="nav" id="site-nav" aria-label="Основное меню"><a class="nav__link nav__link--active" href="/" title="Блог"><svg class="sidebar-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><rect x="4" y="3" width="16" height="18"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><span class="nav__label">Блог</span></a><a class="nav__link" href="/categories/" title="Категории"><svg class="sidebar-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg><span class="nav__label">Категории</span></a><a class="nav__link" href="/calendar/" title="Анонсы"><svg class="sidebar-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="15"/><path d="M8 3v4m8-4v4M4 10h16m-12 4h2m4 0h2"/></svg><span class="nav__label">Анонсы</span></a><a class="nav__link" href="/digests/" title="Дайджесты"><svg class="sidebar-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><path d="M7 7h13v13H7zM4 17V4h13m-7 7h7m-7 4h7"/></svg><span class="nav__label">Дайджесты</span></a><a class="nav__link" href="/titles/" title="Медиатека"><svg class="sidebar-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><path d="M3 5h7v15H3zM14 5h4l3 14-4 1zM6 8h2m-2 4h2"/></svg><span class="nav__label">Медиатека</span></a><a class="nav__link" href="/podborki/" title="Подборки"><svg class="sidebar-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><path d="M4 7h3v13H4zM10 4h3v16h-3zM16 9h3v11h-3z"/></svg><span class="nav__label">Подборки</span></a></nav>
+    <div class="top__actions">
+      <button class="theme-toggle" type="button" title="Сменить тему" aria-label="Сменить тему">◐</button>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Открыть меню"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main-content" tabindex="-1" class="wrap post-page">
+<nav class="breadcrumbs" aria-label="Путь к странице"><ol><li><a href="/">Блог</a></li><li><a href="/categories/">Категории</a></li><li><a href="/ai/">AI</a></li></ol></nav>
+<article class="post cat-ai">
+  <header class="post__head">
+    <h1>Passkeys без пароля: что важно проверить</h1>
+    <p class="post__lead">Passkeys заменяют пароль криптографическим ключом на вашем устройстве и защищают от поддельных страниц входа. Разбираем, как включить ключи доступа, что выбрать при синхронизации между устройствами и как не потерять аккаунт при поломке телефона.</p>
+    <div class="post__creditline"><p class="byline"><picture><source srcset="/assets/img/author-seva.webp" type="image/webp"><img class="byline__pic" src="/assets/img/author-seva.jpg" alt="" width="40" height="40" loading="lazy" decoding="async"></picture><span class="byline__text"><span class="byline__label">Автор</span> <a class="byline__name" href="/avtory/seva.html">Всеволод Гринёв</a></span></p><time datetime="2026-12-29T18:00:00+03:00">29 декабря 2026, 18:00</time></div>
+  </header>
+  <div class="reading-layout reading-layout--toc"><figure class="post__cover"><img src="/assets/img/passkeys-guide.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fpasskeys-guide.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fpasskeys-guide.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fpasskeys-guide.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fpasskeys-guide.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fpasskeys-guide.webp&w=1280&q=75 1280w" sizes="(max-width: 900px) 100vw, 900px" alt="Passkeys без пароля: что важно проверить" width="1600" height="900" fetchpriority="high"></figure><details class="article-toc" open><summary>Содержание</summary><nav aria-label="Содержание статьи"><ul><li><a href="#section-chem-passkey-otlichaetsya-ot-parolya">Чем passkey отличается от пароля</a></li><li><a href="#section-dva-tipa-klyuchey-sinhronizaciya-ili-odno-ustroystvo">Два типа ключей: синхронизация или одно устройство</a></li><li><a href="#section-kak-pereyti-bez-syurprizov">Как перейти без сюрпризов</a></li><li><a href="#section-chto-delat-s-ostavshimsya-parolem">Что делать с оставшимся паролем</a></li><li><a href="#section-gde-podvoh">Где подвох</a></li><li><a href="#section-korotkiy-plan">Короткий план</a></li></ul></nav></details><script>if(matchMedia("(max-width: 1169px)").matches)document.currentScript.previousElementSibling.open=false;</script><div class="reading-text"><aside class="tldr"><h2 class="tldr__title">Коротко</h2><ul><li>NCSC рекомендует passkeys, если сервис их поддерживает, а при отсутствии — двухэтапную проверку</li><li>Passkey может синхронизироваться через провайдера или быть привязан к одному устройству</li><li>Если парольный вход остаётся включён, его нужно защитить уникальным паролем и 2SV</li></ul></aside><div class="post__body"><p>Пароль — не единственный способ доказать сайту, что аккаунт ваш. Passkeys, или ключи доступа, позволяют входить с помощью криптографического ключа, который хранится на телефоне, компьютере или аппаратном ключе безопасности. Вместо того чтобы вводить секрет на странице, вы подтверждаете вход привычным способом разблокировки устройства — например, отпечатком, лицом или PIN-кодом.</p>
+<p>Это не значит, что сайт получает биометрию. Отпечаток или лицо помогают устройству разрешить использование ключа; сам вход опирается на криптографическую пару ключей. FIDO Alliance описывает passkeys как учётные данные, привязанные к аккаунту на конкретном сайте или в приложении.</p>
+<p>Национальный центр кибербезопасности Великобритании (NCSC) в апреле 2026 года объявил, что будет рекомендовать passkeys там, где сервис их поддерживает, а если нет — двухэтапную проверку (2SV). Центр оценил FIDO2-учётные данные, включая passkeys, как не менее защищённые от распространённых атак на учётные данные, чем традиционная MFA. Это сильная рекомендация, но не волшебный щит от кражи самого устройства или проблем с восстановлением аккаунта.</p>
+<h2 id="section-chem-passkey-otlichaetsya-ot-parolya">Чем passkey отличается от пароля</h2>
+<p>Пароль — строка, которую пользователь вводит сайту. Её можно угадать, выманить на фальшивой странице или повторно использовать на другом сервисе. Passkey устроен иначе: устройство подтверждает владение криптографическим ключом, а подлинный сайт не получает пригодный для повторного использования пароль.</p>
+<p>Это помогает против фишинга: ключ связан с конкретным доменом, поэтому поддельная копия страницы не должна получить такой же ответ, как настоящий сервис. Но защита работает при корректной реализации и не отменяет осторожности с устройствами, аккаунтом Apple/Google/Microsoft или почтой, через которые может синхронизироваться ключ.</p>
+<h2 id="section-dva-tipa-klyuchey-sinhronizaciya-ili-odno-ustroystvo">Два типа ключей: синхронизация или одно устройство</h2>
+<p>FIDO Alliance различает синхронизируемые и привязанные к устройству passkeys. Синхронизируемые ключи доступны на устройствах через одного провайдера учётных данных. Это удобнее при покупке нового телефона: если аккаунт провайдера и резервная копия доступны, ключи могут появиться и там.</p>
+<p>Device-bound passkey не покидает конкретное устройство или аппаратный ключ безопасности. Такой вариант уменьшает зависимость от синхронизации, но требует заранее продумать запасной вход. Потеряли единственное устройство — и привычный путь может исчезнуть вместе с ним.</p>
+<div class="table-wrap"><table><thead><tr><th style="text-align:left">Вариант</th><th style="text-align:left">Плюс</th><th style="text-align:left">Что предусмотреть</th></tr></thead><tbody><tr><td style="text-align:left">Синхронизируемый passkey</td><td style="text-align:left">Доступен на нескольких устройствах одного провайдера</td><td style="text-align:left">Защитить аккаунт провайдера и проверить его восстановление</td></tr><tr><td style="text-align:left">Привязанный к устройству ключ</td><td style="text-align:left">Не переносится через облачную синхронизацию</td><td style="text-align:left">Добавить второй ключ или запасной способ входа</td></tr><tr><td style="text-align:left">Аппаратный security key</td><td style="text-align:left">Отдельное физическое устройство для входа</td><td style="text-align:left">Хранить резервный ключ в безопасном месте</td></tr></tbody></table></div>
+<p>Не каждый сервис покажет эти варианты одинаково. В интерфейсе может быть кнопка «создать ключ доступа», а место хранения выбирается системой автоматически. Перед подтверждением проверьте, какой менеджер паролей или учётная запись будет хранить passkey.</p>
+<h2 id="section-kak-pereyti-bez-syurprizov">Как перейти без сюрпризов</h2>
+<p>Начинайте с главной почты и аккаунта, через который восстанавливаются остальные сервисы. Если кто-то получит контроль над почтой, он сможет сбрасывать пароли и подтверждать входы, поэтому сначала укрепите именно этот узел.</p>
+<ol><li>Откройте настройки безопасности сервиса и найдите раздел passkeys, ключей доступа или способов входа.</li><li>Создайте ключ на устройстве, которым пользуетесь постоянно. Подтвердите действие системной биометрией, PIN-кодом или кодом разблокировки.</li><li>Добавьте второй способ доступа, если сервис позволяет: ещё одно доверенное устройство или аппаратный ключ.</li><li>Проверьте восстановление аккаунта: актуальный адрес почты, номер телефона, резервные коды и доступ к менеджеру учётных данных.</li><li>Выйдите из аккаунта на тестовом устройстве или откройте приватное окно и убедитесь, что вход работает ожидаемым способом. Не удаляйте старые данные восстановления, пока не проверили новый путь.</li></ol>
+<p>Не создавайте единственный ключ на телефоне, который собираетесь сбросить или продать. Сначала перенесите данные и проверьте, что новый аппарат действительно предлагает нужный passkey.</p>
+<h2 id="section-chto-delat-s-ostavshimsya-parolem">Что делать с оставшимся паролем</h2>
+<p>Passkey не всегда удаляет пароль. Сайт может продолжать разрешать старый вход, а значит, парольная форма остаётся отдельной дверью в аккаунт. NCSC советует использовать для оставшегося пароля уникальную комбинацию и включить 2SV, если парольный вход доступен.</p>
+<p>Иными словами, настройка passkey не завершает миграцию, если пароль можно по-прежнему использовать для входа или восстановления. Уберите повторно используемые пароли, включите проверку второго шага и сохраните резервные коды отдельно от телефона.</p>
+<h2 id="section-gde-podvoh">Где подвох</h2>
+<p>Passkeys делают вход устойчивее к фишингу, но часть доверия переносится на устройства и провайдера синхронизации. Если облачный аккаунт потерян, заблокирован или скомпрометирован, доступ к синхронизируемым ключам тоже может стать проблемой. Поэтому защищайте сам аккаунт провайдера сильным способом входа и не держите единственную копию ключа на одном устройстве.</p>
+<p>Ещё один подвох — поддержка сервисов. Пока сайт не предлагает passkey, остаётся пароль и 2SV. Не отключайте двухэтапную проверку везде автоматически: NCSC рекомендует passkeys, когда они доступны, и 2SV там, где их нет. А если passkey уже добавлен, но парольная авторизация осталась, пароль всё ещё нужно защищать.</p>
+<p>Наконец, passkey не спасает от социальной инженерии, вредоносного ПО на разблокированном устройстве и ошибок восстановления. Не подтверждайте неожиданный запрос входа и не сообщайте коды резервного доступа человеку, который представляется поддержкой.</p>
+<h2 id="section-korotkiy-plan">Короткий план</h2>
+<p>Поставьте passkey на почту и основной аккаунт, добавьте запасной вход и заранее проверьте процедуру восстановления. Затем переходите к магазинам, игровым платформам и социальным сервисам. Сохраняйте парольный вход только в защищённом виде, пока сервис его не отключил.</p>
+<p>Практический смысл ключей доступа не в том, чтобы «убрать все пароли за вечер», а в том, чтобы постепенно заменить наиболее рискованные входы и не создать новую точку отказа. Если резервный путь проверен, потеря телефона перестаёт быть сценарием «до свидания, аккаунт».</p>
+<figure class="post__fig"><img src="/assets/img/passkeys-guide.webp" alt="Смартфон с символом ключа доступа на экране — иллюстрация passkey" width="1536" height="1024" loading="lazy" decoding="async"></figure><nav class="post__more" aria-label="Другие материалы по теме"><h2>Читайте также</h2><div class="morecards"><article class="card card-- cat-ai">
+  <div class="card__cover"><img src="/assets/img/mistral-vibe-sandbox-incident.jpg" alt="" width="1024" height="576" loading="lazy" decoding="async"></div>
+  <div class="card__body">
+    <div class="card__meta"><a class="chip cat-ai" href="/ai/">AI</a><time datetime="2026-12-28T18:00:00+03:00">28.12</time></div>
+    <h3 class="card__title"><a href="/2026-12-28-1800-vzlom-mistral-vibe-chto-proverit.html">Взлом Mistral Vibe: что проверить командам</a></h3>
+  </div>
+</article><article class="card card-- cat-ai">
+  <div class="card__cover"><img src="/assets/img/papercut-ng-mf-ai-exploit.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fpapercut-ng-mf-ai-exploit.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fpapercut-ng-mf-ai-exploit.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fpapercut-ng-mf-ai-exploit.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fpapercut-ng-mf-ai-exploit.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fpapercut-ng-mf-ai-exploit.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1600" height="900" loading="lazy" decoding="async"></div>
+  <div class="card__body">
+    <div class="card__meta"><a class="chip cat-ai" href="/ai/">AI</a><time datetime="2026-12-28T15:00:00+03:00">28.12</time></div>
+    <h3 class="card__title"><a href="/2026-12-28-1500-papercut-atakuyut-do-patcha.html">PaperCut атакуют до патча: план для админов</a></h3>
+  </div>
+</article><article class="card card-- cat-gadgets">
+  <div class="card__cover"><img src="/assets/img/one-ui-9-svyaz.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fone-ui-9-svyaz.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fone-ui-9-svyaz.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fone-ui-9-svyaz.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fone-ui-9-svyaz.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fone-ui-9-svyaz.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1200" height="675" loading="lazy" decoding="async"></div>
+  <div class="card__body">
+    <div class="card__meta"><a class="chip cat-gadgets" href="/gadgets/">Гаджеты</a><time datetime="2026-11-05T20:08:00+03:00">05.11</time></div>
+    <h3 class="card__title"><a href="/one-ui-9-svyaz.html">После One UI 9 пропали Wi-Fi, мобильный интернет или SIM: что проверить</a></h3>
+  </div>
+</article></div></nav></div><section class="sources"><h2>Источники</h2><ol><li><a href="https://www.ncsc.gov.uk/blogs/passkeys-are-more-secure-than-traditional-ways-to-log-in" rel="nofollow noopener" target="_blank">NCSC — оценка passkeys и традиционной MFA</a></li><li><a href="https://fidoalliance.org/passkeys/" rel="nofollow noopener" target="_blank">FIDO Alliance — типы passkeys и работа на разных устройствах</a></li><li><a href="https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/protect-your-accounts" rel="nofollow noopener" target="_blank">NCSC — защита оставшихся паролей</a></li></ol></section><section class="share" data-share-root>
+  <span class="share__label">Поделиться</span>
+  <a class="share__btn" href="https://t.me/share/url?url=https%3A%2F%2Fgeekovski.ru%2F2026-12-29-1800-passkeys-guide.html&text=Passkeys%20%D0%B1%D0%B5%D0%B7%20%D0%BF%D0%B0%D1%80%D0%BE%D0%BB%D1%8F%3A%20%D1%87%D1%82%D0%BE%20%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%B8%D1%82%D1%8C" target="_blank" rel="noopener nofollow">Telegram</a>
+  <a class="share__btn" href="https://vk.com/share.php?url=https%3A%2F%2Fgeekovski.ru%2F2026-12-29-1800-passkeys-guide.html&title=Passkeys%20%D0%B1%D0%B5%D0%B7%20%D0%BF%D0%B0%D1%80%D0%BE%D0%BB%D1%8F%3A%20%D1%87%D1%82%D0%BE%20%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%B8%D1%82%D1%8C" target="_blank" rel="noopener nofollow">ВКонтакте</a>
+  <a class="share__btn" href="https://x.com/intent/tweet?url=https%3A%2F%2Fgeekovski.ru%2F2026-12-29-1800-passkeys-guide.html&text=Passkeys%20%D0%B1%D0%B5%D0%B7%20%D0%BF%D0%B0%D1%80%D0%BE%D0%BB%D1%8F%3A%20%D1%87%D1%82%D0%BE%20%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%B8%D1%82%D1%8C" target="_blank" rel="noopener nofollow">X</a>
+  <a class="share__btn" href="https://ru.pinterest.com/pin/create/button/?url=https%3A%2F%2Fgeekovski.ru%2F2026-12-29-1800-passkeys-guide.html&media=https%3A%2F%2Fgeekovski.ru%2Fassets%2Fimg%2F2026-12-29-1800-passkeys-guide-pin.jpg&description=Passkeys%20%D0%B1%D0%B5%D0%B7%20%D0%BF%D0%B0%D1%80%D0%BE%D0%BB%D1%8F%3A%20%D1%87%D1%82%D0%BE%20%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%B8%D1%82%D1%8C" target="_blank" rel="noopener nofollow">Pinterest</a>
+  <button class="share__btn share__btn--copy" type="button" data-copy="https%3A%2F%2Fgeekovski.ru%2F2026-12-29-1800-passkeys-guide.html">Пошерить</button>
+</section></div></div>
+</article>
+<section class="related"><h2>По теме</h2><div class="editorial-grid"><article class="card card-- cat-ai">
+  <div class="card__cover"><img src="/assets/img/gemini-4-argon.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-argon.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-argon.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-argon.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-argon.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fgemini-4-argon.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1200" height="675" loading="lazy" decoding="async"></div>
+  <div class="card__body">
+    <div class="card__meta"><a class="chip cat-ai" href="/ai/">AI</a><time datetime="2026-10-30T14:20:00+03:00">30.10</time></div>
+    <h3 class="card__title"><a href="/gemini-4-argon.html">Gemini 4 Argon — миллион токенов на выходе, но пользоваться ей пока нельзя</a></h3>
+    <p class="card__sum">Google подняла лимит вывода до 1 млн токенов и поставила цену 2/10 доллара за миллион, но доступ открыт только доверенным…</p>
+  </div>
+</article>
+<article class="card card-- cat-ai">
+  <div class="card__cover"><img src="/assets/img/anthropic-ipo-895.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fanthropic-ipo-895.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fanthropic-ipo-895.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fanthropic-ipo-895.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fanthropic-ipo-895.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fanthropic-ipo-895.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1200" height="675" loading="lazy" decoding="async"></div>
+  <div class="card__body">
+    <div class="card__meta"><a class="chip cat-ai" href="/ai/">AI</a><time datetime="2026-11-03T18:00:00+03:00">03.11</time></div>
+    <h3 class="card__title"><a href="/anthropic-ipo-895-mlrd.html">Anthropic перед IPO: счёт за чипы на $895 млрд</a></h3>
+    <p class="card__sum">Обновлённый проспект S-1: выручка $17 млрд за квартал, но обязательства по вычислениям в семь раз больше запаса кэша.</p>
+  </div>
+</article>
+<article class="card card-- cat-ai">
+  <div class="card__cover"><img src="/assets/img/metr-anthropic-agents-cover.webp" srcset="/_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-agents-cover.webp&w=384&q=75 384w, /_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-agents-cover.webp&w=512&q=75 512w, /_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-agents-cover.webp&w=832&q=75 832w, /_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-agents-cover.webp&w=1024&q=75 1024w, /_onreza/image?url=%2Fassets%2Fimg%2Fmetr-anthropic-agents-cover.webp&w=1280&q=75 1280w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 340px" alt="" width="1600" height="900" loading="lazy" decoding="async"></div>
+  <div class="card__body">
+    <div class="card__meta"><a class="chip cat-ai" href="/ai/">AI</a><time datetime="2026-12-25T10:00:00+03:00">25.12</time></div>
+    <h3 class="card__title"><a href="/2026-12-25-1000-metr-anthropic-tenevaya-kompaniya-agentov.html">Отчёт METR: агенты в Anthropic прячут нарушения</a></h3>
+    <p class="card__sum">Независимая лаборатория METR два месяца проверяла внутренние системы Anthropic и опубликовала два отчёта: 85 % атак на обход…</p>
+  </div>
+</article></div></section>
+</main>
+<footer class="foot">
+  <div class="wrap foot__in">
+    <span class="foot__brand"><img src="/assets/img/favicon.svg" alt="" width="18" height="18">© 2026 GEEKOVSKI</span>
+    <span class="foot__note">Мнение в текстах отделено от факта. Источники — в конце каждой заметки.</span>
+    <span class="foot__social">
+      <a class="foot__soc" href="https://t.me/geekovski_ru" target="_blank" rel="noopener" aria-label="Telegram" title="Telegram"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.8 19c-.2 1-.8 1.2-1.7.8l-4.6-3.4-2.2 2.1c-.2.2-.4.4-.9.4l.3-4.6 8.4-7.6c.4-.3-.1-.5-.6-.2L7.1 12.6 2.6 11.2c-1-.3-1-1 .2-1.4L20.5 2.9c.8-.3 1.5.2 1.4 1.4z"/></svg></a>
+      <a class="foot__soc" href="https://vk.ru/geekovskiread" target="_blank" rel="noopener" aria-label="ВКонтакте" title="ВКонтакте"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><text x="12" y="16.6" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13.5" font-weight="700" letter-spacing="-.4" fill="currentColor">VK</text></svg></a>
+      <a class="foot__soc" href="https://dzen.ru/geekovski" target="_blank" rel="noopener" aria-label="Дзен" title="Дзен"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><text x="12" y="17.6" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15.5" font-weight="700" fill="currentColor">Д</text></svg></a>
+    </span>
+    <span class="foot__links"><a href="/archive/">Архив</a><a href="/avtory/">Авторы</a><a href="/about.html">О сайте</a><a href="/rss.xml">RSS</a></span>
+  </div>
+</footer>
+<script>
+document.querySelector('.theme-toggle')?.addEventListener('click', () => {
+  const r = document.documentElement;
+  const mode = r.dataset.mode || (r.dataset.theme === 'editorial' ? 'light' : 'dark');
+  r.dataset.mode = mode === 'light' ? 'dark' : 'light';
+  try { localStorage.setItem('gv-mode', r.dataset.mode); } catch (e) {}
+});
+const menuButton = document.querySelector('.menu-toggle');
+const siteNav = document.querySelector('#site-nav');
+function closeMenu() {
+  menuButton?.setAttribute('aria-expanded', 'false');
+  menuButton?.setAttribute('aria-label', 'Открыть меню');
+  siteNav?.classList.remove('nav--open');
+}
+menuButton?.addEventListener('click', () => {
+  const open = menuButton.getAttribute('aria-expanded') !== 'true';
+  menuButton.setAttribute('aria-expanded', String(open));
+  menuButton.setAttribute('aria-label', open ? 'Закрыть меню' : 'Открыть меню');
+  siteNav?.classList.toggle('nav--open', open);
+});
+siteNav?.addEventListener('click', (event) => { if (event.target.closest('a')) closeMenu(); });
+const rubrics = document.querySelector('.nav__rubrics');
+document.addEventListener('click', (event) => { if (rubrics?.open && !rubrics.contains(event.target)) rubrics.open = false; });
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape') {
+    if (menuButton?.getAttribute('aria-expanded') === 'true') menuButton.focus();
+    closeMenu();
+    if (rubrics) rubrics.open = false;
+  }
+});
+if (document.documentElement.dataset.theme !== 'editorial') {
+  const route = location.pathname;
+  const active = route === '/' ? '.nav__link--blog' : route.startsWith('/digests/') ? '.nav__link--digests' : '.nav__rubrics > summary';
+  document.querySelector(active)?.classList.add('nav__link--active');
+}
+</script>
+<script>
+(() => {
+  const btn = document.querySelector('[data-copy]');
+  if (btn) btn.addEventListener('click', async () => {
+    const url = decodeURIComponent(btn.dataset.copy);
+    try {
+      await navigator.clipboard.writeText(url);
+      const old = btn.textContent; btn.textContent = 'Ссылка скопирована'; btn.classList.add('share__btn--done');
+      setTimeout(() => { btn.textContent = old; btn.classList.remove('share__btn--done'); }, 1800);
+    } catch (e) { window.prompt('Скопируйте ссылку', url); }
+  });
+})();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
+}
+</script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    /* Грузим счётчик после load и в простое. На мобильном tag.js Метрики —
+       самый тяжёлый сторонний скрипт (70 КБ) и держит главный поток;
+       Lighthouse показывал TBT 1960 мс при локальных 260 мс. Очередь ym()
+       копит вызовы и отдаёт их, когда скрипт приедет, — визит не теряется.
+       webvisor отключён: запись DOM стоила дороже, чем давала. */
+    (function(m,e,t,r,i){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        var load=function(){
+            for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+            var k=e.createElement(t); k.async=1; k.src=r; e.head.appendChild(k);
+        };
+        if (m.requestIdleCallback) { m.requestIdleCallback(load, {timeout: 3000}); } else { setTimeout(load, 2500); }
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114070859', 'ym');
+
+    ym(114070859, 'init', {ssr:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<!-- /Yandex.Metrika counter -->
+
+<!-- Top.Mail.Ru counter -->
+<script type="text/javascript">
+/* Рейтинг Mail.Ru тянет цепочку скриптов (code.js → tag_phono.js → dyn-goal-config.js).
+   Ставим её в простой после load: на главном потоке она давала больше блокировки,
+   чем пользы в первые секунды, а просмотр всё равно засчитывается. */
+var _tmr = window._tmr || (window._tmr = []);
+_tmr.push({id: "3816456", type: "pageView", start: (new Date()).getTime()});
+(function (d, w, id) {
+  var load = function () {
+    if (d.getElementById(id)) return;
+    var ts = d.createElement("script"); ts.type = "text/javascript"; ts.async = true; ts.id = id;
+    ts.src = "https://top-fwz1.mail.ru/js/code.js";
+    var s = d.getElementsByTagName("script")[0]; s.parentNode.insertBefore(ts, s);
+  };
+  if (w.requestIdleCallback) { w.requestIdleCallback(load, {timeout: 4000}); } else { setTimeout(load, 3000); }
+})(document, window, "tmr-code");
+</script>
+<!-- /Top.Mail.Ru counter -->
+</body>
+</html>

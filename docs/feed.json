@@ -8,6 +8,32 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-29-1800-passkeys-guide.html",
+   "url": "https://geekovski.ru/2026-12-29-1800-passkeys-guide.html",
+   "title": "Passkeys без пароля: что важно проверить",
+   "summary": "Passkeys заменяют пароль криптографическим ключом на вашем устройстве и защищают от поддельных страниц входа. Разбираем, как включить ключи доступа, что выбрать при синхронизации между устройствами и как не потерять аккаунт при поломке телефона.",
+   "date_published": "2026-12-29T18:00:00+03:00",
+   "date_modified": "2026-12-29T18:00:00+03:00",
+   "tags": [
+    "AI"
+   ],
+   "image": "https://geekovski.ru/assets/img/passkeys-guide.jpg",
+   "_sources": [
+    {
+     "name": "NCSC — оценка passkeys и традиционной MFA",
+     "url": "https://www.ncsc.gov.uk/blogs/passkeys-are-more-secure-than-traditional-ways-to-log-in"
+    },
+    {
+     "name": "FIDO Alliance — типы passkeys и работа на разных устройствах",
+     "url": "https://fidoalliance.org/passkeys/"
+    },
+    {
+     "name": "NCSC — защита оставшихся паролей",
+     "url": "https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/protect-your-accounts"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-29-1000-ghost-keeper-xbox.html",
    "url": "https://geekovski.ru/2026-12-29-1000-ghost-keeper-xbox.html",
    "title": "Ghost Keeper выходит на Xbox",
