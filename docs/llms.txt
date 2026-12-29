@@ -8,14 +8,14 @@
 - Язык: русский (ru-RU), часовой пояс материалов — MSK (UTC+3).
 - Формат: самостоятельные разборы новостей и дайджесты; у каждого материала перечислены источники, мнение автора помечено отдельно от факта.
 - Ленты и карты: https://geekovski.ru/rss.xml (RSS), https://geekovski.ru/feed.json (JSON), https://geekovski.ru/sitemap.xml (sitemap), https://geekovski.ru/news-sitemap.xml (News sitemap).
-- Полный корпус текстов (410 материалов): https://geekovski.ru/llms-full.txt
+- Полный корпус текстов (412 материалов): https://geekovski.ru/llms-full.txt
 
 ## Рубрики
 
-- [Xbox](https://geekovski.ru/xbox/): 32 материала
+- [Xbox](https://geekovski.ru/xbox/): 33 материала
 - [Nintendo Switch](https://geekovski.ru/switch/): 30 материалов
 - [PlayStation](https://geekovski.ru/playstation/): 47 материалов
-- [PC-игры](https://geekovski.ru/pc/): 75 материалов
+- [PC-игры](https://geekovski.ru/pc/): 76 материалов
 - [VR](https://geekovski.ru/vr/): 13 материалов
 - [Гаджеты](https://geekovski.ru/gadgets/): 63 материала
 - [Кино](https://geekovski.ru/kino/): 48 материалов
@@ -29,11 +29,13 @@
 ## Авторы
 
 - [Всеволод Гринёв](https://geekovski.ru/avtory/seva.html): Техред · железо и цифры. 140 материалов; лента автора — https://geekovski.ru/avtory/seva.xml
-- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 197 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
+- [Марк Стрельцов](https://geekovski.ru/avtory/mark.html): Игры · консоли и инди. 199 материалов; лента автора — https://geekovski.ru/avtory/mark.xml
 - [Аня Гладышева](https://geekovski.ru/avtory/anya.html): Кино и сериалы. 73 материала; лента автора — https://geekovski.ru/avtory/anya.xml
 
-## Свежие материалы (последние 30 из 410)
+## Свежие материалы (последние 30 из 412)
 
+- [Ghost Keeper выходит на Xbox](https://geekovski.ru/2026-12-29-1000-ghost-keeper-xbox.html): Стратегия про призраков и управление нечистью добралась до Xbox Series X|S. Разбираем, что подтверждает магазин, сколько игра стоит в американском регионе и почему с ценой Steam сейчас лучше не сравнивать вслепую. (29.12.2026)
+- [Mutants Rising: новое приключение в Fallout 2](https://geekovski.ru/2026-12-29-0800-mutants-rising-fallout-2-mod.html): Фанатская Mutants Rising получила версию 1.0.1: это самостоятельная сюжетная кампания для Fallout 2, для которой нужна оригинальная игра. Разбираем завязку, установку и ограничения, о которых лучше знать до запуска. (29.12.2026)
 - [Взлом Mistral Vibe: что проверить командам](https://geekovski.ru/2026-12-28-1800-vzlom-mistral-vibe-chto-proverit.html): Mistral сообщила об инциденте в облачных песочницах Vibe, где могли оказаться код, загруженные файлы и история сессий. Разбираем, что известно, почему чистый GitHub-аудит не закрывает вопрос и какие ключи стоит заменить. (28.12.2026)
 - [PaperCut атакуют до патча: план для админов](https://geekovski.ru/2026-12-28-1500-papercut-atakuyut-do-patcha.html): PaperCut NG/MF остаётся под целевыми атаками, а патч 26.0.8 и 25.0.15 компания планирует выпустить в ночь на 29 декабря по московскому времени. Что изолировать сейчас, какие следы проверить и почему простой апдейт может быть недостаточен. (28.12.2026)
 - [Apple TV и конкуренты тихо закрыли десять сериалов](https://geekovski.ru/2026-12-27-1500-striming-tikhie-zakrytiya-2026.html): Deadline раскрыл список из десяти сериалов 2026 года, которые стриминги закрыли без официальных объявлений. В него вошли четыре проекта Apple TV («Шугар», «Тёмная материя», «Звёздный городок» и «Братья»), «Цитадель» от Prime Video и боевик «Гнев» на Netflix, набравший 40,4 млн просмотров. (27.12.2026)
@@ -62,12 +64,10 @@
 - [Google Antigravity вышла на Android и iOS](https://geekovski.ru/2026-12-23-0800-google-antigravity-android-ios.html): 21 декабря Google выпустила нативные мобильные приложения Antigravity для Android, iOS и iPadOS. Разбираем два режима работы с агентами — облачный Remote Agents и зашифрованный Remote Control, ограничения по регионам и то, какие функции остались только на десктопе. (23.12.2026)
 - [Сбой Xbox Live заблокировал даже одиночную GTA VI](https://geekovski.ru/2026-12-22-2100-xbox-live-sboj-22-dekabrya.html): Шестичасовой сбой синхронизации серверов Xbox Live 22 декабря закрыл игрокам вход в профиль и запуск цифровых игр, включая одиночную кампанию GTA VI. Разбираем хронологию аварии, слова технического директора Xbox и то, как настроить домашнюю консоль на случай следующих отказов. (22.12.2026)
 - [Вышел первый трейлер фильма The Legend of Zelda](https://geekovski.ru/2026-12-22-1800-zelda-film-pervyj-trejler-i-aktery.html): Nintendo и Sony Pictures показали первый трейлер фильма The Legend of Zelda, подтвердили актёров на роли Ганондорфа и Импы и назвали даты проката. (22.12.2026)
-- [Браузер Arc отключают 22 декабря: куда переезжать](https://geekovski.ru/2026-12-22-1500-arc-browser-zakrytie-22-dekabrya.html): Сегодня, 22 декабря 2026 года, The Browser Company прекращает работу браузера Arc на macOS и Windows, отключает синхронизацию и удаляет страницу приложения из Google Play. Разбираем, что именно перестанет открываться, как успеть вытащить вкладки и чем заменить Arc — от фирменного Dia до открытого Zen Browser. (22.12.2026)
-- [Лучшие игры на PS5 в 2026: полный гид](https://geekovski.ru/2026-12-22-1330-luchshie-igry-na-ps5-2026.html): Лучшие игры на PS5 в декабре 2026 года по жанрам, оценкам критиков и сценариям: главные новинки, игры на двоих на одном экране, подборки для детей и цены в PS Store. (22.12.2026)
 
 ## Архив и служебное
 
-- [Полный текст всех 410 материалов](https://geekovski.ru/llms-full.txt)
+- [Полный текст всех 412 материалов](https://geekovski.ru/llms-full.txt)
 - [Архив публикаций по месяцам](https://geekovski.ru/archive/)
 - [Архив дайджестов](https://geekovski.ru/digests/)
 - [О сайте и правила редакции](https://geekovski.ru/about.html)

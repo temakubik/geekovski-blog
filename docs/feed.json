@@ -8,6 +8,58 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-29-1000-ghost-keeper-xbox.html",
+   "url": "https://geekovski.ru/2026-12-29-1000-ghost-keeper-xbox.html",
+   "title": "Ghost Keeper выходит на Xbox",
+   "summary": "Стратегия про призраков и управление нечистью добралась до Xbox Series X|S. Разбираем, что подтверждает магазин, сколько игра стоит в американском регионе и почему с ценой Steam сейчас лучше не сравнивать вслепую.",
+   "date_published": "2026-12-29T10:00:00+03:00",
+   "date_modified": "2026-12-29T10:00:00+03:00",
+   "tags": [
+    "Xbox"
+   ],
+   "image": "https://geekovski.ru/assets/img/ghost-keeper-xbox-cover.jpg",
+   "_sources": [
+    {
+     "name": "Microsoft Store — Ghost Keeper для Xbox, проверено 29.12.2026 10:00 МСК",
+     "url": "https://www.xbox.com/en-US/games/store/ghost-keeper/9P4S025X0FJ8"
+    },
+    {
+     "name": "Steam — Ghost Keeper, проверено 29.12.2026 10:00 МСК",
+     "url": "https://store.steampowered.com/app/2708880/Ghost_Keeper/"
+    }
+   ]
+  },
+  {
+   "id": "https://geekovski.ru/2026-12-29-0800-mutants-rising-fallout-2-mod.html",
+   "url": "https://geekovski.ru/2026-12-29-0800-mutants-rising-fallout-2-mod.html",
+   "title": "Mutants Rising: новое приключение в Fallout 2",
+   "summary": "Фанатская Mutants Rising получила версию 1.0.1: это самостоятельная сюжетная кампания для Fallout 2, для которой нужна оригинальная игра. Разбираем завязку, установку и ограничения, о которых лучше знать до запуска.",
+   "date_published": "2026-12-29T08:00:00+03:00",
+   "date_modified": "2026-12-29T08:00:00+03:00",
+   "tags": [
+    "PC-игры"
+   ],
+   "image": "https://geekovski.ru/assets/img/mutants-rising-guide.jpg",
+   "_sources": [
+    {
+     "name": "GitHub — официальный репозиторий и инструкции",
+     "url": "https://github.com/Tygernoot/fo2-mutantsrising"
+    },
+    {
+     "name": "GitHub — релиз v1.0.1",
+     "url": "https://github.com/Tygernoot/fo2-mutantsrising/releases/tag/v1.0.1"
+    },
+    {
+     "name": "DTF — сведения о релизе и истории разработки",
+     "url": "https://dtf.ru/games/5447721-fallout-mutants-rising-releas-mod-na-fallout-2"
+    },
+    {
+     "name": "DTF — история проекта с 2003 года",
+     "url": "https://dtf.ru/games/2955721-fallout-2-luchshee-i-budushee-globalnyh-syuzhetnyh-modov-istoriya-razrabotki-novosti-2003-2026"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-28-1800-vzlom-mistral-vibe-chto-proverit.html",
    "url": "https://geekovski.ru/2026-12-28-1800-vzlom-mistral-vibe-chto-proverit.html",
    "title": "Взлом Mistral Vibe: что проверить командам",
