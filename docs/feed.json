@@ -8,6 +8,78 @@
  "favicon": "https://geekovski.ru/assets/img/icon-512.png",
  "items": [
   {
+   "id": "https://geekovski.ru/2026-12-30-1500-steam-deck-prazdnichny-chart.html",
+   "url": "https://geekovski.ru/2026-12-30-1500-steam-deck-prazdnichny-chart.html",
+   "title": "Какие игры выбирают на Steam Deck в декабре",
+   "summary": "В недельном чарте Steam Deck за 24–30 декабря лидирует Slay the Spire 2, а рядом стоят Path of Exile 2, Silksong и старые хиты. Разбираем, что этот список действительно показывает — и чего из него узнать нельзя.",
+   "date_published": "2026-12-30T15:00:00+03:00",
+   "date_modified": "2026-12-30T15:00:00+03:00",
+   "tags": [
+    "PC-игры"
+   ],
+   "image": "https://geekovski.ru/assets/img/steam-deck-chart-cover-v2.jpg",
+   "_sources": [
+    {
+     "name": "Steam Charts — Steam Deck Top Played, 24–30 декабря 2026",
+     "url": "https://store.steampowered.com/charts/steamdecktopplayed"
+    },
+    {
+     "name": "Steam — Slay the Spire 2",
+     "url": "https://store.steampowered.com/app/2868840/Slay_the_Spire_2/"
+    },
+    {
+     "name": "Steam — Path of Exile 2",
+     "url": "https://store.steampowered.com/app/2694490/Path_of_Exile_2/"
+    },
+    {
+     "name": "Steam — Hollow Knight: Silksong",
+     "url": "https://store.steampowered.com/app/1030300/Hollow_Knight_Silksong/"
+    },
+    {
+     "name": "Valve — Steam Deck",
+     "url": "https://store.steampowered.com/steamdeck"
+    },
+    {
+     "name": "Steam — Best of 2026",
+     "url": "https://store.steampowered.com/charts/bestofyear/2026"
+    }
+   ]
+  },
+  {
+   "id": "https://geekovski.ru/2026-12-30-1330-ps5-ili-xbox-series-x-chto-vybrat.html",
+   "url": "https://geekovski.ru/2026-12-30-1330-ps5-ili-xbox-series-x-chto-vybrat.html",
+   "title": "PS5 или Xbox Series X: что выбрать",
+   "summary": "PS5 или Xbox Series X в 2026 году — выбирайте не по терафлопсам, а по играм, подписке, дискам и друзьям: в обычных мультиплатформенных релизах обе консоли дают быстрый SSD и режимы вплоть до 4K/120 Гц, но экосистемы заметно различаются.",
+   "date_published": "2026-12-30T13:30:00+03:00",
+   "date_modified": "2026-12-30T13:30:00+03:00",
+   "tags": [
+    "PlayStation"
+   ],
+   "image": "https://geekovski.ru/assets/img/ps5-choice-cover.jpg",
+   "_sources": [
+    {
+     "name": "Xbox — официальные характеристики Series X",
+     "url": "https://www.xbox.com/en-US/consoles/xbox-series-x"
+    },
+    {
+     "name": "PlayStation Blog — характеристики PS5 Slim",
+     "url": "https://blog.playstation.com/2023/10/10/new-look-for-ps5-console-this-holiday-season"
+    },
+    {
+     "name": "PlayStation — характеристики и возможности PS5 Pro",
+     "url": "https://www.playstation.com/en-us/ps5/ps5-pro/"
+    },
+    {
+     "name": "PlayStation — каталог PS Plus",
+     "url": "https://www.playstation.com/en-us/ps-plus/games/"
+    },
+    {
+     "name": "Xbox — планы Game Pass",
+     "url": "https://www.xbox.com/en-US/xbox-game-pass"
+    }
+   ]
+  },
+  {
    "id": "https://geekovski.ru/2026-12-29-1800-passkeys-guide.html",
    "url": "https://geekovski.ru/2026-12-29-1800-passkeys-guide.html",
    "title": "Passkeys без пароля: что важно проверить",

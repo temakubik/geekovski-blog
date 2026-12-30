@@ -2,8 +2,8 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/"><channel><title>GEEKOVSKI — Nintendo Switch: игры и новости</title><link>https://geekovski.ru/</link>
 <description>Игры для Nintendo Switch и Switch 2: обзоры и даты релизов, обновления прошивок, цены консолей, слухи об играх и главные новости Nintendo.</description><language>ru</language>
 <copyright>© GEEKOVSKI — Nintendo Switch: игры и новости</copyright>
-<lastBuildDate>Sun, 27 Dec 2026 10:00:00 +0300</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 16:32:03 +0300</lastBuildDate>
 <generator>GEEKOVSKI build.py</generator>
 <atom:link href="https://geekovski.ru/pinterest/switch.xml" rel="self" type="application/rss+xml"/>
 <image><url>https://geekovski.ru/assets/img/icon-512.png</url><title>GEEKOVSKI — Nintendo Switch: игры и новости</title><link>https://geekovski.ru/</link></image>
-<item><title>Клиент Steamgrator запустил игры Steam на Switch 2</title><link>https://geekovski.ru/2026-12-27-1000-steamgrator-klient-steam-na-switch-2.html</link><guid isPermaLink="true">https://geekovski.ru/2026-12-27-1000-steamgrator-klient-steam-na-switch-2.html</guid><pubDate>Sun, 27 Dec 2026 10:00:00 +0300</pubDate><dc:creator>Марк Стрельцов</dc:creator><category>Nintendo Switch</category><description>Разработчик Маркус Андре опубликовал на GitHub открытый клиент Steamgrator для модифицированных Nintendo Switch 2. В паре с портом Proton 11.0-3 и транслятором FEX проект позволяет входить в Steam по QR-коду, тянуть файлы с домашнего ПК и запускать Windows-игры вроде Dark Souls III при 30 кадрах в секунду.</description><enclosure url="https://geekovski.ru/assets/img/2026-12-27-1000-steamgrator-klient-steam-na-switch-2-pin.jpg" length="355168" type="image/jpeg"/></item></channel></rss>
+</channel></rss>
