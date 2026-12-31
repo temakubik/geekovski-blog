@@ -1198,5 +1198,60 @@
   "at": "2026-12-27 11:20",
   "task": "6e2cd7b0-01ce-11f2-a498-a5429acc87a6",
   "status": 202
+ },
+ "2026-11-10-1200-switch-2-jailbreak": {
+  "at": "2026-12-28 11:20",
+  "task": "8a45bc90-0297-11f2-833f-83ad1b43e6e8",
+  "status": 202
+ },
+ "2026-11-14-1500-intel-70-desktopa": {
+  "at": "2026-12-28 11:20",
+  "task": "8be53bc1-0297-11f2-833f-83ad1b43e6e8",
+  "status": 202
+ },
+ "2026-12-27-1500-striming-tikhie-zakrytiya-2026": {
+  "at": "2026-12-28 11:20",
+  "task": "8d811172-0297-11f2-a498-a5429acc87a6",
+  "status": 202
+ },
+ "2026-12-27-1330-sborka-igrovogo-pk-2026": {
+  "at": "2026-12-28 11:20",
+  "task": "8f1bd5b0-0297-11f2-a498-a5429acc87a6",
+  "status": 202
+ },
+ "2026-12-27-1200-ii-chatboty-otkazyvayutsya-ot-medsovetov": {
+  "at": "2026-12-28 11:20",
+  "task": "90b45000-0297-11f2-833f-83ad1b43e6e8",
+  "status": 202
+ },
+ "2026-11-23-0800-openai-perplexity-predel": {
+  "at": "2026-12-29 11:20",
+  "task": "a9e86470-0360-11f2-a498-a5429acc87a6",
+  "status": 202
+ },
+ "2026-12-29-0800-mutants-rising-fallout-2-mod": {
+  "at": "2026-12-29 11:20",
+  "task": "ab6dcbf0-0360-11f2-833f-83ad1b43e6e8",
+  "status": 202
+ },
+ "2026-12-28-1800-vzlom-mistral-vibe-chto-proverit": {
+  "at": "2026-12-29 11:20",
+  "task": "acb937b0-0360-11f2-a498-a5429acc87a6",
+  "status": 202
+ },
+ "2026-12-28-1500-papercut-atakuyut-do-patcha": {
+  "at": "2026-12-29 11:20",
+  "task": "adebc440-0360-11f2-833f-83ad1b43e6e8",
+  "status": 202
+ },
+ "2026-11-09-top-smartfonov-noyabr": {
+  "at": "2026-12-30 11:20",
+  "task": "d3fb2ad0-0429-11f2-9b8c-696c5484d67f",
+  "status": 202
+ },
+ "2026-12-29-1000-ghost-keeper-xbox": {
+  "at": "2026-12-30 11:20",
+  "task": "d5165ed0-0429-11f2-9b8c-696c5484d67f",
+  "status": 202
  }
 }
